@@ -2,10 +2,10 @@ cask "super-productivity" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "20.1.0"
-  sha256 arm:          "fdfb1625603537f0935209b609ba18fba587057ab01139dfe7098968c9a9748c",
-         intel:        "12d97a4b9d283789ce5dc4a268d88737a7d41b973ffd557b9a5954f86ec22fb6",
-         x86_64_linux: "bdb372be0ac0fe4b8822d6e4803473ab67677ace18674ae6c2e1e9223eecc3cb"
+  version "20.2.0"
+  sha256 arm:          "a7903af515c1edffdaf03e1a34b7c79c5580b460a986b47fe0f7c67f2f981de3",
+         intel:        "c9b7c09345796c1bbb4688867b9e8511bbe9f78879cedeecad94281fa2e102ba",
+         x86_64_linux: "f7132ee68c7d265a84e674afe976e356b09d403795ef4d5e4a5aedd48207360b"
 
   on_macos do
     depends_on macos: :ventura
