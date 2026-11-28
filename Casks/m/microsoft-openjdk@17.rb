@@ -1,9 +1,9 @@
 cask "microsoft-openjdk@17" do
   arch arm: "aarch64", intel: "x64"
 
-  version "17.0.21.1"
-  sha256 arm:   "c74ee77380db92c2407debd9ac5b3e909d4f8ebd5d35983a78c01eae09dcdaa0",
-         intel: "bef23476685ab082c0c9bd11dd88061479e650347e2090852be4fe9e2408a439"
+  version "17.0.21.1-1"
+  sha256 arm:   "b6b89ad24eb8b9893d914c51f890d735acee29746c361e0da7105569458e62a0",
+         intel: "0d69ebcf1f547b4120243c1f5c0c328925403fd081faedc3bfa5b8c859da0da8"
 
   url "https://aka.ms/download-jdk/microsoft-jdk-#{version}-macos-#{arch}.pkg"
   name "Microsoft Build of OpenJDK"
@@ -12,12 +12,12 @@ cask "microsoft-openjdk@17" do
 
   livecheck do
     url "https://docs.microsoft.com/java/openjdk/download"
-    regex(%r{href=.*?/microsoft[._-]jdk[._-]v?(17(?:\.\d+)+)[._-]macos[._-]#{arch}\.pkg}i)
+    regex(%r{href=.*?/microsoft[._-]jdk[._-]v?(17(?:\.\d+)+(?:-\d+)?)[._-]macos[._-]#{arch}\.pkg}i)
   end
 
   depends_on :macos
 
-  pkg "microsoft-jdk-#{version}-macos-#{arch}.pkg"
+  pkg "microsoft-jdk-#{version.chomp("-1")}-macos-#{arch}.pkg"
 
   uninstall pkgutil: "com.microsoft.#{version.major}.jdk"
 
