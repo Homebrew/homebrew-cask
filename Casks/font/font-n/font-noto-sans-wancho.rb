@@ -4,6 +4,7 @@ cask "font-noto-sans-wancho" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanswancho/NotoSansWancho-Regular.ttf"
   name "Noto Sans Wancho"
+  desc "Sans serif typeface for Wancho"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Wancho"
 
   font "NotoSansWancho-Regular.ttf"
