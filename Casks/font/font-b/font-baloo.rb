@@ -4,6 +4,7 @@ cask "font-baloo" do
 
   url "https://github.com/EkType/Baloo/releases/download/#{version}/Baloo_#{version}.zip"
   name "Baloo"
+  desc "Rounded display typefaces for Indian scripts and Latin"
   homepage "https://github.com/EkType/Baloo"
 
   font "Fonts/Baloo-Regular.ttf"
