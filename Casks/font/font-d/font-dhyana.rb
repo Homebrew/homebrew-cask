@@ -6,6 +6,7 @@ cask "font-dhyana" do
       branch:    "main",
       only_path: "ofl/dhyana"
   name "Dhyana"
+  desc "Typeface for Lao and Latin text"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "Dhyana-Bold.ttf"
