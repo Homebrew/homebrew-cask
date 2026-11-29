@@ -4,6 +4,7 @@ cask "font-genwanmin" do
 
   url "https://github.com/ButTaiwan/genwan-font/releases/download/v#{version}/GenWanMin#{version.major}-ttc.zip"
   name "GenWanMin"
+  desc "East Asian Ming-style typeface derived from Source Han Serif"
   homepage "https://github.com/ButTaiwan/genwan-font"
 
   font "GenWanMin#{version.major}-EL.ttc"
