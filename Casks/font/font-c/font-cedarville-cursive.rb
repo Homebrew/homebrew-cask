@@ -4,6 +4,7 @@ cask "font-cedarville-cursive" do
 
   url "https://github.com/google/fonts/raw/main/ofl/cedarvillecursive/Cedarville-Cursive.ttf"
   name "Cedarville Cursive"
+  desc "Informal script typeface by Kimberly Geswein"
   homepage "https://fonts.google.com/specimen/Cedarville+Cursive"
 
   font "Cedarville-Cursive.ttf"
