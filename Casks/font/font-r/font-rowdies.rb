@@ -6,6 +6,7 @@ cask "font-rowdies" do
       branch:    "main",
       only_path: "ofl/rowdies"
   name "Rowdies"
+  desc "Humanist sans serif display typeface by Jaikishan Patel"
   homepage "https://fonts.google.com/specimen/Rowdies"
 
   font "Rowdies-Bold.ttf"
