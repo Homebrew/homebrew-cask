@@ -4,6 +4,7 @@ cask "font-nordwand-mono" do
 
   url "https://github.com/tywr/Nordwand-Mono/releases/download/#{version}/NordwandMono-TTF.zip"
   name "Nordwand Mono"
+  desc "Compact monospaced neo-grotesque for source code"
   homepage "https://github.com/tywr/Nordwand-Mono/"
 
   font "NordwandMono-Bold.ttf"
