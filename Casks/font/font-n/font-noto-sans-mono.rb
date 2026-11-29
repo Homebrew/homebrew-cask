@@ -4,6 +4,7 @@ cask "font-noto-sans-mono" do
 
   url "https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSansMono-v#{version}/NotoSansMono-v#{version}.zip"
   name "Noto Sans Mono"
+  desc "Monospaced Noto typeface for Latin, Greek and Cyrillic"
   homepage "https://notofonts.github.io/"
 
   livecheck do
