@@ -5,6 +5,7 @@ cask "font-latin-modern" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/latin-modern/download/Latin_Modern-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "Latin Modern"
+  desc "Text typefaces for TeX derived from Computer Modern"
   homepage "https://www.gust.org.pl/projects/e-foundry/latin-modern"
 
   livecheck do
