@@ -6,6 +6,7 @@ cask "font-ranga" do
       branch:    "main",
       only_path: "ofl/ranga"
   name "Ranga"
+  desc "Brush script display typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Ranga"
 
   font "Ranga-Bold.ttf"
