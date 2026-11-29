@@ -4,6 +4,7 @@ cask "font-gohufont-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Gohu.tar.xz"
   name "GohuFont Nerd Font families (Gohu)"
+  desc "Gohu patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
