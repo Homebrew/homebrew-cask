@@ -4,6 +4,7 @@ cask "font-source-han-serif-vf" do
 
   url "https://github.com/adobe-fonts/source-han-serif/raw/refs/tags/#{version}/Variable/OTC/SourceHanSerif-VF.otf.ttc"
   name "Source Han Serif VF"
+  desc "Variable serif typeface for Chinese, Japanese and Korean text"
   homepage "https://github.com/adobe-fonts/source-han-serif"
 
   font "SourceHanSerif-VF.otf.ttc"
