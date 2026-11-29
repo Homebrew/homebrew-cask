@@ -4,6 +4,7 @@ cask "font-lohit-bengali" do
 
   url "https://github.com/google/fonts/raw/main/ofl/lohitbengali/Lohit-Bengali.ttf"
   name "Lohit Bengali"
+  desc "Bengali typeface from the Fedora Project"
   homepage "https://fonts.google.com/specimen/Lohit+Bengali"
 
   font "Lohit-Bengali.ttf"
