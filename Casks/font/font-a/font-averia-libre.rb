@@ -6,6 +6,7 @@ cask "font-averia-libre" do
       branch:    "main",
       only_path: "ofl/averialibre"
   name "Averia Libre"
+  desc "Rounded sans serif display typeface by Dan Sayers"
   homepage "https://fonts.google.com/specimen/Averia+Libre"
 
   font "AveriaLibre-Bold.ttf"
