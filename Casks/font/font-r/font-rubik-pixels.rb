@@ -4,6 +4,7 @@ cask "font-rubik-pixels" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rubikpixels/RubikPixels-Regular.ttf"
   name "Rubik Pixels"
+  desc "Pixel typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Rubik+Pixels"
 
   font "RubikPixels-Regular.ttf"
