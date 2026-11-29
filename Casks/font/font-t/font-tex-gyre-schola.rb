@@ -5,6 +5,7 @@ cask "font-tex-gyre-schola" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/schola/tg_schola-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Schola"
+  desc "Schoolbook-style serif based on Century Schoolbook"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/schola"
 
   livecheck do
