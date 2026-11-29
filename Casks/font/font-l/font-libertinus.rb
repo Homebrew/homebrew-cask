@@ -4,6 +4,7 @@ cask "font-libertinus" do
 
   url "https://github.com/alerque/libertinus/releases/download/v#{version}/Libertinus-#{version}.tar.zst"
   name "Libertinus"
+  desc "Serif, sans serif and mathematics fonts for typesetting"
   homepage "https://github.com/alerque/libertinus"
 
   font "Libertinus-#{version}/static/OTF/LibertinusKeyboard-Regular.otf"
