@@ -6,6 +6,7 @@ cask "font-goldman" do
       branch:    "main",
       only_path: "ofl/goldman"
   name "Goldman"
+  desc "Squarish sans serif display typeface by Jaikishan Patel"
   homepage "https://fonts.google.com/specimen/Goldman"
 
   font "Goldman-Bold.ttf"
