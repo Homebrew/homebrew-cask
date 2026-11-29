@@ -4,6 +4,7 @@ cask "font-rubik-mono-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rubikmonoone/RubikMonoOne-Regular.ttf"
   name "Rubik Mono One"
+  desc "Heavy monospaced display typeface with rounded corners"
   homepage "https://fonts.google.com/specimen/Rubik+Mono+One"
 
   font "RubikMonoOne-Regular.ttf"
