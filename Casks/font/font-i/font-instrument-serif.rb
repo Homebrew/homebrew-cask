@@ -6,6 +6,7 @@ cask "font-instrument-serif" do
       branch:    "main",
       only_path: "ofl/instrumentserif"
   name "Instrument Serif"
+  desc "Scotch Roman serif typeface by Rodrigo Fuenzalida and Jordan Egstad"
   homepage "https://fonts.google.com/specimen/Instrument+Serif"
 
   font "InstrumentSerif-Italic.ttf"
