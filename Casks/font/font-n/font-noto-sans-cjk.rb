@@ -4,6 +4,7 @@ cask "font-noto-sans-cjk" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Sans#{version}/00_NotoSansCJK.ttc.zip"
   name "Noto Sans CJK"
+  desc "Sans serif typeface for Chinese, Japanese and Korean"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Sans"
 
   livecheck do
