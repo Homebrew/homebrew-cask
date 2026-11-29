@@ -4,6 +4,7 @@ cask "font-mr-bedfort" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mrbedfort/MrBedfort-Regular.ttf"
   name "Mr Bedfort"
+  desc "Handwritten typeface by Sudtipos"
   homepage "https://fonts.google.com/specimen/Mr+Bedfort"
 
   font "MrBedfort-Regular.ttf"
