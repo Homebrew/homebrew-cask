@@ -4,6 +4,7 @@ cask "font-fresca" do
 
   url "https://github.com/google/fonts/raw/main/ofl/fresca/Fresca-Regular.ttf"
   name "Fresca"
+  desc "Humanist sans serif typeface by Fontstage"
   homepage "https://fonts.google.com/specimen/Fresca"
 
   font "Fresca-Regular.ttf"
