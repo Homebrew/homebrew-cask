@@ -6,6 +6,7 @@ cask "font-pridi" do
       branch:    "main",
       only_path: "ofl/pridi"
   name "Pridi"
+  desc "Clarendon-style slab serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Pridi"
 
   font "Pridi-Bold.ttf"
