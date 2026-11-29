@@ -4,6 +4,7 @@ cask "font-amstelvar-alpha" do
 
   url "https://github.com/google/fonts/raw/main/ofl/amstelvaralpha/AmstelvarAlpha-VF.ttf"
   name "Amstelvar Alpha"
+  desc "Experimental variable serif typeface for text"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "AmstelvarAlpha-VF.ttf"
