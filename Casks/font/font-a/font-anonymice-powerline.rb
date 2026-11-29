@@ -6,6 +6,7 @@ cask "font-anonymice-powerline" do
       branch:    "master",
       only_path: "AnonymousPro"
   name "Anonymice Powerline"
+  desc "Anonymous Pro with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/AnonymousPro"
 
   font "Anonymice Powerline Bold Italic.ttf"
