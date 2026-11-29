@@ -25,4 +25,9 @@ cask "wordcraft" do
   name "WordCraft"
   desc "Word processor"
   homepage "https://github.com/storytold/wordcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
