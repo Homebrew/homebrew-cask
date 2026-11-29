@@ -5,6 +5,7 @@ cask "font-pyeojin-gothic" do
   url "https://github.com/Jihwan-Suh/PyeojinGothic/releases/download/v#{version}/PyeojinGothic.v#{version}.zip"
   name "Pyeojin Gothic"
   name "펴진고딕"
+  desc "Korean Gothic typeface with straightened strokes derived from Pretendard"
   homepage "https://notforall.tistory.com/7"
 
   font "static/otf/PyeojinGothic-Black.otf"
