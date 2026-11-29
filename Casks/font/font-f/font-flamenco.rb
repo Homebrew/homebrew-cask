@@ -6,6 +6,7 @@ cask "font-flamenco" do
       branch:    "main",
       only_path: "ofl/flamenco"
   name "Flamenco"
+  desc "Humanist slab serif display typeface by LatinoType"
   homepage "https://fonts.google.com/specimen/Flamenco"
 
   font "Flamenco-Light.ttf"
