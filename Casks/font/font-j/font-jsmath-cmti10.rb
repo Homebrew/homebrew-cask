@@ -4,6 +4,7 @@ cask "font-jsmath-cmti10" do
 
   url "https://github.com/google/fonts/raw/main/apache/jsmathcmti10/jsMath-cmti10.ttf"
   name "jsMath cmti10"
+  desc "Serif font"
   homepage "https://fonts.google.com/specimen/jsMath+cmti10"
 
   font "jsMath-cmti10.ttf"
