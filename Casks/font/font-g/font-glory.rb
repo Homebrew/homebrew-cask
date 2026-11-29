@@ -6,6 +6,7 @@ cask "font-glory" do
       branch:    "main",
       only_path: "ofl/glory"
   name "Glory"
+  desc "Squarish sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Glory"
 
   font "Glory-Italic[wght].ttf"
