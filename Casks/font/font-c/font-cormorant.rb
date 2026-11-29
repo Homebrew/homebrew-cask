@@ -4,6 +4,7 @@ cask "font-cormorant" do
 
   url "https://github.com/CatharsisFonts/Cormorant/releases/download/v#{version}/Cormorant_Install_v#{version}.zip"
   name "Cormorant"
+  desc "Old-style serif typeface for Latin and Cyrillic"
   homepage "https://github.com/CatharsisFonts/Cormorant/"
 
   font "Cormorant_Install_v#{version}/Cormorant-Bold.otf"
