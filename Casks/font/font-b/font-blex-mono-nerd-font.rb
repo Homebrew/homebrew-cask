@@ -4,6 +4,7 @@ cask "font-blex-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/IBMPlexMono.tar.xz"
   name "BlexMono Nerd Font (IBM Plex Mono)"
+  desc "IBM Plex Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
