@@ -4,6 +4,7 @@ cask "font-calligraffitti" do
 
   url "https://github.com/google/fonts/raw/main/apache/calligraffitti/Calligraffitti-Regular.ttf"
   name "Calligraffitti"
+  desc "Informal script typeface by Open Window"
   homepage "https://fonts.google.com/specimen/Calligraffitti"
 
   font "Calligraffitti-Regular.ttf"
