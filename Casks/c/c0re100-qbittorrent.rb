@@ -29,6 +29,12 @@ cask "c0re100-qbittorrent" do
     url "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-#{version}/qBittorrent-Enhanced-Edition-#{arch}.AppImage"
 
     app_image "qBittorrent-Enhanced-Edition-#{arch}.AppImage", target: "qBittorrent.AppImage"
+
+    zap trash: [
+      "~/.cache/qBittorrent",
+      "~/.config/qBittorrent",
+      "~/.local/share/qBittorrent",
+    ]
   end
 
   name "qBittorrent Enhanced Edition"
