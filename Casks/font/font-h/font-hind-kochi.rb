@@ -6,6 +6,7 @@ cask "font-hind-kochi" do
       branch:    "main",
       only_path: "ofl/hindkochi"
   name "Hind Kochi"
+  desc "Sans serif text typeface for Malayalam and Latin"
   homepage "https://fonts.google.com/specimen/Hind"
 
   font "HindKochi-Bold.ttf"
