@@ -4,6 +4,7 @@ cask "font-ojuju" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ojuju/Ojuju%5Bwght%5D.ttf"
   name "Ojuju"
+  desc "Sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Ojuju"
 
   font "Ojuju[wght].ttf"
