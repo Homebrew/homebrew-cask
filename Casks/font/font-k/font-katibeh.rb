@@ -4,6 +4,7 @@ cask "font-katibeh" do
 
   url "https://github.com/google/fonts/raw/main/ofl/katibeh/Katibeh-Regular.ttf"
   name "Katibeh"
+  desc "Display typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Katibeh"
 
   font "Katibeh-Regular.ttf"
