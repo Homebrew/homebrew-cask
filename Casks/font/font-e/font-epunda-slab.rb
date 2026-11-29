@@ -6,6 +6,7 @@ cask "font-epunda-slab" do
       branch:    "main",
       only_path: "ofl/epundaslab"
   name "Epunda Slab"
+  desc "Humanist slab serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Epunda+Slab"
 
   font "EpundaSlab-Italic[wght].ttf"
