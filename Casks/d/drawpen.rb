@@ -1,9 +1,9 @@
 cask "drawpen" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.62"
-  sha256 arm:   "d4b0fe81e7e651226f758cce98eff8a7676adfccb25344eb6b4a3da070452316",
-         intel: "8e4cd6425f1c6a5cc95f0893a2a511754123103587b8e88e264640299f46101c"
+  version "0.0.64"
+  sha256 arm:   "aaeb233b38ddd376144f204378c5dad806ef418b0042a6590d81b1da7140709d",
+         intel: "eccc5423406e57df503e9be4a58423c922ac9094fb4a2b2bf18440efae26ae9d"
 
   url "https://github.com/DmytroVasin/DrawPen/releases/download/v#{version}/DrawPen-#{version}-#{arch}.dmg"
   name "DrawPen"
