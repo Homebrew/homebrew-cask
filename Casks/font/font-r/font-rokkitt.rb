@@ -6,6 +6,7 @@ cask "font-rokkitt" do
       branch:    "main",
       only_path: "ofl/rokkitt"
   name "Rokkitt"
+  desc "Geometric slab serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Rokkitt"
 
   font "Rokkitt-Italic[wght].ttf"
