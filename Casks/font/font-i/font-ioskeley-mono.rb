@@ -4,6 +4,7 @@ cask "font-ioskeley-mono" do
 
   url "https://github.com/ahatem/IoskeleyMono/releases/download/v#{version}/IoskeleyMono.zip"
   name "Ioskeley Mono"
+  desc "Geometric coding typeface based on Iosevka"
   homepage "https://github.com/ahatem/IoskeleyMono"
 
   livecheck do
