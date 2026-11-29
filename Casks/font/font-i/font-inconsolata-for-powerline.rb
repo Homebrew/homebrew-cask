@@ -4,6 +4,7 @@ cask "font-inconsolata-for-powerline" do
 
   url "https://github.com/powerline/fonts/raw/master/Inconsolata/Inconsolata%20for%20Powerline.otf"
   name "Inconsolata for Powerline"
+  desc "Inconsolata with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/Inconsolata"
 
   font "Inconsolata for Powerline.otf"
