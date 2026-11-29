@@ -4,6 +4,7 @@ cask "font-anek-tamil" do
 
   url "https://github.com/google/fonts/raw/main/ofl/anektamil/AnekTamil%5Bwdth%2Cwght%5D.ttf"
   name "Anek Tamil"
+  desc "Humanist sans serif typeface for Tamil and Latin"
   homepage "https://fonts.google.com/specimen/Anek+Tamil"
 
   font "AnekTamil[wdth,wght].ttf"
