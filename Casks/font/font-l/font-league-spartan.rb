@@ -4,6 +4,7 @@ cask "font-league-spartan" do
 
   url "https://github.com/theleagueof/league-spartan/releases/download/#{version}/LeagueSpartan-#{version}.tar.xz"
   name "League Spartan"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://www.theleagueofmoveabletype.com/league-spartan"
 
   font "LeagueSpartan-#{version}/static/OTF/LeagueSpartan-Black.otf"
