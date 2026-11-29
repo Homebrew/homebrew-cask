@@ -5,6 +5,7 @@ cask "font-harano-aji" do
   url "https://github.com/trueroad/HaranoAjiFonts/archive/refs/tags/#{version}.tar.gz"
   name "Harano Aji"
   name "原ノ味"
+  desc "Japanese Gothic and Mincho typefaces derived from the Source Han families"
   homepage "https://github.com/trueroad/HaranoAjiFonts"
 
   font "HaranoAjiFonts-#{version}/HaranoAjiGothic-Bold.otf"
