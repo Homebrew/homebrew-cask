@@ -6,6 +6,7 @@ cask "font-zen-kaku-gothic-antique" do
       branch:    "main",
       only_path: "ofl/zenkakugothicantique"
   name "Zen Kaku Gothic Antique"
+  desc "Neo-grotesque sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Zen+Kaku+Gothic+Antique"
 
   font "ZenKakuGothicAntique-Black.ttf"
