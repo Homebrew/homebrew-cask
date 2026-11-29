@@ -4,6 +4,7 @@ cask "font-stick" do
 
   url "https://github.com/google/fonts/raw/main/ofl/stick/Stick-Regular.ttf"
   name "Stick"
+  desc "Sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Stick"
 
   font "Stick-Regular.ttf"
