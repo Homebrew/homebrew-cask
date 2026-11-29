@@ -6,6 +6,7 @@ cask "font-titillium-web" do
       branch:    "main",
       only_path: "ofl/titilliumweb"
   name "Titillium Web"
+  desc "Grotesque sans serif typeface by Accademia di Belle Arti di Urbino"
   homepage "https://fonts.google.com/specimen/Titillium+Web"
 
   font "TitilliumWeb-Black.ttf"
