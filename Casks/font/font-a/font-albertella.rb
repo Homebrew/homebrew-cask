@@ -4,6 +4,7 @@ cask "font-albertella" do
 
   url "https://moji-waku.com/download/albertella.zip"
   name "Albertella"
+  desc "Lightweight Latin display typeface from Moji-Waku"
   homepage "https://moji-waku.com/albertella/index.html"
 
   font "albertella/Albertella-Light.otf"
