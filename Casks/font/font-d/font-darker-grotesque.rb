@@ -4,6 +4,7 @@ cask "font-darker-grotesque" do
 
   url "https://github.com/google/fonts/raw/main/ofl/darkergrotesque/DarkerGrotesque%5Bwght%5D.ttf"
   name "Darker Grotesque"
+  desc "Sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Darker+Grotesque"
 
   font "DarkerGrotesque[wght].ttf"
