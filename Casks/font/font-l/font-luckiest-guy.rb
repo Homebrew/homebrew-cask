@@ -4,6 +4,7 @@ cask "font-luckiest-guy" do
 
   url "https://github.com/google/fonts/raw/main/apache/luckiestguy/LuckiestGuy-Regular.ttf"
   name "Luckiest Guy"
+  desc "Display font"
   homepage "https://fonts.google.com/specimen/Luckiest+Guy"
 
   font "LuckiestGuy-Regular.ttf"
