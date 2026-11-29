@@ -4,6 +4,7 @@ cask "font-strong" do
 
   url "https://github.com/google/fonts/raw/main/ofl/strong/Strong-Regular.ttf"
   name "Strong"
+  desc "Geometric sans serif for headlines and navigation"
   homepage "https://fonts.google.com/specimen/Strong"
 
   font "Strong-Regular.ttf"
