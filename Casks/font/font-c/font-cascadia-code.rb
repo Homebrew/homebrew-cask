@@ -4,6 +4,7 @@ cask "font-cascadia-code" do
 
   url "https://github.com/microsoft/cascadia-code/releases/download/v#{version}/CascadiaCode-#{version}.zip"
   name "Cascadia Code"
+  desc "Monospaced typeface with programming ligatures for terminals and editors"
   homepage "https://github.com/microsoft/cascadia-code"
 
   livecheck do
