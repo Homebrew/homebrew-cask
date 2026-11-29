@@ -6,6 +6,7 @@ cask "font-annapurna-sil" do
       branch:    "main",
       only_path: "ofl/annapurnasil"
   name "Annapurna SIL"
+  desc "Transitional serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Annapurna+SIL"
 
   font "AnnapurnaSIL-Bold.ttf"
