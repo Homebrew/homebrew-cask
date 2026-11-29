@@ -5,6 +5,7 @@ cask "font-ebh" do
   url "https://github.com/rubywku/exeterbookhand/releases/download/v#{version}/EBH-v#{version}.zip"
   name "EBH"
   name "Exeter Book Hand"
+  desc "Typeface based on the Old English handwriting of the Exeter Book"
   homepage "https://exeterbookhand.com/"
 
   font "EBH-v#{version}/EBH Alternates.otf"
