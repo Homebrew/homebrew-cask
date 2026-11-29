@@ -6,6 +6,7 @@ cask "font-khula" do
       branch:    "main",
       only_path: "ofl/khula"
   name "Khula"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Khula"
 
   font "Khula-Bold.ttf"
