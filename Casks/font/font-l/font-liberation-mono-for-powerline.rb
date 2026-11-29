@@ -6,6 +6,7 @@ cask "font-liberation-mono-for-powerline" do
       branch:    "master",
       only_path: "LiberationMono"
   name "Literation Mono for Powerline"
+  desc "Literation Mono with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/LiberationMono"
 
   font "Literation Mono Powerline Bold Italic.ttf"
