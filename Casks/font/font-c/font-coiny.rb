@@ -4,6 +4,7 @@ cask "font-coiny" do
 
   url "https://github.com/google/fonts/raw/main/ofl/coiny/Coiny-Regular.ttf"
   name "Coiny"
+  desc "Geometric sans serif display typeface by Marcelo Magalhães"
   homepage "https://fonts.google.com/specimen/Coiny"
 
   font "Coiny-Regular.ttf"
