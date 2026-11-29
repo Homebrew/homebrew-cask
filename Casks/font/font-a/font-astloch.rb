@@ -6,6 +6,7 @@ cask "font-astloch" do
       branch:    "main",
       only_path: "ofl/astloch"
   name "Astloch"
+  desc "Blackletter typeface by Dan Rhatigan"
   homepage "https://fonts.google.com/specimen/Astloch"
 
   font "Astloch-Bold.ttf"
