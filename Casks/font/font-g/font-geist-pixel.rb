@@ -4,6 +4,7 @@ cask "font-geist-pixel" do
 
   url "https://github.com/vercel/geist-font/releases/download/v#{version}/geist-font-v#{version}.zip"
   name "Geist Pixel"
+  desc "Pixel typeface"
   homepage "https://vercel.com/font"
 
   livecheck do
