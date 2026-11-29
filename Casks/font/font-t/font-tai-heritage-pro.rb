@@ -6,6 +6,7 @@ cask "font-tai-heritage-pro" do
       branch:    "main",
       only_path: "ofl/taiheritagepro"
   name "Tai Heritage Pro"
+  desc "Transitional serif typeface for Tai Viet and Latin"
   homepage "https://fonts.google.com/specimen/Tai+Heritage+Pro"
 
   font "TaiHeritagePro-Bold.ttf"
