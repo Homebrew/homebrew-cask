@@ -4,6 +4,7 @@ cask "font-ysabeau" do
 
   url "https://github.com/CatharsisFonts/Ysabeau/releases/download/v#{version}/Ysabeau_Install_v#{version}.zip"
   name "Ysabeau"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://github.com/CatharsisFonts/Ysabeau/"
 
   font "Ysabeau_Install_v#{version}/Ysabeau-Black.otf"
