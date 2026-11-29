@@ -1,6 +1,6 @@
 cask "texpile" do
-  version "2.0.1"
-  sha256 "7f32a98a1b7a11b614cbb3b6cac67d37842c8c43d42b0399dfac5083ecb44c94"
+  version "2.1.0"
+  sha256 "a8695820d0fe9ea1ae550ce7f9d5b0335cce6a28c81b6b2b6be8b9c61e38bc7d"
 
   url "https://dl.texpile.com/v#{version}/Texpile-#{version}.dmg"
   name "Texpile"
