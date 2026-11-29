@@ -4,6 +4,7 @@ cask "font-agbalumo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/agbalumo/Agbalumo-Regular.ttf"
   name "Agbalumo"
+  desc "Brush script display typeface"
   homepage "https://fonts.google.com/specimen/Agbalumo"
 
   font "Agbalumo-Regular.ttf"
