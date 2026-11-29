@@ -4,6 +4,7 @@ cask "font-hanuman" do
 
   url "https://github.com/google/fonts/raw/main/ofl/hanuman/Hanuman%5Bwght%5D.ttf"
   name "Hanuman"
+  desc "Humanist slab serif typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Hanuman"
 
   font "Hanuman[wght].ttf"
