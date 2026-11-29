@@ -6,6 +6,7 @@ cask "font-winky-sans" do
       branch:    "main",
       only_path: "ofl/winkysans"
   name "Winky Sans"
+  desc "Rounded sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Winky+Sans"
 
   font "WinkySans-Italic[wght].ttf"
