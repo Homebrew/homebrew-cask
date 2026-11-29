@@ -6,6 +6,7 @@ cask "font-koho" do
       branch:    "main",
       only_path: "ofl/koho"
   name "KoHo"
+  desc "Humanist sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/KoHo"
 
   font "KoHo-Bold.ttf"
