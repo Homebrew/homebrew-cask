@@ -4,6 +4,7 @@ cask "font-iosevka-curly-slab" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaCurlySlab-#{version}.zip"
   name "Iosevka Curly Slab"
+  desc "Narrow monospaced slab serif with curved letterforms"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do
