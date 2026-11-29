@@ -6,6 +6,7 @@ cask "font-nanum-gothic" do
       branch:    "main",
       only_path: "ofl/nanumgothic"
   name "Nanum Gothic"
+  desc "Rounded sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Nanum+Gothic"
 
   font "NanumGothic-Bold.ttf"
