@@ -4,6 +4,7 @@ cask "font-yellowtail" do
 
   url "https://github.com/google/fonts/raw/main/apache/yellowtail/Yellowtail-Regular.ttf"
   name "Yellowtail"
+  desc "Script font"
   homepage "https://fonts.google.com/specimen/Yellowtail"
 
   font "Yellowtail-Regular.ttf"
