@@ -4,6 +4,7 @@ cask "font-sarina" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sarina/Sarina-Regular.ttf"
   name "Sarina"
+  desc "Informal script display typeface by James Grieshaber"
   homepage "https://fonts.google.com/specimen/Sarina"
 
   font "Sarina-Regular.ttf"
