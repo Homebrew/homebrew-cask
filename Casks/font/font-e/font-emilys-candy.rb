@@ -4,6 +4,7 @@ cask "font-emilys-candy" do
 
   url "https://github.com/google/fonts/raw/main/ofl/emilyscandy/EmilysCandy-Regular.ttf"
   name "Emilys Candy"
+  desc "Modern-face serif display typeface by Neapolitan"
   homepage "https://fonts.google.com/specimen/Emilys+Candy"
 
   font "EmilysCandy-Regular.ttf"
