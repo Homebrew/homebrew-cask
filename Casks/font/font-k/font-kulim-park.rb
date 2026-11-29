@@ -6,6 +6,7 @@ cask "font-kulim-park" do
       branch:    "main",
       only_path: "ofl/kulimpark"
   name "Kulim Park"
+  desc "Sans serif typeface by Dale Sattler"
   homepage "https://fonts.google.com/specimen/Kulim+Park"
 
   font "KulimPark-Bold.ttf"
