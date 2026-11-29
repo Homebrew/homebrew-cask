@@ -4,6 +4,7 @@ cask "font-liga-comic-mono" do
 
   url "https://github.com/wayou/comic-mono-font/archive/refs/heads/master.tar.gz"
   name "Liga Comic Mono"
+  desc "Comic-style monospaced typeface with programming ligatures"
   homepage "https://github.com/wayou/comic-mono-font"
 
   font "comic-mono-font-master/LigaComicMono-Bold.ttf"
