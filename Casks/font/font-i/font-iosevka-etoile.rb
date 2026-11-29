@@ -4,6 +4,7 @@ cask "font-iosevka-etoile" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaEtoile-#{version}.zip"
   name "Iosevka Etoile"
+  desc "Proportional slab serif companion to the Iosevka coding family"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do
