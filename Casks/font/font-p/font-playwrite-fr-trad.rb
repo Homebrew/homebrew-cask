@@ -4,6 +4,7 @@ cask "font-playwrite-fr-trad" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwritefrtrad/PlaywriteFRTrad%5Bwght%5D.ttf"
   name "Playwrite FR Trad"
+  desc "School handwriting model for France (traditional)"
   homepage "https://fonts.google.com/specimen/Playwrite+FR+Trad"
 
   font "PlaywriteFRTrad[wght].ttf"
