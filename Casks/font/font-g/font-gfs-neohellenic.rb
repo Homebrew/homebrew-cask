@@ -6,6 +6,7 @@ cask "font-gfs-neohellenic" do
       branch:    "main",
       only_path: "ofl/gfsneohellenic"
   name "GFS Neohellenic"
+  desc "Humanist sans serif typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/GFS+Neohellenic"
 
   font "GFSNeohellenic.ttf"
