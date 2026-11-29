@@ -1,23 +1,23 @@
 cask "font-go" do
-  version :latest
-  sha256 :no_check
+  version "0.48.0"
+  sha256 "23d30f8c929ad063d897273b4094418a3d6a059f15192ea06ccd8b860b01dedc"
 
-  url "https://go.googlesource.com/image/+archive/master/font/gofont/ttfs.tar.gz"
+  url "https://github.com/golang/image/archive/refs/tags/v#{version}.tar.gz"
   name "Go"
-  homepage "https://go.googlesource.com/image/+/master/font/gofont/ttfs/README"
+  homepage "https://go.dev/blog/go-fonts"
 
-  font "Go-Bold-Italic.ttf"
-  font "Go-Bold.ttf"
-  font "Go-Italic.ttf"
-  font "Go-Medium-Italic.ttf"
-  font "Go-Medium.ttf"
-  font "Go-Mono-Bold-Italic.ttf"
-  font "Go-Mono-Bold.ttf"
-  font "Go-Mono-Italic.ttf"
-  font "Go-Mono.ttf"
-  font "Go-Regular.ttf"
-  font "Go-Smallcaps-Italic.ttf"
-  font "Go-Smallcaps.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Bold-Italic.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Bold.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Italic.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Medium-Italic.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Medium.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Mono-Bold-Italic.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Mono-Bold.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Mono-Italic.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Mono.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Regular.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Smallcaps-Italic.ttf"
+  font "image-#{version}/font/gofont/ttfs/Go-Smallcaps.ttf"
 
   zap :not_required
 end
