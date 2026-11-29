@@ -6,6 +6,7 @@ cask "font-sansita" do
       branch:    "main",
       only_path: "ofl/sansita"
   name "Sansita"
+  desc "Humanist sans serif typeface by Omnibus-Type"
   homepage "https://fonts.google.com/specimen/Sansita"
 
   font "Sansita-Black.ttf"
