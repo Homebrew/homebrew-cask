@@ -4,6 +4,7 @@ cask "font-chapbook" do
 
   url "https://www.feorag.com/freestuff/archives/Chapbook-OTF.zip"
   name "Chapbook"
+  desc "Typeface based on seventeenth-century printing"
   homepage "https://www.feorag.com/freestuff/chapbook.html"
 
   font "Chapbook OTF/Chapbook-Dingbats.otf"
