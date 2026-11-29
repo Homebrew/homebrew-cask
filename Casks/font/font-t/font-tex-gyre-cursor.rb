@@ -5,6 +5,7 @@ cask "font-tex-gyre-cursor" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/cursor/tg_cursor-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Cursor"
+  desc "Monospaced slab serif based on Nimbus Mono"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/cursor"
 
   livecheck do
