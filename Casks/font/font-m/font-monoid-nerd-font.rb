@@ -4,6 +4,7 @@ cask "font-monoid-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Monoid.tar.xz"
   name "Monoid Nerd Font (Monoid)"
+  desc "Monoid patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
