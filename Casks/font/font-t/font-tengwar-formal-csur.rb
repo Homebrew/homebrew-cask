@@ -4,6 +4,7 @@ cask "font-tengwar-formal-csur" do
 
   url "https://downloads.sourceforge.net/freetengwar/TengwarFormalCSUR#{version}.zip"
   name "Tengwar Formal CSUR"
+  desc "Formal Tengwar script font using ConScript Unicode Registry encoding"
   homepage "https://freetengwar.sourceforge.net/formal.html"
 
   livecheck do
