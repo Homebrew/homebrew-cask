@@ -4,6 +4,7 @@ cask "font-creepster-caps" do
 
   url "https://github.com/google/fonts/raw/main/apache/creepstercaps/CreepsterCaps-Regular.ttf"
   name "Creepster Caps"
+  desc "Display font"
   homepage "https://fonts.google.com/specimen/Creepster+Caps"
 
   font "CreepsterCaps-Regular.ttf"
