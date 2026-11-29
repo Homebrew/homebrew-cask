@@ -4,11 +4,11 @@ cask "effectcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.25.1"
-  sha256 arm:          "c54579332a66d8b0f3b9e01d8a712039516eed9f624bde9cefe6d134b3caec28",
-         intel:        "c54579332a66d8b0f3b9e01d8a712039516eed9f624bde9cefe6d134b3caec28",
-         arm64_linux:  "7ac2fb9ef37a91c7425134f1f0b8eac0791a531934925298ded03da1c87ec6cc",
-         x86_64_linux: "7da14f5ca82027e2cb709dc91806c70ce41ff432adf27d2d0a37889d21b7a1ba"
+  version "0.26.0"
+  sha256 arm:          "0e522f524168be056d575c216f8ff0c94ecf917f3b1f806e352c82af60209179",
+         intel:        "0e522f524168be056d575c216f8ff0c94ecf917f3b1f806e352c82af60209179",
+         arm64_linux:  "a48eaf0d46ac5dff4f9d954dc1509a85d5b498c6c488ccc46de400c7c4096afe",
+         x86_64_linux: "34bb3aa28e07ad910651337b56488d8f231e5e8fc643da6678279e6607b25e8b"
 
   on_macos do
     app "EffectCraft.app"
