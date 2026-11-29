@@ -4,6 +4,7 @@ cask "font-sedan-sc" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sedansc/SedanSC-Regular.ttf"
   name "Sedan SC"
+  desc "Old-style serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Sedan+SC"
 
   font "SedanSC-Regular.ttf"
