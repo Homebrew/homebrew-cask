@@ -6,6 +6,7 @@ cask "font-brawler" do
       branch:    "main",
       only_path: "ofl/brawler"
   name "Brawler"
+  desc "Scotch Roman serif typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Brawler"
 
   font "Brawler-Bold.ttf"
