@@ -6,6 +6,7 @@ cask "font-red-hat-display" do
       branch:    "main",
       only_path: "ofl/redhatdisplay"
   name "Red Hat Display"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Red+Hat+Display"
 
   font "RedHatDisplay-Italic[wght].ttf"
