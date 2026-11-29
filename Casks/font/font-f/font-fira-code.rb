@@ -4,6 +4,7 @@ cask "font-fira-code" do
 
   url "https://github.com/tonsky/FiraCode/releases/download/#{version}/Fira_Code_v#{version}.zip"
   name "Fira Code"
+  desc "Monospaced coding typeface with ligatures for programming operators"
   homepage "https://github.com/tonsky/FiraCode"
 
   font "ttf/FiraCode-Bold.ttf"
