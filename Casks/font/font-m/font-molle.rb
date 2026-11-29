@@ -4,6 +4,7 @@ cask "font-molle" do
 
   url "https://github.com/google/fonts/raw/main/ofl/molle/Molle-Regular.ttf"
   name "Molle"
+  desc "Brush script typeface by Elena Albertoni"
   homepage "https://fonts.google.com/specimen/Molle"
 
   font "Molle-Regular.ttf"
