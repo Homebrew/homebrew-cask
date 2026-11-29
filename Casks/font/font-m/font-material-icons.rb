@@ -6,6 +6,7 @@ cask "font-material-icons" do
       branch:    "master",
       only_path: "font"
   name "Material Icons"
+  desc "Icon font for Google’s Material Design interface symbols"
   homepage "https://google.github.io/material-design-icons/"
 
   font "MaterialIcons-Regular.ttf"
