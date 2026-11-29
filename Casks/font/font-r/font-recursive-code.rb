@@ -4,6 +4,7 @@ cask "font-recursive-code" do
 
   url "https://github.com/arrowtype/recursive/releases/download/v#{version}/ArrowType-Recursive-#{version}.zip"
   name "Recursive Code"
+  desc "Monospaced coding fonts from the Recursive type family"
   homepage "https://www.recursive.design/"
 
   font "ArrowType-Recursive-#{version}/Recursive_Code/RecMonoCasual/RecMonoCasual-Bold-#{version}.ttf"
