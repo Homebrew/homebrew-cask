@@ -4,6 +4,7 @@ cask "font-junicode" do
 
   url "https://github.com/psb1558/Junicode-font/releases/download/v#{version}/Junicode_#{version}.zip"
   name "Junicode"
+  desc "Serif typeface for medieval texts and historical character forms"
   homepage "https://github.com/psb1558/Junicode-font"
 
   font "Junicode/OTF/Junicode-Bold.otf"
