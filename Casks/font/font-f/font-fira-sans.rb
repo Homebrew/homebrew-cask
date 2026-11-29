@@ -6,6 +6,7 @@ cask "font-fira-sans" do
       branch:    "main",
       only_path: "ofl/firasans"
   name "Fira Sans"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Fira+Sans"
 
   font "FiraSans-Black.ttf"
