@@ -4,6 +4,7 @@ cask "font-rochester" do
 
   url "https://github.com/google/fonts/raw/main/apache/rochester/Rochester-Regular.ttf"
   name "Rochester"
+  desc "Script font"
   homepage "https://fonts.google.com/specimen/Rochester"
 
   font "Rochester-Regular.ttf"
