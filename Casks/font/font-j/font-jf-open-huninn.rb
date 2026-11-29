@@ -5,6 +5,7 @@ cask "font-jf-open-huninn" do
   url "https://github.com/justfont/open-huninn-font/releases/download/v#{version}/jf-openhuninn-#{version}.ttf"
   name "jf open huninn"
   name "jf open 粉圓"
+  desc "Rounded sans serif for Traditional Chinese text in Taiwan"
   homepage "https://justfont.com/huninn/"
 
   font "jf-openhuninn-#{version}.ttf"
