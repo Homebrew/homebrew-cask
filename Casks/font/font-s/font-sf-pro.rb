@@ -5,6 +5,7 @@ cask "font-sf-pro" do
   url "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg"
   name "San Francisco Pro"
   name "SF Pro"
+  desc "San Francisco system typeface for Apple platforms"
   homepage "https://developer.apple.com/fonts/"
 
   depends_on :macos
