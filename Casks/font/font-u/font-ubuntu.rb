@@ -6,6 +6,7 @@ cask "font-ubuntu" do
       branch:    "main",
       only_path: "ufl/ubuntu"
   name "Ubuntu"
+  desc "Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Ubuntu"
 
   font "Ubuntu-Bold.ttf"
