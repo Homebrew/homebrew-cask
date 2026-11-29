@@ -4,6 +4,7 @@ cask "font-freeman" do
 
   url "https://github.com/google/fonts/raw/main/ofl/freeman/Freeman-Regular.ttf"
   name "Freeman"
+  desc "Grotesque sans serif display typeface"
   homepage "https://fonts.google.com/specimen/Freeman"
 
   font "Freeman-Regular.ttf"
