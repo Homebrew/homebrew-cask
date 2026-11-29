@@ -4,6 +4,7 @@ cask "font-raleway" do
 
   url "https://github.com/theleagueof/raleway/releases/download/#{version}/Raleway-#{version}.tar.xz"
   name "Raleway"
+  desc "Geometric sans serif typeface for Latin and Cyrillic"
   homepage "https://www.theleagueofmoveabletype.com/raleway"
 
   font "Raleway-#{version}/static/OTF/Raleway-Black.otf"
