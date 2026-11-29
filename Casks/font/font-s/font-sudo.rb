@@ -4,6 +4,7 @@ cask "font-sudo" do
 
   url "https://github.com/jenskutilek/sudo-font/releases/download/v#{version}/sudo.zip"
   name "Sudo"
+  desc "Monospaced and proportional typefaces for coding and interfaces"
   homepage "https://www.kutilek.de/sudo-font/"
 
   font "sudo/SudoUIVariable.ttf"
