@@ -4,6 +4,7 @@ cask "font-cooper-hewitt" do
 
   url "https://www.cooperhewitt.org/wp-content/uploads/fonts/CooperHewitt-OTF-public.zip"
   name "Cooper Hewitt"
+  desc "Geometric sans serif designed for the Cooper Hewitt design museum"
   homepage "https://www.cooperhewitt.org/open-source-at-cooper-hewitt/cooper-hewitt-the-typeface-by-chester-jenkins/"
 
   font "CooperHewitt-OTF-public/CooperHewitt-Bold.otf"
