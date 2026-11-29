@@ -6,6 +6,7 @@ cask "font-hind-guntur" do
       branch:    "main",
       only_path: "ofl/hindguntur"
   name "Hind Guntur"
+  desc "Humanist sans serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Hind+Guntur"
 
   font "HindGuntur-Bold.ttf"
