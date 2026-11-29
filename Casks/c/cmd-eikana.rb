@@ -5,6 +5,7 @@ cask "cmd-eikana" do
   url "https://github.com/iMasanari/cmd-eikana/releases/download/v#{version}/eikana-#{version}.app.zip"
   name "Eikana"
   name "⌘英かな"
+  desc "Input switcher for Latin and kana using the left and right Command keys"
   homepage "https://github.com/iMasanari/cmd-eikana"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check
