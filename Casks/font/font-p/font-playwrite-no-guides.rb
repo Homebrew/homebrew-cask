@@ -4,6 +4,7 @@ cask "font-playwrite-no-guides" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwritenoguides/PlaywriteNOGuides-Regular.ttf"
   name "Playwrite NO Guides"
+  desc "School handwriting font with guides for Norway"
   homepage "https://fonts.google.com/specimen/Playwrite+NO+Guides"
 
   font "PlaywriteNOGuides-Regular.ttf"
