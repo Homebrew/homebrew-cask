@@ -6,6 +6,7 @@ cask "font-source-serif-4" do
       branch:    "main",
       only_path: "ofl/sourceserif4"
   name "Source Serif 4"
+  desc "Transitional serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Source+Serif+4"
 
   font "SourceSerif4-Italic[opsz,wght].ttf"
