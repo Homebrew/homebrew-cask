@@ -6,6 +6,7 @@ cask "font-noto-sans-gujarati-ui" do
       branch:    "main",
       only_path: "ofl/notosansgujaratiui"
   name "Noto Sans Gujarati UI"
+  desc "Sans serif interface typeface for Gujarati"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Gujarati"
 
   font "NotoSansGujaratiUI-Black.ttf"
