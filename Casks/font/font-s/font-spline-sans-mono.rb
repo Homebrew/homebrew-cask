@@ -6,6 +6,7 @@ cask "font-spline-sans-mono" do
       branch:    "main",
       only_path: "ofl/splinesansmono"
   name "Spline Sans Mono"
+  desc "Monospaced typeface by Eben Sorkin"
   homepage "https://fonts.google.com/specimen/Spline+Sans+Mono"
 
   font "SplineSansMono-Italic[wght].ttf"
