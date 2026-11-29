@@ -4,6 +4,7 @@ cask "font-noto-serif-georgian" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifgeorgian/NotoSerifGeorgian%5Bwdth%2Cwght%5D.ttf"
   name "Noto Serif Georgian"
+  desc "Serif typeface for Georgian"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Georgian"
 
   font "NotoSerifGeorgian[wdth,wght].ttf"
