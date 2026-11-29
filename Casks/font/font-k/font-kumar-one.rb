@@ -4,6 +4,7 @@ cask "font-kumar-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kumarone/KumarOne-Regular.ttf"
   name "Kumar One"
+  desc "Modern-face serif display typeface for Gujarati and Latin"
   homepage "https://fonts.google.com/specimen/Kumar+One"
 
   font "KumarOne-Regular.ttf"
