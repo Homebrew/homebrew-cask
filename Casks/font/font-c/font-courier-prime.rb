@@ -4,6 +4,7 @@ cask "font-courier-prime" do
 
   url "https://quoteunquoteapps.com/courierprime/downloads/courier-prime.zip"
   name "Courier Prime"
+  desc "Monospaced typeface by Alan Dague-Greene"
   homepage "https://quoteunquoteapps.com/courierprime/"
 
   font "Courier Prime/Courier Prime Bold Italic.ttf"
