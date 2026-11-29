@@ -4,7 +4,7 @@ cask "zen@twilight" do
   livecheck_os = on_system_conditional macos: "Darwin", linux: "Linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.26t,20261128045718"
+  version "1.26t,20261129013356"
   sha256 :no_check
 
   on_macos do
