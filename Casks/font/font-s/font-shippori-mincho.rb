@@ -6,6 +6,7 @@ cask "font-shippori-mincho" do
       branch:    "main",
       only_path: "ofl/shipporimincho"
   name "Shippori Mincho"
+  desc "Transitional serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Shippori+Mincho"
 
   font "ShipporiMincho-Bold.ttf"
