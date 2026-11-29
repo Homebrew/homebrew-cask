@@ -4,6 +4,7 @@ cask "font-bukyvede-bold" do
 
   url "https://kodeks.de/AKSL/media/BukyVede-Bold.ttf"
   name "BukyVede Bold"
+  desc "Typeface for historical Cyrillic and Glagolitic in bold"
   homepage "https://kodeks.de/AKSL/Schrift/BukyVede.htm"
 
   font "BukyVede-Bold.ttf"
