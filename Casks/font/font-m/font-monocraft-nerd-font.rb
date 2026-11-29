@@ -4,6 +4,7 @@ cask "font-monocraft-nerd-font" do
 
   url "https://github.com/IdreesInc/Monocraft/releases/download/v#{version}/Monocraft-nerd-fonts-patched.ttc"
   name "Monocraft with Nerd glyphs"
+  desc "Minecraft-inspired programming font with Nerd Fonts icons"
   homepage "https://github.com/IdreesInc/Monocraft"
 
   font "Monocraft-nerd-fonts-patched.ttc"
