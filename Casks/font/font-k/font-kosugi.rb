@@ -4,6 +4,7 @@ cask "font-kosugi" do
 
   url "https://github.com/google/fonts/raw/main/apache/kosugi/Kosugi-Regular.ttf"
   name "Kosugi"
+  desc "Grotesque sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Kosugi"
 
   font "Kosugi-Regular.ttf"
