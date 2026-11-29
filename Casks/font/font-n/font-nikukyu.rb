@@ -4,6 +4,7 @@ cask "font-nikukyu" do
 
   url "https://github.com/google/fonts/raw/main/ofl/nikukyu/Nikukyu-Regular.ttf"
   name "Nikukyu"
+  desc "Japanese display typeface with strokes inspired by cat paw pads"
   homepage "https://fonts.google.com/specimen/Nikukyu"
 
   font "Nikukyu-Regular.ttf"
