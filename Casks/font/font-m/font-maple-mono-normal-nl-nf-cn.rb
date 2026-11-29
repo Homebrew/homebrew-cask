@@ -4,6 +4,7 @@ cask "font-maple-mono-normal-nl-nf-cn" do
 
   url "https://github.com/subframe7536/Maple-font/releases/download/v#{version}/MapleMonoNormalNL-NF-CN-unhinted.zip"
   name "Maple Mono Normal NL NF CN"
+  desc "Ligature-free coding font with conventional forms, CJK glyphs and terminal icons"
   homepage "https://font.subf.dev/en/"
 
   livecheck do
