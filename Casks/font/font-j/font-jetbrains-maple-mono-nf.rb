@@ -4,6 +4,7 @@ cask "font-jetbrains-maple-mono-nf" do
 
   url "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/#{version}/JetBrainsMapleMono-NF-XX-XX-XX.zip"
   name "JetBrains Maple Mono NF"
+  desc "JetBrains Mono and Maple Mono hybrid with Nerd Fonts icons"
   homepage "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono"
 
   livecheck do
