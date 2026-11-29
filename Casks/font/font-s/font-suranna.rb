@@ -4,6 +4,7 @@ cask "font-suranna" do
 
   url "https://github.com/google/fonts/raw/main/ofl/suranna/Suranna-Regular.ttf"
   name "Suranna"
+  desc "Didone serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Suranna"
 
   font "Suranna-Regular.ttf"
