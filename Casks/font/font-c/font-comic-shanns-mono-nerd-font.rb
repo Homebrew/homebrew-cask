@@ -4,6 +4,7 @@ cask "font-comic-shanns-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/ComicShannsMono.tar.xz"
   name "ComicShannsMono Nerd Font (Comic Shanns Mono)"
+  desc "Comic Shanns Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
