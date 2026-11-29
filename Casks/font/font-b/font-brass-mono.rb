@@ -4,6 +4,7 @@ cask "font-brass-mono" do
 
   url "https://github.com/fonsecapeter/brass_mono/releases/download/v#{version}/BrassMono.zip"
   name "Brass Mono"
+  desc "Monospaced typeface inspired by industrial lettering"
   homepage "https://github.com/fonsecapeter/brass_mono"
 
   livecheck do
