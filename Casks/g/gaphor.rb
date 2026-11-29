@@ -27,5 +27,6 @@ cask "gaphor" do
   zap trash: [
     "~/.cache/gaphor",
     "~/.local/share/gaphor",
+    "~/Library/Preferences/org.gaphor.gaphor.plist",
   ]
 end
