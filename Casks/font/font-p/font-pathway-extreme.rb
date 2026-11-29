@@ -6,6 +6,7 @@ cask "font-pathway-extreme" do
       branch:    "main",
       only_path: "ofl/pathwayextreme"
   name "Pathway Extreme"
+  desc "Squarish sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Pathway+Extreme"
 
   font "PathwayExtreme-Italic[opsz,wdth,wght].ttf"
