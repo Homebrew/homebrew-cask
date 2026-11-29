@@ -4,6 +4,7 @@ cask "font-bungee-color" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bungeecolor/BungeeColor-Regular.ttf"
   name "Bungee Color"
+  desc "Multicolour display typeface based on urban signage"
   homepage "https://fonts.google.com/specimen/Bungee+Color"
 
   font "BungeeColor-Regular.ttf"
