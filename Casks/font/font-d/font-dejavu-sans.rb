@@ -4,6 +4,7 @@ cask "font-dejavu-sans" do
 
   url "https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_#{version.dots_to_underscores}/dejavu-sans-ttf-#{version}.zip"
   name "DejaVu Sans"
+  desc "Sans serif family extending Bitstream Vera with additional Unicode characters"
   homepage "https://github.com/dejavu-fonts/dejavu-fonts"
 
   livecheck do
