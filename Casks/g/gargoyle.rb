@@ -1,6 +1,6 @@
 cask "gargoyle" do
-  version "2026.1.1"
-  sha256 "d3c40f7f032fbdbe589f6a33c384071a860e6570388139cb4d18c291bd085119"
+  version "2026.2"
+  sha256 "3b2ae8f4394eb99441f599a649a6090a3807ec0deac703882e5cfd195018e504"
 
   url "https://github.com/garglk/garglk/releases/download/#{version}/Gargoyle-#{version}.dmg"
   name "Gargoyle"
