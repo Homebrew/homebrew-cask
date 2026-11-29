@@ -4,6 +4,7 @@ cask "font-salsa" do
 
   url "https://github.com/google/fonts/raw/main/ofl/salsa/Salsa-Regular.ttf"
   name "Salsa"
+  desc "Display typeface by John Vargas Beltrán"
   homepage "https://fonts.google.com/specimen/Salsa"
 
   font "Salsa-Regular.ttf"
