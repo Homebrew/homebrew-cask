@@ -4,6 +4,7 @@ cask "font-hina-mincho" do
 
   url "https://github.com/google/fonts/raw/main/ofl/hinamincho/HinaMincho-Regular.ttf"
   name "Hina Mincho"
+  desc "Transitional serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Hina+Mincho"
 
   font "HinaMincho-Regular.ttf"
