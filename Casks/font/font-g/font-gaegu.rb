@@ -6,6 +6,7 @@ cask "font-gaegu" do
       branch:    "main",
       only_path: "ofl/gaegu"
   name "Gaegu"
+  desc "Upright script typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Gaegu"
 
   font "Gaegu-Bold.ttf"
