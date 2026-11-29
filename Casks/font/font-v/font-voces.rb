@@ -4,6 +4,7 @@ cask "font-voces" do
 
   url "https://github.com/google/fonts/raw/main/ofl/voces/Voces-Regular.ttf"
   name "Voces"
+  desc "Humanist sans serif typeface by Ana Paula Megda and Pablo Ugerman"
   homepage "https://fonts.google.com/specimen/Voces"
 
   font "Voces-Regular.ttf"
