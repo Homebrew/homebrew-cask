@@ -4,6 +4,7 @@ cask "font-smiley-sans" do
 
   url "https://github.com/atelier-anchor/smiley-sans/releases/download/v#{version}/smiley-sans-v#{version}.zip"
   name "Smiley Sans"
+  desc "Condensed, oblique sans serif for Simplified Chinese"
   homepage "https://atelier-anchor.com/typefaces/smiley-sans/"
 
   font "SmileySans-Oblique.ttf"
