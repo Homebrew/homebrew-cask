@@ -6,6 +6,7 @@ cask "font-tiro-bangla" do
       branch:    "main",
       only_path: "ofl/tirobangla"
   name "Tiro Bangla"
+  desc "Transitional serif typeface for Bengali and Latin"
   homepage "https://fonts.google.com/specimen/Tiro+Bangla"
 
   font "TiroBangla-Italic.ttf"
