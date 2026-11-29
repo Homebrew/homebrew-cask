@@ -5,6 +5,7 @@ cask "font-ipamjmincho" do
   url "https://dforest.watch.impress.co.jp/library/i/ipamjfont/10750/ipamjm#{version.no_dots}.zip"
   name "IPAmjMincho"
   name "IPAmj明朝"
+  desc "Japanese Mincho typeface covering kanji used in personal names"
   homepage "https://moji.or.jp/mojikiban/font/"
 
   livecheck do
