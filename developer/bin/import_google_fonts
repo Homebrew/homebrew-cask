@@ -7,7 +7,7 @@
 #
 # To install dependencies:
 #
-#   pip3 install gfmetadata html2text jinja2 protobuf
+#   pip3 install gfmetadata jinja2 protobuf
 
 from functools import reduce
 from glob import glob
@@ -17,7 +17,6 @@ import sys
 from google.protobuf import text_format
 import gfmetadata.fonts_public_pb2 as fonts_pb2
 import jinja2
-import html2text
 import urllib.request
 
 def parse_metadata(filename):
@@ -47,6 +46,9 @@ class FontCask:
       only_path: "{{folder}}"
 {% endif %}
   name "{{font_name}}"
+{% if desc %}
+  desc "{{desc}}"
+{% endif %}
   homepage "{{homepage}}"
 
 {% for file in files %}
@@ -58,10 +60,17 @@ end
 """
     )
 
-    def __init__(self, folder, meta, description=None, early_access=False):
+    CATEGORY_DESCRIPTIONS = {
+        "DISPLAY": "Display font",
+        "HANDWRITING": "Script font",
+        "MONOSPACE": "Monospaced font",
+        "SANS_SERIF": "Sans-serif font",
+        "SERIF": "Serif font",
+    }
+
+    def __init__(self, folder, meta, early_access=False):
         self.folder = folder
         self.meta = meta
-        self.desc = description
         self.early_access = early_access
         self.homepage_override = None
 
@@ -69,13 +78,14 @@ end
         return self.meta.name
 
     def description(self):
-        if not self.desc:
-          return None
-
-        if len(self.desc) == 0:
-          return None
-
-        return self.desc
+        categories = self.meta.category
+        # Monospaced families often list a stroke category first, or are only
+        # marked as monospaced in `classifications`.
+        if "MONOSPACE" in [*categories, *self.meta.classifications]:
+            category = "MONOSPACE"
+        else:
+            category = next(iter(categories), None)
+        return self.CATEGORY_DESCRIPTIONS.get(category)
 
     def token(self):
         token = self.font_name().lower().replace(" ", "-")
@@ -137,27 +147,7 @@ def metadata_to_cask(meta_file, repo_dir):
     folder = os.path.dirname(os.path.relpath(meta_file, start=repo_dir))
     meta = parse_metadata(meta_file)
 
-    description_path = os.path.join(os.path.dirname(meta_file), "DESCRIPTION.en_us.html")
-
-    description = None
-
-    if os.path.exists(description_path):
-      with open(description_path) as f:
-        h2t = html2text.HTML2Text()
-        h2t.ignore_links = True
-        h2t.ignore_images = True
-        h2t.ignore_tables = True
-        h2t.ignore_emphasis = True
-
-        contents = " ".join(h2t.handle(f.read()).replace('"', '').split())
-
-        regex = r".*" + re.escape(meta.name) + r"\s+(?:.*\s+)?is(?:\s+an?|the)?\s+"
-        parts = re.split(regex, contents, maxsplit=1)
-
-        if len(parts) > 1:
-          description = parts[1].split(".")[0].capitalize()
-
-    return FontCask(folder, meta, description=description)
+    return FontCask(folder, meta)
 
 
 def write_cask(cask):
@@ -209,15 +199,8 @@ def find_google_casks():
       if homepage:
         homepage = homepage[2]
 
-      desc = re.search(r"desc\s+([\"'])(.*)(\1)\s*", contents)
-      if desc:
-        description = desc[2]
-      else:
-        description = None
-
     casks[token] = {
       'path': cask_path,
-      'description': description,
       'homepage': homepage,
       'family': family,
     }
@@ -272,6 +255,10 @@ def derive_cask(family_folder, repo_dir):
 
     early_access_file = os.path.join(family_folder, "EARLY_ACCESS.category")
     early_access = os.path.exists(early_access_file)
+    if early_access:
+        with open(early_access_file) as f:
+            # e.g. "Sans Serif" -> "SANS_SERIF"
+            meta.category.append(f.read().strip().upper().replace(" ", "_"))
 
     return FontCask(folder, meta, early_access=early_access)
 
@@ -324,8 +311,6 @@ Download the or clone the repository from https://github.com/google/fonts, then 
 
         existing_cask = existing_casks.pop(cask.token(), None)
         if existing_cask:
-          cask.desc = existing_cask['description']
-
           # If font is unreleased, re-use previous homepage URL.
           if cask.homepage() != existing_cask['homepage']:
             try:
