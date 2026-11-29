@@ -4,6 +4,7 @@ cask "font-adamina" do
 
   url "https://github.com/google/fonts/raw/main/ofl/adamina/Adamina-Regular.ttf"
   name "Adamina"
+  desc "Old-style serif typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Adamina"
 
   font "Adamina-Regular.ttf"
