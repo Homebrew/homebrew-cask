@@ -4,6 +4,7 @@ cask "font-kavivanar" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kavivanar/Kavivanar-Regular.ttf"
   name "Kavivanar"
+  desc "Brush script typeface for Tamil and Latin"
   homepage "https://fonts.google.com/specimen/Kavivanar"
 
   font "Kavivanar-Regular.ttf"
