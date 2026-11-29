@@ -6,6 +6,7 @@ cask "font-sulphur-point" do
       branch:    "main",
       only_path: "ofl/sulphurpoint"
   name "Sulphur Point"
+  desc "Geometric sans serif typeface by Dale Sattler"
   homepage "https://fonts.google.com/specimen/Sulphur+Point"
 
   font "SulphurPoint-Bold.ttf"
