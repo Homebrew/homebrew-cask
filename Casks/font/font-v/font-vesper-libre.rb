@@ -6,6 +6,7 @@ cask "font-vesper-libre" do
       branch:    "main",
       only_path: "ofl/vesperlibre"
   name "Vesper Libre"
+  desc "Serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Vesper+Libre"
 
   font "VesperLibre-Bold.ttf"
