@@ -22,6 +22,9 @@ cask "wispr-flow" do
 
   app "Wispr Flow.app"
 
+  uninstall quit:       "com.electron.wispr-flow*",
+            login_item: "Wispr Flow"
+
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.wispr-flow.sfl*",
     "~/Library/Application Support/Wispr Flow",
