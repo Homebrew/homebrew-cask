@@ -6,6 +6,7 @@ cask "font-tinos" do
       branch:    "main",
       only_path: "ofl/tinos"
   name "Tinos"
+  desc "Transitional serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Tinos"
 
   font "Tinos-Bold.ttf"
