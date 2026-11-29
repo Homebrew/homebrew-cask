@@ -4,6 +4,7 @@ cask "font-spline-sans" do
 
   url "https://github.com/google/fonts/raw/main/ofl/splinesans/SplineSans%5Bwght%5D.ttf"
   name "Spline Sans"
+  desc "Neo-grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Spline+Sans"
 
   font "SplineSans[wght].ttf"
