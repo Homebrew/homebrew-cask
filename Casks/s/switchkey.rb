@@ -4,6 +4,7 @@ cask "switchkey" do
 
   url "https://github.com/itsuhane/SwitchKey/releases/download/v#{version}/SwitchKey.zip"
   name "SwitchKey"
+  desc "Utility that automatically selects the keyboard input source for each app"
   homepage "https://github.com/itsuhane/SwitchKey"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check
