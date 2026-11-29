@@ -4,6 +4,7 @@ cask "font-hack" do
 
   url "https://github.com/source-foundry/Hack/releases/download/v#{version}/Hack-v#{version}-ttf.zip"
   name "Hack"
+  desc "Monospaced typeface designed for source code"
   homepage "https://sourcefoundry.org/hack/"
 
   font "ttf/Hack-Bold.ttf"
