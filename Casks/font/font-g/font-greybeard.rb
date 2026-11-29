@@ -4,6 +4,7 @@ cask "font-greybeard" do
 
   url "https://github.com/flowchartsman/greybeard/releases/download/v#{version}/Greybeard-v#{version}-ttf.zip"
   name "Greybeard"
+  desc "Monospaced bitmap programming font with heavy strokes"
   homepage "https://github.com/flowchartsman/greybeard"
 
   font "Greybeard-11px-Bold.ttf"
