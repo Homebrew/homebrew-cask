@@ -6,6 +6,7 @@ cask "font-marvel" do
       branch:    "main",
       only_path: "ofl/marvel"
   name "Marvel"
+  desc "Squarish sans serif typeface by Carolina Trebol"
   homepage "https://fonts.google.com/specimen/Marvel"
 
   font "Marvel-Bold.ttf"
