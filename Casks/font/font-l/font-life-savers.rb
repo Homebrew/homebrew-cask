@@ -6,6 +6,7 @@ cask "font-life-savers" do
       branch:    "main",
       only_path: "ofl/lifesavers"
   name "Life Savers"
+  desc "Display typeface by Impallari Type"
   homepage "https://fonts.google.com/specimen/Life+Savers"
 
   font "LifeSavers-Bold.ttf"
