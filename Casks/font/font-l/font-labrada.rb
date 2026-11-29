@@ -6,6 +6,7 @@ cask "font-labrada" do
       branch:    "main",
       only_path: "ofl/labrada"
   name "Labrada"
+  desc "Serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Labrada"
 
   font "Labrada-Italic[wght].ttf"
