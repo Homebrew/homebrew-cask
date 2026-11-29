@@ -6,6 +6,7 @@ cask "font-rosario" do
       branch:    "main",
       only_path: "ofl/rosario"
   name "Rosario"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Rosario"
 
   font "Rosario-Italic[wght].ttf"
