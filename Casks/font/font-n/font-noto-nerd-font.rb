@@ -4,6 +4,7 @@ cask "font-noto-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Noto.tar.xz"
   name "Noto Nerd Font families (Noto)"
+  desc "Noto patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
