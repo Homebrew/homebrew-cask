@@ -4,6 +4,7 @@ cask "font-arial-black" do
 
   url "https://downloads.sourceforge.net/corefonts/arialb32.exe"
   name "Arial Black"
+  desc "Heavy sans serif display face from the Arial family"
   homepage "https://sourceforge.net/projects/corefonts/files/the%20fonts/final/"
 
   font "AriBlk.TTF"
