@@ -6,6 +6,7 @@ cask "font-old-standard-tt" do
       branch:    "main",
       only_path: "ofl/oldstandardtt"
   name "Old Standard TT"
+  desc "Modern-face serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Old+Standard+TT"
 
   font "OldStandard-Bold.ttf"
