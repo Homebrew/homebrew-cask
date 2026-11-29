@@ -4,6 +4,7 @@ cask "font-ricty-diminished" do
 
   url "https://rictyfonts.github.io/files/ricty_diminished-#{version}.tar.gz"
   name "Ricty Diminished"
+  desc "Japanese monospaced programming font derived from Inconsolata and Circle M+"
   homepage "https://rictyfonts.github.io/diminished"
 
   livecheck do
