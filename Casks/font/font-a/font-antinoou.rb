@@ -4,6 +4,7 @@ cask "font-antinoou" do
 
   url "https://www.evertype.com/fonts/coptic/AntinoouFont.zip"
   name "Antinoou"
+  desc "Coptic typeface for liturgical and scholarly texts"
   homepage "https://www.evertype.com/fonts/coptic/"
 
   livecheck do
