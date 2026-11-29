@@ -6,6 +6,7 @@ cask "font-alumni-sans-sc" do
       branch:    "main",
       only_path: "ofl/alumnisanssc"
   name "Alumni Sans SC"
+  desc "Sans serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Alumni+Sans+SC"
 
   font "AlumniSansSC-Italic[wght].ttf"
