@@ -4,6 +4,7 @@ cask "font-big-shoulders-stencil" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bigshouldersstencil/BigShouldersStencil%5Bopsz%2Cwght%5D.ttf"
   name "Big Shoulders Stencil"
+  desc "Condensed American Gothic stencil text face"
   homepage "https://fonts.google.com/specimen/Big+Shoulders+Stencil"
 
   font "BigShouldersStencil[opsz,wght].ttf"
