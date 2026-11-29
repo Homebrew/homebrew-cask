@@ -1,6 +1,6 @@
 cask "flux-app" do
-  version "42.2"
-  sha256 "c937e24209f2ee99ad4586d7a19948bb1bdfca725b62e6bd061668be1f182765"
+  version "42.5"
+  sha256 "1398470a1940f84a79b243f7caed18c3049464eb044c982f012d4ab2ee007f66"
 
   url "https://justgetflux.com/mac/Flux#{version}.zip"
   name "f.lux"
