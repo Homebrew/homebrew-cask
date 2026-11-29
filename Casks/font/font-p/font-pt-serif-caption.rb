@@ -6,6 +6,7 @@ cask "font-pt-serif-caption" do
       branch:    "main",
       only_path: "ofl/ptserifcaption"
   name "PT Serif Caption"
+  desc "Humanist slab serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/PT+Serif+Caption"
 
   font "PT_Serif-Caption-Web-Italic.ttf"
