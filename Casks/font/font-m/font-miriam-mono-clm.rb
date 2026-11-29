@@ -4,6 +4,7 @@ cask "font-miriam-mono-clm" do
 
   url "https://downloads.sourceforge.net/culmus/culmus/#{version}/culmus-#{version}.tar.gz"
   name "Miriam Mono CLM"
+  desc "Monospaced Hebrew typeface from the Culmus project"
   homepage "https://culmus.sourceforge.io/"
 
   livecheck do
