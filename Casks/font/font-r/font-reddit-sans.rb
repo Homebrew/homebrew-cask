@@ -6,6 +6,7 @@ cask "font-reddit-sans" do
       branch:    "main",
       only_path: "ofl/redditsans"
   name "Reddit Sans"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Reddit+Sans"
 
   font "RedditSans-Italic[wght].ttf"
