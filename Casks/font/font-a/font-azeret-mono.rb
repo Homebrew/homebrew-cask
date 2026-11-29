@@ -6,6 +6,7 @@ cask "font-azeret-mono" do
       branch:    "main",
       only_path: "ofl/azeretmono"
   name "Azeret Mono"
+  desc "Monospaced typeface by Displaay"
   homepage "https://fonts.google.com/specimen/Azeret+Mono"
 
   font "AzeretMono-Italic[wght].ttf"
