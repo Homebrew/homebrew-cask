@@ -4,6 +4,7 @@ cask "font-noto-sans-lepcha" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanslepcha/NotoSansLepcha-Regular.ttf"
   name "Noto Sans Lepcha"
+  desc "Sans serif typeface for Lepcha"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Lepcha"
 
   font "NotoSansLepcha-Regular.ttf"
