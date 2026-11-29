@@ -4,6 +4,7 @@ cask "font-new-computer-modern" do
 
   url "https://download.gnu.org.ua/release/newcm/newcm-#{version}.txz"
   name "New Computer Modern"
+  desc "Extended Computer Modern family for text and mathematics"
   homepage "https://git.gnu.org.ua/newcm.git/about/"
 
   livecheck do
