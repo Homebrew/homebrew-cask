@@ -4,6 +4,7 @@ cask "font-spectral" do
 
   url "https://github.com/productiontype/Spectral/archive/refs/heads/master.tar.gz"
   name "Spectral"
+  desc "Transitional serif typeface for Latin and Cyrillic"
   homepage "https://github.com/productiontype/Spectral"
 
   font "Spectral-master/fonts/ttf/SC/SpectralSC-Bold.ttf"
