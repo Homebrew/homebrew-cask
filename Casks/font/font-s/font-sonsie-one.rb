@@ -4,6 +4,7 @@ cask "font-sonsie-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sonsieone/SonsieOne-Regular.ttf"
   name "Sonsie One"
+  desc "Display typeface by Riccardo De Franceschi"
   homepage "https://fonts.google.com/specimen/Sonsie+One"
 
   font "SonsieOne-Regular.ttf"
