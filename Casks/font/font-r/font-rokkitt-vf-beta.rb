@@ -4,6 +4,7 @@ cask "font-rokkitt-vf-beta" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rokkittvfbeta/RokkittVFBeta.ttf"
   name "Rokkitt VF Beta"
+  desc "Variable geometric slab serif typeface"
   homepage "https://fonts.google.com/specimen/Rokkitt+VF+Beta"
 
   font "RokkittVFBeta.ttf"
