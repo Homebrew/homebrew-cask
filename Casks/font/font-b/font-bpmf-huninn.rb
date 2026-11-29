@@ -4,6 +4,7 @@ cask "font-bpmf-huninn" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bpmfhuninn/BpmfHuninn-Regular.ttf"
   name "Bpmf Huninn"
+  desc "Rounded Traditional Chinese typeface annotated with Bopomofo pronunciations"
   homepage "https://fonts.google.com/specimen/Bpmf+Huninn"
 
   font "BpmfHuninn-Regular.ttf"
