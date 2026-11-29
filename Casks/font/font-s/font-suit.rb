@@ -5,6 +5,7 @@ cask "font-suit" do
   url "https://github.com/sun-typeface/SUIT/releases/download/v#{version}/SUIT-otf.zip"
   name "SUIT"
   name "수트"
+  desc "Korean sans serif for interface text"
   homepage "https://sun.fo/suit"
 
   font "SUIT-Bold.otf"
