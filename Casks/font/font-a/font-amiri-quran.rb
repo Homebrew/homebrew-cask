@@ -4,6 +4,7 @@ cask "font-amiri-quran" do
 
   url "https://github.com/google/fonts/raw/main/ofl/amiriquran/AmiriQuran-Regular.ttf"
   name "Amiri Quran"
+  desc "Old-style serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Amiri+Quran"
 
   font "AmiriQuran-Regular.ttf"
