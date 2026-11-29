@@ -4,6 +4,7 @@ cask "font-ibm-plex-mono" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-mono%40#{version}/ibm-plex-mono.zip"
   name "IBM Plex Mono"
+  desc "Monospaced typeface for Latin and Cyrillic"
   homepage "https://github.com/IBM/plex"
 
   # There can be a notable gap between when a version is tagged and a
