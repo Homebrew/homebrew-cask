@@ -28,4 +28,9 @@ cask "soundcraft" do
   name "SoundCraft"
   desc "Digital audio workstation"
   homepage "https://github.com/storytold/soundcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
