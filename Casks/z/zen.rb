@@ -4,11 +4,11 @@ cask "zen" do
   livecheck_os = on_system_conditional macos: "Darwin", linux: "Linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.24.3b"
-  sha256 arm:          "86f6a01e786095d7661c68357396a00cd3e169d6ae5e176245077bb701af8b65",
-         intel:        "86f6a01e786095d7661c68357396a00cd3e169d6ae5e176245077bb701af8b65",
-         arm64_linux:  "a04917abc108762dbce78dce0afb46d09428c45f7264aa770ee7418297895225",
-         x86_64_linux: "4fdbf6a99911b240062366c0ecb0b4c683346a9041fe317069d767053563fa15"
+  version "1.25b"
+  sha256 arm:          "635c48d5ce63dbb144183464421100a380e6c84767e5ac37f3705b6f1f107a84",
+         intel:        "635c48d5ce63dbb144183464421100a380e6c84767e5ac37f3705b6f1f107a84",
+         arm64_linux:  "e3c7c625144f0eb50b7e87cfb61640fb3fcb6af538aae9cec8ab814ec0bb356a",
+         x86_64_linux: "bd6e44716e5c88e0537465f4d6404b1650d142c1fd438b11ad368b39f2616e44"
 
   on_macos do
     app "Zen.app"
