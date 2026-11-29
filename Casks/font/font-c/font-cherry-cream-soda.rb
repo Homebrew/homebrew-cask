@@ -4,6 +4,7 @@ cask "font-cherry-cream-soda" do
 
   url "https://github.com/google/fonts/raw/main/apache/cherrycreamsoda/CherryCreamSoda-Regular.ttf"
   name "Cherry Cream Soda"
+  desc "Display font"
   homepage "https://fonts.google.com/specimen/Cherry+Cream+Soda"
 
   font "CherryCreamSoda-Regular.ttf"
