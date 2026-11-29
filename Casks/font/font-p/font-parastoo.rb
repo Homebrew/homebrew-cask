@@ -4,6 +4,7 @@ cask "font-parastoo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/parastoo/Parastoo%5Bwght%5D.ttf"
   name "Parastoo"
+  desc "Transitional serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Parastoo"
 
   font "Parastoo[wght].ttf"
