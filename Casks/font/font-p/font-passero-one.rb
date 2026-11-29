@@ -4,6 +4,7 @@ cask "font-passero-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/passeroone/PasseroOne-Regular.ttf"
   name "Passero One"
+  desc "Display typeface by Viktoriya Grabowska"
   homepage "https://fonts.google.com/specimen/Passero+One"
 
   font "PasseroOne-Regular.ttf"
