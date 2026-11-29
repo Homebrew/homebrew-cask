@@ -4,6 +4,7 @@ cask "font-gnu-unifont" do
 
   url "https://ftpmirror.gnu.org/gnu/unifont/unifont-#{version}/unifont-#{version}.tar.gz"
   name "GNU Unifont"
+  desc "Bitmap font covering the Unicode Basic Multilingual Plane"
   homepage "https://unifoundry.com/unifont.html"
 
   font "unifont-#{version}/font/precompiled/unifont-#{version}.otf"
