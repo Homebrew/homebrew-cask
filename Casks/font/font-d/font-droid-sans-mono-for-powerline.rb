@@ -6,6 +6,7 @@ cask "font-droid-sans-mono-for-powerline" do
       branch:    "master",
       only_path: "DroidSansMono"
   name "Droid Sans Mono for Powerline"
+  desc "Droid Sans Mono with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/DroidSansMono"
 
   font "Droid Sans Mono for Powerline.otf"
