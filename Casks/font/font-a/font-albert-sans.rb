@@ -6,6 +6,7 @@ cask "font-albert-sans" do
       branch:    "main",
       only_path: "ofl/albertsans"
   name "Albert Sans"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Albert+Sans"
 
   font "AlbertSans-Italic[wght].ttf"
