@@ -28,4 +28,9 @@ cask "designcraft" do
   name "DesignCraft"
   desc "Page layout and publishing tool"
   homepage "https://getartcraft.com/apps/designcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
