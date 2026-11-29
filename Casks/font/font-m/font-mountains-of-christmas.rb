@@ -6,6 +6,7 @@ cask "font-mountains-of-christmas" do
       branch:    "main",
       only_path: "apache/mountainsofchristmas"
   name "Mountains of Christmas"
+  desc "Display typeface by Tart Workshop"
   homepage "https://fonts.google.com/specimen/Mountains+of+Christmas"
 
   font "MountainsofChristmas-Bold.ttf"
