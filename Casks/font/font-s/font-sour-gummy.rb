@@ -6,6 +6,7 @@ cask "font-sour-gummy" do
       branch:    "main",
       only_path: "ofl/sourgummy"
   name "Sour Gummy"
+  desc "Rounded sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Sour+Gummy"
 
   font "SourGummy-Italic[wdth,wght].ttf"
