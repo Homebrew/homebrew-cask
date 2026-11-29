@@ -6,6 +6,7 @@ cask "font-farro" do
       branch:    "main",
       only_path: "ofl/farro"
   name "Farro"
+  desc "Glyphic sans serif typeface by Grayscale"
   homepage "https://fonts.google.com/specimen/Farro"
 
   font "Farro-Bold.ttf"
