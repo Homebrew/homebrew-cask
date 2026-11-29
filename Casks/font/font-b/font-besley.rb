@@ -6,6 +6,7 @@ cask "font-besley" do
       branch:    "main",
       only_path: "ofl/besley"
   name "Besley"
+  desc "Clarendon-style slab serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Besley"
 
   font "Besley-Italic[wght].ttf"
