@@ -4,6 +4,7 @@ cask "font-gilda-display" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gildadisplay/GildaDisplay-Regular.ttf"
   name "Gilda Display"
+  desc "Transitional serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Gilda+Display"
 
   font "GildaDisplay-Regular.ttf"
