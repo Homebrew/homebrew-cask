@@ -4,6 +4,7 @@ cask "font-code-new-roman-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/CodeNewRoman.tar.xz"
   name "CodeNewRoman Nerd Font (Code New Roman)"
+  desc "Code New Roman patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
