@@ -6,6 +6,7 @@ cask "font-schibsted-grotesk" do
       branch:    "main",
       only_path: "ofl/schibstedgrotesk"
   name "Schibsted Grotesk"
+  desc "Grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Schibsted+Grotesk"
 
   font "SchibstedGrotesk-Italic[wght].ttf"
