@@ -6,6 +6,7 @@ cask "font-allan" do
       branch:    "main",
       only_path: "ofl/allan"
   name "Allan"
+  desc "Informal script display typeface by Anton Koovit"
   homepage "https://fonts.google.com/specimen/Allan"
 
   font "Allan-Bold.ttf"
