@@ -6,6 +6,7 @@ cask "font-georama" do
       branch:    "main",
       only_path: "ofl/georama"
   name "Georama"
+  desc "Humanist sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Georama"
 
   font "Georama-Italic[wdth,wght].ttf"
