@@ -4,6 +4,7 @@ cask "font-odor-mean-chey" do
 
   url "https://github.com/google/fonts/raw/main/ofl/odormeanchey/OdorMeanChey-Regular.ttf"
   name "Odor Mean Chey"
+  desc "Serif typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Odor+Mean+Chey"
 
   font "OdorMeanChey-Regular.ttf"
