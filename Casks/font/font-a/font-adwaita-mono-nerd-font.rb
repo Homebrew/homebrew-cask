@@ -4,6 +4,7 @@ cask "font-adwaita-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/AdwaitaMono.tar.xz"
   name "AdwaitaMono Nerd Font (Adwaita Mono)"
+  desc "Adwaita Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
