@@ -4,6 +4,7 @@ cask "font-ramsina" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ramsina/Ramsina-Regular.ttf"
   name "Ramsina"
+  desc "Transitional serif typeface for Syriac and Latin"
   homepage "https://fonts.google.com/specimen/Ramsina"
 
   font "Ramsina-Regular.ttf"
