@@ -6,6 +6,7 @@ cask "font-elsie-swash-caps" do
       branch:    "main",
       only_path: "ofl/elsieswashcaps"
   name "Elsie Swash Caps"
+  desc "Didone serif display typeface by Alejandro Inler"
   homepage "https://fonts.google.com/specimen/Elsie+Swash+Caps"
 
   font "ElsieSwashCaps-Black.ttf"
