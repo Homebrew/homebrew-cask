@@ -4,6 +4,7 @@ cask "font-jura" do
 
   url "https://github.com/google/fonts/raw/main/ofl/jura/Jura%5Bwght%5D.ttf"
   name "Jura"
+  desc "Squarish sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Jura"
 
   font "Jura[wght].ttf"
