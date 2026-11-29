@@ -4,6 +4,7 @@ cask "font-zed-sans" do
 
   url "https://github.com/zed-industries/zed-fonts/releases/download/#{version}/zed-sans-#{version}.zip"
   name "Zed Sans"
+  desc "Proportional Iosevka variant for the Zed editor"
   homepage "https://github.com/zed-industries/zed-fonts"
 
   deprecate! date: "2026-04-04", because: :discontinued
