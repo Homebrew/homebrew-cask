@@ -4,6 +4,7 @@ cask "font-mononoki" do
 
   url "https://github.com/madmalik/mononoki/releases/download/#{version}/mononoki.zip"
   name "Mononoki"
+  desc "Monospaced typeface for programming and terminals"
   homepage "https://madmalik.github.io/mononoki/"
 
   font "mononoki-Bold.otf"
