@@ -4,6 +4,7 @@ cask "font-sometype-mono" do
 
   url "https://github.com/dharmatype/Sometype-Mono/archive/refs/heads/master.tar.gz"
   name "Sometype Mono"
+  desc "Monospaced typeface by Ryoichi Tsunekawa"
   homepage "https://monospacedfont.com/"
 
   font "Sometype-Mono-master/fonts/otf/SometypeMono-Bold.otf"
