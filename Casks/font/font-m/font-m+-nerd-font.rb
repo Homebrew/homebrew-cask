@@ -4,6 +4,7 @@ cask "font-m+-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/MPlus.tar.xz"
   name "M+ Nerd Font families (MPlus)"
+  desc "MPlus patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
