@@ -6,6 +6,7 @@ cask "font-anybody" do
       branch:    "main",
       only_path: "ofl/anybody"
   name "Anybody"
+  desc "Display typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Anybody"
 
   font "Anybody-Italic[wdth,wght].ttf"
