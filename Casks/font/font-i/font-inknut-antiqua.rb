@@ -6,6 +6,7 @@ cask "font-inknut-antiqua" do
       branch:    "main",
       only_path: "ofl/inknutantiqua"
   name "Inknut Antiqua"
+  desc "Venetian serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Inknut+Antiqua"
 
   font "InknutAntiqua-Black.ttf"
