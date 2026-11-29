@@ -5,6 +5,7 @@ cask "font-gd-highwaygothicja" do
   url "https://542.jp/font/data/GDHighwayGoJA-Rev#{version}-OTF.zip"
   name "GD-HighwayGothicJA"
   name "GD-高速道路ゴシックJA"
+  desc "Japanese typeface based on expressway sign lettering"
   homepage "https://542.jp/font/gdhwgoja/"
 
   livecheck do
