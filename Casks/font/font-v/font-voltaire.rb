@@ -4,6 +4,7 @@ cask "font-voltaire" do
 
   url "https://github.com/google/fonts/raw/main/ofl/voltaire/Voltaire-Regular.ttf"
   name "Voltaire"
+  desc "Grotesque sans serif typeface by Yvonne Schüttler"
   homepage "https://fonts.google.com/specimen/Voltaire"
 
   font "Voltaire-Regular.ttf"
