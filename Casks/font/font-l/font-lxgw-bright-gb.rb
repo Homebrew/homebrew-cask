@@ -4,6 +4,7 @@ cask "font-lxgw-bright-gb" do
 
   url "https://github.com/lxgw/LxgwBright/releases/download/#{version}/LXGWBrightGB.7z"
   name "LXGW Bright GB"
+  desc "Ysabeau and LXGW WenKai hybrid for Simplified Chinese"
   homepage "https://github.com/lxgw/LxgwBright"
 
   font "LXGWBrightGB/LXGWBrightGB-Italic.ttf"
