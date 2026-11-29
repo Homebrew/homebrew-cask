@@ -6,6 +6,7 @@ cask "font-yaldevi-colombo" do
       branch:    "main",
       only_path: "ofl/yaldevicolombo"
   name "Yaldevi Colombo"
+  desc "Sans serif typeface for Sinhala and Latin"
   homepage "https://fonts.google.com/specimen/Yaldevi"
 
   font "YaldeviColombo-Bold.ttf"
