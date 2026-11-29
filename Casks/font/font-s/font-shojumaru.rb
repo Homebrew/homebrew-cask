@@ -4,6 +4,7 @@ cask "font-shojumaru" do
 
   url "https://github.com/google/fonts/raw/main/ofl/shojumaru/Shojumaru-Regular.ttf"
   name "Shojumaru"
+  desc "Display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Shojumaru"
 
   font "Shojumaru-Regular.ttf"
