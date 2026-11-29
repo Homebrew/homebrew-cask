@@ -4,6 +4,7 @@ cask "font-noto-sans-cuneiform" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanscuneiform/NotoSansCuneiform-Regular.ttf"
   name "Noto Sans Cuneiform"
+  desc "Sans serif typeface for Cuneiform"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Cuneiform"
 
   font "NotoSansCuneiform-Regular.ttf"
