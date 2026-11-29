@@ -6,6 +6,7 @@ cask "font-mukta-vaani" do
       branch:    "main",
       only_path: "ofl/muktavaani"
   name "Mukta Vaani"
+  desc "Humanist sans serif typeface for Gujarati and Latin"
   homepage "https://fonts.google.com/specimen/Mukta+Vaani"
 
   font "MuktaVaani-Bold.ttf"
