@@ -4,6 +4,7 @@ cask "font-yuji-mai" do
 
   url "https://github.com/google/fonts/raw/main/ofl/yujimai/YujiMai-Regular.ttf"
   name "Yuji Mai"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Yuji+Mai"
 
   font "YujiMai-Regular.ttf"
