@@ -4,6 +4,7 @@ cask "font-barlow" do
 
   url "https://github.com/jpt/barlow/archive/refs/tags/#{version}.tar.gz"
   name "Barlow"
+  desc "Rounded sans serif typeface by Jeremy Tribby"
   homepage "https://tribby.com/fonts/barlow"
 
   font "barlow-#{version}/fonts/otf/Barlow-Black.otf"
