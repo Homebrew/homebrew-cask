@@ -4,6 +4,7 @@ cask "fantasy-grounds" do
 
   url "https://www.fantasygrounds.com/filelibrary/FantasyGrounds.dmg"
   name "Fantasy Grounds"
+  desc "Virtual tabletop for playing role-playing games online"
   homepage "https://www.fantasygrounds.com/home/home.php"
 
   deprecate! date: "2025-03-15", because: :discontinued
