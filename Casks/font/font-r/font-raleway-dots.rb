@@ -4,6 +4,7 @@ cask "font-raleway-dots" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ralewaydots/RalewayDots-Regular.ttf"
   name "Raleway Dots"
+  desc "Geometric sans serif display typeface"
   homepage "https://fonts.google.com/specimen/Raleway+Dots"
 
   font "RalewayDots-Regular.ttf"
