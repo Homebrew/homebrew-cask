@@ -4,6 +4,7 @@ cask "font-latin-modern-math" do
 
   url "https://www.gust.org.pl/projects/e-foundry/lm-math/download/latinmodern-math-#{version.no_dots}.zip"
   name "Latin Modern Math"
+  desc "OpenType mathematics font for the Latin Modern family"
   homepage "https://www.gust.org.pl/projects/e-foundry/lm-math"
 
   livecheck do
