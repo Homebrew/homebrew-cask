@@ -4,6 +4,7 @@ cask "font-asimovian" do
 
   url "https://github.com/google/fonts/raw/main/ofl/asimovian/Asimovian-Regular.ttf"
   name "Asimovian"
+  desc "Squarish sans serif typeface by Carolina Short"
   homepage "https://fonts.google.com/specimen/Asimovian"
 
   font "Asimovian-Regular.ttf"
