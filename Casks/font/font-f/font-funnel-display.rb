@@ -4,6 +4,7 @@ cask "font-funnel-display" do
 
   url "https://github.com/google/fonts/raw/main/ofl/funneldisplay/FunnelDisplay%5Bwght%5D.ttf"
   name "Funnel Display"
+  desc "Grotesque sans serif display typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Funnel+Display"
 
   font "FunnelDisplay[wght].ttf"
