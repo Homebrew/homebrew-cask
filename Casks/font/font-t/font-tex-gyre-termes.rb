@@ -5,6 +5,7 @@ cask "font-tex-gyre-termes" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/termes/tg_termes-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Termes"
+  desc "Serif typeface based on Nimbus Roman"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/termes"
 
   livecheck do
