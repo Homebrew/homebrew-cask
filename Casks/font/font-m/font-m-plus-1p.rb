@@ -6,6 +6,7 @@ cask "font-m-plus-1p" do
       branch:    "main",
       only_path: "ofl/mplus1p"
   name "M PLUS 1p"
+  desc "Humanist sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/M+PLUS+1p"
 
   font "MPLUS1p-Black.ttf"
