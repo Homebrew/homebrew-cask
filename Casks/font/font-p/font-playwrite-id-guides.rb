@@ -4,6 +4,7 @@ cask "font-playwrite-id-guides" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwriteidguides/PlaywriteIDGuides-Regular.ttf"
   name "Playwrite ID Guides"
+  desc "School handwriting font with guides for Indonesia"
   homepage "https://fonts.google.com/specimen/Playwrite+ID+Guides"
 
   font "PlaywriteIDGuides-Regular.ttf"
