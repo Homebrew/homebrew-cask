@@ -4,6 +4,7 @@ cask "font-space-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/SpaceMono.tar.xz"
   name "SpaceMono Nerd Font (Space Mono)"
+  desc "Space Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
