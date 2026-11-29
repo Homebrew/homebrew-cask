@@ -4,6 +4,7 @@ cask "font-jaapokki" do
 
   url "https://type.mikkonuuttila.com/fonts/jaapokki.zip"
   name "Jaapokki"
+  desc "Geometric sans serif with alternate character shapes"
   homepage "https://type.mikkonuuttila.com/jaapokki/"
 
   livecheck do
