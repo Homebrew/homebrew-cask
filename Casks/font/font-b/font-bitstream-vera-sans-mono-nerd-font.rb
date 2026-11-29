@@ -4,6 +4,7 @@ cask "font-bitstream-vera-sans-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/BitstreamVeraSansMono.tar.xz"
   name "BitstromWera Nerd Font (Bitstream Vera Sans Mono)"
+  desc "Bitstream Vera Sans Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
