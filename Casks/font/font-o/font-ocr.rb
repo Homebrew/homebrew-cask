@@ -4,6 +4,7 @@ cask "font-ocr" do
 
   url "https://tsukurimashou.org/files/ocr-#{version}.zip"
   name "OCR"
+  desc "OCR-A and OCR-B typefaces for optical character recognition"
   homepage "https://tsukurimashou.org/ocr.php.en"
 
   livecheck do
