@@ -4,6 +4,7 @@ cask "font-peralta" do
 
   url "https://github.com/google/fonts/raw/main/ofl/peralta/Peralta-Regular.ttf"
   name "Peralta"
+  desc "Slab serif typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Peralta"
 
   font "Peralta-Regular.ttf"
