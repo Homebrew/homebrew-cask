@@ -4,6 +4,7 @@ cask "font-boldonse" do
 
   url "https://github.com/google/fonts/raw/main/ofl/boldonse/Boldonse-Regular.ttf"
   name "Boldonse"
+  desc "Grotesque sans serif display typeface by Universitype"
   homepage "https://fonts.google.com/specimen/Boldonse"
 
   font "Boldonse-Regular.ttf"
