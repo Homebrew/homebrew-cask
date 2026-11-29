@@ -6,6 +6,7 @@ cask "font-kaisei-decol" do
       branch:    "main",
       only_path: "ofl/kaiseidecol"
   name "Kaisei Decol"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Kaisei+Decol"
 
   font "KaiseiDecol-Bold.ttf"
