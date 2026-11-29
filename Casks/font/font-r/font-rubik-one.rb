@@ -4,6 +4,7 @@ cask "font-rubik-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rubikone/RubikOne-Regular.ttf"
   name "Rubik One"
+  desc "Heavy sans serif display typeface with rounded corners"
   homepage "https://fonts.google.com/specimen/Rubik+One"
 
   font "RubikOne-Regular.ttf"
