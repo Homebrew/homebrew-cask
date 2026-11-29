@@ -4,6 +4,7 @@ cask "font-constructium" do
 
   url "https://github.com/kreativekorp/open-relay/releases/download/#{version}/Constructium.zip"
   name "Constructium"
+  desc "Unicode font for constructed scripts"
   homepage "https://www.kreativekorp.com/software/fonts/constructium/"
 
   font "Constructium.ttf"
