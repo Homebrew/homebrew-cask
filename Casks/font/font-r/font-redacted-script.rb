@@ -6,6 +6,7 @@ cask "font-redacted-script" do
       branch:    "main",
       only_path: "ofl/redactedscript"
   name "Redacted Script"
+  desc "Placeholder font that imitates handwritten text in mock-ups"
   homepage "https://fonts.google.com/specimen/Redacted+Script"
 
   font "RedactedScript-Bold.ttf"
