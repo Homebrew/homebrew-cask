@@ -6,6 +6,7 @@ cask "font-arapey" do
       branch:    "main",
       only_path: "ofl/arapey"
   name "Arapey"
+  desc "Transitional serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Arapey"
 
   font "Arapey-Italic.ttf"
