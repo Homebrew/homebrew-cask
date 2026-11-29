@@ -20,7 +20,7 @@ cask "anytype@alpha" do
     "anytype",
     "anytype@beta",
   ]
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Anytype.app"
 
