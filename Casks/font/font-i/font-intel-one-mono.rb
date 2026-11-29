@@ -4,6 +4,7 @@ cask "font-intel-one-mono" do
 
   url "https://github.com/intel/intel-one-mono/releases/download/V#{version}/intel-one-mono-otf.zip"
   name "Intel One Mono"
+  desc "Monospaced coding typeface developed with low-vision programmers"
   homepage "https://github.com/intel/intel-one-mono"
 
   font "intel-one-mono-otf/IntelOneMono-Bold.otf"
