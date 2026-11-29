@@ -6,6 +6,7 @@ cask "font-finlandica-headline" do
       branch:    "main",
       only_path: "ofl/finlandicaheadline"
   name "Finlandica Headline"
+  desc "Humanist sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Finlandica+Headline"
 
   font "FinlandicaHeadline-Italic[wght].ttf"
