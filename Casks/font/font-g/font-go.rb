@@ -4,6 +4,7 @@ cask "font-go" do
 
   url "https://github.com/golang/image/archive/refs/tags/v#{version}.tar.gz"
   name "Go"
+  desc "Type family designed by Bigelow and Holmes for the Go project"
   homepage "https://go.dev/blog/go-fonts"
 
   font "image-#{version}/font/gofont/ttfs/Go-Bold-Italic.ttf"
