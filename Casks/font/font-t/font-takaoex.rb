@@ -4,6 +4,7 @@ cask "font-takaoex" do
 
   url "https://launchpad.net/takao-fonts/trunk/15.03/+download/TakaoExFonts_#{version}.zip"
   name "TakaoEx"
+  desc "Japanese Gothic and Mincho text faces derived from IPA fonts"
   homepage "https://launchpad.net/takao-fonts"
 
   livecheck do
