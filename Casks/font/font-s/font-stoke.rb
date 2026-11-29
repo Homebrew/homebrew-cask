@@ -6,6 +6,7 @@ cask "font-stoke" do
       branch:    "main",
       only_path: "ofl/stoke"
   name "Stoke"
+  desc "Old-style serif typeface by Nicole Fally"
   homepage "https://fonts.google.com/specimen/Stoke"
 
   font "Stoke-Light.ttf"
