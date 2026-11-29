@@ -4,6 +4,7 @@ cask "font-space-grotesk" do
 
   url "https://github.com/floriankarsten/space-grotesk/releases/download/#{version}/SpaceGrotesk-#{version}.zip"
   name "Space Grotesk"
+  desc "Neo-grotesque sans serif typeface by Florian Karsten"
   homepage "https://github.com/floriankarsten/space-grotesk"
 
   font "SpaceGrotesk-#{version}/otf/SpaceGrotesk-Bold.otf"
