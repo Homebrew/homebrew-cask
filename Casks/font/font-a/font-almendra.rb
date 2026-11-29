@@ -6,6 +6,7 @@ cask "font-almendra" do
       branch:    "main",
       only_path: "ofl/almendra"
   name "Almendra"
+  desc "Venetian serif typeface by Ana Sanfelippo"
   homepage "https://fonts.google.com/specimen/Almendra"
 
   font "Almendra-Bold.ttf"
