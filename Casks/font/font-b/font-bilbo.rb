@@ -4,6 +4,7 @@ cask "font-bilbo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bilbo/Bilbo-Regular.ttf"
   name "Bilbo"
+  desc "Handwritten typeface by Robert Leuschke"
   homepage "https://fonts.google.com/specimen/Bilbo"
 
   font "Bilbo-Regular.ttf"
