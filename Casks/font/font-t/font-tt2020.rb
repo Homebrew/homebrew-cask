@@ -4,6 +4,7 @@ cask "font-tt2020" do
 
   url "https://github.com/ctrlcctrlv/TT2020/archive/refs/tags/v#{version}.tar.gz"
   name "TT2020"
+  desc "Typewriter-style font with alternate impressions of individual letters"
   homepage "https://github.com/ctrlcctrlv/TT2020"
 
   font "TT2020-#{version}/dist/TT2020Base-Italic.ttf"
