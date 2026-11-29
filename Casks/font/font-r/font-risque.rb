@@ -4,6 +4,7 @@ cask "font-risque" do
 
   url "https://github.com/google/fonts/raw/main/ofl/risque/Risque-Regular.ttf"
   name "Risque"
+  desc "Display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Risque"
 
   font "Risque-Regular.ttf"
