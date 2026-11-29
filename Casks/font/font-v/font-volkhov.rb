@@ -6,6 +6,7 @@ cask "font-volkhov" do
       branch:    "main",
       only_path: "ofl/volkhov"
   name "Volkhov"
+  desc "Transitional serif typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Volkhov"
 
   font "Volkhov-Bold.ttf"
