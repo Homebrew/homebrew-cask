@@ -4,6 +4,7 @@ cask "font-pixel-code" do
 
   url "https://github.com/qwerasd205/PixelCode/releases/download/v#{version}/otf.zip"
   name "Pixel Code"
+  desc "Pixel-style monospaced programming typeface"
   homepage "https://qwerasd205.github.io/PixelCode/"
 
   font "otf/PixelCode-Black-Italic.otf"
