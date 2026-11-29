@@ -4,6 +4,7 @@ cask "font-varta" do
 
   url "https://github.com/google/fonts/raw/main/ofl/varta/Varta%5Bwght%5D.ttf"
   name "Varta"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Varta"
 
   font "Varta[wght].ttf"
