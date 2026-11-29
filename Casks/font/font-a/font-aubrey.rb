@@ -4,6 +4,7 @@ cask "font-aubrey" do
 
   url "https://github.com/google/fonts/raw/main/ofl/aubrey/Aubrey-Regular.ttf"
   name "Aubrey"
+  desc "Art Nouveau display typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Aubrey"
 
   font "Aubrey-Regular.ttf"
