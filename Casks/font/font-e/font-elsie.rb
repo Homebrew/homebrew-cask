@@ -6,6 +6,7 @@ cask "font-elsie" do
       branch:    "main",
       only_path: "ofl/elsie"
   name "Elsie"
+  desc "Didone serif display typeface by Alejandro Inler"
   homepage "https://fonts.google.com/specimen/Elsie"
 
   font "Elsie-Black.ttf"
