@@ -1,9 +1,9 @@
 cask "zap" do
   arch arm: "_aarch64"
 
-  version "2.17.0"
-  sha256 arm:   "3b3c6c8b105a33cb2a7d718e7f9aa41418a6d8aae3887d94a42523b5eeac723b",
-         intel: "a3d246125dd6e576036af8fb29f90377fc72a0a5df8c89c54711972b449582c7"
+  version "2.17.1"
+  sha256 arm:   "0a5828978d422b50b3c7b6a1c605a149d7c72b7019b4a1390a68ab8757f387b8",
+         intel: "c46cee2800a1889f955acc6fb699a94ebed7e1ab2ec064510487d316162226c0"
 
   url "https://github.com/zaproxy/zaproxy/releases/download/v#{version}/ZAP_#{version}#{arch}.dmg"
   name "Zed Attack Proxy"
@@ -15,8 +15,6 @@ cask "zap" do
     url :url
     strategy :github_latest
   end
-
-  disable! date: "2026-09-01", because: :fails_gatekeeper_check
 
   depends_on :macos
 
