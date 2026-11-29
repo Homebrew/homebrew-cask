@@ -4,6 +4,7 @@ cask "font-alegreya-sans" do
 
   url "https://github.com/huertatipografica/Alegreya-Sans/archive/refs/tags/v#{version}.tar.gz"
   name "Alegreya-Sans"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://github.com/huertatipografica/Alegreya-Sans"
 
   font "Alegreya-Sans-#{version}/fonts/otf/AlegreyaSans-Black.otf"
