@@ -4,6 +4,7 @@ cask "font-qahiri" do
 
   url "https://github.com/google/fonts/raw/main/ofl/qahiri/Qahiri-Regular.ttf"
   name "Qahiri"
+  desc "Sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Qahiri"
 
   font "Qahiri-Regular.ttf"
