@@ -4,6 +4,7 @@ cask "font-imperial-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/imperialscript/ImperialScript-Regular.ttf"
   name "Imperial Script"
+  desc "Formal script with thin joins between heavy downstrokes"
   homepage "https://fonts.google.com/specimen/Imperial+Script"
 
   font "ImperialScript-Regular.ttf"
