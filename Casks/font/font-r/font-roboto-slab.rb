@@ -4,6 +4,7 @@ cask "font-roboto-slab" do
 
   url "https://github.com/google/fonts/raw/main/apache/robotoslab/RobotoSlab%5Bwght%5D.ttf"
   name "Roboto Slab"
+  desc "Serif font"
   homepage "https://fonts.google.com/specimen/Roboto+Slab"
 
   font "RobotoSlab[wght].ttf"
