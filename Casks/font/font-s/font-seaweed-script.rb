@@ -4,6 +4,7 @@ cask "font-seaweed-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/seaweedscript/SeaweedScript-Regular.ttf"
   name "Seaweed Script"
+  desc "Display typeface by Neapolitan"
   homepage "https://fonts.google.com/specimen/Seaweed+Script"
 
   font "SeaweedScript-Regular.ttf"
