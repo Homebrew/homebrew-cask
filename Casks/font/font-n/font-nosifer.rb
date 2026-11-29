@@ -4,6 +4,7 @@ cask "font-nosifer" do
 
   url "https://github.com/google/fonts/raw/main/ofl/nosifer/Nosifer-Regular.ttf"
   name "Nosifer"
+  desc "Horror display typeface with dripping letterforms"
   homepage "https://fonts.google.com/specimen/Nosifer"
 
   font "Nosifer-Regular.ttf"
