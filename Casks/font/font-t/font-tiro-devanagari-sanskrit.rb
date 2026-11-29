@@ -6,6 +6,7 @@ cask "font-tiro-devanagari-sanskrit" do
       branch:    "main",
       only_path: "ofl/tirodevanagarisanskrit"
   name "Tiro Devanagari Sanskrit"
+  desc "Transitional serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Tiro+Devanagari+Sanskrit"
 
   font "TiroDevanagariSanskrit-Italic.ttf"
