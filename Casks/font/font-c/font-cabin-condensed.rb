@@ -6,6 +6,7 @@ cask "font-cabin-condensed" do
       branch:    "main",
       only_path: "ofl/cabincondensed"
   name "Cabin Condensed"
+  desc "Condensed humanist sans serif typeface by Impallari Type"
   homepage "https://fonts.google.com/specimen/Cabin+Condensed"
 
   font "CabinCondensed-Bold.ttf"
