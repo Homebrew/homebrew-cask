@@ -4,6 +4,7 @@ cask "font-asar" do
 
   url "https://github.com/google/fonts/raw/main/ofl/asar/Asar-Regular.ttf"
   name "Asar"
+  desc "Venetian serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Asar"
 
   font "Asar-Regular.ttf"
