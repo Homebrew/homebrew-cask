@@ -4,6 +4,7 @@ cask "font-shafarik" do
 
   url "https://github.com/google/fonts/raw/main/ofl/shafarik/Shafarik-Regular.ttf"
   name "Shafarik"
+  desc "Clarendon-style slab serif display typeface for Cyrillic and Latin"
   homepage "https://fonts.google.com/specimen/Shafarik"
 
   font "Shafarik-Regular.ttf"
