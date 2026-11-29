@@ -10,6 +10,7 @@ cask "font-437-plus" do
   name "Px437"
   name "PxPlus"
   name "Ultimate Oldschool PC Font Pack"
+  desc "Collection of bitmap-style fonts from DOS-era PCs and their displays"
   homepage "https://int10h.org/oldschool-pc-fonts/"
 
   livecheck do
