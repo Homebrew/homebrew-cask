@@ -4,6 +4,7 @@ cask "font-tex-gyre-pagella-math" do
 
   url "https://www.gust.org.pl/projects/e-foundry/tg-math/download/texgyrepagella-math-#{version.no_dots}.zip"
   name "Pagella Math"
+  desc "Mathematics font for TeX Gyre Pagella"
   homepage "https://www.gust.org.pl/projects/e-foundry/tg-math"
 
   livecheck do
