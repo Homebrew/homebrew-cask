@@ -4,6 +4,7 @@ cask "font-lexica-ultralegible" do
 
   url "https://github.com/jacobxperez/lexica-ultralegible/archive/refs/tags/v#{version}.tar.gz"
   name "Lexica Ultralegible"
+  desc "Typeface derived from Atkinson Hyperlegible with additional weights"
   homepage "https://jacobxperez.github.io/lexica-ultralegible/"
 
   font "lexica-ultralegible-#{version}/fonts/otf/LexicaUltralegible-Bold.otf"
