@@ -6,6 +6,7 @@ cask "font-lobster-two" do
       branch:    "main",
       only_path: "ofl/lobstertwo"
   name "Lobster Two"
+  desc "Display typeface by Impallari Type"
   homepage "https://fonts.google.com/specimen/Lobster+Two"
 
   font "LobsterTwo-Bold.ttf"
