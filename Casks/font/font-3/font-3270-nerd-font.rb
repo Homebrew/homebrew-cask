@@ -4,6 +4,7 @@ cask "font-3270-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/3270.tar.xz"
   name "3270 Nerd Font (IBM 3270)"
+  desc "IBM 3270 patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
