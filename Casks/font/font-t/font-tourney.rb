@@ -6,6 +6,7 @@ cask "font-tourney" do
       branch:    "main",
       only_path: "ofl/tourney"
   name "Tourney"
+  desc "Geometric sans serif display typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Tourney"
 
   font "Tourney-Italic[wdth,wght].ttf"
