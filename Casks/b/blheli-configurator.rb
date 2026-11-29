@@ -4,6 +4,7 @@ cask "blheli-configurator" do
 
   url "https://github.com/blheli-configurator/blheli-configurator/releases/download/#{version}/BLHeli-Configurator_macOS_#{version}.dmg"
   name "BLHeli Configurator"
+  desc "Tool for configuring electronic speed controllers and flashing BLHeli firmware"
   homepage "https://github.com/blheli-configurator/blheli-configurator"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check
