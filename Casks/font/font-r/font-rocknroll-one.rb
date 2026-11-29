@@ -4,6 +4,7 @@ cask "font-rocknroll-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rocknrollone/RocknRollOne-Regular.ttf"
   name "RocknRoll One"
+  desc "Grotesque sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/RocknRoll+One"
 
   font "RocknRollOne-Regular.ttf"
