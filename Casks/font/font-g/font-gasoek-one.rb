@@ -4,6 +4,7 @@ cask "font-gasoek-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gasoekone/GasoekOne-Regular.ttf"
   name "Gasoek One"
+  desc "Neo-grotesque sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Gasoek+One"
 
   font "GasoekOne-Regular.ttf"
