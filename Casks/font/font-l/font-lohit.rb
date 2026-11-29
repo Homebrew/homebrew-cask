@@ -4,6 +4,7 @@ cask "font-lohit" do
 
   url "https://github.com/google/fonts/raw/main/ofl/lohitdevanagari/Lohit-Devanagari.ttf"
   name "Lohit"
+  desc "Devanagari typeface from the Fedora Project"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "Lohit-Devanagari.ttf"
