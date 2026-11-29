@@ -4,6 +4,7 @@ cask "font-gandhi-sans" do
 
   url "https://www.fontsquirrel.com/fonts/download/gandhi-sans"
   name "Gandhi Sans"
+  desc "Sans serif typeface developed for the Gandhi bookshops"
   homepage "https://www.fontsquirrel.com/fonts/gandhi-sans"
 
   font "GandhiSans-Bold.otf"
