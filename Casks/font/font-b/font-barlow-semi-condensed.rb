@@ -6,6 +6,7 @@ cask "font-barlow-semi-condensed" do
       branch:    "main",
       only_path: "ofl/barlowsemicondensed"
   name "Barlow Semi Condensed"
+  desc "Sans-serif font"
   homepage "https://fonts.google.com/specimen/Barlow+Semi+Condensed"
 
   font "BarlowSemiCondensed-Black.ttf"
