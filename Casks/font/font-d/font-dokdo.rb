@@ -4,6 +4,7 @@ cask "font-dokdo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/dokdo/Dokdo-Regular.ttf"
   name "Dokdo"
+  desc "Brush script display typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Dokdo"
 
   font "Dokdo-Regular.ttf"
