@@ -4,6 +4,7 @@ cask "font-graduate" do
 
   url "https://github.com/google/fonts/raw/main/ofl/graduate/Graduate-Regular.ttf"
   name "Graduate"
+  desc "Slab serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Graduate"
 
   font "Graduate-Regular.ttf"
