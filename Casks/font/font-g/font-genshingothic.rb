@@ -4,6 +4,7 @@ cask "font-genshingothic" do
 
   url "https://ftp.iij.ad.jp/pub/osdn.jp/users/8/8637/genshingothic-#{version}.zip"
   name "Gen Shin Gothic"
+  desc "East Asian Gothic typeface derived from Source Han Sans"
   homepage "http://jikasei.me/font/genshin/"
 
   livecheck do
