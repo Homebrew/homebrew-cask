@@ -5,6 +5,7 @@ cask "font-kikai-chokoku-jis" do
   url "https://font.kim/distribution/fk-kikaichokoku-v#{version.no_dots}.zip"
   name "Kikai Chokoku JIS"
   name "機械彫刻用標準書体フォント"
+  desc "Japanese typeface based on the JIS standard for machine engraving"
   homepage "https://font.kim/"
 
   livecheck do
