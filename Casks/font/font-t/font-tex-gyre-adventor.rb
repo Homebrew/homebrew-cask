@@ -5,6 +5,7 @@ cask "font-tex-gyre-adventor" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/adventor/tg_adventor-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Adventor"
+  desc "Geometric sans serif based on URW Gothic"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/adventor"
 
   livecheck do
