@@ -4,6 +4,7 @@ cask "font-halant" do
 
   url "https://github.com/itfoundry/halant/releases/download/v#{version}/halant-#{version.dots_to_underscores}.zip"
   name "Halant"
+  desc "Transitional serif typeface for Devanagari and Latin"
   homepage "https://github.com/itfoundry/halant"
 
   font "Halant-Bold.otf"
