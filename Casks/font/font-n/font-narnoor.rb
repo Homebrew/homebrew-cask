@@ -6,6 +6,7 @@ cask "font-narnoor" do
       branch:    "main",
       only_path: "ofl/narnoor"
   name "Narnoor"
+  desc "Humanist sans serif typeface for Gunjala Gondi and Latin"
   homepage "https://fonts.google.com/specimen/Narnoor"
 
   font "Narnoor-Bold.ttf"
