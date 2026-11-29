@@ -5,6 +5,7 @@ cask "font-urw-base35" do
 
   url "https://github.com/ArtifexSoftware/urw-base35-fonts/archive/refs/tags/#{version}.tar.gz"
   name "URW++ base 35"
+  desc "URW versions of the 35 standard PostScript fonts"
   homepage "https://github.com/ArtifexSoftware/urw-base35-fonts"
 
   conflicts_with cask: "font-urw-core35"
