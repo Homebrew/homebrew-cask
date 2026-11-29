@@ -4,6 +4,7 @@ cask "font-cascadia-code-nf" do
 
   url "https://github.com/microsoft/cascadia-code/releases/download/v#{version}/CascadiaCode-#{version}.zip"
   name "Cascadia Code NF"
+  desc "Monospaced coding typeface with ligatures and Nerd Fonts icons"
   homepage "https://github.com/microsoft/cascadia-code"
 
   livecheck do
