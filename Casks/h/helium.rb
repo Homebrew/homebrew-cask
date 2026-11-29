@@ -4,6 +4,7 @@ cask "helium" do
 
   url "https://github.com/koush/CarbonResources/releases/download/v#{version}/carbon-mac.zip"
   name "Helium"
+  desc "Desktop companion for backing up Android apps and data with Helium"
   homepage "https://github.com/koush/support-wiki/wiki/Helium-Desktop-Installer-and-Android-App"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check
