@@ -6,6 +6,7 @@ cask "font-ko-pub-batang" do
       branch:    "main",
       only_path: "ofl/kopubbatang"
   name "Ko Pub Batang"
+  desc "Korean serif typeface designed for book publishing"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "KoPubBatang-Bold.ttf"
