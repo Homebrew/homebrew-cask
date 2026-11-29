@@ -4,6 +4,7 @@ cask "font-belgrano" do
 
   url "https://github.com/google/fonts/raw/main/ofl/belgrano/Belgrano-Regular.ttf"
   name "Belgrano"
+  desc "Serif typeface by LatinoType"
   homepage "https://fonts.google.com/specimen/Belgrano"
 
   font "Belgrano-Regular.ttf"
