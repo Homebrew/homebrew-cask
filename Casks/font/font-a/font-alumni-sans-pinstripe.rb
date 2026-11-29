@@ -6,6 +6,7 @@ cask "font-alumni-sans-pinstripe" do
       branch:    "main",
       only_path: "ofl/alumnisanspinstripe"
   name "Alumni Sans Pinstripe"
+  desc "Sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Alumni+Sans+Pinstripe"
 
   font "AlumniSansPinstripe-Italic.ttf"
