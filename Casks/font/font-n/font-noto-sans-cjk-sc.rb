@@ -4,6 +4,7 @@ cask "font-noto-sans-cjk-sc" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Sans#{version}/08_NotoSansCJKsc.zip"
   name "Noto Sans CJK SC"
+  desc "Sans serif typeface for Simplified Chinese"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Sans"
 
   livecheck do
