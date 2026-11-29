@@ -4,6 +4,7 @@ cask "font-ia-writer-mono" do
 
   url "https://github.com/iaolo/iA-Fonts/archive/refs/heads/master.tar.gz"
   name "iA Writer Mono"
+  desc "Monospaced writing typeface used in iA Writer"
   homepage "https://github.com/iaolo/iA-Fonts"
 
   font "iA-Fonts-master/iA Writer Mono/Static/iAWriterMonoS-Bold.ttf"
