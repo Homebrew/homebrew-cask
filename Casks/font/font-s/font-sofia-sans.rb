@@ -6,6 +6,7 @@ cask "font-sofia-sans" do
       branch:    "main",
       only_path: "ofl/sofiasans"
   name "Sofia Sans"
+  desc "Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Sofia+Sans"
 
   font "SofiaSans-Italic[wght].ttf"
