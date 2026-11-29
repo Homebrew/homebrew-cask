@@ -6,6 +6,7 @@ cask "font-encode-sans-expanded" do
       branch:    "main",
       only_path: "ofl/encodesansexpanded"
   name "Encode Sans Expanded"
+  desc "Expanded humanist sans serif typeface"
   homepage "https://fonts.google.com/specimen/Encode+Sans+Expanded"
 
   font "EncodeSansExpanded-Black.ttf"
