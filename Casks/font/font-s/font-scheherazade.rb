@@ -4,6 +4,7 @@ cask "font-scheherazade" do
 
   url "https://software.sil.org/downloads/r/scheherazade/Scheherazade-#{version}.zip"
   name "Scheherazade"
+  desc "Arabic Naskh typeface with extended Unicode coverage"
   homepage "https://software.sil.org/scheherazade/"
 
   livecheck do
