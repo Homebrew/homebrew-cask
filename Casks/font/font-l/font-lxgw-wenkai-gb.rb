@@ -5,6 +5,7 @@ cask "font-lxgw-wenkai-gb" do
   url "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v#{version}/lxgw-wenkai-gb-v#{version}.zip"
   name "LXGW WenKai GB"
   name "霞鹜文楷 GB"
+  desc "Chinese regular-script typeface with mainland Chinese glyph forms"
   homepage "https://github.com/lxgw/LxgwWenkaiGB"
 
   livecheck do
