@@ -6,6 +6,7 @@ cask "font-inika" do
       branch:    "main",
       only_path: "ofl/inika"
   name "Inika"
+  desc "Serif typeface by Constanza Artigas"
   homepage "https://fonts.google.com/specimen/Inika"
 
   font "Inika-Bold.ttf"
