@@ -6,6 +6,7 @@ cask "font-asap-sharp" do
       branch:    "main",
       only_path: "ofl/asapsharp"
   name "Asap Sharp"
+  desc "Sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Asap+Sharp"
 
   font "AsapSharp-Italic[wdth,wght].ttf"
