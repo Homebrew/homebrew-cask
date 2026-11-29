@@ -6,6 +6,7 @@ cask "font-sansation" do
       branch:    "main",
       only_path: "ofl/sansation"
   name "Sansation"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Sansation"
 
   font "Sansation-Bold.ttf"
