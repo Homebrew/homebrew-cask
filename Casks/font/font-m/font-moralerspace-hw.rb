@@ -4,6 +4,7 @@ cask "font-moralerspace-hw" do
 
   url "https://github.com/yuru7/moralerspace/releases/download/v#{version}/MoralerspaceHW_v#{version}.zip"
   name "Moralerspace HW"
+  desc "Monaspace variant with Japanese glyphs twice the width of Latin letters"
   homepage "https://github.com/yuru7/moralerspace"
 
   font "MoralerspaceHW_v#{version}/MoralerspaceArgonHW-Bold.ttf"
