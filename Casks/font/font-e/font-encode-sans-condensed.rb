@@ -6,6 +6,7 @@ cask "font-encode-sans-condensed" do
       branch:    "main",
       only_path: "ofl/encodesanscondensed"
   name "Encode Sans Condensed"
+  desc "Condensed humanist sans serif typeface"
   homepage "https://fonts.google.com/specimen/Encode+Sans+Condensed"
 
   font "EncodeSansCondensed-Black.ttf"
