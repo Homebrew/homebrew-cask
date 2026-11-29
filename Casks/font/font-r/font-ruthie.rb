@@ -4,6 +4,7 @@ cask "font-ruthie" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ruthie/Ruthie-Regular.ttf"
   name "Ruthie"
+  desc "Calligraphic script with ornate capital letters"
   homepage "https://fonts.google.com/specimen/Ruthie"
 
   font "Ruthie-Regular.ttf"
