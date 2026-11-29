@@ -4,6 +4,7 @@ cask "font-victor-mono" do
 
   url "https://rubjo.github.io/victor-mono/VictorMonoAll.zip"
   name "Victor Mono"
+  desc "Monospaced typeface for Latin, Greek and Cyrillic"
   homepage "https://rubjo.github.io/victor-mono/"
 
   livecheck do
