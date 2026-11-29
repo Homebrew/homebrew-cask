@@ -6,6 +6,7 @@ cask "font-tiro-devanagari-hindi" do
       branch:    "main",
       only_path: "ofl/tirodevanagarihindi"
   name "Tiro Devanagari Hindi"
+  desc "Transitional serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Tiro+Devanagari+Hindi"
 
   font "TiroDevanagariHindi-Italic.ttf"
