@@ -4,6 +4,7 @@ cask "font-fairfax" do
 
   url "https://github.com/kreativekorp/open-relay/releases/download/#{version}/Fairfax.zip"
   name "Fairfax"
+  desc "Bitmap-style Unicode typeface for scripts and symbols"
   homepage "https://www.kreativekorp.com/software/fonts/fairfax/"
 
   font "Fairfax.ttf"
