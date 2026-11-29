@@ -4,6 +4,7 @@ cask "font-belleza" do
 
   url "https://github.com/google/fonts/raw/main/ofl/belleza/Belleza-Regular.ttf"
   name "Belleza"
+  desc "Humanist sans serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Belleza"
 
   font "Belleza-Regular.ttf"
