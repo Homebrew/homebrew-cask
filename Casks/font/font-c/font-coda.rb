@@ -6,6 +6,7 @@ cask "font-coda" do
       branch:    "main",
       only_path: "ofl/coda"
   name "Coda"
+  desc "Squarish sans serif display typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Coda"
 
   font "Coda-ExtraBold.ttf"
