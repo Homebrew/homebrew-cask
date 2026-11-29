@@ -4,6 +4,7 @@ cask "font-aileron" do
 
   url "https://dotcolon.net/files/fonts/aileron_#{version.no_dots}.zip"
   name "Aileron"
+  desc "Neo-grotesque sans serif with a range of weights"
   homepage "https://dotcolon.net/fonts/aileron/"
 
   livecheck do
