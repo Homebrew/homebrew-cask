@@ -6,6 +6,7 @@ cask "font-merriweather-sans" do
       branch:    "main",
       only_path: "ofl/merriweathersans"
   name "Merriweather Sans"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Merriweather+Sans"
 
   font "MerriweatherSans-Italic[wght].ttf"
