@@ -4,6 +4,7 @@ cask "font-cairo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/cairo/Cairo%5Bslnt%2Cwght%5D.ttf"
   name "Cairo"
+  desc "Squarish sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Cairo"
 
   font "Cairo[slnt,wght].ttf"
