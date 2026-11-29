@@ -4,6 +4,7 @@ cask "font-free-mono-tengwar" do
 
   url "https://downloads.sourceforge.net/freetengwar/FreeMonoTengwar.#{version}.zip"
   name "FreeMonoTengwar"
+  desc "Monospaced font for Tolkien’s Tengwar writing system"
   homepage "https://freetengwar.sourceforge.net/freemonotengwar.html"
 
   livecheck do
