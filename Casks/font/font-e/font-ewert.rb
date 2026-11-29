@@ -4,6 +4,7 @@ cask "font-ewert" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ewert/Ewert-Regular.ttf"
   name "Ewert"
+  desc "Tuscan display typeface by Johan Kallas and Mihkel Virkus"
   homepage "https://fonts.google.com/specimen/Ewert"
 
   font "Ewert-Regular.ttf"
