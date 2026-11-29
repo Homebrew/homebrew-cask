@@ -6,6 +6,7 @@ cask "font-passion-one" do
       branch:    "main",
       only_path: "ofl/passionone"
   name "Passion One"
+  desc "Humanist sans serif display typeface by Fontstage"
   homepage "https://fonts.google.com/specimen/Passion+One"
 
   font "PassionOne-Black.ttf"
