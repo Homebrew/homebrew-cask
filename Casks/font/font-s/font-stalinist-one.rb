@@ -4,6 +4,7 @@ cask "font-stalinist-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/stalinistone/StalinistOne-Regular.ttf"
   name "Stalinist One"
+  desc "Display typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Stalinist+One"
 
   font "StalinistOne-Regular.ttf"
