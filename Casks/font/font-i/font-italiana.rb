@@ -4,6 +4,7 @@ cask "font-italiana" do
 
   url "https://github.com/google/fonts/raw/main/ofl/italiana/Italiana-Regular.ttf"
   name "Italiana"
+  desc "Humanist sans serif typeface by Santiago Orozco"
   homepage "https://fonts.google.com/specimen/Italiana"
 
   font "Italiana-Regular.ttf"
