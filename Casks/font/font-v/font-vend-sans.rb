@@ -6,6 +6,7 @@ cask "font-vend-sans" do
       branch:    "main",
       only_path: "ofl/vendsans"
   name "Vend Sans"
+  desc "Grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Vend+Sans"
 
   font "VendSans-Italic[wght].ttf"
