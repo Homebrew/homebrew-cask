@@ -4,6 +4,7 @@ cask "font-numans" do
 
   url "https://github.com/google/fonts/raw/main/ofl/numans/Numans-Regular.ttf"
   name "Numans"
+  desc "Sans serif typeface by Jovanny Lemonad"
   homepage "https://fonts.google.com/specimen/Numans"
 
   font "Numans-Regular.ttf"
