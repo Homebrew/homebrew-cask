@@ -6,6 +6,7 @@ cask "font-suwannaphum" do
       branch:    "main",
       only_path: "ofl/suwannaphum"
   name "Suwannaphum"
+  desc "Geometric slab serif typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Suwannaphum"
 
   font "Suwannaphum-Black.ttf"
