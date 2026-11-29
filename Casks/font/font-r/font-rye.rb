@@ -4,6 +4,7 @@ cask "font-rye" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rye/Rye-Regular.ttf"
   name "Rye"
+  desc "Wood type-inspired display typeface by Nicole Fally"
   homepage "https://fonts.google.com/specimen/Rye"
 
   font "Rye-Regular.ttf"
