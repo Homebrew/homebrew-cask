@@ -4,6 +4,7 @@ cask "font-iosevka-aile" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaAile-#{version}.zip"
   name "Iosevka Aile"
+  desc "Proportional sans serif companion to the Iosevka coding family"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do
