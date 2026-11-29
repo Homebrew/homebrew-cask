@@ -4,6 +4,7 @@ cask "font-playwrite-za" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwriteza/PlaywriteZA%5Bwght%5D.ttf"
   name "Playwrite ZA"
+  desc "School handwriting model for South Africa"
   homepage "https://fonts.google.com/specimen/Playwrite+ZA"
 
   font "PlaywriteZA[wght].ttf"
