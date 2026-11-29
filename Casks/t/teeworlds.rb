@@ -4,6 +4,7 @@ cask "teeworlds" do
 
   url "https://downloads.teeworlds.com/teeworlds-#{version}-osx.dmg"
   name "Teeworlds"
+  desc "Multiplayer side-scrolling action game"
   homepage "https://www.teeworlds.com/"
 
   livecheck do
