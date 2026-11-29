@@ -6,6 +6,7 @@ cask "font-mina" do
       branch:    "main",
       only_path: "ofl/mina"
   name "Mina"
+  desc "Squarish sans serif typeface for Bengali and Latin"
   homepage "https://fonts.google.com/specimen/Mina"
 
   font "Mina-Bold.ttf"
