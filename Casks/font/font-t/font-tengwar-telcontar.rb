@@ -4,6 +4,7 @@ cask "font-tengwar-telcontar" do
 
   url "https://downloads.sourceforge.net/freetengwar/TengwarTelcontar.#{version}.zip"
   name "Tengwar Telcontar"
+  desc "Calligraphic typeface for Tolkien’s Tengwar writing system"
   homepage "https://freetengwar.sourceforge.net/tengtelc.html"
 
   livecheck do
