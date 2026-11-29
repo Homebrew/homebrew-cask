@@ -4,6 +4,7 @@ cask "font-alegreya" do
 
   url "https://github.com/huertatipografica/Alegreya/archive/refs/tags/v#{version}.tar.gz"
   name "Alegreya"
+  desc "Venetian serif typeface for Latin, Greek and Cyrillic"
   homepage "https://github.com/huertatipografica/Alegreya"
 
   font "Alegreya-#{version}/fonts/otf/Alegreya-Black.otf"
