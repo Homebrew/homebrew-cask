@@ -6,6 +6,7 @@ cask "font-xmind" do
       branch:    "main",
       only_path: "ofl/xmind"
   name "Xmind"
+  desc "Sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Xmind"
 
   font "Xmind-Italic[wght].ttf"
