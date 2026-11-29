@@ -1,6 +1,6 @@
 cask "ladybird" do
-  version "2026.48.0"
-  sha256 "407188599f475bb468360fe52a2720c5b24ec9b3e358f7c17d41347f504bacb6"
+  version "2026.48.1"
+  sha256 "4c8f3746664adfdbd287cdce34d192d0962c43041ac630ebd3e42a67eb0929c5"
 
   url "https://download.ladybird.org/macos/#{version}/ladybird-#{version}-macOS-arm64.dmg"
   name "Ladybird"
