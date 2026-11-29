@@ -4,6 +4,7 @@ cask "font-bbh-bogle" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bbhbogle/BBHBogle-Regular.ttf"
   name "BBH Bogle"
+  desc "Grotesque sans serif typeface by Studio DRAMA"
   homepage "https://fonts.google.com/specimen/BBH+Bogle"
 
   font "BBHBogle-Regular.ttf"
