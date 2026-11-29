@@ -4,6 +4,7 @@ cask "font-gideon-roman" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gideonroman/GideonRoman-Regular.ttf"
   name "Gideon Roman"
+  desc "Text typeface based on classical Roman letterforms"
   homepage "https://fonts.google.com/specimen/Gideon+Roman"
 
   font "GideonRoman-Regular.ttf"
