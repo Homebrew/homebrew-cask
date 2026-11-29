@@ -1,9 +1,9 @@
 cask "gearsystem" do
   arch arm: "arm64", intel: "intel"
 
-  version "3.9.26"
-  sha256 arm:   "9574c30d5da0a450af8ca5414131df9e383aeffbe8fe1e4d87a8a2c16feacb6f",
-         intel: "4d21081aba7917679bf3253b41949702a4de225233aad5464529d2afc5f46082"
+  version "3.9.27"
+  sha256 arm:   "29dfe025c62160ddf8163d6669f8a3636e85054ad92d0d9c83e25baf796b83ce",
+         intel: "8a17b0333cf5345652c4b29d93c7ede143d880d2c2d5cd46c88e8e4e0d5d3284"
 
   url "https://github.com/drhelius/Gearsystem/releases/download/#{version}/Gearsystem-#{version}-desktop-macos-#{arch}.zip"
   name "Gearsystem"
