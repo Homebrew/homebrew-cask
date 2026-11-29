@@ -4,6 +4,7 @@ cask "font-gmarket-sans" do
 
   url "https://corp.gmarket.com/fonts/GmarketSansOTF.zip"
   name "Gmarket Sans"
+  desc "Geometric sans serif for Korean and Latin from Gmarket"
   homepage "https://corp.gmarket.com/fonts/"
 
   font "GmarketSansOTF/GmarketSansBold.otf"
