@@ -6,6 +6,7 @@ cask "font-chau-philomene-one" do
       branch:    "main",
       only_path: "ofl/chauphilomeneone"
   name "Chau Philomene One"
+  desc "Squarish sans serif typeface by Vicente Lamónaca"
   homepage "https://fonts.google.com/specimen/Chau+Philomene+One"
 
   font "ChauPhilomeneOne-Italic.ttf"
