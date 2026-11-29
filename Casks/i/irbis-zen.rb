@@ -1,9 +1,9 @@
 cask "irbis-zen" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.30.0"
-  sha256 arm:   "d8503e2a3bc51a3e3a5325a1db58588f847c98b95344e6777050c2c7e434e712",
-         intel: "d9181622f306fef61da51105539daa559bab0f1a9c00c71e2973b8c273764792"
+  version "0.31.1"
+  sha256 arm:   "76a24cd31f2edf838374af8f780411fba54d106fd42d2ef84d84fbceba4cc118",
+         intel: "25abdbcf9d208a8743e57d3df48b2c902a7db102f18c5b4ef0c1020f3e7231d1"
 
   url "https://github.com/irbis-sh/zen-desktop/releases/download/v#{version}/Zen_darwin_#{arch}_noselfupdate.tar.gz"
   name "Zen"
