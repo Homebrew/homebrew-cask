@@ -1,8 +1,8 @@
 cask "sqlpro-for-sqlite" do
-  version "2026.301.2"
-  sha256 "dc48cc81a022f2aaf5f777382eed77b7a1191195d31673657f1642d4ae224e0b"
+  version "2026.331"
+  sha256 "639dd5952abc53991f7a7a2184260a4e429b6358f06df4eac8aa67987e6ab51c"
 
-  url "https://d3fwkemdw8spx3.cloudfront.net/sqlite/SQLProSQLite.#{version}.app.zip"
+  url "https://d3fwkemdw8spx3.cloudfront.net/sqlite/SQLProSQLite.#{version}.dmg"
   name "SQLPro for SQLite"
   desc "SQLite editor"
   homepage "https://www.sqlitepro.com/"
