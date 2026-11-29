@@ -6,6 +6,7 @@ cask "font-windsong" do
       branch:    "main",
       only_path: "ofl/windsong"
   name "WindSong"
+  desc "Elongated script typeface with alternate letterforms"
   homepage "https://fonts.google.com/specimen/WindSong"
 
   font "WindSong-Medium.ttf"
