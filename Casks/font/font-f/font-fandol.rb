@@ -4,6 +4,7 @@ cask "font-fandol" do
 
   url "https://mirrors.ctan.org/fonts/fandol.zip"
   name "Fandol"
+  desc "Chinese text typefaces for typesetting with TeX"
   homepage "https://ctan.org/pkg/fandol"
 
   livecheck do
