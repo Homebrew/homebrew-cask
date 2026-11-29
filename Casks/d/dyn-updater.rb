@@ -4,6 +4,7 @@ cask "dyn-updater" do
 
   url "http://cdn.dyn.com/dynupdater/DynUpdater-#{version}.zip"
   name "Dyn Updater"
+  desc "Client that keeps Dyn DNS records in sync with a changing IP address"
   homepage "https://dyn.com/updater/"
 
   livecheck do
