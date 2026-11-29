@@ -4,6 +4,7 @@ cask "font-mclaren" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mclaren/McLaren-Regular.ttf"
   name "McLaren"
+  desc "Display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/McLaren"
 
   font "McLaren-Regular.ttf"
