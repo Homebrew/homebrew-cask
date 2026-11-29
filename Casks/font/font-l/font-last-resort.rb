@@ -4,6 +4,7 @@ cask "font-last-resort" do
 
   url "https://github.com/unicode-org/last-resort-font/releases/download/#{version}/LastResort-Regular.ttf"
   name "Last Resort"
+  desc "Fallback font that shows the Unicode block of unsupported characters"
   homepage "https://github.com/unicode-org/last-resort-font"
 
   font "LastResort-Regular.ttf"
