@@ -4,6 +4,7 @@ cask "font-playwrite-au-vic" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwriteauvic/PlaywriteAUVIC%5Bwght%5D.ttf"
   name "Playwrite AU VIC"
+  desc "School handwriting model for Victoria"
   homepage "https://fonts.google.com/specimen/Playwrite+AU+VIC"
 
   font "PlaywriteAUVIC[wght].ttf"
