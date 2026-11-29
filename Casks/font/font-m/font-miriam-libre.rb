@@ -4,6 +4,7 @@ cask "font-miriam-libre" do
 
   url "https://github.com/google/fonts/raw/main/ofl/miriamlibre/MiriamLibre%5Bwght%5D.ttf"
   name "Miriam Libre"
+  desc "Squarish sans serif typeface for Hebrew and Latin"
   homepage "https://fonts.google.com/specimen/Miriam+Libre"
 
   font "MiriamLibre[wght].ttf"
