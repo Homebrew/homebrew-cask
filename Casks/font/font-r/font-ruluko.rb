@@ -4,6 +4,7 @@ cask "font-ruluko" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ruluko/Ruluko-Regular.ttf"
   name "Ruluko"
+  desc "Humanist sans serif typeface"
   homepage "https://fonts.google.com/specimen/Ruluko"
 
   font "Ruluko-Regular.ttf"
