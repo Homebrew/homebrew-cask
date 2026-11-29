@@ -4,6 +4,7 @@ cask "font-caskaydia-cove-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/CascadiaCode.tar.xz"
   name "CaskaydiaCove Nerd Font (Cascadia Code)"
+  desc "Cascadia Code patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
