@@ -4,6 +4,7 @@ cask "font-liberation-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/LiberationMono.tar.xz"
   name "Literation Nerd Font families (Liberation Mono)"
+  desc "Liberation Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
