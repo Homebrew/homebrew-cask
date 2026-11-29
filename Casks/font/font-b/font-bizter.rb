@@ -4,6 +4,7 @@ cask "font-bizter" do
 
   url "https://github.com/yuru7/BIZTER/releases/download/v#{version}/BIZTER_v#{version}.zip"
   name "BIZTER"
+  desc "Japanese interface font combining Inter and BIZ UDPGothic"
   homepage "https://github.com/yuru7/BIZTER"
 
   font "BIZTER_v#{version}/BIZTER-Bold.ttf"
