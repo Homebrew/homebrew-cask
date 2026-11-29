@@ -4,6 +4,7 @@ cask "font-fontdiner-swanky" do
 
   url "https://github.com/google/fonts/raw/main/apache/fontdinerswanky/FontdinerSwanky-Regular.ttf"
   name "Fontdiner Swanky"
+  desc "Display font"
   homepage "https://fonts.google.com/specimen/Fontdiner+Swanky"
 
   font "FontdinerSwanky-Regular.ttf"
