@@ -4,6 +4,7 @@ cask "font-chomsky" do
 
   url "https://github.com/ctrlcctrlv/chomsky/releases/download/v#{version}/Chomsky.otf"
   name "Chomsky"
+  desc "Blackletter typeface based on the New York Times masthead"
   homepage "https://github.com/ctrlcctrlv/chomsky"
 
   font "Chomsky.otf"
