@@ -4,6 +4,7 @@ cask "font-doulos-sil" do
 
   url "https://software.sil.org/downloads/r/doulos/DoulosSIL-#{version}.zip"
   name "Doulos SIL"
+  desc "Serif typeface with Latin, Cyrillic and phonetic transcription characters"
   homepage "https://software.sil.org/doulos/"
 
   livecheck do
