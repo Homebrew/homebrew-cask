@@ -4,6 +4,7 @@ cask "font-marko-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/markoone/MarkoOne-Regular.ttf"
   name "Marko One"
+  desc "Serif typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Marko+One"
 
   font "MarkoOne-Regular.ttf"
