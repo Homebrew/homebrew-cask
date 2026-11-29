@@ -6,6 +6,7 @@ cask "font-hind-siliguri" do
       branch:    "main",
       only_path: "ofl/hindsiliguri"
   name "Hind Siliguri"
+  desc "Humanist sans serif typeface for Bengali and Latin"
   homepage "https://fonts.google.com/specimen/Hind+Siliguri"
 
   font "HindSiliguri-Bold.ttf"
