@@ -4,6 +4,7 @@ cask "font-junction" do
 
   url "https://github.com/theleagueof/junction/archive/refs/heads/master.tar.gz"
   name "Junction"
+  desc "Humanist sans serif from the League of Moveable Type"
   homepage "https://www.theleagueofmoveabletype.com/junction"
 
   font "junction-master/Junction-bold.otf"
