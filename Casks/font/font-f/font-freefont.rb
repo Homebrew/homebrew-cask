@@ -4,6 +4,7 @@ cask "font-freefont" do
 
   url "https://ftpmirror.gnu.org/gnu/freefont/freefont-otf-#{version}.tar.gz"
   name "FreeFont"
+  desc "GNU collection of multilingual serif, sans serif and monospaced fonts"
   homepage "https://www.gnu.org/software/freefont/"
 
   livecheck do
