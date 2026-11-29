@@ -4,6 +4,7 @@ cask "font-coelacanth" do
 
   url "https://gitlab.com/-/project/58955984/uploads/#{version.csv.second}/coelacanth_v#{version.csv.first}.zip"
   name "Coelacanth"
+  desc "Serif typeface based on Bruce Rogers’ Centaur"
   homepage "https://gitlab.com/Fuzzypeg/coelacanth"
 
   livecheck do
