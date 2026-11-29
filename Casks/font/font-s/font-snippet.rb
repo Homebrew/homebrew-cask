@@ -4,6 +4,7 @@ cask "font-snippet" do
 
   url "https://github.com/google/fonts/raw/main/ofl/snippet/Snippet.ttf"
   name "Snippet"
+  desc "Sans serif typeface by Gesine Todt"
   homepage "https://fonts.google.com/specimen/Snippet"
 
   font "Snippet.ttf"
