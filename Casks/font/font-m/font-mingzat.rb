@@ -4,6 +4,7 @@ cask "font-mingzat" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mingzat/Mingzat-Regular.ttf"
   name "Mingzat"
+  desc "Neo-grotesque sans serif typeface for Lepcha and Latin"
   homepage "https://fonts.google.com/specimen/Mingzat"
 
   font "Mingzat-Regular.ttf"
