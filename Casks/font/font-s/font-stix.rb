@@ -4,6 +4,7 @@ cask "font-stix" do
 
   url "https://github.com/stipub/stixfonts/archive/refs/tags/v#{version}.tar.gz"
   name "STIX"
+  desc "Typefaces with scientific and mathematical symbols for publishing"
   homepage "https://stixfonts.org/"
 
   livecheck do
