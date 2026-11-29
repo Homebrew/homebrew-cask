@@ -4,6 +4,7 @@ cask "font-varela" do
 
   url "https://github.com/google/fonts/raw/main/ofl/varela/Varela-Regular.ttf"
   name "Varela"
+  desc "Humanist sans serif typeface by Joe Prince"
   homepage "https://fonts.google.com/specimen/Varela"
 
   font "Varela-Regular.ttf"
