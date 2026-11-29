@@ -6,6 +6,7 @@ cask "font-montserrat-underline" do
       branch:    "main",
       only_path: "ofl/montserratunderline"
   name "Montserrat Underline"
+  desc "Geometric sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Montserrat+Underline"
 
   font "MontserratUnderline-Italic[wght].ttf"
