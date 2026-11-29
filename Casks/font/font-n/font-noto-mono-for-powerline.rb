@@ -6,6 +6,7 @@ cask "font-noto-mono-for-powerline" do
       branch:    "master",
       only_path: "NotoMono"
   name "Noto Mono for Powerline"
+  desc "Noto Mono with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/NotoMono"
 
   font "Noto Mono for Powerline.ttf"
