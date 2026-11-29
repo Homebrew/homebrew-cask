@@ -6,6 +6,7 @@ cask "font-lisu-bosa" do
       branch:    "main",
       only_path: "ofl/lisubosa"
   name "Lisu Bosa"
+  desc "Transitional serif typeface for Lisu and Latin"
   homepage "https://fonts.google.com/specimen/Lisu+Bosa"
 
   font "LisuBosa-Black.ttf"
