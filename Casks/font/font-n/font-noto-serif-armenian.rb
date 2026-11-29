@@ -4,6 +4,7 @@ cask "font-noto-serif-armenian" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifarmenian/NotoSerifArmenian%5Bwdth%2Cwght%5D.ttf"
   name "Noto Serif Armenian"
+  desc "Serif typeface for Armenian"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Armenian"
 
   font "NotoSerifArmenian[wdth,wght].ttf"
