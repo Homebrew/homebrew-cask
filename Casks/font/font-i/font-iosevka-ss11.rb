@@ -4,6 +4,7 @@ cask "font-iosevka-ss11" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS11-#{version}.zip"
   name "Iosevka SS11"
+  desc "Monospaced coding typeface with X Window letterforms"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do
