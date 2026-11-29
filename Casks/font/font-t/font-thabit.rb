@@ -6,6 +6,7 @@ cask "font-thabit" do
       branch:    "main",
       only_path: "ofl/thabit"
   name "Thabit"
+  desc "Monospaced typeface for Arabic and Latin"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "Thabit-Bold.ttf"
