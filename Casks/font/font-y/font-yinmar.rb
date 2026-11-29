@@ -4,6 +4,7 @@ cask "font-yinmar" do
 
   url "https://github.com/google/fonts/raw/main/ofl/yinmar/Yinmar-Regular.ttf"
   name "Yinmar"
+  desc "Display typeface for the Myanmar script"
   homepage "https://fonts.google.com/specimen/Yinmar"
 
   font "Yinmar-Regular.ttf"
