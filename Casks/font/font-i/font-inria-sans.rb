@@ -6,6 +6,7 @@ cask "font-inria-sans" do
       branch:    "main",
       only_path: "ofl/inriasans"
   name "Inria Sans"
+  desc "Humanist sans serif typeface by Grégori Vincens and Jérémie Hornus"
   homepage "https://fonts.google.com/specimen/Inria+Sans"
 
   font "InriaSans-Bold.ttf"
