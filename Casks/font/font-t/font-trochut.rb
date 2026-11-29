@@ -6,6 +6,7 @@ cask "font-trochut" do
       branch:    "main",
       only_path: "ofl/trochut"
   name "Trochut"
+  desc "Display typeface by Andreu Balius"
   homepage "https://fonts.google.com/specimen/Trochut"
 
   font "Trochut-Bold.ttf"
