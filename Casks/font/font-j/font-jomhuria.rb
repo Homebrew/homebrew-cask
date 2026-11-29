@@ -4,6 +4,7 @@ cask "font-jomhuria" do
 
   url "https://github.com/google/fonts/raw/main/ofl/jomhuria/Jomhuria-Regular.ttf"
   name "Jomhuria"
+  desc "Venetian serif display typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Jomhuria"
 
   font "Jomhuria-Regular.ttf"
