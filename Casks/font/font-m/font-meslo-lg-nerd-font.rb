@@ -4,6 +4,7 @@ cask "font-meslo-lg-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Meslo.tar.xz"
   name "MesloLG Nerd Font families (Meslo LG)"
+  desc "Meslo LG patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
