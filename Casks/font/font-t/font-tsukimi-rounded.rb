@@ -6,6 +6,7 @@ cask "font-tsukimi-rounded" do
       branch:    "main",
       only_path: "ofl/tsukimirounded"
   name "Tsukimi Rounded"
+  desc "Rounded sans serif typeface for Japanese kana and Latin"
   homepage "https://fonts.google.com/specimen/Tsukimi+Rounded"
 
   font "TsukimiRounded-Bold.ttf"
