@@ -4,6 +4,7 @@ cask "font-moralerspace-jpdoc" do
 
   url "https://github.com/yuru7/moralerspace/releases/download/v#{version}/MoralerspaceJPDOC_v#{version}.zip"
   name "Moralerspace JPDOC"
+  desc "Japanese Monaspace variant with full-width document symbols"
   homepage "https://github.com/yuru7/moralerspace"
 
   font "MoralerspaceJPDOC_v#{version}/MoralerspaceArgonJPDOC-Bold.ttf"
