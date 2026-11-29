@@ -6,6 +6,7 @@ cask "font-biz-udgothic" do
       branch:    "main",
       only_path: "ofl/bizudgothic"
   name "BIZ UDGothic"
+  desc "Sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/BIZ+UDGothic"
 
   font "BIZUDGothic-Bold.ttf"
