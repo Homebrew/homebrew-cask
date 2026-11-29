@@ -4,6 +4,7 @@ cask "font-ubuntu-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Ubuntu.tar.xz"
   name "Ubuntu Nerd Font (Ubuntu)"
+  desc "Ubuntu patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
