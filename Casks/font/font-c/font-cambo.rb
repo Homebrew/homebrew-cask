@@ -4,6 +4,7 @@ cask "font-cambo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/cambo/Cambo-Regular.ttf"
   name "Cambo"
+  desc "Modern-face serif typeface"
   homepage "https://fonts.google.com/specimen/Cambo"
 
   font "Cambo-Regular.ttf"
