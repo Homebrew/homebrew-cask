@@ -6,6 +6,7 @@ cask "font-saira-condensed" do
       branch:    "main",
       only_path: "ofl/sairacondensed"
   name "Saira Condensed"
+  desc "Condensed squarish sans serif typeface by Omnibus-Type"
   homepage "https://fonts.google.com/specimen/Saira+Condensed"
 
   font "SairaCondensed-Black.ttf"
