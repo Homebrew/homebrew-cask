@@ -4,6 +4,7 @@ cask "font-readex-pro" do
 
   url "https://github.com/google/fonts/raw/main/ofl/readexpro/ReadexPro%5BHEXP%2Cwght%5D.ttf"
   name "Readex Pro"
+  desc "Geometric sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Readex+Pro"
 
   font "ReadexPro[HEXP,wght].ttf"
