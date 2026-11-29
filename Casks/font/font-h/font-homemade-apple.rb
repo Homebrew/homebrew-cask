@@ -4,6 +4,7 @@ cask "font-homemade-apple" do
 
   url "https://github.com/google/fonts/raw/main/apache/homemadeapple/HomemadeApple-Regular.ttf"
   name "Homemade Apple"
+  desc "Script font"
   homepage "https://fonts.google.com/specimen/Homemade+Apple"
 
   font "HomemadeApple-Regular.ttf"
