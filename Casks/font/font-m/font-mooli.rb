@@ -4,6 +4,7 @@ cask "font-mooli" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mooli/Mooli-Regular.ttf"
   name "Mooli"
+  desc "Humanist sans serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Mooli"
 
   font "Mooli-Regular.ttf"
