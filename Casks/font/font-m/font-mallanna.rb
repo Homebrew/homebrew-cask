@@ -4,6 +4,7 @@ cask "font-mallanna" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mallanna/Mallanna-Regular.ttf"
   name "Mallanna"
+  desc "Rounded sans serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Mallanna"
 
   font "Mallanna-Regular.ttf"
