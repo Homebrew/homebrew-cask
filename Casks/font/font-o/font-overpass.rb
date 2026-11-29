@@ -4,6 +4,7 @@ cask "font-overpass" do
 
   url "https://github.com/RedHatOfficial/Overpass/archive/refs/tags/v#{version}.tar.gz"
   name "Overpass"
+  desc "Grotesque sans serif typeface for Latin and Cyrillic"
   homepage "https://overpassfont.org/"
 
   font "Overpass-#{version}/desktop-fonts/overpass-mono/overpass-mono-bold.otf"
