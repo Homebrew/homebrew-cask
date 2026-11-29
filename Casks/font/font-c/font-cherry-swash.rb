@@ -6,6 +6,7 @@ cask "font-cherry-swash" do
       branch:    "main",
       only_path: "ofl/cherryswash"
   name "Cherry Swash"
+  desc "Humanist slab serif display typeface by Nataliya Kasatkina"
   homepage "https://fonts.google.com/specimen/Cherry+Swash"
 
   font "CherrySwash-Bold.ttf"
