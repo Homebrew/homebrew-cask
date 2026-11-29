@@ -4,6 +4,7 @@ cask "font-hedvig-letters-sans" do
 
   url "https://github.com/google/fonts/raw/main/ofl/hedvigletterssans/HedvigLettersSans-Regular.ttf"
   name "Hedvig Letters Sans"
+  desc "Neo-grotesque sans serif typeface"
   homepage "https://fonts.google.com/specimen/Hedvig+Letters+Sans"
 
   font "HedvigLettersSans-Regular.ttf"
