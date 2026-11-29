@@ -5,6 +5,7 @@ cask "font-zhuque-fangsong" do
   url "https://github.com/TrionesType/zhuque/releases/download/v#{version}/ZhuqueFangsong-v#{version}.zip"
   name "Zhuque Fangsong"
   name "朱雀仿宋"
+  desc "Chinese typeface in the Fangsong imitation Song style"
   homepage "https://github.com/TrionesType/zhuque"
 
   font "ZhuqueFangsong-Regular.ttf"
