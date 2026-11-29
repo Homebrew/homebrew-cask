@@ -4,6 +4,7 @@ cask "font-vibur" do
 
   url "https://github.com/google/fonts/raw/main/ofl/vibur/Vibur-Regular.ttf"
   name "Vibur"
+  desc "Handwritten typeface by Johan Kallas"
   homepage "https://fonts.google.com/specimen/Vibur"
 
   font "Vibur-Regular.ttf"
