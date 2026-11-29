@@ -11,8 +11,8 @@ cask "alma" do
   homepage "https://alma.now/"
 
   livecheck do
-    url "https://github.com/yetone/alma-releases"
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    url "https://updates.alma.now/latest-mac.yml"
+    strategy :electron_builder
     throttle days: 1
   end
 
