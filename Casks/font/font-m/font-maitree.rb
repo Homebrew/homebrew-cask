@@ -6,6 +6,7 @@ cask "font-maitree" do
       branch:    "main",
       only_path: "ofl/maitree"
   name "Maitree"
+  desc "Transitional serif typeface by Cadson Demak"
   homepage "https://fonts.google.com/specimen/Maitree"
 
   font "Maitree-Bold.ttf"
