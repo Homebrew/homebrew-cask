@@ -4,6 +4,7 @@ cask "font-tex-gyre-bonum-math" do
 
   url "https://www.gust.org.pl/projects/e-foundry/tg-math/download/texgyrebonum-math-#{version.no_dots}.zip"
   name "Bonum Math"
+  desc "Mathematics font for TeX Gyre Bonum"
   homepage "https://www.gust.org.pl/projects/e-foundry/tg-math"
 
   livecheck do
