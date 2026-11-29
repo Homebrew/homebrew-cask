@@ -6,6 +6,7 @@ cask "font-geo" do
       branch:    "main",
       only_path: "ofl/geo"
   name "Geo"
+  desc "Geometric sans serif typeface by Ben Weiner"
   homepage "https://fonts.google.com/specimen/Geo"
 
   font "Geo-Oblique.ttf"
