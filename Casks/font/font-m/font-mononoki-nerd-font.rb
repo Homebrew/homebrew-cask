@@ -4,6 +4,7 @@ cask "font-mononoki-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Mononoki.tar.xz"
   name "Mononoki Nerd Font (Mononoki)"
+  desc "Mononoki patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
