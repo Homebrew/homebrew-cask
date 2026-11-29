@@ -4,6 +4,7 @@ cask "font-geist-serif" do
 
   url "https://github.com/vercel/geist-font/releases/download/v#{version}/geist-font-v#{version}.zip"
   name "Geist Serif"
+  desc "Serif companion to Vercel’s Geist type family"
   homepage "https://vercel.com/font"
 
   livecheck do
