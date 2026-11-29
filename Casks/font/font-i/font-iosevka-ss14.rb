@@ -4,6 +4,7 @@ cask "font-iosevka-ss14" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS14-#{version}.zip"
   name "Iosevka SS14"
+  desc "Monospaced coding typeface with JetBrains Mono letterforms"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do
