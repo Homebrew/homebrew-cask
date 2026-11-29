@@ -4,6 +4,7 @@ cask "font-public-sans" do
 
   url "https://github.com/uswds/public-sans/releases/download/v#{version}/public-sans-v#{version}.zip"
   name "Public Sans"
+  desc "Grotesque sans serif typeface with variable weight"
   homepage "https://public-sans.digital.gov/"
 
   font "fonts/otf/PublicSans-Black.otf"
