@@ -4,6 +4,7 @@ cask "font-profont-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/ProFont.tar.xz"
   name "ProFont Nerd Font families (ProFont)"
+  desc "ProFont patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
