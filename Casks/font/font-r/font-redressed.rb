@@ -4,6 +4,7 @@ cask "font-redressed" do
 
   url "https://github.com/google/fonts/raw/main/apache/redressed/Redressed-Regular.ttf"
   name "Redressed"
+  desc "Script font"
   homepage "https://fonts.google.com/specimen/Redressed"
 
   font "Redressed-Regular.ttf"
