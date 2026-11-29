@@ -4,6 +4,7 @@ cask "font-noto-sans-marchen" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosansmarchen/NotoSansMarchen-Regular.ttf"
   name "Noto Sans Marchen"
+  desc "Sans serif typeface for Marchen"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Marchen"
 
   font "NotoSansMarchen-Regular.ttf"
