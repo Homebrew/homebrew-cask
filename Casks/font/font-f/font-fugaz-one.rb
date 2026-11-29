@@ -4,6 +4,7 @@ cask "font-fugaz-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/fugazone/FugazOne-Regular.ttf"
   name "Fugaz One"
+  desc "Geometric sans serif display typeface by LatinoType"
   homepage "https://fonts.google.com/specimen/Fugaz+One"
 
   font "FugazOne-Regular.ttf"
