@@ -4,6 +4,7 @@ cask "font-nanum-square-neo" do
 
   url "https://campaign.naver.com/nanumsquare_neo/download/NaverNanumSquareNeo.zip"
   name "NanumSquare Neo"
+  desc "Geometric Korean sans serif from Naver’s Nanum family"
   homepage "https://campaign.naver.com/nanumsquare_neo/"
 
   font "NanumSquareNeo/NanumSquareNeo-Variable.ttf"
