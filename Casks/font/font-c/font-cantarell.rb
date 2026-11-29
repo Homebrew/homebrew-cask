@@ -4,6 +4,7 @@ cask "font-cantarell" do
 
   url "https://cantarell.gnome.org/releases/cantarell-fonts-#{version}.tar.xz"
   name "Cantarell"
+  desc "Humanist sans serif typeface by Dave Crossland"
   homepage "https://cantarell.gnome.org/"
 
   livecheck do
