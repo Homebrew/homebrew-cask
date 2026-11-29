@@ -6,6 +6,7 @@ cask "font-abhaya-libre" do
       branch:    "main",
       only_path: "ofl/abhayalibre"
   name "Abhaya Libre"
+  desc "Modern-face serif typeface for Sinhala and Latin"
   homepage "https://fonts.google.com/specimen/Abhaya+Libre"
 
   font "AbhayaLibre-Bold.ttf"
