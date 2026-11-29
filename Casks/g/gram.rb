@@ -3,11 +3,11 @@ cask "gram" do
   os macos: "Gram", linux: "gram-linux"
   url_end = on_system_conditional macos: "dmg", linux: "tar.gz"
 
-  version "3.5.2"
-  sha256 arm:          "4007fbf84a1c2530afada3d5cae1db6b1f0e349bf07af289187abcaf4589022a",
-         intel:        "f14e7be768e4f3f618424e739419d1ea429f85096e48a99691421fac054ed8fd",
-         arm64_linux:  "0185af573f5dea292325a7ff47e1223423a5d2dd7d8e1cd9d0b0eba4cb3f7dd2",
-         x86_64_linux: "ed285b801f5963fa85a7573820131f42b2f33354b7151d35ffa70fdcc74484bf"
+  version "3.6.1"
+  sha256 arm:          "8e50ddae5445952ae82665a5c30de4244291c911436be8ce4585b35970d26954",
+         intel:        "7e05e0bb1c36873896e30f334dcbb4f2ec24dbcbbb0e5cf0e08cd4b7ce7d1977",
+         arm64_linux:  "ebb8e4a4857b9e33cbe9fbd9ece79515f754616d8c72bd6c9c7a343afede7fd7",
+         x86_64_linux: "ded1a9e5abfe16c9f46fddcb916f0d05c569c46079c53493f6a122f3271987c3"
 
   on_macos do
     app "Gram.app"
