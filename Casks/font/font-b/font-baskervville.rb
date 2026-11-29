@@ -6,6 +6,7 @@ cask "font-baskervville" do
       branch:    "main",
       only_path: "ofl/baskervville"
   name "Baskervville"
+  desc "Transitional serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Baskervville"
 
   font "Baskervville-Italic[wght].ttf"
