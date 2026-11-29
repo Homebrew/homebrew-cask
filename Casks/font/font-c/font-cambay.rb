@@ -6,6 +6,7 @@ cask "font-cambay" do
       branch:    "main",
       only_path: "ofl/cambay"
   name "Cambay"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Cambay"
 
   font "Cambay-Bold.ttf"
