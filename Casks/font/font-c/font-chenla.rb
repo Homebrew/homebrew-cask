@@ -4,6 +4,7 @@ cask "font-chenla" do
 
   url "https://github.com/google/fonts/raw/main/ofl/chenla/Chenla.ttf"
   name "Chenla"
+  desc "Display typeface by Danh Hong"
   homepage "https://fonts.google.com/specimen/Chenla"
 
   font "Chenla.ttf"
