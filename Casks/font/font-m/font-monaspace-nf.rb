@@ -4,6 +4,7 @@ cask "font-monaspace-nf" do
 
   url "https://github.com/githubnext/monaspace/releases/download/v#{version}/monaspace-nerdfonts-v#{version}.zip"
   name "Monaspace NF"
+  desc "Monaspace coding typefaces patched with Nerd Fonts icons"
   homepage "https://monaspace.githubnext.com/"
 
   livecheck do
