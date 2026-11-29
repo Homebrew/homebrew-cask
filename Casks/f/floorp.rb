@@ -1,6 +1,6 @@
 cask "floorp" do
-  version "12.21.2"
-  sha256 "3a6a7b4b38d300ed1f38a38a42127a4d26502e14e4308713af31ac4af4083c7f"
+  version "12.21.3"
+  sha256 "455a419cb4d560335fa07ade6ddc6af7a34fa17bd887a73d8916aa54436a565a"
 
   url "https://github.com/Floorp-Projects/Floorp/releases/download/v#{version}/floorp-macOS-universal.dmg"
   name "Floorp browser"
