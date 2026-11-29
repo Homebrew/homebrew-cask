@@ -5,6 +5,7 @@ cask "font-tex-gyre-heros" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/heros/tg_heros-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Heros"
+  desc "Sans serif typeface based on Nimbus Sans"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/heros"
 
   livecheck do
