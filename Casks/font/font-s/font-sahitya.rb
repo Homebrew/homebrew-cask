@@ -6,6 +6,7 @@ cask "font-sahitya" do
       branch:    "main",
       only_path: "ofl/sahitya"
   name "Sahitya"
+  desc "Venetian serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Sahitya"
 
   font "Sahitya-Bold.ttf"
