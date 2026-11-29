@@ -6,6 +6,7 @@ cask "font-teachers" do
       branch:    "main",
       only_path: "ofl/teachers"
   name "Teachers"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Teachers"
 
   font "Teachers-Italic[wght].ttf"
