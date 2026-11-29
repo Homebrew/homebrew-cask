@@ -5,6 +5,7 @@ cask "font-lxgw-simxihei" do
   url "https://github.com/lxgw/SimXiZhi/releases/download/v#{version}/SimXiHei.ttf"
   name "LXGW SimXiHei"
   name "新晰黑体"
+  desc "Chinese sans serif compatible with SimHei character widths"
   homepage "https://github.com/lxgw/SimXiZhi"
 
   # The upstream repository was archived on 2026-08-21 and is no longer maintained.
