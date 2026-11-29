@@ -6,6 +6,7 @@ cask "font-lusitana" do
       branch:    "main",
       only_path: "ofl/lusitana"
   name "Lusitana"
+  desc "Transitional serif typeface by Ana Paula Megda"
   homepage "https://fonts.google.com/specimen/Lusitana"
 
   font "Lusitana-Bold.ttf"
