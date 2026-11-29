@@ -4,6 +4,7 @@ cask "font-nanum-square-round" do
 
   url "https://campaign.naver.com/nanumsquare_neo/download/NaverNanumSquareRound.zip"
   name "NanumSquare Round"
+  desc "Korean sans serif with rounded corners from the Nanum family"
   homepage "https://campaign.naver.com/nanumsquare_neo/"
 
   font "NaverNanumSquareRound/NanumFontSetup_TTF_SQUARE_ROUND/NanumSquareRoundB.ttf"
