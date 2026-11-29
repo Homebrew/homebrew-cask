@@ -4,6 +4,7 @@ cask "font-tex-gyre-schola-math" do
 
   url "https://www.gust.org.pl/projects/e-foundry/tg-math/download/texgyreschola-math-#{version.no_dots}.zip"
   name "Schola Math"
+  desc "Mathematics font for TeX Gyre Schola"
   homepage "https://www.gust.org.pl/projects/e-foundry/tg-math"
 
   livecheck do
