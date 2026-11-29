@@ -4,6 +4,7 @@ cask "font-noto-sans-tagbanwa" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanstagbanwa/NotoSansTagbanwa-Regular.ttf"
   name "Noto Sans Tagbanwa"
+  desc "Sans serif typeface for Tagbanwa"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Tagbanwa"
 
   font "NotoSansTagbanwa-Regular.ttf"
