@@ -5,6 +5,7 @@ cask "font-paperlogy" do
   url "https://github.com/Freesentation/paperlogy/raw/main/Paperlogy-#{version}.zip"
   name "Paperlogy"
   name "페이퍼로지"
+  desc "Sans serif combining Gmarket Sans Hangul and Montserrat Latin letters"
   homepage "https://freesentation.blog/paperlogyfont"
 
   livecheck do
