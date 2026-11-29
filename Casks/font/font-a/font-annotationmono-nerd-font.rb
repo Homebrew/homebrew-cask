@@ -4,6 +4,7 @@ cask "font-annotationmono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/AnnotationMono.tar.xz"
   name "AnnotationM Nerd Font (Annotation Mono)"
+  desc "Annotation Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
