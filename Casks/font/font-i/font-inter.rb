@@ -4,6 +4,7 @@ cask "font-inter" do
 
   url "https://github.com/rsms/inter/releases/download/v#{version}/Inter-#{version}.zip"
   name "Inter"
+  desc "Sans serif designed for interface text on screens"
   homepage "https://rsms.me/inter/"
 
   font "InterVariable-Italic.ttf"
