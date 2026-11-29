@@ -6,6 +6,7 @@ cask "font-arvo" do
       branch:    "main",
       only_path: "ofl/arvo"
   name "Arvo"
+  desc "Geometric slab serif typeface by Anton Koovit"
   homepage "https://fonts.google.com/specimen/Arvo"
 
   font "Arvo-Bold.ttf"
