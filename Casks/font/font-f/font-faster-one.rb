@@ -4,6 +4,7 @@ cask "font-faster-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/fasterone/FasterOne-Regular.ttf"
   name "Faster One"
+  desc "Display typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Faster+One"
 
   font "FasterOne-Regular.ttf"
