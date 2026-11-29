@@ -5,6 +5,7 @@ cask "font-mengshen-regular" do
   url "https://github.com/MaruTama/Mengshen-pinyin-font/releases/download/v#{version.csv.second}/Mengshen-HanSerif.ttf"
   name "Mengshen Pinyin"
   name "萌神拼音"
+  desc "Chinese typeface with pinyin pronunciation guides"
   homepage "https://github.com/MaruTama/Mengshen-pinyin-font"
 
   livecheck do
