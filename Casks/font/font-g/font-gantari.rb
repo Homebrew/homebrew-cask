@@ -6,6 +6,7 @@ cask "font-gantari" do
       branch:    "main",
       only_path: "ofl/gantari"
   name "Gantari"
+  desc "Neo-grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Gantari"
 
   font "Gantari-Italic[wght].ttf"
