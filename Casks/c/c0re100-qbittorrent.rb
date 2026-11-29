@@ -1,11 +1,11 @@
 cask "c0re100-qbittorrent" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "5.2.4.10"
-  sha256 arm:          "992313bf75509dbc1435a90bedf659921b54b1999e86f0247651c746112f7098",
-         intel:        "992313bf75509dbc1435a90bedf659921b54b1999e86f0247651c746112f7098",
-         arm64_linux:  "27d6edcf160a298b1f7e2c22fe51340940266ee145013843b6322d20e1cdfc6d",
-         x86_64_linux: "648502c598e974f538a79c878e7bff506d968b4acbb33f751d23b9d51074a20d"
+  version "5.3.1.10"
+  sha256 arm:          "edd2bef5f5e8a73b8c1bf9d2284d1bf363341cb3154a27de4d903a56ee6d0e72",
+         intel:        "edd2bef5f5e8a73b8c1bf9d2284d1bf363341cb3154a27de4d903a56ee6d0e72",
+         arm64_linux:  "3db041cf9917754539226ace6e0c44ffb7b98c600f0795f6faa98990f58327d6",
+         x86_64_linux: "569b12853ed3bdebb0fe379d79d5c444c43c61a656cf17a5f2d13504c4b2c579"
 
   on_macos do
     url "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-#{version}/qBittorrent-Enhanced-Edition-release-#{version}-macOS-universal.dmg"
@@ -29,6 +29,12 @@ cask "c0re100-qbittorrent" do
     url "https://github.com/c0re100/qBittorrent-Enhanced-Edition/releases/download/release-#{version}/qBittorrent-Enhanced-Edition-#{arch}.AppImage"
 
     app_image "qBittorrent-Enhanced-Edition-#{arch}.AppImage", target: "qBittorrent.AppImage"
+
+    zap trash: [
+      "~/.cache/qBittorrent",
+      "~/.config/qBittorrent",
+      "~/.local/share/qBittorrent",
+    ]
   end
 
   name "qBittorrent Enhanced Edition"
