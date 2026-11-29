@@ -6,6 +6,7 @@ cask "font-corinthia" do
       branch:    "main",
       only_path: "ofl/corinthia"
   name "Corinthia"
+  desc "Connected script with rounded letterforms in three weights"
   homepage "https://fonts.google.com/specimen/Corinthia"
 
   font "Corinthia-Bold.ttf"
