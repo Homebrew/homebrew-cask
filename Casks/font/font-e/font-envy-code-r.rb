@@ -4,6 +4,7 @@ cask "font-envy-code-r" do
 
   url "https://dl.damieng.com/fonts/original/EnvyCodeR-#{version}.zip"
   name "Envy Code R"
+  desc "Monospaced coding typeface with box-drawing characters"
   homepage "https://damieng.com/blog/2008/envy-code-r-preview-7-coding-font-released/"
 
   livecheck do
