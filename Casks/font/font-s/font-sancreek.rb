@@ -4,6 +4,7 @@ cask "font-sancreek" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sancreek/Sancreek-Regular.ttf"
   name "Sancreek"
+  desc "Tuscan display typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Sancreek"
 
   font "Sancreek-Regular.ttf"
