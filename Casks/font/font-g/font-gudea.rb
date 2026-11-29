@@ -6,6 +6,7 @@ cask "font-gudea" do
       branch:    "main",
       only_path: "ofl/gudea"
   name "Gudea"
+  desc "Humanist sans serif typeface by Agustina Mingote"
   homepage "https://fonts.google.com/specimen/Gudea"
 
   font "Gudea-Bold.ttf"
