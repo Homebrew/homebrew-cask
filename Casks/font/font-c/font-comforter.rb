@@ -4,6 +4,7 @@ cask "font-comforter" do
 
   url "https://github.com/google/fonts/raw/main/ofl/comforter/Comforter-Regular.ttf"
   name "Comforter"
+  desc "Informal script typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Comforter"
 
   font "Comforter-Regular.ttf"
