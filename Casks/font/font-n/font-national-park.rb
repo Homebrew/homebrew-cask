@@ -4,6 +4,7 @@ cask "font-national-park" do
 
   url "https://files.cargocollective.com/c1415345/NationalPark-All-Fonts.zip"
   name "National Park"
+  desc "Rounded sans serif typeface with variable weight"
   homepage "https://nationalparktypeface.com/"
 
   livecheck do
