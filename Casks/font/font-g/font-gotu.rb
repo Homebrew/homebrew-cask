@@ -4,6 +4,7 @@ cask "font-gotu" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gotu/Gotu-Regular.ttf"
   name "Gotu"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Gotu"
 
   font "Gotu-Regular.ttf"
