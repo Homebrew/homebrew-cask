@@ -4,6 +4,7 @@ cask "font-francois-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/francoisone/FrancoisOne-Regular.ttf"
   name "Francois One"
+  desc "Neo-grotesque sans serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Francois+One"
 
   font "FrancoisOne-Regular.ttf"
