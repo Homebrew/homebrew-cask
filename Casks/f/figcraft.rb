@@ -25,4 +25,9 @@ cask "figcraft" do
   name "FigCraft"
   desc "Interface design and prototyping tool"
   homepage "https://getartcraft.com/apps/figcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
