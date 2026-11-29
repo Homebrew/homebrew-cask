@@ -6,6 +6,7 @@ cask "font-idiqlat" do
       branch:    "main",
       only_path: "ofl/idiqlat"
   name "Idiqlat"
+  desc "Transitional serif typeface for Syriac and Latin"
   homepage "https://fonts.google.com/specimen/Idiqlat"
 
   font "Idiqlat-ExtraLight.ttf"
