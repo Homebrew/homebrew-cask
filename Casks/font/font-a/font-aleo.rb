@@ -6,6 +6,7 @@ cask "font-aleo" do
       branch:    "main",
       only_path: "ofl/aleo"
   name "Aleo"
+  desc "Humanist slab serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Aleo"
 
   font "Aleo-Italic[wght].ttf"
