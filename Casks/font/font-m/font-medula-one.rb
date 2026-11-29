@@ -4,6 +4,7 @@ cask "font-medula-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/medulaone/MedulaOne-Regular.ttf"
   name "Medula One"
+  desc "Blackletter typeface by LatinoType"
   homepage "https://fonts.google.com/specimen/Medula+One"
 
   font "MedulaOne-Regular.ttf"
