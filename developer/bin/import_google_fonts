@@ -7,17 +7,18 @@
 #
 # To install dependencies:
 #
-#   pip3 install gfmetadata html2text jinja2 protobuf
+#   pip3 install gfmetadata jinja2 protobuf
 
 from functools import reduce
 from glob import glob
+import csv
 import os
 import re
 import sys
 from google.protobuf import text_format
 import gfmetadata.fonts_public_pb2 as fonts_pb2
+import gfmetadata.languages_public_pb2 as languages_pb2
 import jinja2
-import html2text
 import urllib.request
 
 def parse_metadata(filename):
@@ -47,6 +48,9 @@ class FontCask:
       only_path: "{{folder}}"
 {% endif %}
   name "{{font_name}}"
+{% if desc %}
+  desc "{{desc | safe}}"
+{% endif %}
   homepage "{{homepage}}"
 
 {% for file in files %}
@@ -137,27 +141,128 @@ def metadata_to_cask(meta_file, repo_dir):
     folder = os.path.dirname(os.path.relpath(meta_file, start=repo_dir))
     meta = parse_metadata(meta_file)
 
-    description_path = os.path.join(os.path.dirname(meta_file), "DESCRIPTION.en_us.html")
+    return FontCask(folder, meta)
 
-    description = None
 
-    if os.path.exists(description_path):
-      with open(description_path) as f:
-        h2t = html2text.HTML2Text()
-        h2t.ignore_links = True
-        h2t.ignore_images = True
-        h2t.ignore_tables = True
-        h2t.ignore_emphasis = True
+# A new font's `desc` is built like the existing font casks', e.g. "Humanist sans serif typeface for Devanagari and
+# Latin": its top style tag in tags/all/families.csv (or its category), then its script, variable axes or designers.
+STYLE_TAGS = {
+    "/Sans/Geometric": "Geometric sans serif",
+    "/Sans/Glyphic": "Glyphic sans serif",
+    "/Sans/Grotesque": "Grotesque sans serif",
+    "/Sans/Humanist": "Humanist sans serif",
+    "/Sans/Neo Grotesque": "Neo-grotesque sans serif",
+    "/Sans/Rounded": "Rounded sans serif",
+    "/Sans/Superellipse": "Squarish sans serif",
+    "/Serif/Didone": "Didone serif",
+    "/Serif/Fat Face": "Fat face serif",
+    "/Serif/Humanist Venetian": "Venetian serif",
+    "/Serif/Modern": "Modern-face serif",
+    "/Serif/Old Style Garalde": "Old-style serif",
+    "/Serif/Scotch": "Scotch Roman serif",
+    "/Serif/Transitional": "Transitional serif",
+    "/Slab/Clarendon": "Clarendon-style slab serif",
+    "/Slab/Geometric": "Geometric slab serif",
+    "/Slab/Humanist": "Humanist slab serif",
+    "/Script/Formal": "Formal script",
+    "/Script/Handwritten": "Handwritten",
+    "/Script/Informal": "Informal script",
+    "/Script/Upright Script": "Upright script",
+    "/Theme/Blackletter": "Blackletter",
+    "/Theme/Brush": "Brush script",
+    "/Theme/Distressed": "Distressed display",
+    "/Theme/Inline": "Inline display",
+    "/Theme/Pixel": "Pixel",
+    "/Theme/Stencil": "Stencil",
+}
 
-        contents = " ".join(h2t.handle(f.read()).replace('"', '').split())
+CATEGORY_STYLES = {
+    "DISPLAY": "Display",
+    "HANDWRITING": "Handwritten",
+    "MONOSPACE": "Monospaced",
+    "SANS_SERIF": "Sans serif",
+    "SERIF": "Serif",
+}
 
-        regex = r".*" + re.escape(meta.name) + r"\s+(?:.*\s+)?is(?:\s+an?|the)?\s+"
-        parts = re.split(regex, contents, maxsplit=1)
+AXIS_NAMES = {
+    "wght": "weight",
+    "wdth": "width",
+    "opsz": "optical size",
+    "slnt": "slant",
+}
 
-        if len(parts) > 1:
-          description = parts[1].split(".")[0].capitalize()
 
-    return FontCask(folder, meta, description=description)
+def load_styles(repo_dir):
+    best = {}
+    with open(os.path.join(repo_dir, "tags", "all", "families.csv"), newline="") as f:
+        # family, axis location (empty for the whole family), tag, score
+        for family, location, tag, score, *_ in csv.reader(f):
+            # Tags scored under 50 are too weak to name, e.g. Odibee Sans' /Theme/Blackletter at 20, so the category
+            # is used instead. Ties go to the later tag, as in the existing casks: "Informal script" over "Handwritten".
+            if not location and tag in STYLE_TAGS and (float(score), tag) > best.get(family, (50, "")):
+                best[family] = (float(score), tag)
+
+    return {family: STYLE_TAGS[tag] for family, (_, tag) in best.items()}
+
+
+def load_script_names(repo_dir):
+    names = {}
+    for path in glob(os.path.join(repo_dir, "lang", "Lib", "gflanguages", "data", "scripts", "*.textproto")):
+        with open(path) as f:
+            script = text_format.Parse(f.read(), languages_pb2.ScriptProto(), allow_unknown_field=True)
+        names[script.id] = script.name
+
+    return names
+
+
+def join_names(names):
+    return names[0] if len(names) == 1 else f"{', '.join(names[:-1])} and {names[-1]}"
+
+
+def font_description(meta, style, script_names):
+    noto = meta.name.startswith("Noto ")
+    if "MONOSPACE" in [*meta.category, *meta.classifications]:
+        style = "Monospaced"
+    # Like the existing Noto casks, e.g. "Sans serif typeface for Gujarati".
+    elif noto or not style:
+        style = CATEGORY_STYLES.get(next(iter(meta.category), None))
+    if not style:
+        return None
+    if "DISPLAY" in meta.category and style not in ("Display", "Blackletter", "Monospaced", "Pixel", "Stencil"):
+        style = style.replace(" display", "") + " display"
+    desc = f"{style} typeface"
+
+    # The existing casks give the first of these that applies.
+    qualifiers = []
+    if meta.primary_script in script_names and meta.primary_script != "Latn":
+        scripts = [script_names[meta.primary_script]]
+        if "latin" in meta.subsets and not noto:
+            scripts.append("Latin")
+        qualifiers.append(f"for {join_names(scripts)}")
+    elif "latin" in meta.subsets and {"greek", "cyrillic"} & set(meta.subsets):
+        scripts = ["Latin"]
+        if "greek" in meta.subsets:
+            scripts.append("Greek")
+        if "cyrillic" in meta.subsets:
+            scripts.append("Cyrillic")
+        qualifiers.append(f"for {join_names(scripts)}")
+
+    axis_tags = {axis.tag for axis in meta.axes}
+    axes = [name for tag, name in AXIS_NAMES.items() if tag in axis_tags]
+    if axes:
+        qualifiers.append(f"with variable {join_names(axes)}")
+
+    designers = [d.strip() for d in meta.designer.split(",") if d.strip() not in ("", "Google", "Multiple Designers")]
+    if 0 < len(designers) <= 2:
+        qualifiers.append(f"by {join_names(designers)}")
+
+    for qualifier in qualifiers:
+        if len(f"{desc} {qualifier}") <= 80:
+            desc = f"{desc} {qualifier}"
+            break
+
+    # e.g. "by Monotype Imaging Inc."
+    return desc.replace('"', "").replace("\\", "").rstrip(".")
 
 
 def write_cask(cask):
@@ -289,6 +394,8 @@ Download the or clone the repository from https://github.com/google/fonts, then 
     repo_dir = sys.argv[1]
     mode = sys.argv[2]
     family_folders = find_family_folders(repo_dir)
+    styles = load_styles(repo_dir)
+    script_names = load_script_names(repo_dir)
 
     existing_casks = find_google_casks()
     added_casks = {}
@@ -341,6 +448,9 @@ Download the or clone the repository from https://github.com/google/fonts, then 
           except urllib.request.URLError as e:
             if e.code == 404:
               cask.homepage_override = cask.meta.source.repository_url
+
+          # Only new casks get a generated `desc`: existing ones keep theirs as maintainers left it.
+          cask.desc = font_description(cask.meta, styles.get(cask.font_name()), script_names)
 
           added_casks[cask.token()] = cask
 
