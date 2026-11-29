@@ -4,6 +4,7 @@ cask "font-pochaevsk" do
 
   url "https://github.com/google/fonts/raw/main/ofl/pochaevsk/Pochaevsk-Regular.ttf"
   name "Pochaevsk"
+  desc "Old-style serif display typeface for Cyrillic and Latin"
   homepage "https://fonts.google.com/specimen/Pochaevsk"
 
   font "Pochaevsk-Regular.ttf"
