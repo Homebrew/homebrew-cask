@@ -6,6 +6,7 @@ cask "font-zalando-sans" do
       branch:    "main",
       only_path: "ofl/zalandosans"
   name "Zalando Sans"
+  desc "Neo-grotesque sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Zalando+Sans"
 
   font "ZalandoSans-Italic[wdth,wght].ttf"
