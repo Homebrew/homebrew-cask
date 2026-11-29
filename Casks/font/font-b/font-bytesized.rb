@@ -4,6 +4,7 @@ cask "font-bytesized" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bytesized/Bytesized-Regular.ttf"
   name "Bytesized"
+  desc "Sans serif typeface by Baltdev"
   homepage "https://fonts.google.com/specimen/Bytesized"
 
   font "Bytesized-Regular.ttf"
