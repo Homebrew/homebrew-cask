@@ -4,6 +4,7 @@ cask "font-juisee-nf" do
 
   url "https://github.com/yuru7/juisee/releases/download/v#{version}/Juisee_NF_v#{version}.zip"
   name "Juisee NF"
+  desc "Japanese JuliaMono variant with Nerd Fonts icons"
   homepage "https://github.com/yuru7/juisee"
 
   font "Juisee_NF_v#{version}/JuiseeHWNF-Bold.ttf"
