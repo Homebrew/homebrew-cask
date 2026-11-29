@@ -4,6 +4,7 @@ cask "font-miracode" do
 
   url "https://github.com/IdreesInc/Miracode/releases/download/v#{version}/Miracode.ttf"
   name "Miracode"
+  desc "Vector programming typeface based on Monocraft’s pixel lettering"
   homepage "https://github.com/IdreesInc/Miracode"
 
   font "Miracode.ttf"
