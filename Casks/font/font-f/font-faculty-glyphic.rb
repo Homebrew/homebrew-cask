@@ -4,6 +4,7 @@ cask "font-faculty-glyphic" do
 
   url "https://github.com/google/fonts/raw/main/ofl/facultyglyphic/FacultyGlyphic-Regular.ttf"
   name "Faculty Glyphic"
+  desc "Glyphic sans serif typeface by Koto Studio"
   homepage "https://fonts.google.com/specimen/Faculty+Glyphic"
 
   font "FacultyGlyphic-Regular.ttf"
