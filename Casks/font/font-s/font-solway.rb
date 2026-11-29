@@ -6,6 +6,7 @@ cask "font-solway" do
       branch:    "main",
       only_path: "ofl/solway"
   name "Solway"
+  desc "Humanist slab serif typeface by Mariya Lish and The Northern Block"
   homepage "https://fonts.google.com/specimen/Solway"
 
   font "Solway-Bold.ttf"
