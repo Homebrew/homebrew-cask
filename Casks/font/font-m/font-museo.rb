@@ -4,6 +4,7 @@ cask "font-museo" do
 
   url "https://abstractfonts-downloads.s3.amazonaws.com/zips/1/4/8/9/0/contents/museo-300.zip"
   name "Museo"
+  desc "Slab serif display typeface by Jos Buivenga"
   homepage "https://www.abstractfonts.com/font/14890"
 
   livecheck do
