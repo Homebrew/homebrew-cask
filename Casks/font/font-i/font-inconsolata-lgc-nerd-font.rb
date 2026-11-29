@@ -4,6 +4,7 @@ cask "font-inconsolata-lgc-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/InconsolataLGC.tar.xz"
   name "Inconsolata LGC Nerd Font (Inconsolata LGC)"
+  desc "Inconsolata LGC patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
