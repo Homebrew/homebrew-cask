@@ -4,6 +4,7 @@ cask "font-pretendard-std" do
 
   url "https://github.com/orioncactus/pretendard/releases/download/v#{version}/PretendardStd-#{version}.zip"
   name "Pretendard Std"
+  desc "Latin-focused edition of the Pretendard interface typeface"
   homepage "https://github.com/orioncactus/pretendard"
 
   font "public/static/PretendardStd-Black.otf"
