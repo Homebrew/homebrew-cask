@@ -6,6 +6,7 @@ cask "font-im-fell-dw-pica" do
       branch:    "main",
       only_path: "ofl/imfelldwpica"
   name "IM Fell DW Pica"
+  desc "Serif text face based on the De Walpergen Pica size of the historic Fell types"
   homepage "https://fonts.google.com/specimen/IM+Fell+DW+Pica"
 
   font "IMFePIit28P.ttf"
