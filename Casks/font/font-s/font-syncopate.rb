@@ -6,6 +6,7 @@ cask "font-syncopate" do
       branch:    "main",
       only_path: "apache/syncopate"
   name "Syncopate"
+  desc "Sans-serif font"
   homepage "https://fonts.google.com/specimen/Syncopate"
 
   font "Syncopate-Bold.ttf"
