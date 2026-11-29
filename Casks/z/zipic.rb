@@ -1,6 +1,6 @@
 cask "zipic" do
-  version "1.10.10"
-  sha256 "2697418cba1812668e0f0d61052738bdc2c3be2cf3a92d41c17b88e94b6139eb"
+  version "1.10.11"
+  sha256 "6e2df6df73c76eb009ebf2863b8d2782bab0b973896a995ffcea494686e7da20"
 
   url "https://releases.5km.tech/zipic/Zipic%20#{version}.dmg?r=2"
   name "Zipic"
