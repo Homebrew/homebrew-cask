@@ -33,4 +33,9 @@ cask "effectcraft" do
   name "EffectCraft"
   desc "Motion graphics and visual effects compositor"
   homepage "https://getartcraft.com/apps/effectcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
