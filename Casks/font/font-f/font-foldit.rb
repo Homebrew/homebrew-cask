@@ -4,6 +4,7 @@ cask "font-foldit" do
 
   url "https://github.com/google/fonts/raw/main/ofl/foldit/Foldit%5Bwght%5D.ttf"
   name "Foldit"
+  desc "Colour display typeface with letterforms resembling folded strips"
   homepage "https://fonts.google.com/specimen/Foldit"
 
   font "Foldit[wght].ttf"
