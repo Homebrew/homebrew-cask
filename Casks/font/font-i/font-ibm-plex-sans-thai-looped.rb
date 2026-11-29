@@ -4,6 +4,7 @@ cask "font-ibm-plex-sans-thai-looped" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-thai-looped%40#{version}/ibm-plex-sans-thai-looped.zip"
   name "IBM Plex Sans Thai Looped"
+  desc "Neo-grotesque sans serif typeface for Thai and Latin"
   homepage "https://github.com/IBM/plex"
 
   livecheck do
