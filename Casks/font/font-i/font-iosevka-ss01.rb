@@ -4,6 +4,7 @@ cask "font-iosevka-ss01" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS01-#{version}.zip"
   name "Iosevka SS01"
+  desc "Monospaced coding typeface with Andale Mono letterforms"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do
