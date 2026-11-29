@@ -4,6 +4,7 @@ cask "font-fuggles" do
 
   url "https://github.com/google/fonts/raw/main/ofl/fuggles/Fuggles-Regular.ttf"
   name "Fuggles"
+  desc "Scribbled handwriting font with alternate letterforms"
   homepage "https://fonts.google.com/specimen/Fuggles"
 
   font "Fuggles-Regular.ttf"
