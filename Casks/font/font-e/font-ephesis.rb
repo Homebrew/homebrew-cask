@@ -4,6 +4,7 @@ cask "font-ephesis" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ephesis/Ephesis-Regular.ttf"
   name "Ephesis"
+  desc "Formal script typeface by Robert Leuschke"
   homepage "https://fonts.google.com/specimen/Ephesis"
 
   font "Ephesis-Regular.ttf"
