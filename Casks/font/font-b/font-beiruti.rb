@@ -4,6 +4,7 @@ cask "font-beiruti" do
 
   url "https://github.com/google/fonts/raw/main/ofl/beiruti/Beiruti%5Bwght%5D.ttf"
   name "Beiruti"
+  desc "Squarish sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Beiruti"
 
   font "Beiruti[wght].ttf"
