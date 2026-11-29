@@ -4,6 +4,7 @@ cask "font-delugia-mono-complete" do
 
   url "https://github.com/adam7/delugia-code/releases/download/v#{version}/delugia-mono-complete.zip"
   name "Delugia Code"
+  desc "Cascadia Mono variant with Nerd Fonts icons"
   homepage "https://github.com/adam7/delugia-code"
 
   font "delugia-mono-complete/DelugiaMonoComplete-Bold.ttf"
