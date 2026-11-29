@@ -4,6 +4,7 @@ cask "font-playwrite-dk-uloopet-guides" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwritedkuloopetguides/PlaywriteDKUloopetGuides-Regular.ttf"
   name "Playwrite DK Uloopet Guides"
+  desc "School handwriting font with guides for Denmark (unlooped)"
   homepage "https://fonts.google.com/specimen/Playwrite+DK+Uloopet+Guides"
 
   font "PlaywriteDKUloopetGuides-Regular.ttf"
