@@ -4,6 +4,7 @@ cask "font-sf-mono-for-powerline" do
 
   url "https://github.com/Twixes/SF-Mono-Powerline/archive/refs/tags/v#{version}.tar.gz"
   name "SF Mono for Powerline"
+  desc "SF Mono with Powerline status line symbols"
   homepage "https://github.com/Twixes/SF-Mono-Powerline"
 
   font "SF-Mono-Powerline-#{version}/SF-Mono-Powerline-Bold-Italic.otf"
