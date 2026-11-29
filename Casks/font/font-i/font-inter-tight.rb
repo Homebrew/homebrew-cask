@@ -6,6 +6,7 @@ cask "font-inter-tight" do
       branch:    "main",
       only_path: "ofl/intertight"
   name "Inter Tight"
+  desc "Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Inter+Tight"
 
   font "InterTight-Italic[wght].ttf"
