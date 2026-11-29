@@ -4,6 +4,7 @@ cask "font-playwrite-ie-guides" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwriteieguides/PlaywriteIEGuides-Regular.ttf"
   name "Playwrite IE Guides"
+  desc "School handwriting font with guides for Ireland"
   homepage "https://fonts.google.com/specimen/Playwrite+IE+Guides"
 
   font "PlaywriteIEGuides-Regular.ttf"
