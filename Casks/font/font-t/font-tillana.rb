@@ -6,6 +6,7 @@ cask "font-tillana" do
       branch:    "main",
       only_path: "ofl/tillana"
   name "Tillana"
+  desc "Handwritten display typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Tillana"
 
   font "Tillana-Bold.ttf"
