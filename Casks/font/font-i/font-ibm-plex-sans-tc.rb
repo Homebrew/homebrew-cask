@@ -4,6 +4,7 @@ cask "font-ibm-plex-sans-tc" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-tc%40#{version}/ibm-plex-sans-tc.zip"
   name "IBM Plex Sans TC"
+  desc "Sans serif typeface for Traditional Chinese from the IBM Plex family"
   homepage "https://github.com/IBM/plex"
 
   livecheck do
