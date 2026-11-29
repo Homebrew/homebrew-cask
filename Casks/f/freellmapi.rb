@@ -3,10 +3,10 @@ cask "freellmapi" do
   os macos: "-macos"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.16.53"
-  sha256 arm:          "c8e21dbd688378032fd70538549290eeea0d1d921e35ba3420c608a6b3019840",
-         intel:        "c089606dbd485fbaa7cc6de853dbd3dd02f3074c1a8bf5fdad34188274aa22d2",
-         x86_64_linux: "9fe0bdf65f2111c57eb8e4113642ac2bea2ea6f9ca949e94a8574081983bcddb"
+  version "0.16.54"
+  sha256 arm:          "649c16815a2b14f6c003ac36b3704454516c29452a6daec922182ffc26f3fdc0",
+         intel:        "164701aa6adbd3a08bef70fabf636dd96894fdd9504820d8c135d70afeb06c36",
+         x86_64_linux: "0e02b581a9f1b55fcd520b5aee09fca0831ffc1191c290c4d16c78e4b788ca58"
 
   on_macos do
     depends_on macos: :monterey
