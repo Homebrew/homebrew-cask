@@ -4,6 +4,7 @@ cask "font-big-shoulders-inline-display" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bigshouldersinlinedisplay/BigShouldersInlineDisplay%5Bwght%5D.ttf"
   name "Big Shoulders Inline Display"
+  desc "Condensed American Gothic inline display face"
   homepage "https://fonts.google.com/specimen/Big+Shoulders+Inline+Display"
 
   font "BigShouldersInlineDisplay[wght].ttf"
