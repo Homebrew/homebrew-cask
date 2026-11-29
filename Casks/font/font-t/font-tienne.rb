@@ -6,6 +6,7 @@ cask "font-tienne" do
       branch:    "main",
       only_path: "ofl/tienne"
   name "Tienne"
+  desc "Serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Tienne"
 
   font "Tienne-Black.ttf"
