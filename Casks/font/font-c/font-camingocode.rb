@@ -4,6 +4,7 @@ cask "font-camingocode" do
 
   url "https://janfromm.de/typefaces/camingocode/camingocode.zip"
   name "CamingoCode"
+  desc "Monospaced programming typeface by Jan Fromm"
   homepage "https://www.janfromm.de/typefaces/camingomono/camingocode/"
 
   livecheck do
