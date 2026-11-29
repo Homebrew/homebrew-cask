@@ -6,6 +6,7 @@ cask "font-fondamento" do
       branch:    "main",
       only_path: "ofl/fondamento"
   name "Fondamento"
+  desc "Handwritten typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Fondamento"
 
   font "Fondamento-Italic.ttf"
