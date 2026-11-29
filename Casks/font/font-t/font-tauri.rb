@@ -4,6 +4,7 @@ cask "font-tauri" do
 
   url "https://github.com/google/fonts/raw/main/ofl/tauri/Tauri-Regular.ttf"
   name "Tauri"
+  desc "Humanist sans serif typeface by Yvonne Schüttler"
   homepage "https://fonts.google.com/specimen/Tauri"
 
   font "Tauri-Regular.ttf"
