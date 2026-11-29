@@ -6,6 +6,7 @@ cask "font-fanwood-text" do
       branch:    "main",
       only_path: "ofl/fanwoodtext"
   name "Fanwood Text"
+  desc "Transitional serif typeface by Barry Schwartz"
   homepage "https://fonts.google.com/specimen/Fanwood+Text"
 
   font "FanwoodText-Italic.ttf"
