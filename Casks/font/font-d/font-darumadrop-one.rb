@@ -4,6 +4,7 @@ cask "font-darumadrop-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/darumadropone/DarumadropOne-Regular.ttf"
   name "Darumadrop One"
+  desc "Distressed display typeface for Japanese kana and Latin"
   homepage "https://fonts.google.com/specimen/Darumadrop+One"
 
   font "DarumadropOne-Regular.ttf"
