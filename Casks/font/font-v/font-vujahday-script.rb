@@ -4,6 +4,7 @@ cask "font-vujahday-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/vujahdayscript/VujahdayScript-Regular.ttf"
   name "Vujahday Script"
+  desc "Rough-edged handwriting font with plain and cursive alternates"
   homepage "https://fonts.google.com/specimen/Vujahday+Script"
 
   font "VujahdayScript-Regular.ttf"
