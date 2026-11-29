@@ -6,6 +6,7 @@ cask "font-crimson-text" do
       branch:    "main",
       only_path: "ofl/crimsontext"
   name "Crimson Text"
+  desc "Old-style serif typeface by Sebastian Kosch"
   homepage "https://fonts.google.com/specimen/Crimson+Text"
 
   font "CrimsonText-Bold.ttf"
