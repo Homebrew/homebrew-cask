@@ -4,6 +4,7 @@ cask "font-commit-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/CommitMono.tar.xz"
   name "CommitMono Nerd Font (Commit Mono)"
+  desc "Commit Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
