@@ -4,6 +4,7 @@ cask "font-chewy" do
 
   url "https://github.com/google/fonts/raw/main/apache/chewy/Chewy-Regular.ttf"
   name "Chewy"
+  desc "Brush script display typeface by Sideshow"
   homepage "https://fonts.google.com/specimen/Chewy"
 
   font "Chewy-Regular.ttf"
