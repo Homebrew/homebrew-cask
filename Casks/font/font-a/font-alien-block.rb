@@ -4,6 +4,7 @@ cask "font-alien-block" do
 
   url "https://github.com/google/fonts/raw/main/ofl/alienblock/AlienBlock-Regular.ttf"
   name "Alien Block"
+  desc "Display typeface by Kensuke Uchida"
   homepage "https://fonts.google.com/specimen/Alien+Block"
 
   font "AlienBlock-Regular.ttf"
