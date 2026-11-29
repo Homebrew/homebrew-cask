@@ -4,6 +4,7 @@ cask "font-khmer" do
 
   url "https://github.com/google/fonts/raw/main/ofl/khmer/Khmer.ttf"
   name "Khmer"
+  desc "Sans serif typeface for Khmer"
   homepage "https://fonts.google.com/specimen/Khmer"
 
   font "Khmer.ttf"
