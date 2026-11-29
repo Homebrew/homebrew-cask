@@ -4,6 +4,7 @@ cask "font-itim" do
 
   url "https://github.com/google/fonts/raw/main/ofl/itim/Itim-Regular.ttf"
   name "Itim"
+  desc "Brush script typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Itim"
 
   font "Itim-Regular.ttf"
