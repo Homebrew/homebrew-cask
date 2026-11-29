@@ -4,6 +4,7 @@ cask "font-metal" do
 
   url "https://github.com/google/fonts/raw/main/ofl/metal/Metal-Regular.ttf"
   name "Metal"
+  desc "Old-style serif display typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Metal"
 
   font "Metal-Regular.ttf"
