@@ -6,6 +6,7 @@ cask "font-rambla" do
       branch:    "main",
       only_path: "ofl/rambla"
   name "Rambla"
+  desc "Humanist sans serif typeface by Martin Sommaruga"
   homepage "https://fonts.google.com/specimen/Rambla"
 
   font "Rambla-Bold.ttf"
