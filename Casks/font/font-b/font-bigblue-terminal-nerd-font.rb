@@ -4,6 +4,7 @@ cask "font-bigblue-terminal-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/BigBlueTerminal.tar.xz"
   name "BigBlueTerm Nerd Font families (BigBlue Terminal)"
+  desc "BigBlue Terminal patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
