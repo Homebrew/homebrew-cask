@@ -6,6 +6,7 @@ cask "font-biorhyme-expanded" do
       branch:    "main",
       only_path: "ofl/biorhymeexpanded"
   name "BioRhyme Expanded"
+  desc "Expanded humanist slab serif typeface by Aoife Mooney"
   homepage "https://fonts.google.com/specimen/BioRhyme+Expanded"
 
   font "BioRhymeExpanded-Bold.ttf"
