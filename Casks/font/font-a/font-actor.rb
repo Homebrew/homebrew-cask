@@ -4,6 +4,7 @@ cask "font-actor" do
 
   url "https://github.com/google/fonts/raw/main/ofl/actor/Actor-Regular.ttf"
   name "Actor"
+  desc "Humanist sans serif typeface by Thomas Junold"
   homepage "https://fonts.google.com/specimen/Actor"
 
   font "Actor-Regular.ttf"
