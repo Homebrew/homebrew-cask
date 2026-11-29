@@ -4,6 +4,7 @@ cask "font-benne" do
 
   url "https://github.com/google/fonts/raw/main/ofl/benne/Benne-Regular.ttf"
   name "Benne"
+  desc "Old-style serif typeface for Kannada and Latin"
   homepage "https://fonts.google.com/specimen/Benne"
 
   font "Benne-Regular.ttf"
