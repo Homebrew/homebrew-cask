@@ -6,6 +6,7 @@ cask "font-sura" do
       branch:    "main",
       only_path: "ofl/sura"
   name "Sura"
+  desc "Humanist slab serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Sura"
 
   font "Sura-Bold.ttf"
