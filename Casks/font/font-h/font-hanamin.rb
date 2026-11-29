@@ -4,6 +4,7 @@ cask "font-hanamin" do
 
   url "https://glyphwiki.org/hanazono/hanazono-#{version}.zip"
   name "HanaMin"
+  desc "Mincho typeface with extensive coverage of Han ideographs"
   homepage "https://glyphwiki.org/hanazono/"
 
   livecheck do
