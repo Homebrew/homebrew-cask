@@ -6,6 +6,7 @@ cask "font-kanit" do
       branch:    "main",
       only_path: "ofl/kanit"
   name "Kanit"
+  desc "Humanist sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Kanit"
 
   font "Kanit-Black.ttf"
