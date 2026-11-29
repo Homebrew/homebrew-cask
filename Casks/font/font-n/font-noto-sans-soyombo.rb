@@ -4,6 +4,7 @@ cask "font-noto-sans-soyombo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanssoyombo/NotoSansSoyombo-Regular.ttf"
   name "Noto Sans Soyombo"
+  desc "Sans serif typeface for Soyombo"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Soyombo"
 
   font "NotoSansSoyombo-Regular.ttf"
