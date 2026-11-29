@@ -4,6 +4,7 @@ cask "font-poppins-latin" do
 
   url "https://github.com/itfoundry/Poppins/raw/master/products/PoppinsLatin-#{version}-Latin-OTF.zip"
   name "PoppinsLatin"
+  desc "Geometric sans serif with the Latin characters from Poppins"
   homepage "https://github.com/itfoundry/poppins"
 
   livecheck do
