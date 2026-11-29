@@ -4,6 +4,7 @@ cask "font-share-tech" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sharetech/ShareTech-Regular.ttf"
   name "Share Tech"
+  desc "Squarish sans serif typeface by Carrois Apostrophe"
   homepage "https://fonts.google.com/specimen/Share+Tech"
 
   font "ShareTech-Regular.ttf"
