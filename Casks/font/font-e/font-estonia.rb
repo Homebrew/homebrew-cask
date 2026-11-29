@@ -4,6 +4,7 @@ cask "font-estonia" do
 
   url "https://github.com/google/fonts/raw/main/ofl/estonia/Estonia-Regular.ttf"
   name "Estonia"
+  desc "Script typeface based on Estonian calligraphy with alternate swash letters"
   homepage "https://fonts.google.com/specimen/Estonia"
 
   font "Estonia-Regular.ttf"
