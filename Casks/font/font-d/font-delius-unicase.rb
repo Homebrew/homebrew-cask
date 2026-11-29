@@ -6,6 +6,7 @@ cask "font-delius-unicase" do
       branch:    "main",
       only_path: "ofl/deliusunicase"
   name "Delius Unicase"
+  desc "Handwritten typeface by Natalia Raices"
   homepage "https://fonts.google.com/specimen/Delius+Unicase"
 
   font "DeliusUnicase-Bold.ttf"
