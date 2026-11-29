@@ -4,6 +4,7 @@ cask "font-smokum" do
 
   url "https://github.com/google/fonts/raw/main/apache/smokum/Smokum-Regular.ttf"
   name "Smokum"
+  desc "Display font"
   homepage "https://fonts.google.com/specimen/Smokum"
 
   font "Smokum-Regular.ttf"
