@@ -4,6 +4,7 @@ cask "font-jetbrains-maple-mono" do
 
   url "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/#{version}/JetBrainsMapleMono-XX-XX-XX-XX.zip"
   name "JetBrains Maple Mono"
+  desc "Programming typeface combining JetBrains Mono and Maple Mono"
   homepage "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono"
 
   livecheck do
