@@ -6,6 +6,7 @@ cask "font-tomorrow" do
       branch:    "main",
       only_path: "ofl/tomorrow"
   name "Tomorrow"
+  desc "Geometric sans serif typeface by Tony de Marco and Monica Rizzolli"
   homepage "https://fonts.google.com/specimen/Tomorrow"
 
   font "Tomorrow-Black.ttf"
