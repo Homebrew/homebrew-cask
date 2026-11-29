@@ -6,6 +6,7 @@ cask "font-genos" do
       branch:    "main",
       only_path: "ofl/genos"
   name "Genos"
+  desc "Squarish sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Genos"
 
   font "Genos-Italic[wght].ttf"
