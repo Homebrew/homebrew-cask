@@ -6,6 +6,7 @@ cask "font-noticia-text" do
       branch:    "main",
       only_path: "ofl/noticiatext"
   name "Noticia Text"
+  desc "Humanist slab serif typeface by JM Solé"
   homepage "https://fonts.google.com/specimen/Noticia+Text"
 
   font "NoticiaText-Bold.ttf"
