@@ -4,6 +4,7 @@ cask "font-sirin-stencil" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sirinstencil/SirinStencil-Regular.ttf"
   name "Sirin Stencil"
+  desc "Stencil typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Sirin+Stencil"
 
   font "SirinStencil-Regular.ttf"
