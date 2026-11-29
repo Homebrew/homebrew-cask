@@ -4,6 +4,7 @@ cask "font-poppins" do
 
   url "https://github.com/itfoundry/Poppins/raw/master/products/Poppins-#{version}-GoogleFonts-OTF.zip"
   name "Poppins"
+  desc "Geometric sans serif typeface for Devanagari and Latin"
   homepage "https://github.com/itfoundry/poppins"
 
   font "Poppins-Black.otf"
