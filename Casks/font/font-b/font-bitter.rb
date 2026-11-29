@@ -6,6 +6,7 @@ cask "font-bitter" do
       branch:    "main",
       only_path: "ofl/bitter"
   name "Bitter"
+  desc "Scotch Roman serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Bitter"
 
   font "Bitter-Italic[wght].ttf"
