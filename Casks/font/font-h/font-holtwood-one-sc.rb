@@ -4,6 +4,7 @@ cask "font-holtwood-one-sc" do
 
   url "https://github.com/google/fonts/raw/main/ofl/holtwoodonesc/HoltwoodOneSC-Regular.ttf"
   name "Holtwood One SC"
+  desc "Transitional serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Holtwood+One+SC"
 
   font "HoltwoodOneSC-Regular.ttf"
