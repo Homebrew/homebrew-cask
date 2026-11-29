@@ -4,6 +4,7 @@ cask "font-monocraft" do
 
   url "https://github.com/IdreesInc/Monocraft/releases/download/v#{version}/Monocraft.ttc"
   name "Monocraft"
+  desc "Monospaced programming font inspired by Minecraft lettering"
   homepage "https://github.com/IdreesInc/Monocraft"
 
   font "Monocraft.ttc"
