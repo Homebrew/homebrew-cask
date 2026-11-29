@@ -6,6 +6,7 @@ cask "font-ibarra-real-nova" do
       branch:    "main",
       only_path: "ofl/ibarrarealnova"
   name "Ibarra Real Nova"
+  desc "Transitional serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Ibarra+Real+Nova"
 
   font "IbarraRealNova-Italic[wght].ttf"
