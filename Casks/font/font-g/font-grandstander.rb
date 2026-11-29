@@ -6,6 +6,7 @@ cask "font-grandstander" do
       branch:    "main",
       only_path: "ofl/grandstander"
   name "Grandstander"
+  desc "Display typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Grandstander"
 
   font "Grandstander-Italic[wght].ttf"
