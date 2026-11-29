@@ -6,6 +6,7 @@ cask "font-birthstone-bounce" do
       branch:    "main",
       only_path: "ofl/birthstonebounce"
   name "Birthstone Bounce"
+  desc "Script typeface with a bouncing baseline and swash endings"
   homepage "https://fonts.google.com/specimen/Birthstone+Bounce"
 
   font "BirthstoneBounce-Medium.ttf"
