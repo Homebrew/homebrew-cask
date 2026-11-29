@@ -4,6 +4,7 @@ cask "font-sacramento" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sacramento/Sacramento-Regular.ttf"
   name "Sacramento"
+  desc "Informal script typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Sacramento"
 
   font "Sacramento-Regular.ttf"
