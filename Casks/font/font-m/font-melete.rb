@@ -4,6 +4,7 @@ cask "font-melete" do
 
   url "https://dotcolon.net/files/fonts/melete_#{version.no_dots}.zip"
   name "Melete"
+  desc "Wide sans serif display typeface inspired by science fiction film titles"
   homepage "https://dotcolon.net/fonts/melete/"
 
   # The zip filename includes a version without dots but the version text on
