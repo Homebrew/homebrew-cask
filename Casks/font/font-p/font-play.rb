@@ -6,6 +6,7 @@ cask "font-play" do
       branch:    "main",
       only_path: "ofl/play"
   name "Play"
+  desc "Squarish sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Play"
 
   font "Play-Bold.ttf"
