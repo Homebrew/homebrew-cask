@@ -4,6 +4,7 @@ cask "font-edu-au-vic-wa-nt-dots" do
 
   url "https://github.com/google/fonts/raw/main/ofl/eduauvicwantdots/EduAUVICWANTDots%5Bwght%5D.ttf"
   name "Edu AU VIC WA NT Dots"
+  desc "Handwritten typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Edu+AU+VIC+WA+NT+Dots"
 
   font "EduAUVICWANTDots[wght].ttf"
