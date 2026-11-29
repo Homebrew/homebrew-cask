@@ -1,6 +1,6 @@
 cask "xiv-on-mac" do
-  version "5.5.1"
-  sha256 "b478b4c8865e773f82803a5aad9bbb67e179943f0da216a3d45b9193c218cfaa"
+  version "5.6.1"
+  sha256 "3aa292c210dfba90c8886f4e47345a6243668262899bdd66acae722165aec36c"
 
   url "https://softwareupdate.xivmac.com/sites/default/files/update_data/XIV%20on%20Mac#{version}.tar.xz"
   name "XIV on Mac"
@@ -13,7 +13,7 @@ cask "xiv-on-mac" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "XIV on Mac.app"
 
