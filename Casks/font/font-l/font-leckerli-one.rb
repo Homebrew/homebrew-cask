@@ -4,6 +4,7 @@ cask "font-leckerli-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/leckerlione/LeckerliOne-Regular.ttf"
   name "Leckerli One"
+  desc "Brush script typeface by Gesine Todt"
   homepage "https://fonts.google.com/specimen/Leckerli+One"
 
   font "LeckerliOne-Regular.ttf"
