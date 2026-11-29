@@ -6,6 +6,7 @@ cask "font-niramit" do
       branch:    "main",
       only_path: "ofl/niramit"
   name "Niramit"
+  desc "Geometric sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Niramit"
 
   font "Niramit-Bold.ttf"
