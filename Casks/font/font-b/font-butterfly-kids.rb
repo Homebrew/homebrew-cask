@@ -4,6 +4,7 @@ cask "font-butterfly-kids" do
 
   url "https://github.com/google/fonts/raw/main/ofl/butterflykids/ButterflyKids-Regular.ttf"
   name "Butterfly Kids"
+  desc "Informal script typeface by Tart Workshop"
   homepage "https://fonts.google.com/specimen/Butterfly+Kids"
 
   font "ButterflyKids-Regular.ttf"
