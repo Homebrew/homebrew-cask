@@ -18,6 +18,7 @@ cask "greycard" do
   depends_on macos: :ventura
 
   app "greycard.app"
+  binary "#{appdir}/greycard.app/Contents/MacOS/greycard"
 
   # Only what the app manages is trashed. The presets, camera profiles and
   # looks beside these files are the user's own, and are left where they are.
