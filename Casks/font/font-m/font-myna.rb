@@ -4,6 +4,7 @@ cask "font-myna" do
 
   url "https://github.com/sayyadirfanali/Myna/releases/download/v#{version}/Myna.otf"
   name "Myna"
+  desc "Monospaced programming face for code that uses mathematical symbols"
   homepage "https://github.com/sayyadirfanali/Myna/"
 
   font "Myna.otf"
