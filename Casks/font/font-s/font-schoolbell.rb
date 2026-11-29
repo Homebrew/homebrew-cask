@@ -4,6 +4,7 @@ cask "font-schoolbell" do
 
   url "https://github.com/google/fonts/raw/main/apache/schoolbell/Schoolbell-Regular.ttf"
   name "Schoolbell"
+  desc "Handwritten typeface by Font Diner"
   homepage "https://fonts.google.com/specimen/Schoolbell"
 
   font "Schoolbell-Regular.ttf"
