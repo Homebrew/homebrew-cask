@@ -1,8 +1,8 @@
 cask "sqlpro-for-mysql" do
-  version "2026.301"
-  sha256 "5726937aaa586df3171ea7e4aa433f59cfcb854fb0c9070055cfd8f6bd587cd9"
+  version "2026.331"
+  sha256 "dd012a7506aa358955fd64642394bc7c26e866c5f50399396163a850152d33b1"
 
-  url "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.#{version}.app.zip"
+  url "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.#{version}.dmg"
   name "SQLPro for MySQL"
   desc "MySQL & MariaDB database client"
   homepage "https://www.mysqlui.com/"
