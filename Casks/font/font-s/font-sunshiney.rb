@@ -4,6 +4,7 @@ cask "font-sunshiney" do
 
   url "https://github.com/google/fonts/raw/main/apache/sunshiney/Sunshiney-Regular.ttf"
   name "Sunshiney"
+  desc "Script font"
   homepage "https://fonts.google.com/specimen/Sunshiney"
 
   font "Sunshiney-Regular.ttf"
