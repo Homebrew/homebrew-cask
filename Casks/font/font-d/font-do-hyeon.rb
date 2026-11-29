@@ -4,6 +4,7 @@ cask "font-do-hyeon" do
 
   url "https://github.com/google/fonts/raw/main/ofl/dohyeon/DoHyeon-Regular.ttf"
   name "Do Hyeon"
+  desc "Squarish sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Do+Hyeon"
 
   font "DoHyeon-Regular.ttf"
