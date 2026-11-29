@@ -4,6 +4,7 @@ cask "font-mamelon" do
 
   url "https://moji-waku.com/download/mamelon_hireg.zip"
   name "Mamelon"
+  desc "Japanese text typeface designed for reading on digital displays"
   homepage "https://moji-waku.com/mamelon/index.html"
 
   font "mamelon_hireg/Mamelon-3-Hi-Regular.otf"
