@@ -6,6 +6,7 @@ cask "font-finlandica" do
       branch:    "main",
       only_path: "ofl/finlandica"
   name "Finlandica"
+  desc "Sans serif typeface developed for Finland’s national visual identity"
   homepage "https://fonts.google.com/specimen/Finlandica"
 
   font "Finlandica-Italic[wght].ttf"
