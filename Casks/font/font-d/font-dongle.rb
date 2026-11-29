@@ -6,6 +6,7 @@ cask "font-dongle" do
       branch:    "main",
       only_path: "ofl/dongle"
   name "Dongle"
+  desc "Rounded sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Dongle"
 
   font "Dongle-Bold.ttf"
