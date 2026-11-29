@@ -4,6 +4,7 @@ cask "font-icomoon" do
 
   url "https://github.com/Keyamoon/IcoMoon-Free/archive/refs/heads/master.tar.gz"
   name "IcoMoon"
+  desc "Icon font from the IcoMoon collection"
   homepage "https://icomoon.io/"
 
   font "IcoMoon-Free-master/Font/IcoMoon-Free.ttf"
