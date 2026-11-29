@@ -6,6 +6,7 @@ cask "font-fuzzy-bubbles" do
       branch:    "main",
       only_path: "ofl/fuzzybubbles"
   name "Fuzzy Bubbles"
+  desc "Loosely drawn typeface inspired by children’s handwriting"
   homepage "https://fonts.google.com/specimen/Fuzzy+Bubbles"
 
   font "FuzzyBubbles-Bold.ttf"
