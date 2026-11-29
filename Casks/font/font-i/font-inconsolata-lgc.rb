@@ -4,6 +4,7 @@ cask "font-inconsolata-lgc" do
 
   url "https://github.com/MihailJP/Inconsolata-LGC/releases/download/v#{version}/InconsolataLGC-#{version}.tar.xz"
   name "Inconsolata LGC"
+  desc "Monospaced Inconsolata variant with Latin, Greek and Cyrillic coverage"
   homepage "https://github.com/MihailJP/Inconsolata-LGC"
 
   livecheck do
