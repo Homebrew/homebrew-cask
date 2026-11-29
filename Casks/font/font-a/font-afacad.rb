@@ -6,6 +6,7 @@ cask "font-afacad" do
       branch:    "main",
       only_path: "ofl/afacad"
   name "Afacad"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Afacad"
 
   font "Afacad-Italic[wght].ttf"
