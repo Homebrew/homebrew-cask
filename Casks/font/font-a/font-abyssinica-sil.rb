@@ -4,6 +4,7 @@ cask "font-abyssinica-sil" do
 
   url "https://github.com/google/fonts/raw/main/ofl/abyssinicasil/AbyssinicaSIL-Regular.ttf"
   name "Abyssinica SIL"
+  desc "Serif typeface for Ethiopic and Latin"
   homepage "https://fonts.google.com/specimen/Abyssinica+SIL"
 
   font "AbyssinicaSIL-Regular.ttf"
