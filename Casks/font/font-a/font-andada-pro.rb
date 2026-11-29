@@ -6,6 +6,7 @@ cask "font-andada-pro" do
       branch:    "main",
       only_path: "ofl/andadapro"
   name "Andada Pro"
+  desc "Humanist slab serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Andada+Pro"
 
   font "AndadaPro-Italic[wght].ttf"
