@@ -4,6 +4,7 @@ cask "font-libre-franklin" do
 
   url "https://github.com/impallari/Libre-Franklin/archive/refs/heads/master.tar.gz"
   name "Libre Franklin"
+  desc "Grotesque sans serif typeface for Latin and Cyrillic"
   homepage "https://github.com/impallari/Libre-Franklin"
 
   font "Libre-Franklin-master/fonts/OTF/LibreFranklin-Black.otf"
