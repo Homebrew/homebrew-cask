@@ -6,6 +6,7 @@ cask "font-yantramanav" do
       branch:    "main",
       only_path: "ofl/yantramanav"
   name "Yantramanav"
+  desc "Neo-grotesque sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Yantramanav"
 
   font "Yantramanav-Black.ttf"
