@@ -4,6 +4,7 @@ cask "font-tenderness" do
 
   url "https://dotcolon.net/files/fonts/tenderness_#{version.no_dots}.zip"
   name "Tenderness"
+  desc "Serif typeface modelled on old-style Roman lettering"
   homepage "https://dotcolon.net/fonts/tenderness/"
 
   # The zip filename includes a version without dots but the version text on
