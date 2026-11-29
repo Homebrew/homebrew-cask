@@ -4,6 +4,7 @@ cask "font-ibm-plex-serif" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-serif%40#{version}/ibm-plex-serif.zip"
   name "IBM Plex Serif"
+  desc "Scotch Roman serif typeface for Latin and Cyrillic"
   homepage "https://github.com/IBM/plex"
 
   livecheck do
