@@ -4,11 +4,11 @@ cask "soundcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.20.1"
-  sha256 arm:          "eb1dd392d7c3867b569aa9e08c016427096800016ff33f8f4e0192e43d9e6c0b",
-         intel:        "eb1dd392d7c3867b569aa9e08c016427096800016ff33f8f4e0192e43d9e6c0b",
-         arm64_linux:  "7dad0ab5157b69e43c0c542665fd63c5570a6c28a135ec70f1a7f0efbcdbe503",
-         x86_64_linux: "4dbb402a413ec2a53103b9fa77d6356e6feeb086d94975c95e635c74b434daf8"
+  version "0.21.0"
+  sha256 arm:          "68699f641ca74ff05217257b116444a672d4a9d44759788eb71d68554bbce752",
+         intel:        "68699f641ca74ff05217257b116444a672d4a9d44759788eb71d68554bbce752",
+         arm64_linux:  "c5e4c85578287d2045c875e07064917cf22bfd87c341d52400317e1eba598aa9",
+         x86_64_linux: "26844a28fb90a0491b9d170a9d42c102f75be2d23341309b667a1fd45cef6210"
 
   on_macos do
     app "SoundCraft.app"
