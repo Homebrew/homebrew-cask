@@ -1,8 +1,8 @@
 cask "sqlpro-for-mssql" do
-  version "2026.301"
-  sha256 "74a8c36db83faf67c804e108cad86d630d0cc4b1519f6115745c7c672a219bba"
+  version "2026.331"
+  sha256 "3d374e252b5939a30f972e46f7b3870efe3a960068fbd8f4c648c6f9542b5892"
 
-  url "https://d3fwkemdw8spx3.cloudfront.net/mssql/SQLProMSSQL.#{version}.app.zip"
+  url "https://d3fwkemdw8spx3.cloudfront.net/mssql/SQLProMSSQL.#{version}.dmg"
   name "SQLPro for MSSQL"
   desc "Microsoft SQL Server database client"
   homepage "https://www.macsqlclient.com/"
