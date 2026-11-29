@@ -4,6 +4,7 @@ cask "font-departure-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/DepartureMono.tar.xz"
   name "DepartureMono Nerd Font (Departure Mono)"
+  desc "Departure Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
