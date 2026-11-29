@@ -4,6 +4,7 @@ cask "font-guguru-sans-code-nf" do
 
   url "https://github.com/yuru7/guguru-sans-code/releases/download/v#{version}/GuguruSansCodeNF_v#{version}.zip"
   name "Guguru Sans Code NF"
+  desc "Japanese Google Sans Code variant with Nerd Fonts icons"
   homepage "https://github.com/yuru7/guguru-sans-code"
 
   font "GuguruSansCodeNF_v#{version}/GuguruSansCodeConsole35_NF/GuguruSansCodeConsole35NF-Bold.ttf"
