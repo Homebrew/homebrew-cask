@@ -4,6 +4,7 @@ cask "font-plemol-jp-hs" do
 
   url "https://github.com/yuru7/PlemolJP/releases/download/v#{version}/PlemolJP_HS_v#{version}.zip"
   name "PlemolJP HS"
+  desc "Japanese IBM Plex coding typeface with invisible full-width spaces"
   homepage "https://github.com/yuru7/PlemolJP"
 
   font "PlemolJP_HS_v#{version}/PlemolJP35Console_HS/PlemolJP35ConsoleHS-Bold.ttf"
