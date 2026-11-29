@@ -4,6 +4,7 @@ cask "font-foundry-sterling" do
 
   url "https://fontlot.com/wp-content/uploads/2017/09/foundrysterling.zip"
   name "Foundry Sterling"
+  desc "Humanist sans serif typeface from The Foundry"
   homepage "https://fontlot.com/7134/foundry-sterling/"
 
   livecheck do
