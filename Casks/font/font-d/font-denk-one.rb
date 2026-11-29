@@ -4,6 +4,7 @@ cask "font-denk-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/denkone/DenkOne-Regular.ttf"
   name "Denk One"
+  desc "Sans serif typeface by Sorkin Type"
   homepage "https://fonts.google.com/specimen/Denk+One"
 
   font "DenkOne-Regular.ttf"
