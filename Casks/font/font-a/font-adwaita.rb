@@ -4,6 +4,7 @@ cask "font-adwaita" do
 
   url "https://download.gnome.org/sources/adwaita-fonts/#{version.major}/adwaita-fonts-#{version}.tar.xz"
   name "Adwaita"
+  desc "Interface and monospace typefaces for the GNOME desktop"
   homepage "https://gitlab.gnome.org/GNOME/adwaita-fonts"
 
   font "adwaita-fonts-#{version}/mono/AdwaitaMono-Bold.ttf"
