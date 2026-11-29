@@ -6,6 +6,7 @@ cask "font-vollkorn" do
       branch:    "main",
       only_path: "ofl/vollkorn"
   name "Vollkorn"
+  desc "Transitional serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Vollkorn"
 
   font "Vollkorn-Italic[wght].ttf"
