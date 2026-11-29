@@ -6,6 +6,7 @@ cask "font-museomoderno" do
       branch:    "main",
       only_path: "ofl/museomoderno"
   name "MuseoModerno"
+  desc "Geometric sans serif display typeface with variable weight"
   homepage "https://fonts.google.com/specimen/MuseoModerno"
 
   font "MuseoModerno-Italic[wght].ttf"
