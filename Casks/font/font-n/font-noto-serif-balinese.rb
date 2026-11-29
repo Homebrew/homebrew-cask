@@ -4,6 +4,7 @@ cask "font-noto-serif-balinese" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifbalinese/NotoSerifBalinese-Regular.ttf"
   name "Noto Serif Balinese"
+  desc "Serif typeface for Balinese"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Balinese"
 
   font "NotoSerifBalinese-Regular.ttf"
