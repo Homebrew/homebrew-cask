@@ -4,6 +4,7 @@ cask "font-iosevka-slab" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSlab-#{version}.zip"
   name "Iosevka Slab"
+  desc "Narrow monospaced slab serif typeface for code"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do
