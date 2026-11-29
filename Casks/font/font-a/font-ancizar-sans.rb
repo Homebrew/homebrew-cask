@@ -6,6 +6,7 @@ cask "font-ancizar-sans" do
       branch:    "main",
       only_path: "ofl/ancizarsans"
   name "Ancizar Sans"
+  desc "Humanist sans serif typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/Ancizar+Sans"
 
   font "AncizarSans-Italic[wght].ttf"
