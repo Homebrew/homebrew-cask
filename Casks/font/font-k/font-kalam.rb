@@ -4,6 +4,7 @@ cask "font-kalam" do
 
   url "https://github.com/itfoundry/kalam/releases/download/v#{version}/kalam-#{version.dots_to_underscores}.zip"
   name "Kalam"
+  desc "Brush script typeface for Devanagari and Latin"
   homepage "https://github.com/itfoundry/kalam"
 
   font "Kalam-Bold.otf"
