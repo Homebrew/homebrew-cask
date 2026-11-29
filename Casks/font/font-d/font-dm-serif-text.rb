@@ -6,6 +6,7 @@ cask "font-dm-serif-text" do
       branch:    "main",
       only_path: "ofl/dmseriftext"
   name "DM Serif Text"
+  desc "Transitional serif typeface by Colophon Foundry"
   homepage "https://fonts.google.com/specimen/DM+Serif+Text"
 
   font "DMSerifText-Italic.ttf"
