@@ -4,6 +4,7 @@ cask "font-ezra-sil" do
 
   url "https://software.sil.org/downloads/r/ezra/EzraSIL-#{version}.zip"
   name "Ezra SIL"
+  desc "Hebrew typeface for biblical texts with vowels and cantillation marks"
   homepage "https://software.sil.org/ezra/"
 
   livecheck do
