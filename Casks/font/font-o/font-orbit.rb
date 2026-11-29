@@ -4,6 +4,7 @@ cask "font-orbit" do
 
   url "https://github.com/google/fonts/raw/main/ofl/orbit/Orbit-Regular.ttf"
   name "Orbit"
+  desc "Geometric sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Orbit"
 
   font "Orbit-Regular.ttf"
