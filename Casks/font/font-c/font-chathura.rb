@@ -6,6 +6,7 @@ cask "font-chathura" do
       branch:    "main",
       only_path: "ofl/chathura"
   name "Chathura"
+  desc "Squarish sans serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Chathura"
 
   font "Chathura-Bold.ttf"
