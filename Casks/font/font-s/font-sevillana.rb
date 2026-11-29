@@ -4,6 +4,7 @@ cask "font-sevillana" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sevillana/Sevillana-Regular.ttf"
   name "Sevillana"
+  desc "Display typeface by Brownfox"
   homepage "https://fonts.google.com/specimen/Sevillana"
 
   font "Sevillana-Regular.ttf"
