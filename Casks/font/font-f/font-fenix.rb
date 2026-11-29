@@ -4,6 +4,7 @@ cask "font-fenix" do
 
   url "https://github.com/google/fonts/raw/main/ofl/fenix/Fenix-Regular.ttf"
   name "Fenix"
+  desc "Serif typeface by Fernando Díaz"
   homepage "https://fonts.google.com/specimen/Fenix"
 
   font "Fenix-Regular.ttf"
