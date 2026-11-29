@@ -4,6 +4,7 @@ cask "font-simple-line-icons" do
 
   url "https://github.com/thesabbir/simple-line-icons/archive/refs/tags/#{version}.tar.gz"
   name "Simple Line Icons"
+  desc "Webfont of outline icons for interfaces"
   homepage "https://simplelineicons.github.io/"
 
   livecheck do
