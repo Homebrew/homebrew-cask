@@ -4,6 +4,7 @@ cask "font-church-slavonic" do
 
   url "https://github.com/typiconman/fonts-cu/releases/download/v#{version}/fonts-churchslavonic.zip"
   name "Church Slavonic Fonts"
+  desc "Collection of OpenType fonts for Church Slavonic texts"
   homepage "https://github.com/typiconman/fonts-cu"
 
   font "fonts-churchslavonic/Acathist-Regular.otf"
