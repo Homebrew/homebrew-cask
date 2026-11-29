@@ -6,6 +6,7 @@ cask "font-radley" do
       branch:    "main",
       only_path: "ofl/radley"
   name "Radley"
+  desc "Old-style serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Radley"
 
   font "Radley-Italic.ttf"
