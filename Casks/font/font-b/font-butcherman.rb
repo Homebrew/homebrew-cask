@@ -4,6 +4,7 @@ cask "font-butcherman" do
 
   url "https://github.com/google/fonts/raw/main/ofl/butcherman/Butcherman-Regular.ttf"
   name "Butcherman"
+  desc "Display typeface by Typomondo"
   homepage "https://fonts.google.com/specimen/Butcherman"
 
   font "Butcherman-Regular.ttf"
