@@ -4,6 +4,7 @@ cask "font-gabriela" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gabriela/Gabriela-Regular.ttf"
   name "Gabriela"
+  desc "Old-style serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Gabriela"
 
   font "Gabriela-Regular.ttf"
