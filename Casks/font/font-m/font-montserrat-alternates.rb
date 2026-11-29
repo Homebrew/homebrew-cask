@@ -6,6 +6,7 @@ cask "font-montserrat-alternates" do
       branch:    "main",
       only_path: "ofl/montserratalternates"
   name "Montserrat Alternates"
+  desc "Geometric sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Montserrat+Alternates"
 
   font "MontserratAlternates-Black.ttf"
