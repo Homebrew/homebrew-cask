@@ -6,6 +6,7 @@ cask "font-coustard" do
       branch:    "main",
       only_path: "ofl/coustard"
   name "Coustard"
+  desc "Serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Coustard"
 
   font "Coustard-Black.ttf"
