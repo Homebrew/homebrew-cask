@@ -4,6 +4,7 @@ cask "font-selawik" do
 
   url "https://github.com/microsoft/Selawik/releases/download/#{version}/Selawik_Release.zip"
   name "Microsoft Selawik"
+  desc "Interface typeface designed to be metrically compatible with Segoe UI"
   homepage "https://github.com/microsoft/Selawik"
 
   font "selawk.ttf"
