@@ -4,6 +4,7 @@ cask "font-joscelyn" do
 
   url "https://github.com/psb1558/Joscelyn-font/releases/download/v#{version}/Joscelyn_#{version.dots_to_underscores}.zip"
   name "Joscelyn"
+  desc "Typeface reproducing English secretary hand"
   homepage "https://github.com/psb1558/Joscelyn-font"
 
   font "Joscelyn/Joscelyn.otf"
