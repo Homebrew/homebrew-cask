@@ -4,6 +4,7 @@ cask "font-mona-sans" do
 
   url "https://github.com/github/mona-sans/archive/refs/tags/v#{version}.tar.gz"
   name "Mona Sans"
+  desc "Grotesque sans serif typeface"
   homepage "https://github.com/mona-sans"
 
   font "mona-sans-#{version}/fonts/static/otf/MonaSans-Black.otf"
