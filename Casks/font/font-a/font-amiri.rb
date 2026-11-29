@@ -4,6 +4,7 @@ cask "font-amiri" do
 
   url "https://github.com/aliftype/amiri/releases/download/#{version}/Amiri-#{version}.zip"
   name "Amiri"
+  desc "Old-style serif typeface for Arabic and Latin"
   homepage "https://aliftype.com/amiri/"
 
   font "Amiri-#{version}/Amiri-Bold.ttf"
