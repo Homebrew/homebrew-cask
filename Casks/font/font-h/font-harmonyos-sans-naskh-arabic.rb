@@ -4,6 +4,7 @@ cask "font-harmonyos-sans-naskh-arabic" do
 
   url "https://developer.huawei.com/images/download/next/HarmonyOS-Sans.zip"
   name "HarmonyOS Sans Naskh Arabic"
+  desc "Arabic Naskh typeface for HarmonyOS"
   homepage "https://developer.huawei.com/consumer/en/doc/design-guides/font-0000001828772001"
 
   font "HarmonyOS Sans/HarmonyOS Naskh Arabic UI/HarmonyOS_Sans_Naskh_ArabicUI_Black.ttf"
