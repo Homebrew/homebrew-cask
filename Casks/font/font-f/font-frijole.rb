@@ -4,6 +4,7 @@ cask "font-frijole" do
 
   url "https://github.com/google/fonts/raw/main/ofl/frijole/Frijole-Regular.ttf"
   name "Frijole"
+  desc "Humanist sans serif display typeface by Sideshow"
   homepage "https://fonts.google.com/specimen/Frijole"
 
   font "Frijole-Regular.ttf"
