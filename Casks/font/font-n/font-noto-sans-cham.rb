@@ -4,6 +4,7 @@ cask "font-noto-sans-cham" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanscham/NotoSansCham%5Bwght%5D.ttf"
   name "Noto Sans Cham"
+  desc "Sans serif typeface for Cham"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Cham"
 
   font "NotoSansCham[wght].ttf"
