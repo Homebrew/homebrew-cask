@@ -4,6 +4,7 @@ cask "font-flow-block" do
 
   url "https://github.com/google/fonts/raw/main/ofl/flowblock/FlowBlock-Regular.ttf"
   name "Flow Block"
+  desc "Wireframe font that draws blocks in place of text"
   homepage "https://fonts.google.com/specimen/Flow+Block"
 
   font "FlowBlock-Regular.ttf"
