@@ -6,6 +6,7 @@ cask "font-bona-nova-sc" do
       branch:    "main",
       only_path: "ofl/bonanovasc"
   name "Bona Nova SC"
+  desc "Venetian serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Bona+Nova+SC"
 
   font "BonaNovaSC-Bold.ttf"
