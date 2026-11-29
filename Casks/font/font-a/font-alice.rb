@@ -4,6 +4,7 @@ cask "font-alice" do
 
   url "https://github.com/google/fonts/raw/main/ofl/alice/Alice-Regular.ttf"
   name "Alice"
+  desc "Old-style serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Alice"
 
   font "Alice-Regular.ttf"
