@@ -6,6 +6,7 @@ cask "font-cormorant-garamond" do
       branch:    "main",
       only_path: "ofl/cormorantgaramond"
   name "Cormorant Garamond"
+  desc "Old-style serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Cormorant+Garamond"
 
   font "CormorantGaramond-Italic[wght].ttf"
