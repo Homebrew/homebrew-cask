@@ -6,6 +6,7 @@ cask "font-overlock" do
       branch:    "main",
       only_path: "ofl/overlock"
   name "Overlock"
+  desc "Humanist sans serif display typeface by Dario Manuel Muhafara"
   homepage "https://fonts.google.com/specimen/Overlock"
 
   font "Overlock-Black.ttf"
