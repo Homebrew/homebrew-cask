@@ -4,6 +4,7 @@ cask "font-zxgamut" do
 
   url "https://github.com/0xType/Gamut/releases/download/#{version}/ZxGamut_#{version.dots_to_underscores}.zip"
   name "Zx Gamut"
+  desc "Geometric sans serif family with a range of weights"
   homepage "https://github.com/0xType/Gamut"
 
   font "static/ZxGamut-Black.otf"
