@@ -5,6 +5,7 @@ cask "font-togalite" do
   url "https://moji-waku.com/download/togalite.zip"
   name "Togalite"
   name "トガリテ"
+  desc "Japanese typeface with angular strokes based on M+ 1p"
   homepage "https://moji-waku.com/togalite/index.html"
 
   livecheck do
