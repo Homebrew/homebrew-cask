@@ -6,6 +6,7 @@ cask "font-playfair-display-sc" do
       branch:    "main",
       only_path: "ofl/playfairdisplaysc"
   name "Playfair Display SC"
+  desc "Didone serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Playfair+Display+SC"
 
   font "PlayfairDisplaySC-Black.ttf"
