@@ -6,6 +6,7 @@ cask "font-libre-baskerville" do
       branch:    "main",
       only_path: "ofl/librebaskerville"
   name "Libre Baskerville"
+  desc "Transitional serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Libre+Baskerville"
 
   font "LibreBaskerville-Italic[wght].ttf"
