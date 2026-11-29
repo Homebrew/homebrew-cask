@@ -4,6 +4,7 @@ cask "font-allerta" do
 
   url "https://github.com/google/fonts/raw/main/ofl/allerta/Allerta-Regular.ttf"
   name "Allerta"
+  desc "Sans serif typeface by Matt McInerney"
   homepage "https://fonts.google.com/specimen/Allerta"
 
   font "Allerta-Regular.ttf"
