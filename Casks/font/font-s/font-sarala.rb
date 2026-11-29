@@ -6,6 +6,7 @@ cask "font-sarala" do
       branch:    "main",
       only_path: "ofl/sarala"
   name "Sarala"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Sarala"
 
   font "Sarala-Bold.ttf"
