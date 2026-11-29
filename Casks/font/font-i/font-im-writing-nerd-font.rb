@@ -4,6 +4,7 @@ cask "font-im-writing-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/iA-Writer.tar.xz"
   name "IMWriting Nerd Font families (iA Writer)"
+  desc "Writing typeface from iA Writer patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
