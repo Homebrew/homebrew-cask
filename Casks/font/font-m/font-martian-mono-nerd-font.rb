@@ -4,6 +4,7 @@ cask "font-martian-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/MartianMono.tar.xz"
   name "MartianMono Nerd Font (MartianMono)"
+  desc "MartianMono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
