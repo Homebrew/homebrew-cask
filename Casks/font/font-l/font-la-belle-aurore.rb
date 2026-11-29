@@ -4,6 +4,7 @@ cask "font-la-belle-aurore" do
 
   url "https://github.com/google/fonts/raw/main/ofl/labelleaurore/LaBelleAurore.ttf"
   name "La Belle Aurore"
+  desc "Informal script typeface by Kimberly Geswein"
   homepage "https://fonts.google.com/specimen/La+Belle+Aurore"
 
   font "LaBelleAurore.ttf"
