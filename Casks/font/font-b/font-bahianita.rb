@@ -4,6 +4,7 @@ cask "font-bahianita" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bahianita/Bahianita-Regular.ttf"
   name "Bahianita"
+  desc "Display typeface by Omnibus-Type"
   homepage "https://fonts.google.com/specimen/Bahianita"
 
   font "Bahianita-Regular.ttf"
