@@ -4,6 +4,7 @@ cask "font-fascinate-inline" do
 
   url "https://github.com/google/fonts/raw/main/ofl/fascinateinline/FascinateInline-Regular.ttf"
   name "Fascinate Inline"
+  desc "Inline display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Fascinate+Inline"
 
   font "FascinateInline-Regular.ttf"
