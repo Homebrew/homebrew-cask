@@ -6,6 +6,7 @@ cask "font-gorditas" do
       branch:    "main",
       only_path: "ofl/gorditas"
   name "Gorditas"
+  desc "Display typeface by Gustavo Dipre"
   homepage "https://fonts.google.com/specimen/Gorditas"
 
   font "Gorditas-Bold.ttf"
