@@ -6,6 +6,7 @@ cask "font-mitr" do
       branch:    "main",
       only_path: "ofl/mitr"
   name "Mitr"
+  desc "Humanist sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Mitr"
 
   font "Mitr-Bold.ttf"
