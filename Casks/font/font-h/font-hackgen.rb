@@ -4,6 +4,7 @@ cask "font-hackgen" do
 
   url "https://github.com/yuru7/HackGen/releases/download/v#{version}/HackGen_v#{version}.zip"
   name "HackGen"
+  desc "Japanese coding typeface combining Hack and GenJyuu Gothic"
   homepage "https://github.com/yuru7/HackGen"
 
   font "HackGen_v#{version}/HackGen-Bold.ttf"
