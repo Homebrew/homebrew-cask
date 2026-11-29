@@ -4,6 +4,7 @@ cask "font-noto-sans-cjk-tc" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Sans#{version}/09_NotoSansCJKtc.zip"
   name "Noto Sans CJK TC"
+  desc "Sans serif typeface for Traditional Chinese"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Sans"
 
   livecheck do
