@@ -5,6 +5,7 @@ cask "font-lxgw-wenkai-tc" do
   url "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v#{version}/lxgw-wenkai-tc-v#{version}.zip"
   name "LXGW WenKai TC"
   name "霞鶩文楷 TC"
+  desc "Handwritten typeface for Traditional Chinese and Latin"
   homepage "https://github.com/lxgw/LxgwWenkaiTC"
 
   font "lxgw-wenkai-tc-v#{version}/LXGWWenKaiMonoTC-Light.ttf"
