@@ -4,6 +4,7 @@ cask "font-inconsolata-go-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/InconsolataGo.tar.xz"
   name "InconsolataGo Nerd Font (InconsolataGo)"
+  desc "InconsolataGo patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
