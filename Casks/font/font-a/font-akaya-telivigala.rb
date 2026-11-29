@@ -4,6 +4,7 @@ cask "font-akaya-telivigala" do
 
   url "https://github.com/google/fonts/raw/main/ofl/akayatelivigala/AkayaTelivigala-Regular.ttf"
   name "Akaya Telivigala"
+  desc "Upright script display typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Akaya+Telivigala"
 
   font "AkayaTelivigala-Regular.ttf"
