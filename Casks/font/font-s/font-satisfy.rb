@@ -4,6 +4,7 @@ cask "font-satisfy" do
 
   url "https://github.com/google/fonts/raw/main/apache/satisfy/Satisfy-Regular.ttf"
   name "Satisfy"
+  desc "Script font"
   homepage "https://fonts.google.com/specimen/Satisfy"
 
   font "Satisfy-Regular.ttf"
