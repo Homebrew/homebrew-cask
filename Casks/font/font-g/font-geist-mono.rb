@@ -4,6 +4,7 @@ cask "font-geist-mono" do
 
   url "https://github.com/vercel/geist-font/releases/download/v#{version}/geist-font-v#{version}.zip"
   name "Geist Mono"
+  desc "Monospaced typeface for Latin and Cyrillic"
   homepage "https://vercel.com/font"
 
   livecheck do
