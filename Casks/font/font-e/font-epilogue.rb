@@ -6,6 +6,7 @@ cask "font-epilogue" do
       branch:    "main",
       only_path: "ofl/epilogue"
   name "Epilogue"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Epilogue"
 
   font "Epilogue-Italic[wght].ttf"
