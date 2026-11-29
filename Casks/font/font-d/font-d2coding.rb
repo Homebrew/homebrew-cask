@@ -5,6 +5,7 @@ cask "font-d2coding" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://github.com/naver/d2codingfont/releases/download/VER#{version.csv.first}/D2Coding-Ver#{version.csv.first}#{version_suffix}.zip"
   name "D2 Coding"
+  desc "Monospaced programming font for Hangul and Latin"
   homepage "https://github.com/naver/d2codingfont"
 
   livecheck do
