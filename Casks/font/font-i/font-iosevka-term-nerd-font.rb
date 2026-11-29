@@ -4,6 +4,7 @@ cask "font-iosevka-term-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/IosevkaTerm.tar.xz"
   name "IosevkaTerm Nerd Font (Iosevka Term)"
+  desc "Iosevka Term patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
