@@ -6,6 +6,7 @@ cask "font-quattrocento" do
       branch:    "main",
       only_path: "ofl/quattrocento"
   name "Quattrocento"
+  desc "Old-style serif typeface by Impallari Type"
   homepage "https://fonts.google.com/specimen/Quattrocento"
 
   font "Quattrocento-Bold.ttf"
