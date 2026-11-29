@@ -1,8 +1,8 @@
 cask "sqlpro-studio" do
-  version "2026.301.3"
-  sha256 "3eb6a917eea339596fb76733400b4df8e6b220d1f8858bfd8868a4ac0fae059e"
+  version "2026.331"
+  sha256 "1aea34d8dbc2be8e25ea3501ff5876f46f95a55ece23e17b12b665d0f1456112"
 
-  url "https://d3fwkemdw8spx3.cloudfront.net/studio/SQLProStudio.#{version}.app.zip"
+  url "https://d3fwkemdw8spx3.cloudfront.net/studio/SQLProStudio.#{version}.dmg"
   name "SQLPro Studio"
   desc "Database management tool"
   homepage "https://www.sqlprostudio.com/"
