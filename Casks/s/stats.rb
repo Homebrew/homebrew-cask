@@ -1,6 +1,6 @@
 cask "stats" do
-  version "3.1.1"
-  sha256 "2fbe64690251e5c92102a2091052c76f440561397fcb7e0246821c331386bdd9"
+  version "3.1.2"
+  sha256 "9fb5b95bc5dbe28767e88aff3c54e033cb25d5ca14332ac40e24f03a82f2bc44"
 
   url "https://github.com/exelban/stats/releases/download/v#{version}/Stats.dmg"
   name "Stats"
