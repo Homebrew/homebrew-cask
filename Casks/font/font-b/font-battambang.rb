@@ -6,6 +6,7 @@ cask "font-battambang" do
       branch:    "main",
       only_path: "ofl/battambang"
   name "Battambang"
+  desc "Geometric slab serif display typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Battambang"
 
   font "Battambang-Black.ttf"
