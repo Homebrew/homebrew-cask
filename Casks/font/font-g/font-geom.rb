@@ -6,6 +6,7 @@ cask "font-geom" do
       branch:    "main",
       only_path: "ofl/geom"
   name "Geom"
+  desc "Geometric sans serif typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/Geom"
 
   font "Geom-Italic[wght].ttf"
