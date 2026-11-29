@@ -4,6 +4,7 @@ cask "font-linux-libertine" do
 
   url "https://downloads.sourceforge.net/linuxlibertine/LinLibertineTTF_#{version.tr(",", "_")}.tgz"
   name "Linux Libertine"
+  desc "Multilingual serif family for book typography"
   homepage "https://libertine-fonts.org/"
 
   # The regex below specifically matches filenames with a version and optional
