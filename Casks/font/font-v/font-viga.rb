@@ -4,6 +4,7 @@ cask "font-viga" do
 
   url "https://github.com/google/fonts/raw/main/ofl/viga/Viga-Regular.ttf"
   name "Viga"
+  desc "Neo-grotesque sans serif typeface by Fontstage"
   homepage "https://fonts.google.com/specimen/Viga"
 
   font "Viga-Regular.ttf"
