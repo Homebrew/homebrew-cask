@@ -6,6 +6,7 @@ cask "font-crete-round" do
       branch:    "main",
       only_path: "ofl/creteround"
   name "Crete Round"
+  desc "Clarendon-style slab serif typeface by TypeTogether"
   homepage "https://fonts.google.com/specimen/Crete+Round"
 
   font "CreteRound-Italic.ttf"
