@@ -6,6 +6,7 @@ cask "font-oxygen" do
       branch:    "main",
       only_path: "ofl/oxygen"
   name "Oxygen"
+  desc "Humanist sans serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Oxygen"
 
   font "Oxygen-Bold.ttf"
