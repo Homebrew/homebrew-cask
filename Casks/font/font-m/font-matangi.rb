@@ -4,6 +4,7 @@ cask "font-matangi" do
 
   url "https://github.com/google/fonts/raw/main/ofl/matangi/Matangi%5Bwght%5D.ttf"
   name "Matangi"
+  desc "Sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Matangi"
 
   font "Matangi[wght].ttf"
