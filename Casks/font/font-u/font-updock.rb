@@ -4,6 +4,7 @@ cask "font-updock" do
 
   url "https://github.com/google/fonts/raw/main/ofl/updock/Updock-Regular.ttf"
   name "Updock"
+  desc "Formal connected script with nearly upright letterforms"
   homepage "https://fonts.google.com/specimen/Updock"
 
   font "Updock-Regular.ttf"
