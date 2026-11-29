@@ -4,6 +4,7 @@ cask "font-englebert" do
 
   url "https://github.com/google/fonts/raw/main/ofl/englebert/Englebert-Regular.ttf"
   name "Englebert"
+  desc "Sans serif typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Englebert"
 
   font "Englebert-Regular.ttf"
