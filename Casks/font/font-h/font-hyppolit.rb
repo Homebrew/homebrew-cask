@@ -4,6 +4,7 @@ cask "font-hyppolit" do
 
   url "https://www.1001fonts.com/download/hyppolit.zip"
   name "Hyppolit"
+  desc "Hand-drawn display typeface with floral ornaments"
   homepage "https://www.1001fonts.com/hyppolit-font.html"
 
   font "Hyppolit.ttf"
