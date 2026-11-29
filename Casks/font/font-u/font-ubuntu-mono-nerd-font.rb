@@ -4,6 +4,7 @@ cask "font-ubuntu-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/UbuntuMono.tar.xz"
   name "UbuntuMono Nerd Font (Ubuntu Mono)"
+  desc "Ubuntu Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
