@@ -6,6 +6,7 @@ cask "font-benchnine" do
       branch:    "main",
       only_path: "ofl/benchnine"
   name "BenchNine"
+  desc "Humanist sans serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/BenchNine"
 
   font "BenchNine-Bold.ttf"
