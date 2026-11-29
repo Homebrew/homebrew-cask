@@ -6,6 +6,7 @@ cask "font-cormorant-sc" do
       branch:    "main",
       only_path: "ofl/cormorantsc"
   name "Cormorant SC"
+  desc "Old-style serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Cormorant+SC"
 
   font "CormorantSC-Bold.ttf"
