@@ -4,6 +4,7 @@ cask "font-mako" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mako/Mako-Regular.ttf"
   name "Mako"
+  desc "Sans serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Mako"
 
   font "Mako-Regular.ttf"
