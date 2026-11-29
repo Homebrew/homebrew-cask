@@ -4,6 +4,7 @@ cask "font-lemon" do
 
   url "https://github.com/google/fonts/raw/main/ofl/lemon/Lemon-Regular.ttf"
   name "Lemon"
+  desc "Brush script display typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Lemon"
 
   font "Lemon-Regular.ttf"
