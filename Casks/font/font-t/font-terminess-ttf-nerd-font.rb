@@ -4,6 +4,7 @@ cask "font-terminess-ttf-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Terminus.tar.xz"
   name "Terminess Nerd Font (Terminus)"
+  desc "Terminus patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
