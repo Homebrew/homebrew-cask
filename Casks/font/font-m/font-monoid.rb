@@ -4,6 +4,7 @@ cask "font-monoid" do
 
   url "https://github.com/larsenwork/monoid/blob/release/Monoid.zip?raw=true"
   name "Monoid"
+  desc "Monospaced programming typeface with ligatures and alternate letterforms"
   homepage "https://larsenwork.com/monoid/"
 
   livecheck do
