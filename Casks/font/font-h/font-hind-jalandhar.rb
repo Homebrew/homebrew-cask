@@ -6,6 +6,7 @@ cask "font-hind-jalandhar" do
       branch:    "main",
       only_path: "ofl/hindjalandhar"
   name "Hind Jalandhar"
+  desc "Typeface for Gurmukhi and Latin text"
   homepage "https://github.com/itfoundry/hind-jalandhar"
 
   font "HindJalandhar-Bold.ttf"
