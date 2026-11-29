@@ -4,6 +4,7 @@ cask "font-twinkle-star" do
 
   url "https://github.com/google/fonts/raw/main/ofl/twinklestar/TwinkleStar-Regular.ttf"
   name "Twinkle Star"
+  desc "Handwriting typeface with cursive and informal children’s lettering"
   homepage "https://fonts.google.com/specimen/Twinkle+Star"
 
   font "TwinkleStar-Regular.ttf"
