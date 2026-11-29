@@ -4,6 +4,7 @@ cask "font-masinahikan-dene" do
 
   url "https://www.languagegeek.com/font/MasinahikanDene.zip"
   name "Masinahikan Dene"
+  desc "Typeface for writing Dene languages in Canadian syllabics"
   homepage "https://www.languagegeek.com/font/fontdownload.html"
 
   font "MasinahikanDene_h.ttf"
