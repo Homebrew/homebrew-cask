@@ -29,4 +29,9 @@ cask "photocraft" do
   name "PhotoCraft"
   desc "Image editor"
   homepage "https://getartcraft.com/apps/photocraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
