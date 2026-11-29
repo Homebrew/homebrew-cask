@@ -6,6 +6,7 @@ cask "font-savate" do
       branch:    "main",
       only_path: "ofl/savate"
   name "Savate"
+  desc "Sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Savate"
 
   font "Savate-Italic[wght].ttf"
