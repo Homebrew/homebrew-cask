@@ -4,6 +4,7 @@ cask "font-sauce-code-pro-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/SourceCodePro.tar.xz"
   name "SauceCodePro Nerd Font (Source Code Pro)"
+  desc "Source Code Pro patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
