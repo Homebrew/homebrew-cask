@@ -6,6 +6,7 @@ cask "font-comic-relief" do
       branch:    "main",
       only_path: "ofl/comicrelief"
   name "Comic Relief"
+  desc "Rounded sans serif display typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Comic+Relief"
 
   font "ComicRelief-Bold.ttf"
