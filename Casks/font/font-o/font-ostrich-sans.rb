@@ -4,6 +4,7 @@ cask "font-ostrich-sans" do
 
   url "https://github.com/theleagueof/ostrich-sans/archive/refs/heads/master.tar.gz"
   name "Ostrich Sans"
+  desc "Tall condensed sans serif for display lettering"
   homepage "https://www.theleagueofmoveabletype.com/ostrich-sans"
 
   font "ostrich-sans-master/OstrichSans-Black.otf"
