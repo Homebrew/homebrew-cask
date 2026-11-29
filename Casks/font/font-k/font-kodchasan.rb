@@ -6,6 +6,7 @@ cask "font-kodchasan" do
       branch:    "main",
       only_path: "ofl/kodchasan"
   name "Kodchasan"
+  desc "Rounded sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Kodchasan"
 
   font "Kodchasan-Bold.ttf"
