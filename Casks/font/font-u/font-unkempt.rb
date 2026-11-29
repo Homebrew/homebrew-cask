@@ -6,6 +6,7 @@ cask "font-unkempt" do
       branch:    "main",
       only_path: "apache/unkempt"
   name "Unkempt"
+  desc "Display font"
   homepage "https://fonts.google.com/specimen/Unkempt"
 
   font "Unkempt-Bold.ttf"
