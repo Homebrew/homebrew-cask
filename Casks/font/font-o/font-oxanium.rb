@@ -4,6 +4,7 @@ cask "font-oxanium" do
 
   url "https://github.com/google/fonts/raw/main/ofl/oxanium/Oxanium%5Bwght%5D.ttf"
   name "Oxanium"
+  desc "Squarish sans serif display typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Oxanium"
 
   font "Oxanium[wght].ttf"
