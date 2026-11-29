@@ -4,6 +4,7 @@ cask "font-noto-color-emoji-compat-test" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notocoloremojicompattest/NotoColorEmojiCompatTest-Regular.ttf"
   name "Noto Color Emoji Compat Test"
+  desc "Colour emoji font for testing rendering compatibility"
   homepage "https://fonts.google.com/specimen/Noto+Color+Emoji+Compat+Test"
 
   font "NotoColorEmojiCompatTest-Regular.ttf"
