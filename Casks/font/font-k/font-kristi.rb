@@ -4,6 +4,7 @@ cask "font-kristi" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kristi/Kristi-Regular.ttf"
   name "Kristi"
+  desc "Handwritten typeface by Birgit Pulk"
   homepage "https://fonts.google.com/specimen/Kristi"
 
   font "Kristi-Regular.ttf"
