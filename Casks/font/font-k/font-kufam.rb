@@ -6,6 +6,7 @@ cask "font-kufam" do
       branch:    "main",
       only_path: "ofl/kufam"
   name "Kufam"
+  desc "Sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Kufam"
 
   font "Kufam-Italic[wght].ttf"
