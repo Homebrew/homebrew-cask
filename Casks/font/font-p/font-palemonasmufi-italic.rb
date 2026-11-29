@@ -4,6 +4,7 @@ cask "font-palemonasmufi-italic" do
 
   url "https://mufi.info/q.php?o=mufifontfiledownload&name=PalemMUFI-it.ttf"
   name "PalemonasMUFI Italic"
+  desc "Typeface for medieval European texts in italic"
   homepage "https://mufi.info/q.php?p=mufi/fonts/fontfamily/6"
 
   livecheck do
