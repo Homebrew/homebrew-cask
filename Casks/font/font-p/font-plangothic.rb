@@ -4,6 +4,7 @@ cask "font-plangothic" do
 
   url "https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project/releases/download/V#{version}/Plangothic-OTF-V#{version}.7z"
   name "Plangothic"
+  desc "Source Han Sans variant with extended coverage of CJK ideographs"
   homepage "https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic-Project"
 
   font "Plangothic-OTF-V#{version}/PlangothicP1-Regular.otf"
