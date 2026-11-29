@@ -6,6 +6,7 @@ cask "font-caudex" do
       branch:    "main",
       only_path: "ofl/caudex"
   name "Caudex"
+  desc "Venetian serif typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/Caudex"
 
   font "Caudex-Bold.ttf"
