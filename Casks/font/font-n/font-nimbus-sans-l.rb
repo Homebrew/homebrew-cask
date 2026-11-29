@@ -4,6 +4,7 @@ cask "font-nimbus-sans-l" do
 
   url "https://fontlibrary.org/assets/downloads/nimbus-sans-l/2c1b22cb6708de61d2051f12c90a024e/nimbus-sans-l.zip"
   name "Nimbus Sans L"
+  desc "Neo-grotesque sans serif from the URW family"
   homepage "https://fontlibrary.org/en/font/nimbus-sans-l"
 
   font "nimbus-sans-l/NimbusSanL-Bold.ttf"
