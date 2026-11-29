@@ -6,6 +6,7 @@ cask "font-libertinus-sans" do
       branch:    "main",
       only_path: "ofl/libertinussans"
   name "Libertinus Sans"
+  desc "Glyphic sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Libertinus+Sans"
 
   font "LibertinusSans-Bold.ttf"
