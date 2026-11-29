@@ -4,6 +4,7 @@ cask "font-delugia-complete" do
 
   url "https://github.com/adam7/delugia-code/releases/download/v#{version}/delugia-complete.zip"
   name "Delugia Code"
+  desc "Cascadia Code variant with ligatures and Nerd Fonts icons"
   homepage "https://github.com/adam7/delugia-code"
 
   font "delugia-complete/DelugiaComplete-Bold.ttf"
