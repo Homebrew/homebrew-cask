@@ -5,6 +5,7 @@ cask "font-tex-gyre-bonum" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/bonum/tg_bonum-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Bonum"
+  desc "Serif typeface based on URW Bookman"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/bonum"
 
   livecheck do
