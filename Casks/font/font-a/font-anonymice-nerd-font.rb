@@ -4,6 +4,7 @@ cask "font-anonymice-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/AnonymousPro.tar.xz"
   name "AnonymicePro Nerd Font (Anonymous Pro)"
+  desc "Anonymous Pro patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
