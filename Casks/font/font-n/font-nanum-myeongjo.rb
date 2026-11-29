@@ -6,6 +6,7 @@ cask "font-nanum-myeongjo" do
       branch:    "main",
       only_path: "ofl/nanummyeongjo"
   name "Nanum Myeongjo"
+  desc "Old-style serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Nanum+Myeongjo"
 
   font "NanumMyeongjo-Bold.ttf"
