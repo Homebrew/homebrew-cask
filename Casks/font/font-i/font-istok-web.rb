@@ -6,6 +6,7 @@ cask "font-istok-web" do
       branch:    "main",
       only_path: "ofl/istokweb"
   name "Istok Web"
+  desc "Rounded sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Istok+Web"
 
   font "IstokWeb-Bold.ttf"
