@@ -6,6 +6,7 @@ cask "font-noto-sans-devanagari-ui" do
       branch:    "main",
       only_path: "ofl/notosansdevanagariui"
   name "Noto Sans Devanagari UI"
+  desc "Sans serif interface typeface for Devanagari"
   homepage "https://fonts.google.com/noto/specimen/Noto+Sans+Devanagari"
 
   font "NotoSansDevanagariUI-Black.ttf"
