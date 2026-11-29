@@ -33,4 +33,9 @@ cask "cadcraft" do
   name "CADCraft"
   desc "Computer-aided design and drafting tool"
   homepage "https://github.com/storytold/cadcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
