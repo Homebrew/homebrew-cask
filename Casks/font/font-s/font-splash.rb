@@ -4,6 +4,7 @@ cask "font-splash" do
 
   url "https://github.com/google/fonts/raw/main/ofl/splash/Splash-Regular.ttf"
   name "Splash"
+  desc "Display script inspired by ink spatters from a ruling pen"
   homepage "https://fonts.google.com/specimen/Splash"
 
   font "Splash-Regular.ttf"
