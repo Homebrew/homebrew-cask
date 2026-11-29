@@ -6,6 +6,7 @@ cask "font-blinker" do
       branch:    "main",
       only_path: "ofl/blinker"
   name "Blinker"
+  desc "Squarish sans serif typeface by Juergen Huber"
   homepage "https://fonts.google.com/specimen/Blinker"
 
   font "Blinker-Black.ttf"
