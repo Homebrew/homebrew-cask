@@ -4,6 +4,7 @@ cask "font-isometra" do
 
   url "https://github.com/google/fonts/raw/main/ofl/isometra/Isometra-Regular.ttf"
   name "Isometra"
+  desc "Serif typeface by Ben Dunkle"
   homepage "https://fonts.google.com/specimen/Isometra"
 
   font "Isometra-Regular.ttf"
