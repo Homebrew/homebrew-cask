@@ -4,6 +4,7 @@ cask "font-headland-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/headlandone/HeadlandOne-Regular.ttf"
   name "Headland One"
+  desc "Venetian serif typeface by Gary Lonergan"
   homepage "https://fonts.google.com/specimen/Headland+One"
 
   font "HeadlandOne-Regular.ttf"
