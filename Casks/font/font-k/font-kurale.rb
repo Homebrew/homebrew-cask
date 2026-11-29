@@ -4,6 +4,7 @@ cask "font-kurale" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kurale/Kurale-Regular.ttf"
   name "Kurale"
+  desc "Old-style serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Kurale"
 
   font "Kurale-Regular.ttf"
