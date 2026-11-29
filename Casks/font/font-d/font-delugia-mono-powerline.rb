@@ -4,6 +4,7 @@ cask "font-delugia-mono-powerline" do
 
   url "https://github.com/adam7/delugia-code/releases/download/v#{version}/delugia-mono-powerline.zip"
   name "Delugia Code"
+  desc "Cascadia Mono variant with Powerline status line symbols"
   homepage "https://github.com/adam7/delugia-code"
 
   font "delugia-mono-powerline/DelugiaMonoPL-Bold.ttf"
