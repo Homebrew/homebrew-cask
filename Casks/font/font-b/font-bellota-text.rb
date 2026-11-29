@@ -6,6 +6,7 @@ cask "font-bellota-text" do
       branch:    "main",
       only_path: "ofl/bellotatext"
   name "Bellota Text"
+  desc "Humanist sans serif display typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Bellota+Text"
 
   font "BellotaText-Bold.ttf"
