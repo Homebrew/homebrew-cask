@@ -2,11 +2,11 @@ cask "gridcraft" do
   arch arm: "aarch64", intel: "x86_64"
   url_end = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.19.1"
-  sha256 arm:          "d50165e78b8e35abbe68aa7c6f36c290023dec650d8aa797ac2347a930f6c197",
-         intel:        "d50165e78b8e35abbe68aa7c6f36c290023dec650d8aa797ac2347a930f6c197",
-         arm64_linux:  "f2ffccb29d0b7c37053fc7bd06bffbf4e2907cb2df2e4f593cf1dfd051e0bd5e",
-         x86_64_linux: "5b1ce10ad6c7a2d389249dfd259010014a85fce1aa42c627fc4cda571671e221"
+  version "0.20.0"
+  sha256 arm:          "219bb77ca8dcd1a32d05db241c3ffef5dcfa263740c53dbdd44a235e4c59a098",
+         intel:        "219bb77ca8dcd1a32d05db241c3ffef5dcfa263740c53dbdd44a235e4c59a098",
+         arm64_linux:  "28444fb0f0ab3bc6e511abf53e15d38f442c53f1f77c740ea2d7c012deec34af",
+         x86_64_linux: "1dbbf8f11a7a3af6dff2b7d094107a26e2ff2a5014d5fb9a9553707c0f1d2235"
 
   on_macos do
     app "GridCraft.app"
