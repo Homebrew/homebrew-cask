@@ -6,6 +6,7 @@ cask "font-noto-serif-tamil" do
       branch:    "main",
       only_path: "ofl/notoseriftamil"
   name "Noto Serif Tamil"
+  desc "Serif typeface for Tamil"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Tamil"
 
   font "NotoSerifTamil-Italic[wdth,wght].ttf"
