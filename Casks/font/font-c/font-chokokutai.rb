@@ -4,6 +4,7 @@ cask "font-chokokutai" do
 
   url "https://github.com/google/fonts/raw/main/ofl/chokokutai/Chokokutai-Regular.ttf"
   name "Chokokutai"
+  desc "Display typeface for Japanese kana and Latin"
   homepage "https://fonts.google.com/specimen/Chokokutai"
 
   font "Chokokutai-Regular.ttf"
