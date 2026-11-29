@@ -6,6 +6,7 @@ cask "font-quattrocento-sans" do
       branch:    "main",
       only_path: "ofl/quattrocentosans"
   name "Quattrocento Sans"
+  desc "Humanist sans serif typeface by Impallari Type"
   homepage "https://fonts.google.com/specimen/Quattrocento+Sans"
 
   font "QuattrocentoSans-Bold.ttf"
