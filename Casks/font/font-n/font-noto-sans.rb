@@ -4,6 +4,7 @@ cask "font-noto-sans" do
 
   url "https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSans-v#{version}/NotoSans-v#{version}.zip"
   name "Noto Sans"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://notofonts.github.io/"
 
   livecheck do
