@@ -17,7 +17,7 @@ cask "irbis-zen" do
 
   auto_updates true
   conflicts_with cask: "zen"
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Zen.app"
 
