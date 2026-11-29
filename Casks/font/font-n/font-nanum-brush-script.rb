@@ -4,6 +4,7 @@ cask "font-nanum-brush-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/nanumbrushscript/NanumBrushScript-Regular.ttf"
   name "Nanum Brush Script"
+  desc "Handwritten typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Nanum+Brush+Script"
 
   font "NanumBrushScript-Regular.ttf"
