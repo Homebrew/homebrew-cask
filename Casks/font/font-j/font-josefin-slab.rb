@@ -6,6 +6,7 @@ cask "font-josefin-slab" do
       branch:    "main",
       only_path: "ofl/josefinslab"
   name "Josefin Slab"
+  desc "Geometric slab serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Josefin+Slab"
 
   font "JosefinSlab-Italic[wght].ttf"
