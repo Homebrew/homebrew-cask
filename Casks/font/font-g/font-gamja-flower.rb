@@ -4,6 +4,7 @@ cask "font-gamja-flower" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gamjaflower/GamjaFlower-Regular.ttf"
   name "Gamja Flower"
+  desc "Upright script typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Gamja+Flower"
 
   font "GamjaFlower-Regular.ttf"
