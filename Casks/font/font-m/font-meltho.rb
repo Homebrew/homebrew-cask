@@ -4,6 +4,7 @@ cask "font-meltho" do
 
   url "https://bethmardutho.org/wp-content/uploads/#{version.csv.second}/#{version.csv.third}/melthofonts-#{version.csv.first.major}.zip"
   name "Meltho Fonts"
+  desc "Collection of Syriac typefaces from Beth Mardutho"
   homepage "https://bethmardutho.org/meltho/"
 
   livecheck do
