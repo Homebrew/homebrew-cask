@@ -6,6 +6,7 @@ cask "font-libre-caslon-condensed" do
       branch:    "main",
       only_path: "ofl/librecasloncondensed"
   name "Libre Caslon Condensed"
+  desc "Serif font"
   homepage "https://fonts.google.com/specimen/Libre+Caslon+Condensed"
 
   font "LibreCaslonCondensed-Italic[wght].ttf"
