@@ -1,6 +1,6 @@
 cask "zentty" do
-  version "0.6.1"
-  sha256 "34067e2bc5e476e165466a567d9067f880365b6a51bfc472534bde8fc30fcaaa"
+  version "0.6.2"
+  sha256 "cf74a3aab82d0094bc46d89d16e77abf3efc8a5385b56301d40cd7dd7863ac46"
 
   url "https://github.com/dedene/zentty/releases/download/v#{version}/Zentty.dmg"
   name "Zentty"
