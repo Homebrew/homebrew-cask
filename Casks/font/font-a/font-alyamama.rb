@@ -4,6 +4,7 @@ cask "font-alyamama" do
 
   url "https://github.com/google/fonts/raw/main/ofl/alyamama/Alyamama%5Bwght%5D.ttf"
   name "Alyamama"
+  desc "Transitional serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Alyamama"
 
   font "Alyamama[wght].ttf"
