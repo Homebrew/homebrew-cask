@@ -4,6 +4,7 @@ cask "font-datatype" do
 
   url "https://github.com/google/fonts/raw/main/ofl/datatype/Datatype%5Bwdth%2Cwght%5D.ttf"
   name "Datatype"
+  desc "Monospaced typeface by Frank Tisellano"
   homepage "https://fonts.google.com/specimen/Datatype"
 
   font "Datatype[wdth,wght].ttf"
