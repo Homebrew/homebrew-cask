@@ -4,6 +4,7 @@ cask "font-noto-serif-old-uyghur" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifolduyghur/NotoSerifOldUyghur-Regular.ttf"
   name "Noto Serif Old Uyghur"
+  desc "Serif typeface for Old Uyghur"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Old+Uyghur"
 
   font "NotoSerifOldUyghur-Regular.ttf"
