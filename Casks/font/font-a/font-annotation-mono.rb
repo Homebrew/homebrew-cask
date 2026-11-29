@@ -4,6 +4,7 @@ cask "font-annotation-mono" do
 
   url "https://github.com/qwerasd205/AnnotationMono/releases/download/v#{version}/AnnotationMono_v#{version}.zip"
   name "Annotation Mono"
+  desc "Monospaced typeface for code and annotations"
   homepage "https://qwerasd205.github.io/AnnotationMono/"
 
   font "dist/otf/Black.otf"
