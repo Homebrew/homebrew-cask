@@ -6,6 +6,7 @@ cask "font-livvic" do
       branch:    "main",
       only_path: "ofl/livvic"
   name "Livvic"
+  desc "Humanist sans serif typeface by LV= and Jacques Le Bailly"
   homepage "https://fonts.google.com/specimen/Livvic"
 
   font "Livvic-Black.ttf"
