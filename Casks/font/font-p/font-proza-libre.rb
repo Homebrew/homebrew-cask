@@ -4,6 +4,7 @@ cask "font-proza-libre" do
 
   url "https://github.com/jasperdewaard/Proza-Libre/archive/refs/tags/#{version}.tar.gz"
   name "Proza Libre"
+  desc "Humanist sans serif typeface by Jasper de Waard"
   homepage "https://github.com/jasperdewaard/Proza-Libre"
 
   font "Proza-Libre-#{version}/Fonts/ProzaLibre-Bold.ttf"
