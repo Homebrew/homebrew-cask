@@ -4,6 +4,7 @@ cask "font-della-respira" do
 
   url "https://github.com/google/fonts/raw/main/ofl/dellarespira/DellaRespira-Regular.ttf"
   name "Della Respira"
+  desc "Serif typeface by Nathan Willis"
   homepage "https://fonts.google.com/specimen/Della+Respira"
 
   font "DellaRespira-Regular.ttf"
