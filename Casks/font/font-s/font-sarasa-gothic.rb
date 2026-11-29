@@ -8,6 +8,7 @@ cask "font-sarasa-gothic" do
   name "更紗黑體"
   name "更紗ゴシック"
   name "사라사고딕"
+  desc "Sans serif and coding typefaces for Chinese, Japanese and Korean"
   homepage "https://github.com/be5invis/Sarasa-Gothic"
 
   font "Sarasa-SuperTTC.ttc"
