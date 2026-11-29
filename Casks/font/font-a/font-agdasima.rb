@@ -6,6 +6,7 @@ cask "font-agdasima" do
       branch:    "main",
       only_path: "ofl/agdasima"
   name "Agdasima"
+  desc "Humanist sans serif typeface by The DocRepair Project and Patric King"
   homepage "https://fonts.google.com/specimen/Agdasima"
 
   font "Agdasima-Bold.ttf"
