@@ -6,6 +6,7 @@ cask "font-gupter" do
       branch:    "main",
       only_path: "ofl/gupter"
   name "Gupter"
+  desc "Transitional serif typeface by Octavio Pardo"
   homepage "https://fonts.google.com/specimen/Gupter"
 
   font "Gupter-Bold.ttf"
