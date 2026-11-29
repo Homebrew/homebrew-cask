@@ -6,6 +6,7 @@ cask "font-rufina" do
       branch:    "main",
       only_path: "ofl/rufina"
   name "Rufina"
+  desc "Didone serif typeface by Martin Sommaruga"
   homepage "https://fonts.google.com/specimen/Rufina"
 
   font "Rufina-Bold.ttf"
