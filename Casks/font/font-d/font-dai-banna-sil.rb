@@ -6,6 +6,7 @@ cask "font-dai-banna-sil" do
       branch:    "main",
       only_path: "ofl/daibannasil"
   name "Dai Banna SIL"
+  desc "Serif typeface for New Tai Lue and Latin"
   homepage "https://fonts.google.com/specimen/Dai+Banna+SIL"
 
   font "DaiBannaSIL-Bold.ttf"
