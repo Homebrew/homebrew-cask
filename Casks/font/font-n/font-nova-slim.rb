@@ -4,6 +4,7 @@ cask "font-nova-slim" do
 
   url "https://github.com/google/fonts/raw/main/ofl/novaslim/NovaSlim.ttf"
   name "Nova Slim"
+  desc "Display typeface by Wojciech Kalinowski"
   homepage "https://fonts.google.com/specimen/Nova+Slim"
 
   font "NovaSlim.ttf"
