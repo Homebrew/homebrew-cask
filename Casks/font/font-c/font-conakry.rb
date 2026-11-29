@@ -4,6 +4,7 @@ cask "font-conakry" do
 
   url "https://www.evertype.com/fonts/nko/ConakryFont.zip"
   name "Conakry"
+  desc "Typeface for the N’Ko script"
   homepage "https://www.evertype.com/fonts/nko/"
 
   font "ConakryFont/Conakry.ttf"
