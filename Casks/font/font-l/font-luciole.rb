@@ -4,6 +4,7 @@ cask "font-luciole" do
 
   url "https://luciole-vision.com/fonts/Luciole.zip"
   name "Luciole"
+  desc "Typeface designed for readers with low vision"
   homepage "https://luciole-vision.com/en/"
 
   font "Luciole/Luciole-Bold.ttf"
