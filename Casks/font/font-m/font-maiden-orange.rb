@@ -4,6 +4,7 @@ cask "font-maiden-orange" do
 
   url "https://github.com/google/fonts/raw/main/apache/maidenorange/MaidenOrange-Regular.ttf"
   name "Maiden Orange"
+  desc "Serif font"
   homepage "https://fonts.google.com/specimen/Maiden+Orange"
 
   font "MaidenOrange-Regular.ttf"
