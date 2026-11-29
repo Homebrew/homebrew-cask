@@ -6,6 +6,7 @@ cask "font-libertinus-serif" do
       branch:    "main",
       only_path: "ofl/libertinusserif"
   name "Libertinus Serif"
+  desc "Transitional serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Libertinus+Serif"
 
   font "LibertinusSerif-Bold.ttf"
