@@ -6,6 +6,7 @@ cask "font-sorts-mill-goudy" do
       branch:    "main",
       only_path: "ofl/sortsmillgoudy"
   name "Sorts Mill Goudy"
+  desc "Old-style serif typeface by Barry Schwartz"
   homepage "https://fonts.google.com/specimen/Sorts+Mill+Goudy"
 
   font "SortsMillGoudy-Italic.ttf"
