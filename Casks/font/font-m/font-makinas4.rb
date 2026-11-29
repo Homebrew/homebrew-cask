@@ -5,6 +5,7 @@ cask "font-makinas4" do
 
   url "https://moji-waku.com/download/makinas4.zip"
   name "Makinas 4"
+  desc "Japanese display family with straight, angular pen strokes"
   homepage "https://moji-waku.com/makinas/index.html"
 
   font "makinas4/Makinas-4-Flat.otf"
