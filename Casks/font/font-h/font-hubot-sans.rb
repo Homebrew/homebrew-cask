@@ -4,6 +4,7 @@ cask "font-hubot-sans" do
 
   url "https://github.com/github/hubot-sans/releases/download/v#{version}/Hubot-Sans.zip"
   name "Hubot-Sans"
+  desc "Grotesque sans serif typeface"
   homepage "https://github.com/github/hubot-sans"
 
   font "Hubot Sans/OTF/HubotSans-Black.otf"
