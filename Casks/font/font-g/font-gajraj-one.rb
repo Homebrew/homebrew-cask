@@ -4,6 +4,7 @@ cask "font-gajraj-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gajrajone/GajrajOne-Regular.ttf"
   name "Gajraj One"
+  desc "Display typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Gajraj+One"
 
   font "GajrajOne-Regular.ttf"
