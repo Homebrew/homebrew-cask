@@ -4,6 +4,7 @@ cask "font-lilex-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Lilex.tar.xz"
   name "Lilex Nerd Font (Lilex)"
+  desc "Lilex patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do
