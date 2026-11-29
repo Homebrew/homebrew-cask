@@ -6,6 +6,7 @@ cask "font-mukta" do
       branch:    "main",
       only_path: "ofl/mukta"
   name "Mukta"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Mukta"
 
   font "Mukta-Bold.ttf"
