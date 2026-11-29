@@ -4,6 +4,7 @@ cask "font-leland" do
 
   url "https://github.com/MuseScoreFonts/Leland/archive/refs/tags/v#{version}.tar.gz"
   name "Leland"
+  desc "Music notation font for engraving scores in MuseScore"
   homepage "https://github.com/MuseScoreFonts/Leland"
 
   font "Leland-#{version}/Leland.otf"
