@@ -21,6 +21,7 @@ cask "stablebar" do
   uninstall quit: "org.stablebar.app"
 
   zap trash: [
+    "~/Library/Application Support/StableBar",
     "~/Library/Caches/org.stablebar.app",
     "~/Library/Caches/org.stablebar.app.sparkle",
     "~/Library/Caches/StableBar",
