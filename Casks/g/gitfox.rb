@@ -1,6 +1,6 @@
 cask "gitfox" do
-  version "5.4.3,12621"
-  sha256 "a40cd5278f65182a55abb1b323b2da74103ee74b7b721e910a015a788f6860a4"
+  version "5.4.4,12624"
+  sha256 "c432e4da688e24913a202ab819fbce23944e9f3ce14a38f4fa575de5dfc31d74"
 
   url "https://update.gitfox.app/builds/retail/#{version.csv.second}/Gitfox.#{version.csv.second}.zip"
   name "Gitfox"
