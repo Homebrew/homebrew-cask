@@ -2,11 +2,11 @@ cask "pdfcraft" do
   arch arm: "aarch64", intel: "x86_64"
   url_end = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.22.0"
-  sha256 arm:          "ad45ca52a793c7cda1bae1acb6757b5ee12f07bfaec22ce4344e5e5460340634",
-         intel:        "ad45ca52a793c7cda1bae1acb6757b5ee12f07bfaec22ce4344e5e5460340634",
-         arm64_linux:  "7ede1c280a5b27e9ae32523fe79de4aeb7d8f42f15fbc8b8569719ddbef9fa9d",
-         x86_64_linux: "771f61b07aaf8cc17e73cb1f93fbe88526f27b0aa82ff32d0710e2c375f49248"
+  version "0.23.0"
+  sha256 arm:          "e84c017796a4cfd48b4a6392ce20fe18742b8ccb9789c73cabf56d50d4fcab9e",
+         intel:        "e84c017796a4cfd48b4a6392ce20fe18742b8ccb9789c73cabf56d50d4fcab9e",
+         arm64_linux:  "f6d431330c56c5e9f796810a0ee78fee4fc30b13256aeb41eea6fd57ecd13816",
+         x86_64_linux: "c5d3474aa214213c480deab0f611670789317b22dc308c1778037455fa68dfaa"
 
   on_macos do
     app "PdfCraft.app"
