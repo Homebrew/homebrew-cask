@@ -176,10 +176,10 @@ jobs:
 
   test:
     name: ${{ matrix.name }}
-    needs: [tap_syntax, setup_runners]
+    needs: setup_runners
     if: >-
-      !cancelled() && needs.tap_syntax.result == 'success' &&
-      needs.setup_runners.result == 'success' && fromJson(needs.setup_runners.outputs.runners_present)
+      !cancelled() && needs.setup_runners.result == 'success' &&
+      fromJson(needs.setup_runners.outputs.runners_present)
     runs-on: ${{ matrix.runner }}
     container: ${{ matrix.container || null }}
     strategy:
