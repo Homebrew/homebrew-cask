@@ -1,5 +1,5 @@
 cask "youdaodict" do
-  version "11.3.27,1091"
+  version "11.3.30,1096"
   sha256 :no_check
 
   url "https://codown.youdao.com/cidian/download/MacDict.dmg",
