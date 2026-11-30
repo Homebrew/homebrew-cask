@@ -3,10 +3,10 @@ cask "hoppscotch" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "26.11.0-0"
-  sha256 arm:          "2406ede18fc41d6004d4982e1cf16e5810276d486dabe2a014710e8ae5380acd",
-         intel:        "16c2fb6ccfc44ff26870e0e960062592f80e41eb2f107924b3bdfc5abd058868",
-         x86_64_linux: "d0f3581a7e110e861d77f7cfdf75fec8f7eb7df0f9f58ec5ef6cdbbfab486e90"
+  version "26.11.1-0"
+  sha256 arm:          "527420312273685b7c0b9b0abeb14ada695cf1b28ceed3ab85f28cfc8c6c6ac6",
+         intel:        "97db4984d6b403edc7834121c50940044d688e46289e4117b1ab8e629d6de77f",
+         x86_64_linux: "a47419f8aa7388e6d56998c498ec257be699ef239ffad1539050a5be15b15609"
 
   on_macos do
     app "Hoppscotch.app"
