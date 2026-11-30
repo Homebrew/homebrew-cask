@@ -22,6 +22,7 @@ cask "zap" do
 
   zap trash: [
     "~/Library/Application Support/ZAP",
+    "~/Library/Preferences/org.zaproxy.addon.plist",
     "~/Library/Preferences/org.zaproxy.zap.plist",
   ]
 end
