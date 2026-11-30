@@ -1,6 +1,6 @@
 cask "adobe-acrobat-reader" do
-  version "26.001.21662"
-  sha256 "21821609bea4210e54b1844a1129cdafccea21f6d6d3d0797808f92e357d5705"
+  version "26.003.22110"
+  sha256 "8dff728db4c8fa1e1c18617a7b5166f1367098243e4e7668c42f3c87f8832734"
 
   url "https://ardownload2.adobe.com/pub/adobe/reader/mac/AcrobatDC/#{version.no_dots}/AcroRdrDC_#{version.no_dots}_MUI.dmg"
   name "Adobe Acrobat Reader"
@@ -8,7 +8,7 @@ cask "adobe-acrobat-reader" do
   homepage "https://www.adobe.com/acrobat/pdf-reader.html"
 
   livecheck do
-    url "https://rdc.adobe.io/reader/products?lang=en&site=landing&os=Mac%20OS%2012.0&api_key=dc-get-adobereader-cdn"
+    url "https://rdc.adobe.io/reader/products?lang=en&site=landing&os=Mac%20OS%2015.0&api_key=dc-get-adobereader-cdn"
     strategy :json do |json|
       json.dig("products", "reader").map { |product| product["version"] }
     end
