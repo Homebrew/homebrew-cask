@@ -1,6 +1,6 @@
 cask "bome-network" do
-  version "1.7.0"
-  sha256 "0c2f6d336c227f1dfcc9c6db88e8daa2de7503f3931fae0868f06630d3215ce3"
+  version "1.8.0"
+  sha256 "96698d2a461309f7f78fb7f975918c815a8da16f5f2eab575df8d72cdd6422d6"
 
   url "https://download.bome.com/BomeNet#{version}_macOS.dmg"
   name "Bome Network"
