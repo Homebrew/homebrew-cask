@@ -1,6 +1,6 @@
 cask "volume-control" do
-  version "2.7.1"
-  sha256 "9e3f755bc08e41c93c77fe052c64cebb627f3c8351ad74ef176287226fdab929"
+  version "2.8.1"
+  sha256 "3e89d34d8161827367dda29cf416e9f59944ec3881c1821764422820562a98e8"
 
   url "https://github.com/alberti42/Volume-Control/releases/download/v#{version}/VolumeControl.zip"
   name "Volume Control"
