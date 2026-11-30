@@ -4,16 +4,18 @@ cask "opencode-desktop" do
                                    linux: on_arch_conditional(arm: "arm64", intel: "x86_64")
   url_ext = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.4.2"
-  sha256 arm:          "e7bd4ab50d5c870e5eec5f0d57effee94ae54e0f76ac86502f20ed41ff3e39a7",
-         intel:        "34a1721631303d621c09c8254841d8b6ecacea2ca8f340e9dc0e347dfe86dc66",
-         arm64_linux:  "ebc8d057d9cdaf17d51a3b813529e3afcdc6fbb5cf46b0938fb362e492a20c60",
-         x86_64_linux: "b42c238487bdd08ee551d08053e6a5a765bd7bec65f7ca899fec66464bd0fb2b"
+  version "2.4.3"
+  sha256 arm:          "b2a2b4d9999e2ad8d969e748bf36d678736afc03a7d4020e720d9d3a649d64c6",
+         intel:        "c29cfd39e56c32a3623d0b3615a41c711e50ebb3cc02af8c2e8f117fa52015b8",
+         arm64_linux:  "45f5d19063c1976bcf01816c85a7a1bf557c928a1bba9c54744c0e524425698e",
+         x86_64_linux: "39a7869dbfc6501595f05940da96a4d7a5312fd32d52e433779f944e9a99d059"
 
   on_macos do
     depends_on macos: :ventura
 
     app "OpenCode.app"
+
+    uninstall quit: "ai.opencode.desktop"
 
     zap trash: [
       "~/Library/Application Support/ai.opencode.desktop",
