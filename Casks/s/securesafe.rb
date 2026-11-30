@@ -1,6 +1,6 @@
 cask "securesafe" do
-  version "2.25.0"
-  sha256 "d3f813723e48e49f56f097095bf6de35215b399939e1ece09c82df5ce6bb68f8"
+  version "2.25.4"
+  sha256 "95dcdded370eab5a222ea7944dc6a452ff6319caf3f283a26c274f27f775e605"
 
   url "https://app.securesafe.com/app/download/securesafe-#{version}.pkg"
   name "SecureSafe"
