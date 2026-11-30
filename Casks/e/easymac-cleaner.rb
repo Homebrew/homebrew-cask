@@ -1,6 +1,6 @@
 cask "easymac-cleaner" do
-  version "1.7.3"
-  sha256 "4d0109f814b701a898fa2eacd549b2494d076be24a6934da13e529a6a0c628fb"
+  version "1.7.4"
+  sha256 "aaa7e327f1e2c8018ddf7bf74841b22548b03f903adaa67d8485769240e3c018"
 
   url "https://updates.martiancat.space/cleaner/EasyMacCleaner-#{version}.zip"
   name "EasyMac Cleaner"
