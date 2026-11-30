@@ -1,6 +1,6 @@
 cask "fantastical" do
-  version "4.2.4"
-  sha256 "3a32c77d017575c04ea9d3ae653106556a5fdea1429a4e5849b9f0193773d5cd"
+  version "4.2.5"
+  sha256 "8826b3c2e4cf5b4e8822a84f14605a3a477c40fa091bb60c4110ec8819f02855"
 
   url "https://cdn.flexibits.com/Fantastical_#{version}.zip"
   name "Fantastical"
