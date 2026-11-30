@@ -3,10 +3,10 @@ cask "hoppscotch-selfhost" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "26.11.0-0"
-  sha256 arm:          "886d70b2f3d130b2ee1018042f41d22ea4a4e6aaaaccba177d641993a33f66f1",
-         intel:        "fc747043b50322057e2533b4843b076985f0d5275d0d3e323489eb1c505dcc73",
-         x86_64_linux: "1b393e3a09ed94deeeda7cea37952baccf66b27d40e91ad624f30a09b217f78d"
+  version "26.11.1-0"
+  sha256 arm:          "0437a43385f84134e394cb40f66a9774f4fe049b2711d48a0781fad6ca137aa1",
+         intel:        "af9eb670236e1dc275109dfc5f3f302a8023781fbf861d53f26ee05c46e73939",
+         x86_64_linux: "79816b0279dcfe28056f8b4644a72e35901d8047764693cf904a1547f0ceb8a2"
 
   on_macos do
     app "Hoppscotch.app"
