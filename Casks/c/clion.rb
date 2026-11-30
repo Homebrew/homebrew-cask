@@ -1,9 +1,9 @@
 cask "clion" do
   arch arm: "-aarch64"
 
-  version "2026.3.0.2,263.7307.347"
-  sha256 arm:   "5affedbb379b512312698e42d04a01a2bd68416a319dc7daa482c4fd21614a70",
-         intel: "faa64a02b5bede83b2ca01193a3d24578b291299dc41282e2b1ea4f72a5c51a9"
+  version "2026.3.0.3,263.7307.368"
+  sha256 arm:   "676c5cd7c9a8adf51023926ed5185f87fd96fa1bb4e21c2fca83df41b971a3d5",
+         intel: "36386bb335f71c85ff7cd264bd587cf5bf136e82852657948645d0d0f0bdb737"
 
   url "https://download.jetbrains.com/cpp/CLion-#{version.csv.first}#{arch}.dmg"
   name "CLion"
