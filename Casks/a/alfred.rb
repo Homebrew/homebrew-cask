@@ -1,6 +1,6 @@
 cask "alfred" do
-  version "6.0.3,3225"
-  sha256 "3d7484ceebae9dd5acd2f842f406cb4050e62eb8366987974c9c47762717d741"
+  version "6.0.4,3236"
+  sha256 "3762e5bed49f4ef87e1fa33ef72e961bd9f4ef7b1360c3392804c6673225489d"
 
   url "https://cachefly.alfredapp.com/Alfred_#{version.csv.first}_#{version.csv.second}.dmg"
   name "Alfred"
