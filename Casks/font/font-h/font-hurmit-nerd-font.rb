@@ -4,6 +4,7 @@ cask "font-hurmit-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Hermit.tar.xz"
   name "Hurmit Nerd Font (Hermit)"
+  desc "Hermit patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

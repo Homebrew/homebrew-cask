@@ -4,6 +4,7 @@ cask "font-londrina-shadow" do
 
   url "https://github.com/google/fonts/raw/main/ofl/londrinashadow/LondrinaShadow-Regular.ttf"
   name "Londrina Shadow"
+  desc "Shaded display typeface by Marcelo Magalhães"
   homepage "https://fonts.google.com/specimen/Londrina+Shadow"
 
   font "LondrinaShadow-Regular.ttf"

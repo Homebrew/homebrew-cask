@@ -4,6 +4,7 @@ cask "font-noto-sans-brahmi" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosansbrahmi/NotoSansBrahmi-Regular.ttf"
   name "Noto Sans Brahmi"
+  desc "Sans serif typeface for Brahmi"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Brahmi"
 
   font "NotoSansBrahmi-Regular.ttf"

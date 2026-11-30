@@ -4,6 +4,7 @@ cask "font-genjyuugothic" do
 
   url "https://ftp.iij.ad.jp/pub/osdn.jp/users/8/8642/genjyuugothic-#{version}.zip"
   name "Gen Jyuu Gothic"
+  desc "Rounded Japanese sans serif derived from Source Han Sans"
   homepage "http://jikasei.me/font/genjyuu/"
 
   livecheck do

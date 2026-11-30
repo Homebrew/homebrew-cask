@@ -4,6 +4,7 @@ cask "font-kenia" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kenia/Kenia-Regular.ttf"
   name "Kenia"
+  desc "Stencil typeface by Julia Petretta"
   homepage "https://fonts.google.com/specimen/Kenia"
 
   font "Kenia-Regular.ttf"

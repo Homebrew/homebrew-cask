@@ -4,6 +4,7 @@ cask "font-foundation-icons" do
 
   url "https://zurb.com/playground/uploads/upload/upload/288/foundation-icons.zip"
   name "Foundation Icons"
+  desc "Webfont of interface symbols for the Foundation framework"
   homepage "https://zurb.com/playground/foundation-icon-fonts-3"
 
   font "foundation-icons/foundation-icons.ttf"

@@ -4,6 +4,7 @@ cask "font-hurricane" do
 
   url "https://github.com/google/fonts/raw/main/ofl/hurricane/Hurricane-Regular.ttf"
   name "Hurricane"
+  desc "Brush script with sweeping strokes"
   homepage "https://fonts.google.com/specimen/Hurricane"
 
   font "Hurricane-Regular.ttf"

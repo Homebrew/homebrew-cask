@@ -4,6 +4,7 @@ cask "font-ligature-symbols" do
 
   url "https://kudakurage.com/ligature_symbols/LigatureSymbols.zip"
   name "Ligature Symbols"
+  desc "Icon font that turns text labels into symbols using ligatures"
   homepage "https://kudakurage.com/ligature_symbols/"
 
   livecheck do

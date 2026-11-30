@@ -6,6 +6,7 @@ cask "font-literata" do
       branch:    "main",
       only_path: "ofl/literata"
   name "Literata"
+  desc "Transitional serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Literata"
 
   font "Literata-Italic[opsz,wght].ttf"

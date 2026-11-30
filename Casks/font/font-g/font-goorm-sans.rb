@@ -4,6 +4,7 @@ cask "font-goorm-sans" do
 
   url "https://statics.goorm.io/fonts/goorm-sans/goorm-sans-#{version}.zip"
   name "goorm Sans"
+  desc "Korean sans serif typeface from goorm"
   homepage "https://goorm-sans.goorm.io/"
 
   livecheck do

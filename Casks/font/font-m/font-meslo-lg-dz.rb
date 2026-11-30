@@ -4,6 +4,7 @@ cask "font-meslo-lg-dz" do
 
   url "https://github.com/andreberg/Meslo-Font/raw/master/dist/v#{version}/Meslo%20LG%20DZ%20v#{version}.zip"
   name "Meslo LG DZ"
+  desc "Menlo-derived programming typeface with dotted zeros"
   homepage "https://github.com/andreberg/Meslo-Font"
 
   font "Meslo LG DZ v#{version}/MesloLGLDZ-Bold.ttf"

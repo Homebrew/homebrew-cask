@@ -4,6 +4,7 @@ cask "font-vibes" do
 
   url "https://github.com/google/fonts/raw/main/ofl/vibes/Vibes-Regular.ttf"
   name "Vibes"
+  desc "Display typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Vibes"
 
   font "Vibes-Regular.ttf"

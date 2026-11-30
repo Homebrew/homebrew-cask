@@ -6,6 +6,7 @@ cask "font-abeezee" do
       branch:    "main",
       only_path: "ofl/abeezee"
   name "ABeeZee"
+  desc "Sans serif designed for children learning to read and write"
   homepage "https://fonts.google.com/specimen/ABeeZee"
 
   font "ABeeZee-Italic.ttf"

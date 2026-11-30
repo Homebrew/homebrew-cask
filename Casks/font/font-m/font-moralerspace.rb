@@ -4,6 +4,7 @@ cask "font-moralerspace" do
 
   url "https://github.com/yuru7/moralerspace/releases/download/v#{version}/Moralerspace_v#{version}.zip"
   name "Moralerspace"
+  desc "Japanese programming typeface combining Monaspace and IBM Plex Sans JP"
   homepage "https://github.com/yuru7/moralerspace"
 
   font "Moralerspace_v#{version}/MoralerspaceArgon-Bold.ttf"

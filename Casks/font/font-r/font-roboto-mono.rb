@@ -6,6 +6,7 @@ cask "font-roboto-mono" do
       branch:    "main",
       only_path: "ofl/robotomono"
   name "Roboto Mono"
+  desc "Monospaced typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Roboto+Mono"
 
   font "RobotoMono-Italic[wght].ttf"

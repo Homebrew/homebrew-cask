@@ -4,6 +4,7 @@ cask "font-gentium" do
 
   url "https://github.com/silnrsi/font-gentium/releases/download/v#{version}/Gentium-#{version}.zip"
   name "Gentium"
+  desc "Serif typeface for Latin, Cyrillic and Greek"
   homepage "https://software.sil.org/gentium/"
 
   font "Gentium-#{version}/Gentium-Bold.ttf"

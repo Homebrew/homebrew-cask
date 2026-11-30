@@ -4,6 +4,7 @@ cask "font-ioskeley-mono-term-nerd-font" do
 
   url "https://github.com/ahatem/IoskeleyMono/releases/download/v#{version}/IoskeleyMono-Term-NerdFont.zip"
   name "Ioskeley Mono Term Nerd Font"
+  desc "Iosevka-based terminal typeface with Nerd Fonts icons"
   homepage "https://github.com/ahatem/IoskeleyMono"
 
   livecheck do

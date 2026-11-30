@@ -4,6 +4,7 @@ cask "font-londrina-sketch" do
 
   url "https://github.com/google/fonts/raw/main/ofl/londrinasketch/LondrinaSketch-Regular.ttf"
   name "Londrina Sketch"
+  desc "Distressed display typeface by Marcelo Magalhães"
   homepage "https://fonts.google.com/specimen/Londrina+Sketch"
 
   font "LondrinaSketch-Regular.ttf"

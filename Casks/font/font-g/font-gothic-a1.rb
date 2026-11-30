@@ -6,6 +6,7 @@ cask "font-gothic-a1" do
       branch:    "main",
       only_path: "ofl/gothica1"
   name "Gothic A1"
+  desc "Humanist sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Gothic+A1"
 
   font "GothicA1-Black.ttf"

@@ -6,6 +6,7 @@ cask "font-taviraj" do
       branch:    "main",
       only_path: "ofl/taviraj"
   name "Taviraj"
+  desc "Modern-face serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Taviraj"
 
   font "Taviraj-Black.ttf"

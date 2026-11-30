@@ -6,6 +6,7 @@ cask "font-tajawal" do
       branch:    "main",
       only_path: "ofl/tajawal"
   name "Tajawal"
+  desc "Humanist sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Tajawal"
 
   font "Tajawal-Black.ttf"

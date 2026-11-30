@@ -6,6 +6,7 @@ cask "font-ropa-sans" do
       branch:    "main",
       only_path: "ofl/ropasans"
   name "Ropa Sans"
+  desc "Humanist sans serif typeface by Botjo Nikoltchev"
   homepage "https://fonts.google.com/specimen/Ropa+Sans"
 
   font "RopaSans-Italic.ttf"

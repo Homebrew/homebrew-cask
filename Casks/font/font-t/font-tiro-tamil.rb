@@ -6,6 +6,7 @@ cask "font-tiro-tamil" do
       branch:    "main",
       only_path: "ofl/tirotamil"
   name "Tiro Tamil"
+  desc "Transitional serif typeface for Tamil and Latin"
   homepage "https://fonts.google.com/specimen/Tiro+Tamil"
 
   font "TiroTamil-Italic.ttf"

@@ -4,6 +4,7 @@ cask "font-rakkas" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rakkas/Rakkas-Regular.ttf"
   name "Rakkas"
+  desc "Venetian serif display typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Rakkas"
 
   font "Rakkas-Regular.ttf"

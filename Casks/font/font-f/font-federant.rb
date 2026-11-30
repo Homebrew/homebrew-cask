@@ -4,6 +4,7 @@ cask "font-federant" do
 
   url "https://github.com/google/fonts/raw/main/ofl/federant/Federant-Regular.ttf"
   name "Federant"
+  desc "Display typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Federant"
 
   font "Federant-Regular.ttf"

@@ -4,6 +4,7 @@ cask "transmission-remote-gui" do
 
   url "https://github.com/transmission-remote-gui/transgui/releases/download/v#{version}/transgui-#{version}.dmg"
   name "Transmission Remote GUI"
+  desc "Graphical client for managing a remote Transmission BitTorrent daemon"
   homepage "https://github.com/transmission-remote-gui/transgui"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check

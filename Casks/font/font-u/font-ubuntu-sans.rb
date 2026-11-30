@@ -6,6 +6,7 @@ cask "font-ubuntu-sans" do
       branch:    "main",
       only_path: "ufl/ubuntusans"
   name "Ubuntu Sans"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Ubuntu+Sans"
 
   font "UbuntuSans-Italic[wdth,wght].ttf"

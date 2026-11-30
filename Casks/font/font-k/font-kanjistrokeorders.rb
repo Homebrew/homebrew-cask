@@ -4,6 +4,7 @@ cask "font-kanjistrokeorders" do
 
   url "https://drive.google.com/uc?export=download&id=#{version.csv.second}"
   name "KanjiStrokeOrders"
+  desc "Japanese typeface that numbers the strokes of kanji and kana"
   homepage "https://sites.google.com/site/nihilistorguk/"
 
   livecheck do

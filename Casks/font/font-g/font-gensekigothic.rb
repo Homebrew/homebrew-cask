@@ -4,6 +4,7 @@ cask "font-gensekigothic" do
 
   url "https://github.com/ButTaiwan/genseki-font/releases/download/v#{version}/GenSekiGothic#{version.major}-ttc.zip"
   name "GenSekiGothic"
+  desc "East Asian Gothic typeface derived from Source Han Sans"
   homepage "https://github.com/ButTaiwan/genseki-font"
 
   font "GenSekiGothic#{version.major}-B.ttc"

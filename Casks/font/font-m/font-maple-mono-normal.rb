@@ -4,6 +4,7 @@ cask "font-maple-mono-normal" do
 
   url "https://github.com/subframe7536/Maple-font/releases/download/v#{version}/MapleMonoNormal-Variable.zip"
   name "Maple Mono Normal"
+  desc "Coding font with conventional letterforms featuring programming ligatures"
   homepage "https://font.subf.dev/en/"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-azonix" do
 
   url "https://dl.dafont.com/dl/?f=azonix"
   name "Azonix"
+  desc "Geometric display typeface with uppercase letters"
   homepage "https://www.dafont.com/azonix.font"
 
   font "Azonix.otf"

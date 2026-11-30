@@ -4,6 +4,7 @@ cask "font-sriracha" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sriracha/Sriracha-Regular.ttf"
   name "Sriracha"
+  desc "Handwritten typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Sriracha"
 
   font "Sriracha-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-varela-round" do
 
   url "https://github.com/google/fonts/raw/main/ofl/varelaround/VarelaRound-Regular.ttf"
   name "Varela Round"
+  desc "Rounded sans serif typeface by Joe Prince"
   homepage "https://fonts.google.com/specimen/Varela+Round"
 
   font "VarelaRound-Regular.ttf"

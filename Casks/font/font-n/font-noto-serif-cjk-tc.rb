@@ -4,6 +4,7 @@ cask "font-noto-serif-cjk-tc" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Serif#{version}/10_NotoSerifCJKtc.zip"
   name "Noto Serif CJK TC"
+  desc "Serif typeface for Traditional Chinese"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Serif"
 
   livecheck do

@@ -6,6 +6,7 @@ cask "font-spectral-sc" do
       branch:    "main",
       only_path: "ofl/spectralsc"
   name "Spectral SC"
+  desc "Transitional serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Spectral+SC"
 
   font "SpectralSC-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-dotgothic16" do
 
   url "https://github.com/google/fonts/raw/main/ofl/dotgothic16/DotGothic16-Regular.ttf"
   name "DotGothic16"
+  desc "Glyphic sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/DotGothic16"
 
   font "DotGothic16-Regular.ttf"

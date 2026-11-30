@@ -4,6 +4,7 @@ cask "font-oppo-sans" do
 
   url "https://openfs.oppomobile.com/open/oop/#{version.csv.second}/#{version.csv.third}/#{version.csv.fourth}.zip"
   name "OPPO Sans"
+  desc "Sans serif typeface developed for OPPO devices"
   homepage "https://open.oppomobile.com/new/developmentDoc/info?id=13223"
 
   livecheck do

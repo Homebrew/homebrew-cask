@@ -4,6 +4,7 @@ cask "font-myricam" do
 
   url "https://github.com/tomokuni/Myrica/archive/refs/tags/#{version}.tar.gz"
   name "MyricaM"
+  desc "Japanese programming typeface from the Myrica family"
   homepage "https://myrica.estable.jp/"
 
   font "Myrica-#{version}/MyricaM.TTC"

@@ -6,6 +6,7 @@ cask "font-source-code-pro" do
       branch:    "main",
       only_path: "ofl/sourcecodepro"
   name "Source Code Pro"
+  desc "Monospaced Adobe typeface designed for coding"
   homepage "https://fonts.google.com/specimen/Source+Code+Pro"
 
   font "SourceCodePro-Italic[wght].ttf"

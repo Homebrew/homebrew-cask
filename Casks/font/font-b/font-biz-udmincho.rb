@@ -6,6 +6,7 @@ cask "font-biz-udmincho" do
       branch:    "main",
       only_path: "ofl/bizudmincho"
   name "BIZ UDMincho"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/BIZ+UDMincho"
 
   font "BIZUDMincho-Bold.ttf"

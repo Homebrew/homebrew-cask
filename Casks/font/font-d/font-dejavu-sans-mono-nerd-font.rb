@@ -4,6 +4,7 @@ cask "font-dejavu-sans-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/DejaVuSansMono.tar.xz"
   name "DejaVuSansM Nerd Font (DejaVu Sans Mono)"
+  desc "DejaVu Sans Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

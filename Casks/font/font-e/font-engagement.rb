@@ -4,6 +4,7 @@ cask "font-engagement" do
 
   url "https://github.com/google/fonts/raw/main/ofl/engagement/Engagement-Regular.ttf"
   name "Engagement"
+  desc "Upright script typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Engagement"
 
   font "Engagement-Regular.ttf"

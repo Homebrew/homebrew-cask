@@ -6,6 +6,7 @@ cask "font-amaranth" do
       branch:    "main",
       only_path: "ofl/amaranth"
   name "Amaranth"
+  desc "Humanist sans serif typeface by Gesine Todt"
   homepage "https://fonts.google.com/specimen/Amaranth"
 
   font "Amaranth-Bold.ttf"

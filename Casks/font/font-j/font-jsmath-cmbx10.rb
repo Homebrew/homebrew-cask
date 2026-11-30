@@ -4,6 +4,7 @@ cask "font-jsmath-cmbx10" do
 
   url "https://www.math.union.edu/~dpvc/jsMath/download/TeX-fonts-10.zip"
   name "jsMath-cmbx10"
+  desc "Bold serif letters for jsMath in the Computer Modern style"
   homepage "https://www.math.union.edu/~dpvc/jsMath/download/jsMath-fonts.html"
 
   font "TeX-fonts-10/jsMath-cmbx10.ttf"

@@ -4,6 +4,7 @@ cask "font-ibm-plex-math" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-math%40#{version}/ibm-plex-math.zip"
   name "IBM Plex Math"
+  desc "Mathematical notation font for the IBM Plex family"
   homepage "https://github.com/IBM/plex"
 
   livecheck do

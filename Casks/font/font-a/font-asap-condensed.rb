@@ -6,6 +6,7 @@ cask "font-asap-condensed" do
       branch:    "main",
       only_path: "ofl/asapcondensed"
   name "Asap Condensed"
+  desc "Condensed rounded sans serif typeface by Omnibus-Type"
   homepage "https://fonts.google.com/specimen/Asap+Condensed"
 
   font "AsapCondensed-Black.ttf"

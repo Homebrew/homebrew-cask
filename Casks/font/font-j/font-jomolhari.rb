@@ -4,6 +4,7 @@ cask "font-jomolhari" do
 
   url "https://github.com/google/fonts/raw/main/ofl/jomolhari/Jomolhari-Regular.ttf"
   name "Jomolhari"
+  desc "Transitional serif typeface for Tibetan and Latin"
   homepage "https://fonts.google.com/specimen/Jomolhari"
 
   font "Jomolhari-Regular.ttf"

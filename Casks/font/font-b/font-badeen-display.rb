@@ -4,6 +4,7 @@ cask "font-badeen-display" do
 
   url "https://github.com/google/fonts/raw/main/ofl/badeendisplay/BadeenDisplay-Regular.ttf"
   name "Badeen Display"
+  desc "Display typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Badeen+Display"
 
   font "BadeenDisplay-Regular.ttf"

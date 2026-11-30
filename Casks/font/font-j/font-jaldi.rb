@@ -6,6 +6,7 @@ cask "font-jaldi" do
       branch:    "main",
       only_path: "ofl/jaldi"
   name "Jaldi"
+  desc "Sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Jaldi"
 
   font "Jaldi-Bold.ttf"

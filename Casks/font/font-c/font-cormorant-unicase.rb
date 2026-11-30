@@ -6,6 +6,7 @@ cask "font-cormorant-unicase" do
       branch:    "main",
       only_path: "ofl/cormorantunicase"
   name "Cormorant Unicase"
+  desc "Old-style serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Cormorant+Unicase"
 
   font "CormorantUnicase-Bold.ttf"

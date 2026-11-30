@@ -4,6 +4,7 @@ cask "font-yeseva-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/yesevaone/YesevaOne-Regular.ttf"
   name "Yeseva One"
+  desc "Didone serif display typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Yeseva+One"
 
   font "YesevaOne-Regular.ttf"

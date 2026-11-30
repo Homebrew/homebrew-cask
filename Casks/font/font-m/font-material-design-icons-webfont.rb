@@ -6,6 +6,7 @@ cask "font-material-design-icons-webfont" do
       branch:    "master",
       only_path: "fonts"
   name "Material Design Icons Webfont"
+  desc "Webfont of interface icons from the Material Design Icons project"
   homepage "https://materialdesignicons.com/"
 
   font "materialdesignicons-webfont.ttf"

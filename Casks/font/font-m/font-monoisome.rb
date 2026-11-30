@@ -4,6 +4,7 @@ cask "font-monoisome" do
 
   url "https://github.com/larsenwork/monoid/blob/master/Monoisome/Monoisome-Regular.ttf?raw=true"
   name "Monoisome"
+  desc "Monoid programming typeface with Font Awesome icons"
   homepage "https://larsenwork.com/monoid/"
 
   livecheck do

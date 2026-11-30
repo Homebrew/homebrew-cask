@@ -6,6 +6,7 @@ cask "font-thasadith" do
       branch:    "main",
       only_path: "ofl/thasadith"
   name "Thasadith"
+  desc "Humanist sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Thasadith"
 
   font "Thasadith-Bold.ttf"

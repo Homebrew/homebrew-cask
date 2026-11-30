@@ -6,6 +6,7 @@ cask "font-sanchez" do
       branch:    "main",
       only_path: "ofl/sanchez"
   name "Sanchez"
+  desc "Humanist slab serif typeface by Daniel Hernandez"
   homepage "https://fonts.google.com/specimen/Sanchez"
 
   font "Sanchez-Italic.ttf"

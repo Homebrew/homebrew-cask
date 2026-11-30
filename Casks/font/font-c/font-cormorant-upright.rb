@@ -6,6 +6,7 @@ cask "font-cormorant-upright" do
       branch:    "main",
       only_path: "ofl/cormorantupright"
   name "Cormorant Upright"
+  desc "Old-style serif typeface by Christian Thalmann"
   homepage "https://fonts.google.com/specimen/Cormorant+Upright"
 
   font "CormorantUpright-Bold.ttf"

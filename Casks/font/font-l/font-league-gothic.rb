@@ -4,6 +4,7 @@ cask "font-league-gothic" do
 
   url "https://github.com/theleagueof/league-gothic/releases/download/#{version}/LeagueGothic-#{version}.tar.xz"
   name "League Gothic"
+  desc "Grotesque sans serif typeface"
   homepage "https://www.theleagueofmoveabletype.com/league-gothic"
 
   font "LeagueGothic-#{version}/static/OTF/LeagueGothic-Condensed.otf"

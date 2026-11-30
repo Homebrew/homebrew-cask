@@ -4,6 +4,7 @@ cask "font-archivo-black" do
 
   url "https://github.com/google/fonts/raw/main/ofl/archivoblack/ArchivoBlack-Regular.ttf"
   name "Archivo Black"
+  desc "Grotesque sans serif typeface by Omnibus-Type"
   homepage "https://fonts.google.com/specimen/Archivo+Black"
 
   font "ArchivoBlack-Regular.ttf"

@@ -6,6 +6,7 @@ cask "font-lekton" do
       branch:    "main",
       only_path: "ofl/lekton"
   name "Lekton"
+  desc "Monospaced typeface by ISIA Urbino"
   homepage "https://fonts.google.com/specimen/Lekton"
 
   font "Lekton-Bold.ttf"

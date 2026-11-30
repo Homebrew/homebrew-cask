@@ -4,6 +4,7 @@ cask "font-lato" do
 
   url "https://www.latofonts.com/files/Lato2OFL.zip"
   name "Lato"
+  desc "Humanist sans serif typeface by Łukasz Dziedzic"
   homepage "https://www.latofonts.com/"
 
   font "Lato2OFL/Lato-Black.ttf"

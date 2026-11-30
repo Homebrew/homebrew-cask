@@ -4,6 +4,7 @@ cask "font-cozette" do
 
   url "https://github.com/slavfox/Cozette/releases/download/v.#{version}/CozetteFonts-v-#{version.dots_to_hyphens}.zip"
   name "Cozette"
+  desc "Monospaced bitmap typeface for programming"
   homepage "https://github.com/slavfox/Cozette"
 
   livecheck do

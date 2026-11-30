@@ -4,6 +4,7 @@ cask "font-homenaje" do
 
   url "https://github.com/google/fonts/raw/main/ofl/homenaje/Homenaje-Regular.ttf"
   name "Homenaje"
+  desc "Geometric sans serif typeface"
   homepage "https://fonts.google.com/specimen/Homenaje"
 
   font "Homenaje-Regular.ttf"

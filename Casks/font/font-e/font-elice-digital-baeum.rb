@@ -4,6 +4,7 @@ cask "font-elice-digital-baeum" do
 
   url "https://font.elice.io/static/downloads/EliceDigitalBaeum_OTF.zip"
   name "Elice Digital Baeum"
+  desc "Korean typeface designed for Elice’s education platform"
   homepage "https://font.elice.io/"
 
   font "EliceDigitalBaeumOTF_Bold.otf"

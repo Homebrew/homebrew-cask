@@ -4,6 +4,7 @@ cask "font-everson-mono" do
 
   url "https://www.evertype.com/emono/evermono.zip"
   name "Everson Mono"
+  desc "Monospaced Unicode typeface covering multiple writing systems"
   homepage "https://www.evertype.com/emono/"
 
   livecheck do

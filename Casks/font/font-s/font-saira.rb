@@ -6,6 +6,7 @@ cask "font-saira" do
       branch:    "main",
       only_path: "ofl/saira"
   name "Saira"
+  desc "Squarish sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Saira"
 
   font "Saira-Italic[wdth,wght].ttf"

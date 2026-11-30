@@ -4,6 +4,7 @@ cask "font-noto-emoji" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoemoji/NotoEmoji%5Bwght%5D.ttf"
   name "Noto Emoji"
+  desc "Monochrome emoji typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Noto+Emoji"
 
   font "NotoEmoji[wght].ttf"

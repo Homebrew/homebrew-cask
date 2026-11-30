@@ -4,6 +4,7 @@ cask "font-migu-2m" do
 
   url "https://github.com/itouhiro/mixfont-mplus-ipa/releases/download/v#{version}/migu-2m-#{version.no_dots}.zip"
   name "Migu 2M"
+  desc "Monospaced Japanese typeface combining M+ and IPA Gothic"
   homepage "https://itouhiro.github.io/mixfont-mplus-ipa/migu/"
 
   livecheck do

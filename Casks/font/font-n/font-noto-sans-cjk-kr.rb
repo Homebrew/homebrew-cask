@@ -4,6 +4,7 @@ cask "font-noto-sans-cjk-kr" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Sans#{version}/07_NotoSansCJKkr.zip"
   name "Noto Sans CJK KR"
+  desc "Sans serif typeface for Korean"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Sans"
 
   livecheck do

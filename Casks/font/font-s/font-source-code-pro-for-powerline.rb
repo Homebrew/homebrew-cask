@@ -6,6 +6,7 @@ cask "font-source-code-pro-for-powerline" do
       branch:    "master",
       only_path: "SourceCodePro"
   name "Source Code Pro for Powerline"
+  desc "Source Code Pro with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/SourceCodePro"
 
   font "Source Code Pro Black for Powerline.otf"

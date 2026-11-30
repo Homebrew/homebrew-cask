@@ -6,6 +6,7 @@ cask "font-libre-bodoni" do
       branch:    "main",
       only_path: "ofl/librebodoni"
   name "Libre Bodoni"
+  desc "Didone serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Libre+Bodoni"
 
   font "LibreBodoni-Italic[wght].ttf"

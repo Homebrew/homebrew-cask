@@ -4,6 +4,7 @@ cask "font-gidugu" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gidugu/Gidugu-Regular.ttf"
   name "Gidugu"
+  desc "Grotesque sans serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Gidugu"
 
   font "Gidugu-Regular.ttf"

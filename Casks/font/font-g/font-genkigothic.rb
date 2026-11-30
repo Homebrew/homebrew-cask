@@ -5,6 +5,7 @@ cask "font-genkigothic" do
   url "https://github.com/ButTaiwan/genyog-font/releases/download/v#{version}/GenKiGothic#{version.major}-ttc.zip"
   name "GenKiGothic"
   name "源起黑體"
+  desc "East Asian Gothic typeface derived from Source Han Sans"
   homepage "https://github.com/ButTaiwan/genyog-font"
 
   font "GenKiGothic#{version.major}-B.ttc"

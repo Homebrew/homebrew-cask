@@ -4,6 +4,7 @@ cask "font-noto-sans-mono-cjk-jp" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Sans#{version}/11_NotoSansMonoCJKjp.zip"
   name "Noto Sans Mono CJK JP"
+  desc "Monospaced typeface for Japanese"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Sans"
 
   livecheck do

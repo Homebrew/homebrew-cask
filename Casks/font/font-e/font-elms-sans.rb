@@ -6,6 +6,7 @@ cask "font-elms-sans" do
       branch:    "main",
       only_path: "ofl/elmssans"
   name "Elms Sans"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Elms+Sans"
 
   font "ElmsSans-Italic[wght].ttf"

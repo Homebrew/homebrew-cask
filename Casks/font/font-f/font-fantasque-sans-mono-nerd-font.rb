@@ -4,6 +4,7 @@ cask "font-fantasque-sans-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/FantasqueSansMono.tar.xz"
   name "FantasqueSansM Nerd Font (Fantasque Sans Mono)"
+  desc "Fantasque Sans Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

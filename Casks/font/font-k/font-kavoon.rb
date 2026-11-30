@@ -4,6 +4,7 @@ cask "font-kavoon" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kavoon/Kavoon-Regular.ttf"
   name "Kavoon"
+  desc "Upright script display typeface by Viktoriya Grabowska"
   homepage "https://fonts.google.com/specimen/Kavoon"
 
   font "Kavoon-Regular.ttf"

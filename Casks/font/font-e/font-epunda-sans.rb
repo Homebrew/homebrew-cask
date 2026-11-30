@@ -6,6 +6,7 @@ cask "font-epunda-sans" do
       branch:    "main",
       only_path: "ofl/epundasans"
   name "Epunda Sans"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Epunda+Sans"
 
   font "EpundaSans-Italic[wght].ttf"

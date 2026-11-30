@@ -4,6 +4,7 @@ cask "font-noto-serif-ottoman-siyaq" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifottomansiyaq/NotoSerifOttomanSiyaq-Regular.ttf"
   name "Noto Serif Ottoman Siyaq"
+  desc "Font for Ottoman Siyaq numbers used in historical account books"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Ottoman+Siyaq"
 
   font "NotoSerifOttomanSiyaq-Regular.ttf"

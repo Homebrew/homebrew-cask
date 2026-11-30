@@ -6,6 +6,7 @@ cask "font-atma" do
       branch:    "main",
       only_path: "ofl/atma"
   name "Atma"
+  desc "Display typeface for Bengali and Latin"
   homepage "https://fonts.google.com/specimen/Atma"
 
   font "Atma-Bold.ttf"

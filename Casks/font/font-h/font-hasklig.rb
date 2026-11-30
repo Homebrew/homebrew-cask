@@ -4,6 +4,7 @@ cask "font-hasklig" do
 
   url "https://github.com/i-tu/Hasklig/releases/download/v#{version}/Hasklig-#{version}.zip"
   name "Hasklig"
+  desc "Monospaced coding typeface with ligatures derived from Source Code Pro"
   homepage "https://github.com/i-tu/Hasklig"
 
   livecheck do

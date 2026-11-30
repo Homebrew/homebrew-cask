@@ -5,6 +5,7 @@ cask "font-formudpgothic" do
   url "https://github.com/jz5/FORM-UDPGothic/releases/download/v#{version}/FORMUDPGothic.zip"
   name "FORM UDPGothic"
   name "帳票 UDPゴシック"
+  desc "Japanese sans serif based on BIZ UDPGothic for printed forms"
   homepage "https://github.com/jz5/FORM-UDPGothic"
 
   font "FORMUDPGothic-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-satoshi" do
 
   url "https://api.fontshare.com/v2/fonts/download/satoshi"
   name "Satoshi"
+  desc "Geometric sans serif from the Indian Type Foundry"
   homepage "https://www.fontshare.com/fonts/satoshi"
 
   livecheck do

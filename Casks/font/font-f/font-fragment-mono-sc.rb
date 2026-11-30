@@ -6,6 +6,7 @@ cask "font-fragment-mono-sc" do
       branch:    "main",
       only_path: "ofl/fragmentmonosc"
   name "Fragment Mono SC"
+  desc "Monospaced coding typeface with small capitals"
   homepage "https://github.com/weiweihuanghuang/fragment-mono"
 
   font "FragmentMonoSC-Italic.ttf"

@@ -4,6 +4,7 @@ cask "font-noto-sans-buginese" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosansbuginese/NotoSansBuginese-Regular.ttf"
   name "Noto Sans Buginese"
+  desc "Sans serif typeface for Buginese"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Buginese"
 
   font "NotoSansBuginese-Regular.ttf"

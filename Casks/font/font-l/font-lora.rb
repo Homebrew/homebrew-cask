@@ -6,6 +6,7 @@ cask "font-lora" do
       branch:    "main",
       only_path: "ofl/lora"
   name "Lora"
+  desc "Transitional serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Lora"
 
   font "Lora-Italic[wght].ttf"

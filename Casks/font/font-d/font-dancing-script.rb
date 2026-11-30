@@ -4,6 +4,7 @@ cask "font-dancing-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/dancingscript/DancingScript%5Bwght%5D.ttf"
   name "Dancing Script"
+  desc "Formal script typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Dancing+Script"
 
   font "DancingScript[wght].ttf"

@@ -4,6 +4,7 @@ cask "font-delugia-book" do
 
   url "https://github.com/adam7/delugia-code/releases/download/v#{version}/delugia-book.zip"
   name "Delugia Code"
+  desc "Cascadia Code variant with additional terminal glyphs in book weight"
   homepage "https://github.com/adam7/delugia-code"
 
   font "delugia-book/DelugiaBook-Bold.ttf"

@@ -6,6 +6,7 @@ cask "font-oleo-script" do
       branch:    "main",
       only_path: "ofl/oleoscript"
   name "Oleo Script"
+  desc "Display typeface by soytutype fonts"
   homepage "https://fonts.google.com/specimen/Oleo+Script"
 
   font "OleoScript-Bold.ttf"

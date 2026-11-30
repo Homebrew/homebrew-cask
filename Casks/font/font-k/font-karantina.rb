@@ -6,6 +6,7 @@ cask "font-karantina" do
       branch:    "main",
       only_path: "ofl/karantina"
   name "Karantina"
+  desc "Display typeface for Hebrew and Latin"
   homepage "https://fonts.google.com/specimen/Karantina"
 
   font "Karantina-Bold.ttf"

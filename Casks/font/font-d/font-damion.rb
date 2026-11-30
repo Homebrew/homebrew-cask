@@ -4,6 +4,7 @@ cask "font-damion" do
 
   url "https://github.com/google/fonts/raw/main/ofl/damion/Damion-Regular.ttf"
   name "Damion"
+  desc "Handwritten typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Damion"
 
   font "Damion-Regular.ttf"

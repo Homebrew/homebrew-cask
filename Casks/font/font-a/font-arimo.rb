@@ -6,6 +6,7 @@ cask "font-arimo" do
       branch:    "main",
       only_path: "ofl/arimo"
   name "Arimo"
+  desc "Sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Arimo"
 
   font "Arimo-Italic[wght].ttf"

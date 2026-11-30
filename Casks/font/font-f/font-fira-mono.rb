@@ -6,6 +6,7 @@ cask "font-fira-mono" do
       branch:    "main",
       only_path: "ofl/firamono"
   name "Fira Mono"
+  desc "Monospaced companion to Fira Sans for source code"
   homepage "https://fonts.google.com/specimen/Fira+Mono"
 
   font "FiraMono-Bold.ttf"

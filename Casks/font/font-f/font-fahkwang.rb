@@ -6,6 +6,7 @@ cask "font-fahkwang" do
       branch:    "main",
       only_path: "ofl/fahkwang"
   name "Fahkwang"
+  desc "Sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Fahkwang"
 
   font "Fahkwang-Bold.ttf"

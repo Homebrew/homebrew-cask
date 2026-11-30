@@ -4,6 +4,7 @@ cask "font-sf-mono-nerd-font-ligaturized" do
 
   url "https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized/archive/refs/heads/main.tar.gz"
   name "SF Mono Nerd Font Ligaturized"
+  desc "San Francisco Mono with programming ligatures and Nerd Fonts icons"
   homepage "https://github.com/shaunsingh/SFMono-Nerd-Font-Ligaturized"
 
   font "SFMono-Nerd-Font-Ligaturized-main/LigaSFMonoNerdFont-Bold.otf"

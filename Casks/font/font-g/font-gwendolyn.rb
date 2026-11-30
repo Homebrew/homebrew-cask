@@ -6,6 +6,7 @@ cask "font-gwendolyn" do
       branch:    "main",
       only_path: "ofl/gwendolyn"
   name "Gwendolyn"
+  desc "Formal script typeface by Robert Leuschke"
   homepage "https://fonts.google.com/specimen/Gwendolyn"
 
   font "Gwendolyn-Bold.ttf"

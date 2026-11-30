@@ -5,6 +5,7 @@ cask "font-pt-astra-serif" do
   url "https://api.paratype.com/api/download/ofl/pack/3760",
       referer: "https://www.paratype.com/"
   name "PT Astra Serif"
+  desc "Serif text family with Latin and Cyrillic characters"
   homepage "https://www.paratype.com/fonts/pt/pt-astra-serif"
 
   font "PT/PT/PT-Astra-Serif/pt-astra-serif_bold-italic.ttf"

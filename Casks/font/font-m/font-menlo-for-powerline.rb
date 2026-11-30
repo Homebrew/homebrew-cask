@@ -4,6 +4,7 @@ cask "font-menlo-for-powerline" do
 
   url "https://github.com/abertsch/Menlo-for-Powerline/archive/refs/heads/master.tar.gz"
   name "Menlo for Powerline"
+  desc "Menlo with Powerline status line symbols"
   homepage "https://github.com/abertsch/Menlo-for-Powerline"
 
   font "Menlo-for-Powerline-master/Menlo Bold Italic for Powerline.ttf"

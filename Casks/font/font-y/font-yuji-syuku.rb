@@ -4,6 +4,7 @@ cask "font-yuji-syuku" do
 
   url "https://github.com/google/fonts/raw/main/ofl/yujisyuku/YujiSyuku-Regular.ttf"
   name "Yuji Syuku"
+  desc "Transitional serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Yuji+Syuku"
 
   font "YujiSyuku-Regular.ttf"

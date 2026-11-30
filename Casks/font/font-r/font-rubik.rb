@@ -6,6 +6,7 @@ cask "font-rubik" do
       branch:    "main",
       only_path: "ofl/rubik"
   name "Rubik"
+  desc "Neo-grotesque sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Rubik"
 
   font "Rubik-Italic[wght].ttf"

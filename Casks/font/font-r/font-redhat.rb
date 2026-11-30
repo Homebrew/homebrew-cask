@@ -4,6 +4,7 @@ cask "font-redhat" do
 
   url "https://github.com/RedHatOfficial/RedHatFont/archive/refs/tags/#{version}.tar.gz"
   name "Red Hat"
+  desc "Text and display typefaces used in Red Hat’s visual identity"
   homepage "https://github.com/RedHatOfficial/RedHatFont/"
 
   font "RedHatFont-#{version}/fonts/Mono/RedHatMono/otf/RedHatMono-Bold.otf"

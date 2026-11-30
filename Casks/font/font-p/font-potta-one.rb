@@ -4,6 +4,7 @@ cask "font-potta-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/pottaone/PottaOne-Regular.ttf"
   name "Potta One"
+  desc "Display typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Potta+One"
 
   font "PottaOne-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-ia-writer-quattro" do
 
   url "https://github.com/iaolo/iA-Fonts/archive/refs/heads/master.tar.gz"
   name "iA Writer Quattro"
+  desc "Writing typeface with four character widths for iA Writer"
   homepage "https://github.com/iaolo/iA-Fonts"
 
   font "iA-Fonts-master/iA Writer Quattro/Static/iAWriterQuattroS-Bold.ttf"

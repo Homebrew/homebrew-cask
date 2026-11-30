@@ -4,6 +4,7 @@ cask "font-romanesco" do
 
   url "https://github.com/google/fonts/raw/main/ofl/romanesco/Romanesco-Regular.ttf"
   name "Romanesco"
+  desc "Formal script typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Romanesco"
 
   font "Romanesco-Regular.ttf"

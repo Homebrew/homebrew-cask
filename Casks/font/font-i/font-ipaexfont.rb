@@ -4,6 +4,7 @@ cask "font-ipaexfont" do
 
   url "https://moji.or.jp/wp-content/ipafont/IPAexfont/IPAexfont#{version.no_dots}.zip"
   name "IPAex Fonts"
+  desc "Japanese Gothic and Mincho fonts with proportional Latin characters"
   homepage "https://moji.or.jp/ipafont/"
 
   livecheck do

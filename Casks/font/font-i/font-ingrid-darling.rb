@@ -4,6 +4,7 @@ cask "font-ingrid-darling" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ingriddarling/IngridDarling-Regular.ttf"
   name "Ingrid Darling"
+  desc "Cursive display typeface designed for greeting cards"
   homepage "https://fonts.google.com/specimen/Ingrid+Darling"
 
   font "IngridDarling-Regular.ttf"

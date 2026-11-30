@@ -4,6 +4,7 @@ cask "font-monaspace-frozen" do
 
   url "https://github.com/githubnext/monaspace/releases/download/v#{version}/monaspace-frozen-v#{version}.zip"
   name "Monaspace Frozen"
+  desc "Monaspace coding typefaces with OpenType features applied by default"
   homepage "https://monaspace.githubnext.com/"
 
   livecheck do

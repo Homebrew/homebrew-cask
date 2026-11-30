@@ -6,6 +6,7 @@ cask "font-puritan" do
       branch:    "main",
       only_path: "ofl/puritan"
   name "Puritan"
+  desc "Grotesque sans serif typeface by Ben Weiner"
   homepage "https://fonts.google.com/specimen/Puritan"
 
   font "Puritan-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-courier-new" do
 
   url "https://downloads.sourceforge.net/corefonts/courie32.exe"
   name "Courier New"
+  desc "Monospaced slab serif based on typewriter lettering"
   homepage "https://sourceforge.net/projects/corefonts/files/the%20fonts/final/"
 
   font "cour.ttf"

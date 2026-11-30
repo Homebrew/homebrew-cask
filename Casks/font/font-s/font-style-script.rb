@@ -4,6 +4,7 @@ cask "font-style-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/stylescript/StyleScript-Regular.ttf"
   name "Style Script"
+  desc "Upright script inspired by mid-century advertising lettering"
   homepage "https://fonts.google.com/specimen/Style+Script"
 
   font "StyleScript-Regular.ttf"

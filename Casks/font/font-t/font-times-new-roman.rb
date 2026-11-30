@@ -4,6 +4,7 @@ cask "font-times-new-roman" do
 
   url "https://downloads.sourceforge.net/corefonts/times32.exe"
   name "Times New Roman"
+  desc "Serif text typeface originally designed for The Times"
   homepage "https://sourceforge.net/projects/corefonts/files/the%20fonts/final/"
 
   font "Times.TTF"

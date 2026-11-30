@@ -6,6 +6,7 @@ cask "font-lateef" do
       branch:    "main",
       only_path: "ofl/lateef"
   name "Lateef"
+  desc "Transitional serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Lateef"
 
   font "Lateef-Bold.ttf"

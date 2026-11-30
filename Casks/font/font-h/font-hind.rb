@@ -4,6 +4,7 @@ cask "font-hind" do
 
   url "https://github.com/itfoundry/hind/releases/download/v#{version}/hind-#{version.dots_to_underscores}.zip"
   name "Hind"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://github.com/itfoundry/hind"
 
   font "Hind-Bold.otf"

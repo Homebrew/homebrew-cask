@@ -6,6 +6,7 @@ cask "font-kiwi-maru" do
       branch:    "main",
       only_path: "ofl/kiwimaru"
   name "Kiwi Maru"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Kiwi+Maru"
 
   font "KiwiMaru-Light.ttf"

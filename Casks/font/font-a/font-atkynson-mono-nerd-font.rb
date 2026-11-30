@@ -4,6 +4,7 @@ cask "font-atkynson-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/AtkinsonHyperlegibleMono.tar.xz"
   name "AtkynsonMono Nerd Font (Atkinson Hyperlegible Mono)"
+  desc "Atkinson Hyperlegible Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

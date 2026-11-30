@@ -6,6 +6,7 @@ cask "font-k2d" do
       branch:    "main",
       only_path: "ofl/k2d"
   name "K2D"
+  desc "Squarish sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/K2D"
 
   font "K2D-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-libertinus-math" do
 
   url "https://github.com/google/fonts/raw/main/ofl/libertinusmath/LibertinusMath-Regular.ttf"
   name "Libertinus Math"
+  desc "Mathematics font for typesetting equations alongside Libertinus text"
   homepage "https://fonts.google.com/specimen/Libertinus+Math"
 
   font "LibertinusMath-Regular.ttf"

@@ -6,6 +6,7 @@ cask "font-charis-sil" do
       branch:    "main",
       only_path: "ofl/charissil"
   name "Charis SIL"
+  desc "Transitional serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Charis+SIL"
 
   font "CharisSIL-Bold.ttf"

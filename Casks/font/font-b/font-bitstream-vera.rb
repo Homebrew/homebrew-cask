@@ -4,6 +4,7 @@ cask "font-bitstream-vera" do
 
   url "https://download.gnome.org/sources/ttf-bitstream-vera/#{version}/ttf-bitstream-vera-#{version}.zip"
   name "Bitstream Vera"
+  desc "Collection of serif, sans serif and monospaced text faces"
   homepage "https://web.archive.org/web/20210314185159/https://www.gnome.org/fonts/"
 
   font "ttf-bitstream-vera-#{version}/Vera.ttf"

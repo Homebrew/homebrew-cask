@@ -4,6 +4,7 @@ cask "font-agave" do
 
   url "https://github.com/blobject/agave/archive/refs/tags/#{version}.tar.gz"
   name "Agave"
+  desc "Monospaced typeface for source code"
   homepage "https://b.agaric.net/page/agave"
 
   font "agave-#{version}/dist/Agave-Bold-parenbulged.ttf"

@@ -4,6 +4,7 @@ cask "font-noto-sans-tifinagh" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanstifinagh/NotoSansTifinagh-Regular.ttf"
   name "Noto Sans Tifinagh"
+  desc "Sans serif typeface for Tifinagh"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Tifinagh"
 
   font "NotoSansTifinagh-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-monomaniac-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/monomaniacone/MonomaniacOne-Regular.ttf"
   name "Monomaniac One"
+  desc "Squarish sans serif typeface for Japanese kana and Latin"
   homepage "https://fonts.google.com/specimen/Monomaniac+One"
 
   font "MonomaniacOne-Regular.ttf"

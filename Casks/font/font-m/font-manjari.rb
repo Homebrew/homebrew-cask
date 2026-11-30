@@ -6,6 +6,7 @@ cask "font-manjari" do
       branch:    "main",
       only_path: "ofl/manjari"
   name "Manjari"
+  desc "Rounded sans serif typeface for Malayalam and Latin"
   homepage "https://fonts.google.com/specimen/Manjari"
 
   font "Manjari-Bold.ttf"

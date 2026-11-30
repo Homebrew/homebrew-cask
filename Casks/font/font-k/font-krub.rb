@@ -6,6 +6,7 @@ cask "font-krub" do
       branch:    "main",
       only_path: "ofl/krub"
   name "Krub"
+  desc "Humanist sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Krub"
 
   font "Krub-Bold.ttf"

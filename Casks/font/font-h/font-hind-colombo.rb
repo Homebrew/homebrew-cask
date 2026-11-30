@@ -6,6 +6,7 @@ cask "font-hind-colombo" do
       branch:    "main",
       only_path: "ofl/hindcolombo"
   name "Hind Colombo"
+  desc "Sans serif text typeface for Sinhala and Latin"
   homepage "https://fonts.google.com/specimen/Hind"
 
   font "HindColombo-Bold.ttf"

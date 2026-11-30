@@ -6,6 +6,7 @@ cask "font-aref-ruqaa" do
       branch:    "main",
       only_path: "ofl/arefruqaa"
   name "Aref Ruqaa"
+  desc "Venetian serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Aref+Ruqaa"
 
   font "ArefRuqaa-Bold.ttf"

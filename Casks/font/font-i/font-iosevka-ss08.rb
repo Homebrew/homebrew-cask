@@ -4,6 +4,7 @@ cask "font-iosevka-ss08" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS08-#{version}.zip"
   name "Iosevka SS08"
+  desc "Monospaced coding typeface with Pragmata Pro letterforms"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do

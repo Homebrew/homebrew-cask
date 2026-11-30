@@ -4,6 +4,7 @@ cask "font-infini" do
 
   url "https://www.cnap.fr/sites/infini/en/download/Infini-cnap-engl_fonts-specimen-v2.zip"
   name "Infini"
+  desc "Typeface designed by Sandrine Nugue for the French national arts centre"
   homepage "https://www.cnap.fr/sites/infini/en/"
 
   livecheck do

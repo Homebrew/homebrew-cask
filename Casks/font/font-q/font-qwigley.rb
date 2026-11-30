@@ -4,6 +4,7 @@ cask "font-qwigley" do
 
   url "https://github.com/google/fonts/raw/main/ofl/qwigley/Qwigley-Regular.ttf"
   name "Qwigley"
+  desc "Informal script typeface by Robert Leuschke"
   homepage "https://fonts.google.com/specimen/Qwigley"
 
   font "Qwigley-Regular.ttf"

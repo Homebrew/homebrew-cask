@@ -6,6 +6,7 @@ cask "font-almarai" do
       branch:    "main",
       only_path: "ofl/almarai"
   name "Almarai"
+  desc "Neo-grotesque sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Almarai"
 
   font "Almarai-Bold.ttf"

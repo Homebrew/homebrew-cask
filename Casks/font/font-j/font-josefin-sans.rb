@@ -6,6 +6,7 @@ cask "font-josefin-sans" do
       branch:    "main",
       only_path: "ofl/josefinsans"
   name "Josefin Sans"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Josefin+Sans"
 
   font "JosefinSans-Italic[wght].ttf"

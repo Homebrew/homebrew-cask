@@ -4,6 +4,7 @@ cask "font-commit-mono" do
 
   url "https://github.com/eigilnikolajsen/commit-mono/releases/download/v#{version}/CommitMono-#{version}.zip"
   name "Commit Mono"
+  desc "Monospaced programming typeface with optical spacing adjustments"
   homepage "https://commitmono.com/"
 
   font "CommitMono-#{version}/CommitMono-400-Italic.otf"

@@ -6,6 +6,7 @@ cask "font-b612-mono" do
       branch:    "main",
       only_path: "ofl/b612mono"
   name "B612 Mono"
+  desc "Monospaced typeface designed for aircraft cockpit displays"
   homepage "https://fonts.google.com/specimen/B612+Mono"
 
   font "B612Mono-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-juliamono" do
 
   url "https://github.com/cormullion/juliamono/releases/download/v#{version}/JuliaMono-ttf.tar.gz"
   name "JuliaMono"
+  desc "Monospaced typeface with mathematical symbols for scientific computing"
   homepage "https://juliamono.netlify.app/"
 
   font "JuliaMono-Black.ttf"

@@ -4,6 +4,7 @@ cask "font-aclonica" do
 
   url "https://github.com/google/fonts/raw/main/apache/aclonica/Aclonica-Regular.ttf"
   name "Aclonica"
+  desc "Sans serif typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Aclonica"
 
   font "Aclonica-Regular.ttf"

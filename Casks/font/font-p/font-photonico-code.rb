@@ -4,6 +4,7 @@ cask "font-photonico-code" do
 
   url "https://github.com/Photonico/Photonico_Code/releases/download/#{version}/Photonico.#{version}.Regular.ttf"
   name "Photonico Code"
+  desc "Monospaced typeface for writing source code"
   homepage "https://github.com/Photonico/Photonico_Code"
 
   font "Photonico.#{version}.Regular.ttf"

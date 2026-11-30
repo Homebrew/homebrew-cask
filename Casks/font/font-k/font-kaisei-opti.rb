@@ -6,6 +6,7 @@ cask "font-kaisei-opti" do
       branch:    "main",
       only_path: "ofl/kaiseiopti"
   name "Kaisei Opti"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Kaisei+Opti"
 
   font "KaiseiOpti-Bold.ttf"

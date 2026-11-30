@@ -4,6 +4,7 @@ cask "font-trebuchet-ms" do
 
   url "https://downloads.sourceforge.net/corefonts/trebuc32.exe"
   name "Trebuchet MS"
+  desc "Humanist sans serif designed for reading on screen"
   homepage "https://sourceforge.net/projects/corefonts/files/the%20fonts/final/"
 
   font "Trebucbd.ttf"

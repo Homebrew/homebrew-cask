@@ -4,6 +4,7 @@ cask "font-special-gothic-condensed-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/specialgothiccondensedone/SpecialGothicCondensedOne-Regular.ttf"
   name "Special Gothic Condensed One"
+  desc "Condensed grotesque sans serif typeface by Alistair McCready"
   homepage "https://fonts.google.com/specimen/Special+Gothic+Condensed+One"
 
   font "SpecialGothicCondensedOne-Regular.ttf"

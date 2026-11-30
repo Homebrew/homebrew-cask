@@ -4,6 +4,7 @@ cask "font-east-sea-dokdo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/eastseadokdo/EastSeaDokdo-Regular.ttf"
   name "East Sea Dokdo"
+  desc "Handwritten typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/East+Sea+Dokdo"
 
   font "EastSeaDokdo-Regular.ttf"

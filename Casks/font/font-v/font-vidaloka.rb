@@ -4,6 +4,7 @@ cask "font-vidaloka" do
 
   url "https://github.com/google/fonts/raw/main/ofl/vidaloka/Vidaloka-Regular.ttf"
   name "Vidaloka"
+  desc "Didone serif typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Vidaloka"
 
   font "Vidaloka-Regular.ttf"

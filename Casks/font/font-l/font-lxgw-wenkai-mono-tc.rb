@@ -6,6 +6,7 @@ cask "font-lxgw-wenkai-mono-tc" do
       branch:    "main",
       only_path: "ofl/lxgwwenkaimonotc"
   name "LXGW WenKai Mono TC"
+  desc "Monospaced typeface for Traditional Chinese and Latin"
   homepage "https://fonts.google.com/specimen/LXGW+WenKai+Mono+TC"
 
   font "LXGWWenKaiMonoTC-Bold.ttf"

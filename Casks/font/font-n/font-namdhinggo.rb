@@ -6,6 +6,7 @@ cask "font-namdhinggo" do
       branch:    "main",
       only_path: "ofl/namdhinggo"
   name "Namdhinggo"
+  desc "Venetian serif typeface for Limbu and Latin"
   homepage "https://fonts.google.com/specimen/Namdhinggo"
 
   font "Namdhinggo-Bold.ttf"

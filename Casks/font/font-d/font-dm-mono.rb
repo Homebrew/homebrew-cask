@@ -6,6 +6,7 @@ cask "font-dm-mono" do
       branch:    "main",
       only_path: "ofl/dmmono"
   name "DM Mono"
+  desc "Monospaced typeface by Colophon Foundry"
   homepage "https://fonts.google.com/specimen/DM+Mono"
 
   font "DMMono-Italic.ttf"

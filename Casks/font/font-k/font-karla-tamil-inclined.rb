@@ -6,6 +6,7 @@ cask "font-karla-tamil-inclined" do
       branch:    "main",
       only_path: "ofl/karlatamilinclined"
   name "Karla Tamil Inclined"
+  desc "Grotesque sans serif typeface for Tamil"
   homepage "https://fonts.google.com/specimen/Karla+Tamil+Inclined"
 
   font "KarlaTamilInclined-Bold.ttf"

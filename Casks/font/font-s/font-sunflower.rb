@@ -6,6 +6,7 @@ cask "font-sunflower" do
       branch:    "main",
       only_path: "ofl/sunflower"
   name "Sunflower"
+  desc "Sans serif typeface for Hangul and Latin"
   homepage "https://fonts.google.com/specimen/Sunflower"
 
   font "Sunflower-Bold.ttf"

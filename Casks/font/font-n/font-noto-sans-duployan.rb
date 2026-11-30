@@ -6,6 +6,7 @@ cask "font-noto-sans-duployan" do
       branch:    "main",
       only_path: "ofl/notosansduployan"
   name "Noto Sans Duployan"
+  desc "Sans serif typeface for Duployan"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Duployan"
 
   font "NotoSansDuployan-Bold.ttf"

@@ -6,6 +6,7 @@ cask "font-david-libre" do
       branch:    "main",
       only_path: "ofl/davidlibre"
   name "David Libre"
+  desc "Old-style serif typeface for Hebrew and Latin"
   homepage "https://fonts.google.com/specimen/David+Libre"
 
   font "DavidLibre-Bold.ttf"

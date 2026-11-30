@@ -4,6 +4,7 @@ cask "font-caesar-dressing" do
 
   url "https://github.com/google/fonts/raw/main/ofl/caesardressing/CaesarDressing-Regular.ttf"
   name "Caesar Dressing"
+  desc "Display typeface by Open Window"
   homepage "https://fonts.google.com/specimen/Caesar+Dressing"
 
   font "CaesarDressing-Regular.ttf"

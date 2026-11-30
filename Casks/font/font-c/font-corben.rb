@@ -6,6 +6,7 @@ cask "font-corben" do
       branch:    "main",
       only_path: "ofl/corben"
   name "Corben"
+  desc "Modern-face serif display typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Corben"
 
   font "Corben-Bold.ttf"

@@ -6,6 +6,7 @@ cask "font-gelasio" do
       branch:    "main",
       only_path: "ofl/gelasio"
   name "Gelasio"
+  desc "Transitional serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Gelasio"
 
   font "Gelasio-Italic[wght].ttf"

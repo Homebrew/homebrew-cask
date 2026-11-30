@@ -6,6 +6,7 @@ cask "font-phetsarath" do
       branch:    "main",
       only_path: "ofl/phetsarath"
   name "Phetsarath"
+  desc "Rounded sans serif typeface for Lao"
   homepage "https://fonts.google.com/specimen/Phetsarath"
 
   font "Phetsarath-Bold.ttf"

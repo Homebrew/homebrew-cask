@@ -4,6 +4,7 @@ cask "font-gentium-book" do
 
   url "https://github.com/silnrsi/font-gentium/releases/download/v#{version}/GentiumBook-#{version}.zip"
   name "Gentium Book"
+  desc "Heavier cut of the Gentium serif family for book text"
   homepage "https://software.sil.org/gentium/"
 
   font "GentiumBook-#{version}/GentiumBook-Bold.ttf"

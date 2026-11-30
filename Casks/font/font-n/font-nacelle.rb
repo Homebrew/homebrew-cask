@@ -4,6 +4,7 @@ cask "font-nacelle" do
 
   url "https://dotcolon.net/files/fonts/nacelle_#{version.no_dots}.zip"
   name "Nacelle"
+  desc "Neo-grotesque sans serif derived from Aileron"
   homepage "https://dotcolon.net/fonts/nacelle/"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-wix-madefor-text" do
 
   url "https://github.com/wix-incubator/wixmadefor/releases/download/#{version}/wixmadefor-fonts.zip"
   name "Wix Madefor Text"
+  desc "Geometric sans serif typeface for Latin and Cyrillic"
   homepage "https://www.wix.com/typeface/madefor"
 
   font "wixmadefor-fonts/fonts/variable/WixMadeforText-Italic[wght].ttf"

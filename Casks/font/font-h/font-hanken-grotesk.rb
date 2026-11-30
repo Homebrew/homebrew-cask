@@ -6,6 +6,7 @@ cask "font-hanken-grotesk" do
       branch:    "main",
       only_path: "ofl/hankengrotesk"
   name "Hanken Grotesk"
+  desc "Neo-grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Hanken+Grotesk"
 
   font "HankenGrotesk-Italic[wght].ttf"

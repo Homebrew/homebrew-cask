@@ -6,6 +6,7 @@ cask "font-ubuntu-mono" do
       branch:    "main",
       only_path: "ufl/ubuntumono"
   name "Ubuntu Mono"
+  desc "Monospaced typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Ubuntu+Mono"
 
   font "UbuntuMono-Bold.ttf"

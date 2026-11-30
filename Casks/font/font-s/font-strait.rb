@@ -4,6 +4,7 @@ cask "font-strait" do
 
   url "https://github.com/google/fonts/raw/main/ofl/strait/Strait-Regular.ttf"
   name "Strait"
+  desc "Squarish sans serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Strait"
 
   font "Strait-Regular.ttf"

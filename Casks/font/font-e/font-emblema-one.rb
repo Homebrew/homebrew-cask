@@ -4,6 +4,7 @@ cask "font-emblema-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/emblemaone/EmblemaOne-Regular.ttf"
   name "Emblema One"
+  desc "Stencil typeface by Riccardo De Franceschi"
   homepage "https://fonts.google.com/specimen/Emblema+One"
 
   font "EmblemaOne-Regular.ttf"

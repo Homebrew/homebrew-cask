@@ -4,6 +4,7 @@ cask "font-felipa" do
 
   url "https://github.com/google/fonts/raw/main/ofl/felipa/Felipa-Regular.ttf"
   name "Felipa"
+  desc "Formal script typeface by Fontstage"
   homepage "https://fonts.google.com/specimen/Felipa"
 
   font "Felipa-Regular.ttf"

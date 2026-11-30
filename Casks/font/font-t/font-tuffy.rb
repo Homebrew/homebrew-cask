@@ -6,6 +6,7 @@ cask "font-tuffy" do
       branch:    "main",
       only_path: "ofl/tuffy"
   name "Tuffy"
+  desc "Grotesque sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Tuffy"
 
   font "Tuffy-Bold.ttf"

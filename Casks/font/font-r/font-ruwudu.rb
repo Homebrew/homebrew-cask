@@ -6,6 +6,7 @@ cask "font-ruwudu" do
       branch:    "main",
       only_path: "ofl/ruwudu"
   name "Ruwudu"
+  desc "Old-style serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Ruwudu"
 
   font "Ruwudu-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-monofett" do
 
   url "https://github.com/google/fonts/raw/main/ofl/monofett/Monofett-Regular.ttf"
   name "Monofett"
+  desc "Monospaced typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Monofett"
 
   font "Monofett-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-scientifica" do
 
   url "https://github.com/oppiliappan/scientifica/releases/download/v#{version}/scientifica.tar"
   name "Scientifica"
+  desc "Tall, condensed bitmap typeface for terminals"
   homepage "https://github.com/oppiliappan/scientifica"
 
   font "scientifica/ttf/scientifica.ttf"

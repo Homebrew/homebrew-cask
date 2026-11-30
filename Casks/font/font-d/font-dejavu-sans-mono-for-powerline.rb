@@ -6,6 +6,7 @@ cask "font-dejavu-sans-mono-for-powerline" do
       branch:    "master",
       only_path: "DejaVuSansMono"
   name "DejaVu Sans Mono for Powerline"
+  desc "DejaVu Sans Mono with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/DejaVuSansMono"
 
   font "DejaVu Sans Mono Bold Oblique for Powerline.ttf"

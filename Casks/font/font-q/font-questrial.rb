@@ -4,6 +4,7 @@ cask "font-questrial" do
 
   url "https://github.com/google/fonts/raw/main/ofl/questrial/Questrial-Regular.ttf"
   name "Questrial"
+  desc "Geometric sans serif typeface by Joe Prince and Laura Meseguer"
   homepage "https://fonts.google.com/specimen/Questrial"
 
   font "Questrial-Regular.ttf"

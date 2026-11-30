@@ -4,6 +4,7 @@ cask "font-kawkab-mono" do
 
   url "https://github.com/aiaf/kawkab-mono/releases/download/v#{version}/kawkab-mono-#{version}.zip"
   name "Kawkab Mono"
+  desc "Monospaced Arabic typeface for coding and text editing"
   homepage "https://makkuk.com/kawkab-mono"
 
   font "kawkab-mono-#{version}/KawkabMono-Bold.otf"

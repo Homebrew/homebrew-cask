@@ -4,6 +4,7 @@ cask "font-condiment" do
 
   url "https://github.com/google/fonts/raw/main/ofl/condiment/Condiment-Regular.ttf"
   name "Condiment"
+  desc "Informal script typeface by Sudtipos"
   homepage "https://fonts.google.com/specimen/Condiment"
 
   font "Condiment-Regular.ttf"

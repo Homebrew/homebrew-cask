@@ -6,6 +6,7 @@ cask "font-zen-loop" do
       branch:    "main",
       only_path: "ofl/zenloop"
   name "Zen Loop"
+  desc "Rounded sans serif display typeface by Yoshimichi Ohira"
   homepage "https://fonts.google.com/specimen/Zen+Loop"
 
   font "ZenLoop-Italic.ttf"

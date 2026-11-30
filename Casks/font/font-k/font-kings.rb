@@ -4,6 +4,7 @@ cask "font-kings" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kings/Kings-Regular.ttf"
   name "Kings"
+  desc "Formal script typeface by Robert Leuschke"
   homepage "https://fonts.google.com/specimen/Kings"
 
   font "Kings-Regular.ttf"

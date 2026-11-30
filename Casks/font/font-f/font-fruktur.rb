@@ -6,6 +6,7 @@ cask "font-fruktur" do
       branch:    "main",
       only_path: "ofl/fruktur"
   name "Fruktur"
+  desc "Upright script display typeface by Viktoriya Grabowska and Eben Sorkin"
   homepage "https://fonts.google.com/specimen/Fruktur"
 
   font "Fruktur-Italic.ttf"

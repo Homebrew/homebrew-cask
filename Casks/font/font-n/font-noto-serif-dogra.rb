@@ -4,6 +4,7 @@ cask "font-noto-serif-dogra" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifdogra/NotoSerifDogra-Regular.ttf"
   name "Noto Serif Dogra"
+  desc "Serif typeface for Dogra"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Dogra"
 
   font "NotoSerifDogra-Regular.ttf"

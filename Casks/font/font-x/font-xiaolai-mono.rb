@@ -7,6 +7,7 @@ cask "font-xiaolai-mono" do
   name "小赖字体等宽"
   name "小瀨字體等寬"
   name "Kose Font Mono"
+  desc "Monospaced Chinese handwriting typeface derived from SetoFont"
   homepage "https://github.com/lxgw/kose-font"
 
   font "XiaolaiMono-Regular.ttf"

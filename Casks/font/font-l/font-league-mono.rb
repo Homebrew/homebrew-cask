@@ -4,6 +4,7 @@ cask "font-league-mono" do
 
   url "https://github.com/theleagueof/league-mono/releases/download/#{version}/LeagueMono-#{version}.tar.xz"
   name "League Mono"
+  desc "Monospaced typeface from the League of Moveable Type"
   homepage "https://www.theleagueofmoveabletype.com/league-mono"
 
   font "LeagueMono-#{version}/static/OTF/LeagueMono-Bold.otf"

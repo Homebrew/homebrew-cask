@@ -4,6 +4,7 @@ cask "font-liberation" do
 
   url "https://github.com/liberationfonts/liberation-fonts/files/#{version.csv.second}/liberation-fonts-ttf-#{version.csv.first}.tar.gz"
   name "Liberation"
+  desc "Text fonts metrically compatible with Arial, Times New Roman and Courier New"
   homepage "https://github.com/liberationfonts/liberation-fonts"
 
   livecheck do

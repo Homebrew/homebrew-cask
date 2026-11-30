@@ -6,6 +6,7 @@ cask "font-balsamiq-sans" do
       branch:    "main",
       only_path: "ofl/balsamiqsans"
   name "Balsamiq Sans"
+  desc "Rounded sans serif display typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Balsamiq+Sans"
 
   font "BalsamiqSans-Bold.ttf"

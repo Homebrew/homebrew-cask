@@ -6,6 +6,7 @@ cask "font-bodoni-moda-sc" do
       branch:    "main",
       only_path: "ofl/bodonimodasc"
   name "Bodoni Moda SC"
+  desc "Modern-face serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Bodoni+Moda+SC"
 
   font "BodoniModaSC-Italic[opsz,wght].ttf"

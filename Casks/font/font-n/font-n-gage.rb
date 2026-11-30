@@ -4,6 +4,7 @@ cask "font-n-gage" do
 
   url "https://dl.dafont.com/dl/?f=n_gage"
   name "N-Gage"
+  desc "Display typeface inspired by Nokia N-Gage lettering"
   homepage "https://www.dafont.com/n-gage.font"
 
   font "N-Gage.ttf"

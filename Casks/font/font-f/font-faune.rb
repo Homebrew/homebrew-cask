@@ -4,6 +4,7 @@ cask "font-faune" do
 
   url "https://www.cnap.fr/sites/faune/Faune_Fonts.zip"
   name "Faune"
+  desc "Text and display typefaces by Alice Savoie inspired by animal forms"
   homepage "https://www.cnap.fr/sites/faune/"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-monaspice-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Monaspace.tar.xz"
   name "Monaspice Nerd Font families (Monaspace)"
+  desc "Monaspace patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

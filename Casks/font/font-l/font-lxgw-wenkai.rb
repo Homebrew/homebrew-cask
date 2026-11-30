@@ -5,6 +5,7 @@ cask "font-lxgw-wenkai" do
   url "https://github.com/lxgw/LxgwWenKai/releases/download/v#{version}/lxgw-wenkai-v#{version}.zip"
   name "LXGW WenKai"
   name "霞鹜文楷"
+  desc "Chinese typeface with strokes based on regular-script handwriting"
   homepage "https://github.com/lxgw/LxgwWenKai"
 
   livecheck do

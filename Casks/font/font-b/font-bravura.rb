@@ -4,6 +4,7 @@ cask "font-bravura" do
 
   url "https://github.com/steinbergmedia/bravura/archive/refs/tags/bravura-#{version}.tar.gz"
   name "Bravura"
+  desc "Music notation font using Standard Music Font Layout"
   homepage "https://github.com/steinbergmedia/bravura"
 
   # We check the SMuFL fonts page as the version it lists as current may be

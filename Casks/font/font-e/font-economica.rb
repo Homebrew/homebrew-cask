@@ -6,6 +6,7 @@ cask "font-economica" do
       branch:    "main",
       only_path: "ofl/economica"
   name "Economica"
+  desc "Squarish sans serif typeface by Vicente Lamónaca"
   homepage "https://fonts.google.com/specimen/Economica"
 
   font "Economica-Bold.ttf"

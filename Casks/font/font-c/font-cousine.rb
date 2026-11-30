@@ -6,6 +6,7 @@ cask "font-cousine" do
       branch:    "main",
       only_path: "ofl/cousine"
   name "Cousine"
+  desc "Monospaced typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Cousine"
 
   font "Cousine-Bold.ttf"

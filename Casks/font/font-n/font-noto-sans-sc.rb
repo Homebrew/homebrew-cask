@@ -4,6 +4,7 @@ cask "font-noto-sans-sc" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf"
   name "Noto Sans SC"
+  desc "Sans serif typeface for Simplified Chinese"
   homepage "https://fonts.google.com/specimen/Noto+Sans+SC"
 
   font "NotoSansSC[wght].ttf"

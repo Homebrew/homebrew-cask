@@ -4,6 +4,7 @@ cask "font-el-messiri" do
 
   url "https://github.com/google/fonts/raw/main/ofl/elmessiri/ElMessiri%5Bwght%5D.ttf"
   name "El Messiri"
+  desc "Glyphic sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/El+Messiri"
 
   font "ElMessiri[wght].ttf"

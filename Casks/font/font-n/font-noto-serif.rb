@@ -4,6 +4,7 @@ cask "font-noto-serif" do
 
   url "https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSerif-v#{version}/NotoSerif-v#{version}.zip"
   name "Noto Serif"
+  desc "Transitional serif typeface for Latin, Greek and Cyrillic"
   homepage "https://notofonts.github.io/"
 
   livecheck do

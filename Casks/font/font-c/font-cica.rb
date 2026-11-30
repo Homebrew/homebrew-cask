@@ -4,6 +4,7 @@ cask "font-cica" do
 
   url "https://github.com/miiton/Cica/releases/download/v#{version}/Cica_v#{version}.zip"
   name "Cica"
+  desc "Monospaced Japanese programming font with emoji glyphs"
   homepage "https://github.com/miiton/Cica"
 
   font "Cica-Bold.ttf"

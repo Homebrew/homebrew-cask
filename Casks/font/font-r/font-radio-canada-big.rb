@@ -6,6 +6,7 @@ cask "font-radio-canada-big" do
       branch:    "main",
       only_path: "ofl/radiocanadabig"
   name "Radio Canada Big"
+  desc "Neo-grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Radio+Canada+Big"
 
   font "RadioCanadaBig-Italic[wght].ttf"

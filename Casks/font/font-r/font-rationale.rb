@@ -4,6 +4,7 @@ cask "font-rationale" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rationale/Rationale-Regular.ttf"
   name "Rationale"
+  desc "Sans serif typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Rationale"
 
   font "Rationale-Regular.ttf"

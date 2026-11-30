@@ -6,6 +6,7 @@ cask "font-expletus-sans" do
       branch:    "main",
       only_path: "ofl/expletussans"
   name "Expletus Sans"
+  desc "Stencil typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Expletus+Sans"
 
   font "ExpletusSans-Italic[wght].ttf"

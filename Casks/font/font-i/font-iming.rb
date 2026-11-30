@@ -7,6 +7,7 @@ cask "font-iming" do
   name "一點明體"
   name "一点明朝"
   name "一点明体"
+  desc "Traditional Chinese Ming-style text typeface"
   homepage "https://github.com/ichitenfont/I.Ming"
 
   font "I.Ming-#{version}/#{version}/I.Ming-#{version}.ttf"

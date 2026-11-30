@@ -6,6 +6,7 @@ cask "font-im-fell-great-primer" do
       branch:    "main",
       only_path: "ofl/imfellgreatprimer"
   name "IM Fell Great Primer"
+  desc "Serif text face based on the Great Primer size of the historic Fell types"
   homepage "https://fonts.google.com/specimen/IM+Fell+Great+Primer"
 
   font "IMFeGPit28P.ttf"

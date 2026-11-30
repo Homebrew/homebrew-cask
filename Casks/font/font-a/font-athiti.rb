@@ -6,6 +6,7 @@ cask "font-athiti" do
       branch:    "main",
       only_path: "ofl/athiti"
   name "Athiti"
+  desc "Humanist sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Athiti"
 
   font "Athiti-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-kokoro" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kokoro/Kokoro-Regular.ttf"
   name "Kokoro"
+  desc "Japanese Mincho typeface with low contrast and rounded terminals"
   homepage "https://fonts.google.com/specimen/Kokoro"
 
   font "Kokoro-Regular.ttf"

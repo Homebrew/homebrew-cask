@@ -6,6 +6,7 @@ cask "font-ysabeau-office" do
       branch:    "main",
       only_path: "ofl/ysabeauoffice"
   name "Ysabeau Office"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Ysabeau+Office"
 
   font "YsabeauOffice-Italic[wght].ttf"

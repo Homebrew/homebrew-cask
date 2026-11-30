@@ -4,6 +4,7 @@ cask "font-mochiy-pop-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mochiypopone/MochiyPopOne-Regular.ttf"
   name "Mochiy Pop One"
+  desc "Humanist sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Mochiy+Pop+One"
 
   font "MochiyPopOne-Regular.ttf"

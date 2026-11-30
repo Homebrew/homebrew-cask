@@ -4,6 +4,7 @@ cask "font-chango" do
 
   url "https://github.com/google/fonts/raw/main/ofl/chango/Chango-Regular.ttf"
   name "Chango"
+  desc "Wood type-inspired display typeface by Fontstage"
   homepage "https://fonts.google.com/specimen/Chango"
 
   font "Chango-Regular.ttf"

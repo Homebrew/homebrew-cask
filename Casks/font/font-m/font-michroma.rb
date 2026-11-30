@@ -4,6 +4,7 @@ cask "font-michroma" do
 
   url "https://github.com/google/fonts/raw/main/ofl/michroma/Michroma-Regular.ttf"
   name "Michroma"
+  desc "Squarish sans serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Michroma"
 
   font "Michroma-Regular.ttf"

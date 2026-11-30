@@ -4,6 +4,7 @@ cask "font-ntr" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ntr/NTR-Regular.ttf"
   name "NTR"
+  desc "Rounded sans serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/NTR"
 
   font "NTR-Regular.ttf"

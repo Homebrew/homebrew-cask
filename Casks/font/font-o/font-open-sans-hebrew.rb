@@ -6,6 +6,7 @@ cask "font-open-sans-hebrew" do
       branch:    "main",
       only_path: "apache/opensanshebrew"
   name "Open Sans Hebrew"
+  desc "Humanist sans serif with Hebrew and Latin letters"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "OpenSansHebrew-Bold.ttf"

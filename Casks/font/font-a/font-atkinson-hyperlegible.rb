@@ -4,6 +4,7 @@ cask "font-atkinson-hyperlegible" do
 
   url "https://www.brailleinstitute.org/atkinson-hyperlegible-font/Atkinson-Hyperlegible-Font-Print-and-Web-#{version}.zip"
   name "Atkinson Hyperlegible"
+  desc "Sans serif with distinct letterforms designed for readers with low vision"
   homepage "https://www.brailleinstitute.org/freefont"
 
   # Collecting the version information involves sending a POST request to the homepage

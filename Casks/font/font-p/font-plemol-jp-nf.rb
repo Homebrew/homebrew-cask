@@ -4,6 +4,7 @@ cask "font-plemol-jp-nf" do
 
   url "https://github.com/yuru7/PlemolJP/releases/download/v#{version}/PlemolJP_NF_v#{version}.zip"
   name "PlemolJP NF"
+  desc "Japanese IBM Plex coding typeface patched with Nerd Fonts icons"
   homepage "https://github.com/yuru7/PlemolJP"
 
   font "PlemolJP_NF_v#{version}/PlemolJP35Console_NF/PlemolJP35ConsoleNF-Bold.ttf"

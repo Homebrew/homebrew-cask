@@ -4,6 +4,7 @@ cask "font-noto-sans-mende-kikakui" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosansmendekikakui/NotoSansMendeKikakui-Regular.ttf"
   name "Noto Sans Mende Kikakui"
+  desc "Sans serif typeface for Mende Kikakui"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Mende+Kikakui"
 
   font "NotoSansMendeKikakui-Regular.ttf"

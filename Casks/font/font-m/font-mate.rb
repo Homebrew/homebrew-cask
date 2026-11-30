@@ -6,6 +6,7 @@ cask "font-mate" do
       branch:    "main",
       only_path: "ofl/mate"
   name "Mate"
+  desc "Venetian serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Mate"
 
   font "Mate-Italic.ttf"

@@ -4,6 +4,7 @@ cask "font-eldur" do
 
   url "https://github.com/molarmanful/eldur/releases/download/v#{version}/eldur.ttf"
   name "eldur"
+  desc "Small bitmap typeface"
   homepage "https://github.com/molarmanful/eldur"
 
   font "eldur.ttf"

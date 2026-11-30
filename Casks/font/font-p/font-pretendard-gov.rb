@@ -4,6 +4,7 @@ cask "font-pretendard-gov" do
 
   url "https://github.com/orioncactus/pretendard/releases/download/v#{version}/PretendardGOV-#{version}.zip"
   name "Pretendard GOV"
+  desc "Korean interface typeface adapted for government services"
   homepage "https://github.com/orioncactus/pretendard"
 
   font "public/static/PretendardGOV-Black.otf"

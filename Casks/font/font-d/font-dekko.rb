@@ -4,6 +4,7 @@ cask "font-dekko" do
 
   url "https://github.com/google/fonts/raw/main/ofl/dekko/Dekko-Regular.ttf"
   name "Dekko"
+  desc "Handwritten typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Dekko"
 
   font "Dekko-Regular.ttf"

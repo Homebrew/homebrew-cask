@@ -4,6 +4,7 @@ cask "font-iosevka-comfy" do
 
   url "https://github.com/protesilaos/iosevka-comfy/archive/refs/tags/#{version}.tar.gz"
   name "Iosevka-Comfy"
+  desc "Iosevka variant with customised shapes and spacing for reading code"
   homepage "https://github.com/protesilaos/iosevka-comfy"
 
   deprecate! date: "2025-02-19", because: :discontinued, replacement_cask: "font-aporetic"

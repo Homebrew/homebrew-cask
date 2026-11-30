@@ -4,6 +4,7 @@ cask "font-jua" do
 
   url "https://github.com/google/fonts/raw/main/ofl/jua/Jua-Regular.ttf"
   name "Jua"
+  desc "Rounded sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Jua"
 
   font "Jua-Regular.ttf"

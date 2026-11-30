@@ -6,6 +6,7 @@ cask "font-martel" do
       branch:    "main",
       only_path: "ofl/martel"
   name "Martel"
+  desc "Serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Martel"
 
   font "Martel-Bold.ttf"

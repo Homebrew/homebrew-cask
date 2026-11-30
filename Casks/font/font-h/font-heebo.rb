@@ -4,6 +4,7 @@ cask "font-heebo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/heebo/Heebo%5Bwght%5D.ttf"
   name "Heebo"
+  desc "Grotesque sans serif typeface for Hebrew and Latin"
   homepage "https://fonts.google.com/specimen/Heebo"
 
   font "Heebo[wght].ttf"

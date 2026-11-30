@@ -6,6 +6,7 @@ cask "font-redaction-20" do
       branch:    "main",
       only_path: "ofl/redaction20"
   name "Redaction 20"
+  desc "Court-document serif with level 20 pixelation"
   homepage "https://fonts.google.com/specimen/Redaction+20"
 
   font "Redaction20-Bold.ttf"

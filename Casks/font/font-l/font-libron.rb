@@ -4,6 +4,7 @@ cask "font-libron" do
 
   url "https://github.com/nicoverbruggen/libron/releases/download/v#{version}/Libron.zip"
   name "Libron"
+  desc "Text typeface adapted for reading on e-book readers"
   homepage "https://nicoverbruggen.be/fonts"
 
   font "Libron-Bold.ttf"

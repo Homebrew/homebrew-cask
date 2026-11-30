@@ -4,6 +4,7 @@ cask "font-murecho" do
 
   url "https://github.com/google/fonts/raw/main/ofl/murecho/Murecho%5Bwght%5D.ttf"
   name "Murecho"
+  desc "Humanist sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Murecho"
 
   font "Murecho[wght].ttf"

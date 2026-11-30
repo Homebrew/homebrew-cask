@@ -6,6 +6,7 @@ cask "font-tiro-gurmukhi" do
       branch:    "main",
       only_path: "ofl/tirogurmukhi"
   name "Tiro Gurmukhi"
+  desc "Transitional serif typeface for Gurmukhi and Latin"
   homepage "https://fonts.google.com/specimen/Tiro+Gurmukhi"
 
   font "TiroGurmukhi-Italic.ttf"

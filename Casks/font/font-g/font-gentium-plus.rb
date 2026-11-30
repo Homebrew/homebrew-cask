@@ -6,6 +6,7 @@ cask "font-gentium-plus" do
       branch:    "main",
       only_path: "ofl/gentiumplus"
   name "Gentium Plus"
+  desc "Transitional serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Gentium+Plus"
 
   font "GentiumPlus-Bold.ttf"

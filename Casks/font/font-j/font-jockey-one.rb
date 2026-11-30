@@ -4,6 +4,7 @@ cask "font-jockey-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/jockeyone/JockeyOne-Regular.ttf"
   name "Jockey One"
+  desc "Sans serif typeface by TypeTogether"
   homepage "https://fonts.google.com/specimen/Jockey+One"
 
   font "JockeyOne-Regular.ttf"

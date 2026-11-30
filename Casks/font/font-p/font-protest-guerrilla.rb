@@ -4,6 +4,7 @@ cask "font-protest-guerrilla" do
 
   url "https://github.com/google/fonts/raw/main/ofl/protestguerrilla/ProtestGuerrilla-Regular.ttf"
   name "Protest Guerrilla"
+  desc "Stencil typeface by Octavio Pardo"
   homepage "https://fonts.google.com/specimen/Protest+Guerrilla"
 
   font "ProtestGuerrilla-Regular.ttf"

@@ -6,6 +6,7 @@ cask "font-roboto" do
       branch:    "main",
       only_path: "ofl/roboto"
   name "Roboto"
+  desc "Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Roboto"
 
   font "Roboto-Italic[wdth,wght].ttf"

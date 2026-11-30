@@ -4,6 +4,7 @@ cask "font-spleen" do
 
   url "https://github.com/fcambus/spleen/releases/download/#{version}/spleen-#{version}.tar.gz"
   name "Spleen"
+  desc "Monospaced bitmap typefaces for terminals and consoles"
   homepage "https://github.com/fcambus/spleen"
 
   font "spleen-#{version}/spleen-12x24.otf"

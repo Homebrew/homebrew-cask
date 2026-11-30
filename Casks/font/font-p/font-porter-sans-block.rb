@@ -4,6 +4,7 @@ cask "font-porter-sans-block" do
 
   url "https://github.com/google/fonts/raw/main/ofl/portersansblock/PorterSansBlock-Regular.ttf"
   name "Porter Sans Block"
+  desc "Block display typeface with three-dimensional letterforms"
   homepage "https://fonts.google.com/specimen/Porter+Sans+Block"
 
   font "PorterSansBlock-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-undefined-medium" do
 
   url "https://github.com/andirueckel/undefined-medium/archive/refs/tags/v#{version}.tar.gz"
   name "undefined medium"
+  desc "Monospaced pixel typeface built on a fixed grid"
   homepage "https://github.com/andirueckel/undefined-medium"
 
   font "undefined-medium-#{version}/fonts/otf/undefined-medium.otf"

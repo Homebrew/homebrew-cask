@@ -6,6 +6,7 @@ cask "font-lunasima" do
       branch:    "main",
       only_path: "ofl/lunasima"
   name "Lunasima"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Lunasima"
 
   font "Lunasima-Bold.ttf"

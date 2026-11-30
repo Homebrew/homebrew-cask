@@ -6,6 +6,7 @@ cask "font-hind-madurai" do
       branch:    "main",
       only_path: "ofl/hindmadurai"
   name "Hind Madurai"
+  desc "Humanist sans serif typeface for Tamil and Latin"
   homepage "https://fonts.google.com/specimen/Hind+Madurai"
 
   font "HindMadurai-Bold.ttf"

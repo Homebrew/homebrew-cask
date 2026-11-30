@@ -4,6 +4,7 @@ cask "font-plaster" do
 
   url "https://github.com/google/fonts/raw/main/ofl/plaster/Plaster-Regular.ttf"
   name "Plaster"
+  desc "Stencil typeface by Sorkin Type"
   homepage "https://fonts.google.com/specimen/Plaster"
 
   font "Plaster-Regular.ttf"

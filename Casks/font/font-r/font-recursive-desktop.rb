@@ -4,6 +4,7 @@ cask "font-recursive-desktop" do
 
   url "https://github.com/arrowtype/recursive/releases/download/v#{version}/ArrowType-Recursive-#{version}.zip"
   name "Recursive Desktop"
+  desc "Variable typeface spanning monospaced and proportional styles"
   homepage "https://www.recursive.design/"
 
   font "ArrowType-Recursive-#{version}/Recursive_Desktop/Recursive_VF_#{version}.ttf"

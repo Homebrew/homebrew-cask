@@ -6,6 +6,7 @@ cask "font-belanosima" do
       branch:    "main",
       only_path: "ofl/belanosima"
   name "Belanosima"
+  desc "Rounded sans serif typeface by The DocRepair Project and Santiago Orozco"
   homepage "https://fonts.google.com/specimen/Belanosima"
 
   font "Belanosima-Bold.ttf"

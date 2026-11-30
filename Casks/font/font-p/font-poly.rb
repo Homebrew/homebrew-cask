@@ -6,6 +6,7 @@ cask "font-poly" do
       branch:    "main",
       only_path: "ofl/poly"
   name "Poly"
+  desc "Transitional serif typeface by Nicolás Silva"
   homepage "https://fonts.google.com/specimen/Poly"
 
   font "Poly-Italic.ttf"

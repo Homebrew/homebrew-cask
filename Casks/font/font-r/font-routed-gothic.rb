@@ -4,6 +4,7 @@ cask "font-routed-gothic" do
 
   url "https://github.com/dse/routed-gothic/archive/refs/tags/v#{version}.tar.gz"
   name "Routed Gothic"
+  desc "Typeface based on mechanical engraving for technical drawings"
   homepage "https://webonastick.com/fonts/routed-gothic/"
 
   font "routed-gothic-#{version}/dist/ttf/routed-gothic-half-italic.ttf"

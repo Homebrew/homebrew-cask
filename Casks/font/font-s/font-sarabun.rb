@@ -6,6 +6,7 @@ cask "font-sarabun" do
       branch:    "main",
       only_path: "ofl/sarabun"
   name "Sarabun"
+  desc "Humanist sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Sarabun"
 
   font "Sarabun-Bold.ttf"

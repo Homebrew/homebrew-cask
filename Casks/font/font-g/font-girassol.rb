@@ -4,6 +4,7 @@ cask "font-girassol" do
 
   url "https://github.com/google/fonts/raw/main/ofl/girassol/Girassol-Regular.ttf"
   name "Girassol"
+  desc "Old-style serif display typeface by Liam Spradlin"
   homepage "https://fonts.google.com/specimen/Girassol"
 
   font "Girassol-Regular.ttf"

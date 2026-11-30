@@ -4,6 +4,7 @@ cask "font-rum-raisin" do
 
   url "https://github.com/google/fonts/raw/main/ofl/rumraisin/RumRaisin-Regular.ttf"
   name "Rum Raisin"
+  desc "Sans serif typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Rum+Raisin"
 
   font "RumRaisin-Regular.ttf"

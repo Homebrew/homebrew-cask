@@ -6,6 +6,7 @@ cask "font-m-plus-rounded-1c" do
       branch:    "main",
       only_path: "ofl/mplusrounded1c"
   name "M PLUS Rounded 1c"
+  desc "Rounded sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/M+PLUS+Rounded+1c"
 
   font "MPLUSRounded1c-Black.ttf"

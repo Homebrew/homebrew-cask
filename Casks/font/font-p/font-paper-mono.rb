@@ -4,6 +4,7 @@ cask "font-paper-mono" do
 
   url "https://github.com/paper-design/paper-mono/releases/download/v#{version}/paper-mono-v#{version}.zip"
   name "Paper Mono"
+  desc "Monospaced typeface from Paper Design with a variable weight axis"
   homepage "https://github.com/paper-design/paper-mono"
 
   font "paper-mono-v#{version}/fonts/otf/PaperMono-Bold.otf"

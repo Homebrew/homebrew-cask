@@ -4,6 +4,7 @@ cask "font-times-newer-roman" do
 
   url "https://timesnewerroman.com/assets/TimesNewerRoman.zip"
   name "Times Newer Roman"
+  desc "Serif text typeface with widened Times New Roman letterforms"
   homepage "https://timesnewerroman.com/"
 
   livecheck do

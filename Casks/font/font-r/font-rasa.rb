@@ -6,6 +6,7 @@ cask "font-rasa" do
       branch:    "main",
       only_path: "ofl/rasa"
   name "Rasa"
+  desc "Serif typeface for Gujarati and Latin"
   homepage "https://fonts.google.com/specimen/Rasa"
 
   font "Rasa-Italic[wght].ttf"

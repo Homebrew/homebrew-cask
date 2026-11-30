@@ -4,6 +4,7 @@ cask "font-capriola" do
 
   url "https://github.com/google/fonts/raw/main/ofl/capriola/Capriola%5Bwght%5D.ttf"
   name "Capriola"
+  desc "Rounded sans serif typeface by Viktoriya Grabowska"
   homepage "https://fonts.google.com/specimen/Capriola"
 
   font "Capriola[wght].ttf"

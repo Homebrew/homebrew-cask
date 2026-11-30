@@ -6,6 +6,7 @@ cask "font-martel-sans" do
       branch:    "main",
       only_path: "ofl/martelsans"
   name "Martel Sans"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Martel+Sans"
 
   font "MartelSans-Black.ttf"

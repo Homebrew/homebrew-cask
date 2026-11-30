@@ -4,6 +4,7 @@ cask "font-ibm-plex-sans-condensed" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-condensed%40#{version}/ibm-plex-sans-condensed.zip"
   name "IBM Plex Sans Condensed"
+  desc "Condensed neo-grotesque sans serif typeface by Mike Abbink and Bold Monday"
   homepage "https://github.com/IBM/plex"
 
   livecheck do

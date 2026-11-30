@@ -6,6 +6,7 @@ cask "font-trirong" do
       branch:    "main",
       only_path: "ofl/trirong"
   name "Trirong"
+  desc "Serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Trirong"
 
   font "Trirong-Black.ttf"

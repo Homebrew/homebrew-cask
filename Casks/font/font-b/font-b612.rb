@@ -4,6 +4,7 @@ cask "font-b612" do
 
   url "https://github.com/polarsys/b612/archive/refs/tags/#{version}.tar.gz"
   name "B612"
+  desc "Sans serif designed for aircraft cockpit displays"
   homepage "https://b612-font.com/"
 
   font "b612-#{version}/fonts/ttf/B612-Bold.ttf"

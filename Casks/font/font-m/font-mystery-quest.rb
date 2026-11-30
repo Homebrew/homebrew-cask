@@ -4,6 +4,7 @@ cask "font-mystery-quest" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mysteryquest/MysteryQuest-Regular.ttf"
   name "Mystery Quest"
+  desc "Display typeface by Sideshow"
   homepage "https://fonts.google.com/specimen/Mystery+Quest"
 
   font "MysteryQuest-Regular.ttf"

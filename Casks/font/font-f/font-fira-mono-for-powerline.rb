@@ -6,6 +6,7 @@ cask "font-fira-mono-for-powerline" do
       branch:    "master",
       only_path: "FiraMono"
   name "Fira Mono for Powerline"
+  desc "Fira Mono with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/FiraMono"
 
   font "FuraMono-Bold Powerline.otf"

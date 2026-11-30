@@ -4,6 +4,7 @@ cask "font-proggy-clean-tt-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/ProggyClean.tar.xz"
   name "ProggyClean Nerd Font families (ProggyCleanTT)"
+  desc "ProggyCleanTT patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

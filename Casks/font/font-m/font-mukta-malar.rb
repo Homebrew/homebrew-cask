@@ -6,6 +6,7 @@ cask "font-mukta-malar" do
       branch:    "main",
       only_path: "ofl/muktamalar"
   name "Mukta Malar"
+  desc "Humanist sans serif typeface for Tamil and Latin"
   homepage "https://fonts.google.com/specimen/Mukta+Malar"
 
   font "MuktaMalar-Bold.ttf"

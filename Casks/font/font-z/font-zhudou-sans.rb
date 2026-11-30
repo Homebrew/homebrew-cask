@@ -5,6 +5,7 @@ cask "font-zhudou-sans" do
   url "https://github.com/Buernia/Zhudou-Sans/releases/download/v#{version}/Zhudou.Sans.zip"
   name "Zhudou Sans"
   name "煮豆黑体"
+  desc "Noto-derived typeface for East Asian punctuation and symbols"
   homepage "https://github.com/Buernia/Zhudou-Sans"
 
   font "otf/ZhudouSans-Bold.otf"

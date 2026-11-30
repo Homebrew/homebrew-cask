@@ -6,6 +6,7 @@ cask "font-arsenal" do
       branch:    "main",
       only_path: "ofl/arsenal"
   name "Arsenal"
+  desc "Humanist sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Arsenal"
 
   font "Arsenal-Bold.ttf"

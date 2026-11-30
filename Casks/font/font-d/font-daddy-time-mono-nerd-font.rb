@@ -4,6 +4,7 @@ cask "font-daddy-time-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/DaddyTimeMono.tar.xz"
   name "DaddyTimeMono Nerd Font (DaddyTimeMono)"
+  desc "DaddyTimeMono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

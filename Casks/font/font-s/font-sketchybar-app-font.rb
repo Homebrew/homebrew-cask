@@ -4,6 +4,7 @@ cask "font-sketchybar-app-font" do
 
   url "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v#{version}/sketchybar-app-font.ttf"
   name "sketchybar-app-font"
+  desc "Application icon font for SketchyBar"
   homepage "https://github.com/kvndrsslr/sketchybar-app-font"
 
   font "sketchybar-app-font.ttf"

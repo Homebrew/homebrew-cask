@@ -4,6 +4,7 @@ cask "font-sigmar" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sigmar/Sigmar-Regular.ttf"
   name "Sigmar"
+  desc "Humanist sans serif display typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Sigmar"
 
   font "Sigmar-Regular.ttf"

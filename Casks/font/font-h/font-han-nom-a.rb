@@ -4,6 +4,7 @@ cask "font-han-nom-a" do
 
   url "https://downloads.sourceforge.net/vietunicode/hannomH.zip"
   name "HAN NOM A"
+  desc "Typeface for Vietnamese Hán and Nôm characters"
   homepage "https://sourceforge.net/projects/vietunicode/files/hannom/hannom%20v2005/"
 
   livecheck do

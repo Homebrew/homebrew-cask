@@ -6,6 +6,7 @@ cask "font-cinzel-decorative" do
       branch:    "main",
       only_path: "ofl/cinzeldecorative"
   name "Cinzel Decorative"
+  desc "Old-style serif display typeface by Natanael Gama"
   homepage "https://fonts.google.com/specimen/Cinzel+Decorative"
 
   font "CinzelDecorative-Black.ttf"

@@ -4,6 +4,7 @@ cask "font-nova-mono" do
 
   url "https://github.com/google/fonts/raw/main/ofl/novamono/NovaMono.ttf"
   name "Nova Mono"
+  desc "Monospaced typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/Nova+Mono"
 
   font "NovaMono.ttf"

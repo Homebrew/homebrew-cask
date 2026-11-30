@@ -4,6 +4,7 @@ cask "font-sen" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sen/Sen%5Bwght%5D.ttf"
   name "Sen"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Sen"
 
   font "Sen[wght].ttf"

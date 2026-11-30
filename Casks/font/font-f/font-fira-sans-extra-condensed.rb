@@ -6,6 +6,7 @@ cask "font-fira-sans-extra-condensed" do
       branch:    "main",
       only_path: "ofl/firasansextracondensed"
   name "Fira Sans Extra Condensed"
+  desc "Extra-condensed sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Fira+Sans+Extra+Condensed"
 
   font "FiraSansExtraCondensed-Black.ttf"

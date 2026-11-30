@@ -4,6 +4,7 @@ cask "font-fairfax-hd" do
 
   url "https://github.com/kreativekorp/open-relay/releases/download/#{version}/FairfaxHD.zip"
   name "Fairfax HD"
+  desc "Scalable outline version of the Fairfax Unicode typeface"
   homepage "https://www.kreativekorp.com/software/fonts/fairfaxhd/"
 
   font "FairfaxHD.ttf"

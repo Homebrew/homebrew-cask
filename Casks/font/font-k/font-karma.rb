@@ -4,6 +4,7 @@ cask "font-karma" do
 
   url "https://github.com/itfoundry/karma/releases/download/v#{version}/karma-#{version.dots_to_underscores}.zip"
   name "Karma"
+  desc "Serif typeface for Devanagari and Latin"
   homepage "https://github.com/itfoundry/karma"
 
   font "Karma-Bold.otf"

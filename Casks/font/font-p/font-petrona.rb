@@ -6,6 +6,7 @@ cask "font-petrona" do
       branch:    "main",
       only_path: "ofl/petrona"
   name "Petrona"
+  desc "Old-style serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Petrona"
 
   font "Petrona-Italic[wght].ttf"

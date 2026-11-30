@@ -6,6 +6,7 @@ cask "font-amarna" do
       branch:    "main",
       only_path: "ofl/amarna"
   name "Amarna"
+  desc "Glyphic sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Amarna"
 
   font "Amarna-Italic[wght].ttf"

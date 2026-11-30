@@ -4,6 +4,7 @@ cask "font-donegal-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/donegalone/DonegalOne-Regular.ttf"
   name "Donegal One"
+  desc "Transitional serif typeface by Gary Lonergan"
   homepage "https://fonts.google.com/specimen/Donegal+One"
 
   font "DonegalOne-Regular.ttf"

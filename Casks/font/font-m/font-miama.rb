@@ -4,6 +4,7 @@ cask "font-miama" do
 
   url "https://github.com/google/fonts/raw/main/ofl/miama/Miama-Regular.ttf"
   name "Miama"
+  desc "Calligraphic handwriting typeface"
   homepage "https://fonts.google.com/specimen/Miama"
 
   font "Miama-Regular.ttf"

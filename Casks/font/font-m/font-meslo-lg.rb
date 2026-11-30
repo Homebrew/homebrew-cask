@@ -4,6 +4,7 @@ cask "font-meslo-lg" do
 
   url "https://github.com/andreberg/Meslo-Font/raw/master/dist/v#{version}/Meslo%20LG%20v#{version}.zip"
   name "Meslo LG"
+  desc "Menlo-derived programming typeface with adjustable line spacing variants"
   homepage "https://github.com/andreberg/Meslo-Font"
 
   font "Meslo LG v#{version}/MesloLGL-Bold.ttf"

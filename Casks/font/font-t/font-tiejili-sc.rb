@@ -5,6 +5,7 @@ cask "font-tiejili-sc" do
   url "https://github.com/Buernia/Tiejili/releases/download/#{version}/Tiejili.zip"
   name "Tiejili SC"
   name "铁蒺藜体 简"
+  desc "Chinese display typeface extending Reggae One to Simplified Chinese"
   homepage "https://github.com/Buernia/Tiejili"
 
   font "TiejiliSC-Regular.otf"

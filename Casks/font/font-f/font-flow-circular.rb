@@ -4,6 +4,7 @@ cask "font-flow-circular" do
 
   url "https://github.com/google/fonts/raw/main/ofl/flowcircular/FlowCircular-Regular.ttf"
   name "Flow Circular"
+  desc "Wireframe font that replaces text with circular strokes"
   homepage "https://fonts.google.com/specimen/Flow+Circular"
 
   font "FlowCircular-Regular.ttf"

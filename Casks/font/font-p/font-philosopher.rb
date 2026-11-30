@@ -6,6 +6,7 @@ cask "font-philosopher" do
       branch:    "main",
       only_path: "ofl/philosopher"
   name "Philosopher"
+  desc "Sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Philosopher"
 
   font "Philosopher-Bold.ttf"

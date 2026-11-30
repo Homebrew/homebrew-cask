@@ -4,6 +4,7 @@ cask "font-consolas-for-powerline" do
 
   url "https://github.com/eugeii/consolas-powerline-vim/archive/refs/heads/master.tar.gz"
   name "Consolas for Powerline"
+  desc "Consolas with Powerline status line symbols"
   homepage "https://github.com/eugeii/consolas-powerline-vim"
 
   font "consolas-powerline-vim-master/CONSOLA-Powerline.ttf"

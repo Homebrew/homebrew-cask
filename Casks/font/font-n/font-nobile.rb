@@ -6,6 +6,7 @@ cask "font-nobile" do
       branch:    "main",
       only_path: "ofl/nobile"
   name "Nobile"
+  desc "Humanist sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Nobile"
 
   font "Nobile-Bold.ttf"

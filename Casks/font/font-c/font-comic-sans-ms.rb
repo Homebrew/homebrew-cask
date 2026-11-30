@@ -4,6 +4,7 @@ cask "font-comic-sans-ms" do
 
   url "https://downloads.sourceforge.net/corefonts/comic32.exe"
   name "Comic Sans"
+  desc "Casual handwriting typeface inspired by comic book lettering"
   homepage "https://sourceforge.net/projects/corefonts/files/the%20fonts/final/"
 
   font "Comic.TTF"

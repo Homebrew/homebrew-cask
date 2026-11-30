@@ -6,6 +6,7 @@ cask "font-unna" do
       branch:    "main",
       only_path: "ofl/unna"
   name "Unna"
+  desc "Modern-face serif typeface by Omnibus-Type"
   homepage "https://fonts.google.com/specimen/Unna"
 
   font "Unna-Bold.ttf"

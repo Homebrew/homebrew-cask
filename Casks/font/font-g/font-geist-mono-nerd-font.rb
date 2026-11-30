@@ -4,6 +4,7 @@ cask "font-geist-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/GeistMono.tar.xz"
   name "GeistMono Nerd Font (Geist Mono)"
+  desc "Geist Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

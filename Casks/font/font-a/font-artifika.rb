@@ -4,6 +4,7 @@ cask "font-artifika" do
 
   url "https://github.com/google/fonts/raw/main/ofl/artifika/Artifika-Regular.ttf"
   name "Artifika"
+  desc "Serif typeface by Cyreal"
   homepage "https://fonts.google.com/specimen/Artifika"
 
   font "Artifika-Regular.ttf"

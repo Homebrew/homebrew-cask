@@ -6,6 +6,7 @@ cask "font-oregano" do
       branch:    "main",
       only_path: "ofl/oregano"
   name "Oregano"
+  desc "Brush script display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Oregano"
 
   font "Oregano-Italic.ttf"

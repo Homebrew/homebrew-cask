@@ -4,6 +4,7 @@ cask "font-fauna-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/faunaone/FaunaOne-Regular.ttf"
   name "Fauna One"
+  desc "Humanist slab serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Fauna+One"
 
   font "FaunaOne-Regular.ttf"

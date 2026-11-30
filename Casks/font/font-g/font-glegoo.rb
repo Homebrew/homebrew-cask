@@ -6,6 +6,7 @@ cask "font-glegoo" do
       branch:    "main",
       only_path: "ofl/glegoo"
   name "Glegoo"
+  desc "Slab serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Glegoo"
 
   font "Glegoo-Bold.ttf"

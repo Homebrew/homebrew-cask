@@ -4,6 +4,7 @@ cask "font-martian-mono" do
 
   url "https://github.com/evilmartians/mono/releases/download/v#{version}/martian-mono-#{version}-otf.zip"
   name "Martian Mono"
+  desc "Monospaced typeface for Latin and Cyrillic"
   homepage "https://github.com/evilmartians/mono"
 
   font "MartianMono-CnBd.otf"

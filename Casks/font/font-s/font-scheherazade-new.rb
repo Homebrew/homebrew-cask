@@ -6,6 +6,7 @@ cask "font-scheherazade-new" do
       branch:    "main",
       only_path: "ofl/scheherazadenew"
   name "Scheherazade New"
+  desc "Transitional serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Scheherazade+New"
 
   font "ScheherazadeNew-Bold.ttf"

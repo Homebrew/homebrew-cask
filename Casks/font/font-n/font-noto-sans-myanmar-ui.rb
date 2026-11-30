@@ -6,6 +6,7 @@ cask "font-noto-sans-myanmar-ui" do
       branch:    "main",
       only_path: "ofl/notosansmyanmarui"
   name "Noto Sans Myanmar UI"
+  desc "Sans serif interface typeface for Myanmar"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Myanmar"
 
   font "NotoSansMyanmarUI-Black.ttf"

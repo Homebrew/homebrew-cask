@@ -6,6 +6,7 @@ cask "font-tirra" do
       branch:    "main",
       only_path: "ofl/tirra"
   name "Tirra"
+  desc "Humanist sans serif typeface for Tifinagh and Latin"
   homepage "https://fonts.google.com/specimen/Tirra"
 
   font "Tirra-Black.ttf"

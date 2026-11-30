@@ -6,6 +6,7 @@ cask "font-newsreader" do
       branch:    "main",
       only_path: "ofl/newsreader"
   name "Newsreader"
+  desc "Transitional serif typeface with variable weight and optical size"
   homepage "https://fonts.google.com/specimen/Newsreader"
 
   font "Newsreader-Italic[opsz,wght].ttf"

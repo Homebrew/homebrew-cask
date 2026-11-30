@@ -4,6 +4,7 @@ cask "font-new-amsterdam" do
 
   url "https://github.com/google/fonts/raw/main/ofl/newamsterdam/NewAmsterdam-Regular.ttf"
   name "New Amsterdam"
+  desc "Squarish sans serif typeface by Vladimir Nikolic"
   homepage "https://fonts.google.com/specimen/New+Amsterdam"
 
   font "NewAmsterdam-Regular.ttf"

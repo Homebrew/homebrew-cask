@@ -4,6 +4,7 @@ cask "font-iosevka-ss15" do
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS15-#{version}.zip"
   name "Iosevka SS15"
+  desc "Monospaced coding typeface with IBM Plex Mono letterforms"
   homepage "https://github.com/be5invis/Iosevka/"
 
   livecheck do

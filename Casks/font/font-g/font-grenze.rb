@@ -6,6 +6,7 @@ cask "font-grenze" do
       branch:    "main",
       only_path: "ofl/grenze"
   name "Grenze"
+  desc "Serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Grenze"
 
   font "Grenze-Italic[wght].ttf"

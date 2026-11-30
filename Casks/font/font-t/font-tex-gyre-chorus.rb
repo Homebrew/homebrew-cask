@@ -5,6 +5,7 @@ cask "font-tex-gyre-chorus" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/chorus/tg_chorus-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Chorus"
+  desc "Chancery script based on URW Chancery"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/chorus"
 
   livecheck do

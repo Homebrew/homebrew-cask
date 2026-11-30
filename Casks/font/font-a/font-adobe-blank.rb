@@ -4,6 +4,7 @@ cask "font-adobe-blank" do
 
   url "https://github.com/google/fonts/raw/main/ofl/adobeblank/AdobeBlank-Regular.ttf"
   name "Adobe Blank"
+  desc "Font that renders characters as blank glyphs for testing text rendering"
   homepage "https://fonts.google.com/specimen/Adobe+Blank"
 
   font "AdobeBlank-Regular.ttf"

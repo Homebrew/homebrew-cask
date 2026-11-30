@@ -4,6 +4,7 @@ cask "font-jetendard" do
 
   url "https://github.com/kuskhan/jetendard/releases/download/v#{version}/Jetendard-TTF.zip"
   name "Jetendard"
+  desc "JetBrains Mono variant with Pretendard Hangul and Nerd Fonts icons"
   homepage "https://github.com/kuskhan/jetendard"
 
   font "ttf/Jetendard-Bold.ttf"

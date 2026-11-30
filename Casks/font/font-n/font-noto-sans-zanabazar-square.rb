@@ -4,6 +4,7 @@ cask "font-noto-sans-zanabazar-square" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanszanabazarsquare/NotoSansZanabazarSquare-Regular.ttf"
   name "Noto Sans Zanabazar Square"
+  desc "Sans serif typeface for Zanabazar Square"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Zanabazar+Square"
 
   font "NotoSansZanabazarSquare-Regular.ttf"

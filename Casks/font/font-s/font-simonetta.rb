@@ -6,6 +6,7 @@ cask "font-simonetta" do
       branch:    "main",
       only_path: "ofl/simonetta"
   name "Simonetta"
+  desc "Venetian serif display typeface by Brownfox"
   homepage "https://fonts.google.com/specimen/Simonetta"
 
   font "Simonetta-Black.ttf"

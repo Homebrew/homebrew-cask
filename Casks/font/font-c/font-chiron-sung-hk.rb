@@ -5,6 +5,7 @@ cask "font-chiron-sung-hk" do
   url "https://github.com/chiron-fonts/chiron-sung-hk/archive/refs/tags/v#{version}.tar.gz"
   name "Chiron Sung HK"
   name "昭源宋體"
+  desc "Transitional serif typeface for Traditional Chinese and Latin"
   homepage "https://github.com/chiron-fonts/chiron-sung-hk"
 
   font "chiron-sung-hk-#{version}/VAR_OTF/ChironSungHKItVF.otf"

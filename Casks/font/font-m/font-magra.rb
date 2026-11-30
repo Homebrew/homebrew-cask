@@ -6,6 +6,7 @@ cask "font-magra" do
       branch:    "main",
       only_path: "ofl/magra"
   name "Magra"
+  desc "Humanist sans serif typeface by FontFuror"
   homepage "https://fonts.google.com/specimen/Magra"
 
   font "Magra-Bold.ttf"

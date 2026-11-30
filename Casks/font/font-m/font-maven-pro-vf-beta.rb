@@ -4,6 +4,7 @@ cask "font-maven-pro-vf-beta" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mavenprovfbeta/MavenProVFBeta.ttf"
   name "Maven Pro VF Beta"
+  desc "Variable geometric sans serif from the Maven Pro family"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "MavenProVFBeta.ttf"

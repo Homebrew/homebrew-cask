@@ -6,6 +6,7 @@ cask "font-poltawski-nowy" do
       branch:    "main",
       only_path: "ofl/poltawskinowy"
   name "Poltawski Nowy"
+  desc "Serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Poltawski+Nowy"
 
   font "PoltawskiNowy-Italic[wght].ttf"

@@ -5,6 +5,7 @@ cask "font-golos-ui" do
   url "https://api.paratype.com/api/editions/ofl/download/66961",
       referer: "https://www.paratype.com/"
   name "Golos UI"
+  desc "Sans serif typeface for Cyrillic and Latin interface text"
   homepage "https://www.paratype.com/fonts/pt/golos-ui"
 
   disable! date: "2026-08-07", because: "requires a login to download"

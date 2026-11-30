@@ -4,6 +4,7 @@ cask "font-lexend-giga" do
 
   url "https://github.com/google/fonts/raw/main/ofl/lexendgiga/LexendGiga%5Bwght%5D.ttf"
   name "Lexend Giga"
+  desc "Geometric sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Lexend+Giga"
 
   font "LexendGiga[wght].ttf"

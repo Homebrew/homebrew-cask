@@ -4,6 +4,7 @@ cask "font-firago" do
 
   url "https://github.com/bBoxType/FiraGO/archive/refs/tags/#{version}.tar.gz"
   name "FiraGO"
+  desc "Multiscript extension of the Fira Sans typeface"
   homepage "https://carrois.com/typefaces/FiraGO/"
 
   font "FiraGO-#{version}/Fonts/FiraGO_OTF/Italic/FiraGO-BoldItalic.otf"

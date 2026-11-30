@@ -4,6 +4,7 @@ cask "grid-clock" do
 
   url "https://github.com/chrstphrknwtn/grid-clock-screensaver/releases/download/#{version}/Grid.Clock.#{version}.saver.zip"
   name "Grid Clock Screensaver"
+  desc "Screen saver that displays the time on a grid"
   homepage "https://github.com/chrstphrknwtn/grid-clock-screensaver"
 
   disable! date: "2026-10-12", because: :fails_gatekeeper_check

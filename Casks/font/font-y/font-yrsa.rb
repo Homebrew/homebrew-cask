@@ -6,6 +6,7 @@ cask "font-yrsa" do
       branch:    "main",
       only_path: "ofl/yrsa"
   name "Yrsa"
+  desc "Transitional serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Yrsa"
 
   font "Yrsa-Italic[wght].ttf"

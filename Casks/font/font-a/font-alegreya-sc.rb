@@ -6,6 +6,7 @@ cask "font-alegreya-sc" do
       branch:    "main",
       only_path: "ofl/alegreyasc"
   name "Alegreya SC"
+  desc "Venetian serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Alegreya+SC"
 
   font "AlegreyaSC-Black.ttf"

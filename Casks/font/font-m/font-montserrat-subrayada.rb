@@ -6,6 +6,7 @@ cask "font-montserrat-subrayada" do
       branch:    "main",
       only_path: "ofl/montserratsubrayada"
   name "Montserrat Subrayada"
+  desc "Underlined display lettering inspired by signs in Buenos Aires"
   homepage "https://fonts.google.com/specimen/Montserrat+Subrayada"
 
   font "MontserratSubrayada-Bold.ttf"

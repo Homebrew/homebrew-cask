@@ -4,6 +4,7 @@ cask "font-ibm-plex-sans-hebrew" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-hebrew%40#{version}/ibm-plex-sans-hebrew.zip"
   name "IBM Plex Sans Hebrew"
+  desc "Neo-grotesque sans serif typeface for Hebrew and Latin"
   homepage "https://github.com/IBM/plex"
 
   livecheck do

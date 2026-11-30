@@ -6,6 +6,7 @@ cask "font-cossette-texte" do
       branch:    "main",
       only_path: "ofl/cossettetexte"
   name "Cossette Texte"
+  desc "Grotesque sans serif typeface by Cossette"
   homepage "https://fonts.google.com/specimen/Cossette+Texte"
 
   font "CossetteTexte-Bold.ttf"

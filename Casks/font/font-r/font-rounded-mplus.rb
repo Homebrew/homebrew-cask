@@ -4,6 +4,7 @@ cask "font-rounded-mplus" do
 
   url "https://ftp.iij.ad.jp/pub/osdn.jp/users/8/8569/rounded-mplus-#{version}.7z"
   name "Rounded M+"
+  desc "Rounded Japanese Gothic typeface derived from M+ Outline Fonts"
   homepage "http://jikasei.me/font/rounded-mplus/"
 
   livecheck do

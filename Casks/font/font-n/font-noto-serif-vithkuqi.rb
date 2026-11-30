@@ -4,6 +4,7 @@ cask "font-noto-serif-vithkuqi" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifvithkuqi/NotoSerifVithkuqi%5Bwght%5D.ttf"
   name "Noto Serif Vithkuqi"
+  desc "Serif typeface for Vithkuqi"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Vithkuqi"
 
   font "NotoSerifVithkuqi[wght].ttf"

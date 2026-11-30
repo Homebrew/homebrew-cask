@@ -6,6 +6,7 @@ cask "font-pliant" do
       branch:    "main",
       only_path: "ofl/pliant"
   name "Pliant"
+  desc "Geometric sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Pliant"
 
   font "Pliant-Italic[wdth,wght].ttf"

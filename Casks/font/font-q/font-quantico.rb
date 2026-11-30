@@ -6,6 +6,7 @@ cask "font-quantico" do
       branch:    "main",
       only_path: "ofl/quantico"
   name "Quantico"
+  desc "Glyphic sans serif typeface by MADType"
   homepage "https://fonts.google.com/specimen/Quantico"
 
   font "Quantico-Bold.ttf"

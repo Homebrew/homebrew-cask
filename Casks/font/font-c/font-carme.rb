@@ -4,6 +4,7 @@ cask "font-carme" do
 
   url "https://github.com/google/fonts/raw/main/ofl/carme/Carme-Regular.ttf"
   name "Carme"
+  desc "Neo-grotesque sans serif typeface by Rubén Prol"
   homepage "https://fonts.google.com/specimen/Carme"
 
   font "Carme-Regular.ttf"

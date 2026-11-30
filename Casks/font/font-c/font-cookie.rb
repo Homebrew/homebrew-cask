@@ -4,6 +4,7 @@ cask "font-cookie" do
 
   url "https://github.com/google/fonts/raw/main/ofl/cookie/Cookie-Regular.ttf"
   name "Cookie"
+  desc "Formal script typeface by Ania Kruk"
   homepage "https://fonts.google.com/specimen/Cookie"
 
   font "Cookie-Regular.ttf"

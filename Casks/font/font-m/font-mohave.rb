@@ -6,6 +6,7 @@ cask "font-mohave" do
       branch:    "main",
       only_path: "ofl/mohave"
   name "Mohave"
+  desc "Squarish sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Mohave"
 
   font "Mohave-Italic[wght].ttf"

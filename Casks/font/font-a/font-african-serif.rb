@@ -4,6 +4,7 @@ cask "font-african-serif" do
 
   url "https://www.languagegeek.com/font/AfricanSerif.zip"
   name "African Serif"
+  desc "Serif typeface with characters for African languages"
   homepage "https://www.languagegeek.com/font/fontdownload.html"
 
   livecheck do

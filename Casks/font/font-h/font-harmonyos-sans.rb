@@ -4,6 +4,7 @@ cask "font-harmonyos-sans" do
 
   url "https://developer.huawei.com/images/download/next/HarmonyOS-Sans.zip"
   name "HarmonyOS Sans"
+  desc "Huawei’s sans serif system typeface for HarmonyOS"
   homepage "https://developer.huawei.com/consumer/en/doc/design-guides/font-0000001828772001"
 
   font "HarmonyOS Sans/HarmonyOS_Sans/HarmonyOS_Sans_Black.ttf"

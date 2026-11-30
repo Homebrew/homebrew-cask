@@ -4,6 +4,7 @@ cask "font-cal-sans" do
 
   url "https://github.com/calcom/sans/releases/download/v#{version}/calsans-static-essentials.zip"
   name "Cal Sans"
+  desc "Geometric sans serif designed for Cal.com headings"
   homepage "https://github.com/calcom/sans"
 
   livecheck do

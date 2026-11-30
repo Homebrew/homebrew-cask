@@ -4,6 +4,7 @@ cask "font-anuphan" do
 
   url "https://github.com/google/fonts/raw/main/ofl/anuphan/Anuphan%5Bwght%5D.ttf"
   name "Anuphan"
+  desc "Geometric sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Anuphan"
 
   font "Anuphan[wght].ttf"

@@ -6,6 +6,7 @@ cask "font-playfair" do
       branch:    "main",
       only_path: "ofl/playfair"
   name "Playfair"
+  desc "Didone serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Playfair"
 
   font "Playfair-Italic[opsz,wdth,wght].ttf"

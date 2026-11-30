@@ -4,6 +4,7 @@ cask "font-oooh-baby" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ooohbaby/OoohBaby-Regular.ttf"
   name "Oooh Baby"
+  desc "Informal script typeface by Robert Leuschke"
   homepage "https://fonts.google.com/specimen/Oooh+Baby"
 
   font "OoohBaby-Regular.ttf"

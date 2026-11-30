@@ -4,6 +4,7 @@ cask "font-xkcd" do
 
   url "https://github.com/ipython/xkcd-font/raw/master/xkcd/build/xkcd.otf"
   name "xkcd"
+  desc "Typeface based on the handwritten lettering in xkcd comics"
   homepage "https://github.com/ipython/xkcd-font"
 
   font "xkcd.otf"

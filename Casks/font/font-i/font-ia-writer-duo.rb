@@ -4,6 +4,7 @@ cask "font-ia-writer-duo" do
 
   url "https://github.com/iaolo/iA-Fonts/archive/refs/heads/master.tar.gz"
   name "iA Writer Duo"
+  desc "Duospaced writing typeface used in iA Writer"
   homepage "https://github.com/iaolo/iA-Fonts"
 
   font "iA-Fonts-master/iA Writer Duo/Static/iAWriterDuoS-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-gilbert" do
 
   url "https://github.com/Fontself/TypeWithPride/releases/download/#{version.csv.first}/Gilbert_#{version.csv.first}_#{version.csv.second}.zip"
   name "Gilbert"
+  desc "Colour typeface inspired by Gilbert Baker’s rainbow flag"
   homepage "https://github.com/Fontself/TypeWithPride"
 
   # This uses the `GithubReleases` strategy because all releases are marked as

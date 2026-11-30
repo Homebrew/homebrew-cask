@@ -4,6 +4,7 @@ cask "font-noto-sans-malayalam" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosansmalayalam/NotoSansMalayalam%5Bwdth%2Cwght%5D.ttf"
   name "Noto Sans Malayalam"
+  desc "Sans serif typeface for Malayalam"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Malayalam"
 
   font "NotoSansMalayalam[wdth,wght].ttf"

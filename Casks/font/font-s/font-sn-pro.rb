@@ -4,6 +4,7 @@ cask "font-sn-pro" do
 
   url "https://github.com/supernotes/sn-pro/releases/download/#{version}/SN-Pro.zip"
   name "SN Pro Font Family"
+  desc "Rounded sans serif typeface for Latin and Cyrillic"
   homepage "https://supernotes.app/open-source/sn-pro"
 
   font "SNPro/SNPro-Black.otf"

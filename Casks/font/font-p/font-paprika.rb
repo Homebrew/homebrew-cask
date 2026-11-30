@@ -4,6 +4,7 @@ cask "font-paprika" do
 
   url "https://github.com/google/fonts/raw/main/ofl/paprika/Paprika-Regular.ttf"
   name "Paprika"
+  desc "Venetian serif display typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Paprika"
 
   font "Paprika-Regular.ttf"

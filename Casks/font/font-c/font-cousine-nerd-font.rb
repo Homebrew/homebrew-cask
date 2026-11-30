@@ -4,6 +4,7 @@ cask "font-cousine-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Cousine.tar.xz"
   name "Cousine Nerd Font (Cousine)"
+  desc "Cousine patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

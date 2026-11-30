@@ -4,6 +4,7 @@ cask "font-server-mono" do
 
   url "https://github.com/internet-development/www-server-mono/releases/download/v#{version}/ServerMono-fonts.zip"
   name "Server Mono"
+  desc "Monospaced typeface inspired by typewriters and command-line interfaces"
   homepage "https://servermono.com/"
 
   font "public/fonts/ServerMono-Regular.otf"

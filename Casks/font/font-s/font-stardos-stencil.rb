@@ -6,6 +6,7 @@ cask "font-stardos-stencil" do
       branch:    "main",
       only_path: "ofl/stardosstencil"
   name "Stardos Stencil"
+  desc "Stencil typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Stardos+Stencil"
 
   font "StardosStencil-Bold.ttf"

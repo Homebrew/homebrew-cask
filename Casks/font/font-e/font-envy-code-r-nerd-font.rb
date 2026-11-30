@@ -4,6 +4,7 @@ cask "font-envy-code-r-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/EnvyCodeR.tar.xz"
   name "EnvyCodeR Nerd Font (Envy Code R)"
+  desc "Envy Code R patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

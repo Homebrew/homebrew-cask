@@ -4,6 +4,7 @@ cask "font-tamzen" do
 
   url "https://github.com/sunaku/tamzen-font/archive/refs/tags/Tamzen-#{version}.tar.gz"
   name "Tamzen"
+  desc "Bitmap programming font based on Tamsyn"
   homepage "https://github.com/sunaku/tamzen-font"
 
   font "tamzen-font-Tamzen-#{version}/ttf/Tamzen10x20b.ttf"

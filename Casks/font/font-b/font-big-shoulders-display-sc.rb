@@ -4,6 +4,7 @@ cask "font-big-shoulders-display-sc" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bigshouldersdisplaysc/BigShouldersDisplaySC%5Bwght%5D.ttf"
   name "Big Shoulders Display SC"
+  desc "Condensed American Gothic display face with small capitals"
   homepage "https://github.com/xotypeco/big_shoulders"
 
   font "BigShouldersDisplaySC[wght].ttf"

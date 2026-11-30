@@ -6,6 +6,7 @@ cask "font-harmattan" do
       branch:    "main",
       only_path: "ofl/harmattan"
   name "Harmattan"
+  desc "Grotesque sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Harmattan"
 
   font "Harmattan-Bold.ttf"

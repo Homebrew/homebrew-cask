@@ -6,6 +6,7 @@ cask "font-pt-sans-caption" do
       branch:    "main",
       only_path: "ofl/ptsanscaption"
   name "PT Sans Caption"
+  desc "Humanist sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/PT+Sans+Caption"
 
   font "PT_Sans-Caption-Web-Bold.ttf"

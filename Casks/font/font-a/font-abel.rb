@@ -4,6 +4,7 @@ cask "font-abel" do
 
   url "https://github.com/google/fonts/raw/main/ofl/abel/Abel-Regular.ttf"
   name "Abel"
+  desc "Sans serif typeface by MADType"
   homepage "https://fonts.google.com/specimen/Abel"
 
   font "Abel-Regular.ttf"

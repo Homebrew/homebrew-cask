@@ -6,6 +6,7 @@ cask "font-londrina-solid" do
       branch:    "main",
       only_path: "ofl/londrinasolid"
   name "Londrina Solid"
+  desc "Grotesque sans serif display typeface by Marcelo Magalhães"
   homepage "https://fonts.google.com/specimen/Londrina+Solid"
 
   font "LondrinaSolid-Black.ttf"

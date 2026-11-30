@@ -4,6 +4,7 @@ cask "font-adinatha-tamil-brahmi" do
 
   url "https://www.virtualvinodh.com/downloads/Adinatha-Tamil-Brahmi.zip"
   name "Adinatha Tamil Brahmi"
+  desc "Font for transcribing inscriptions in the Tamil-Brahmi script"
   homepage "https://virtualvinodh.com/projects/adinatha"
 
   font "Adinatha-Tamil-Brahmi/Adinatha-Tamil-Brahmi.otf"

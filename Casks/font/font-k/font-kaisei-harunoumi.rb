@@ -6,6 +6,7 @@ cask "font-kaisei-harunoumi" do
       branch:    "main",
       only_path: "ofl/kaiseiharunoumi"
   name "Kaisei HarunoUmi"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Kaisei+HarunoUmi"
 
   font "KaiseiHarunoUmi-Bold.ttf"

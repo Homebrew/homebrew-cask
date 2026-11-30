@@ -6,6 +6,7 @@ cask "font-asul" do
       branch:    "main",
       only_path: "ofl/asul"
   name "Asul"
+  desc "Serif typeface by Mariela Monsalve"
   homepage "https://fonts.google.com/specimen/Asul"
 
   font "Asul-Bold.ttf"

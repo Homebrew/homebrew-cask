@@ -4,6 +4,7 @@ cask "font-gentium-basic" do
 
   url "https://software.sil.org/downloads/r/gentium/GentiumBasic_#{version.no_dots}.zip"
   name "Gentium Basic"
+  desc "Latin text face from the Gentium family with a reduced character set"
   homepage "https://software.sil.org/gentium/"
 
   deprecate! date: "2025-06-23", because: :discontinued

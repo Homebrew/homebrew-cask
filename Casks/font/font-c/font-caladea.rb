@@ -6,6 +6,7 @@ cask "font-caladea" do
       branch:    "main",
       only_path: "ofl/caladea"
   name "Caladea"
+  desc "Modern-face serif typeface"
   homepage "https://fonts.google.com/specimen/Caladea"
 
   font "Caladea-Bold.ttf"

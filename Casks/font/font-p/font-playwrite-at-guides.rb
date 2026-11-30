@@ -6,6 +6,7 @@ cask "font-playwrite-at-guides" do
       branch:    "main",
       only_path: "ofl/playwriteatguides"
   name "Playwrite AT Guides"
+  desc "School handwriting font with guides for Austria"
   homepage "https://fonts.google.com/specimen/Playwrite+AT+Guides"
 
   font "PlaywriteATGuides-Italic.ttf"

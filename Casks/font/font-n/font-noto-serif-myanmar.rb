@@ -6,6 +6,7 @@ cask "font-noto-serif-myanmar" do
       branch:    "main",
       only_path: "ofl/notoserifmyanmar"
   name "Noto Serif Myanmar"
+  desc "Serif typeface for Myanmar"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Myanmar"
 
   font "NotoSerifMyanmar-Black.ttf"

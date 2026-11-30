@@ -4,6 +4,7 @@ cask "font-gfs-didot" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gfsdidot/GFSDidot-Regular.ttf"
   name "GFS Didot"
+  desc "Didone serif typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/GFS+Didot"
 
   font "GFSDidot-Regular.ttf"

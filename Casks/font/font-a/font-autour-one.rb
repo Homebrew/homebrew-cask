@@ -4,6 +4,7 @@ cask "font-autour-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/autourone/AutourOne-Regular.ttf"
   name "Autour One"
+  desc "Handwritten display typeface by Sorkin Type"
   homepage "https://fonts.google.com/specimen/Autour+One"
 
   font "AutourOne-Regular.ttf"

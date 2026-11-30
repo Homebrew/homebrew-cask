@@ -4,6 +4,7 @@ cask "font-genyomin" do
 
   url "https://github.com/ButTaiwan/genyo-font/releases/download/v#{version}/GenYoMin#{version.major}-ttc.zip"
   name "GenYoMin"
+  desc "East Asian Ming-style typeface derived from Source Han Serif"
   homepage "https://github.com/ButTaiwan/genyo-font"
 
   font "GenYoMin#{version.major}-B.ttc"

@@ -6,6 +6,7 @@ cask "font-chakra-petch" do
       branch:    "main",
       only_path: "ofl/chakrapetch"
   name "Chakra Petch"
+  desc "Sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Chakra+Petch"
 
   font "ChakraPetch-Bold.ttf"

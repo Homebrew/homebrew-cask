@@ -6,6 +6,7 @@ cask "font-nevermind" do
       branch:    "main",
       only_path: "ofl/nevermind"
   name "Nevermind"
+  desc "Sans serif typeface for Latin, Cyrillic and Greek"
   homepage "https://github.com/lamzhonghang/nevermind"
 
   font "Nevermind-Italic[wght].ttf"

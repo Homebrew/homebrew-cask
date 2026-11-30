@@ -6,6 +6,7 @@ cask "font-miranda-sans" do
       branch:    "main",
       only_path: "ofl/mirandasans"
   name "Miranda Sans"
+  desc "Neo-grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Miranda+Sans"
 
   font "MirandaSans-Italic[wght].ttf"

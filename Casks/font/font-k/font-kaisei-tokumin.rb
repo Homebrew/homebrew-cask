@@ -6,6 +6,7 @@ cask "font-kaisei-tokumin" do
       branch:    "main",
       only_path: "ofl/kaiseitokumin"
   name "Kaisei Tokumin"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Kaisei+Tokumin"
 
   font "KaiseiTokumin-Bold.ttf"

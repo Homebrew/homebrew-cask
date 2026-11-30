@@ -4,6 +4,7 @@ cask "font-fasthand" do
 
   url "https://github.com/google/fonts/raw/main/ofl/fasthand/Fasthand-Regular.ttf"
   name "Fasthand"
+  desc "Informal script display typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Fasthand"
 
   font "Fasthand-Regular.ttf"

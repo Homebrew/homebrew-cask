@@ -6,6 +6,7 @@ cask "font-alegreya-sans-sc" do
       branch:    "main",
       only_path: "ofl/alegreyasanssc"
   name "Alegreya Sans SC"
+  desc "Humanist sans serif typeface with small capitals"
   homepage "https://fonts.google.com/specimen/Alegreya+Sans+SC"
 
   font "AlegreyaSansSC-Black.ttf"

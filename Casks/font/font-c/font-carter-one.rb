@@ -4,6 +4,7 @@ cask "font-carter-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/carterone/CarterOne.ttf"
   name "Carter One"
+  desc "Humanist sans serif display typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Carter+One"
 
   font "CarterOne.ttf"

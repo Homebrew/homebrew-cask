@@ -4,6 +4,7 @@ cask "font-recursive-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Recursive.tar.xz"
   name "RecMono Nerd Font families (Recursive Mono)"
+  desc "Recursive Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-nebula-sans" do
 
   url "https://www.nebulasans.com/download/NebulaSans-#{version}.zip"
   name "Nebula Sans"
+  desc "Sans serif typeface designed for Nebula’s visual identity"
   homepage "https://www.nebulasans.com/"
 
   livecheck do

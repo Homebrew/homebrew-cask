@@ -4,6 +4,7 @@ cask "font-alkalami" do
 
   url "https://github.com/google/fonts/raw/main/ofl/alkalami/Alkalami-Regular.ttf"
   name "Alkalami"
+  desc "Serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Alkalami"
 
   font "Alkalami-Regular.ttf"

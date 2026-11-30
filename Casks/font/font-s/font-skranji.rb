@@ -6,6 +6,7 @@ cask "font-skranji" do
       branch:    "main",
       only_path: "ofl/skranji"
   name "Skranji"
+  desc "Display typeface by Neapolitan"
   homepage "https://fonts.google.com/specimen/Skranji"
 
   font "Skranji-Bold.ttf"

@@ -6,6 +6,7 @@ cask "font-sedan" do
       branch:    "main",
       only_path: "ofl/sedan"
   name "Sedan"
+  desc "Old-style serif typeface by Sebastián Salazar"
   homepage "https://fonts.google.com/specimen/Sedan"
 
   font "Sedan-Italic.ttf"

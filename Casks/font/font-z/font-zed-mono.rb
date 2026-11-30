@@ -4,6 +4,7 @@ cask "font-zed-mono" do
 
   url "https://github.com/zed-industries/zed-fonts/releases/download/#{version}/zed-mono-#{version}.zip"
   name "Zed Mono"
+  desc "Monospaced Iosevka variant for the Zed editor"
   homepage "https://github.com/zed-industries/zed-fonts"
 
   deprecate! date: "2026-04-04", because: :discontinued

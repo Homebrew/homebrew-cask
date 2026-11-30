@@ -4,6 +4,7 @@ cask "font-lxgw-marker-gothic" do
 
   url "https://github.com/google/fonts/raw/main/ofl/lxgwmarkergothic/LXGWMarkerGothic-Regular.ttf"
   name "LXGW Marker Gothic"
+  desc "Geometric sans serif typeface for Traditional Chinese and Latin"
   homepage "https://fonts.google.com/specimen/LXGW+Marker+Gothic"
 
   font "LXGWMarkerGothic-Regular.ttf"

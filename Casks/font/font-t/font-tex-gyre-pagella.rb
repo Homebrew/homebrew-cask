@@ -5,6 +5,7 @@ cask "font-tex-gyre-pagella" do
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://www.gust.org.pl/projects/e-foundry/tex-gyre/pagella/tg_pagella-otf-#{version.csv.first.dots_to_underscores}#{version_suffix}.zip"
   name "TeX Gyre Pagella"
+  desc "Serif typeface based on URW Palladio"
   homepage "https://www.gust.org.pl/projects/e-foundry/tex-gyre/pagella"
 
   livecheck do

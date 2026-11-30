@@ -6,6 +6,7 @@ cask "font-turret-road" do
       branch:    "main",
       only_path: "ofl/turretroad"
   name "Turret Road"
+  desc "Display typeface by Dale Sattler"
   homepage "https://fonts.google.com/specimen/Turret+Road"
 
   font "TurretRoad-Bold.ttf"

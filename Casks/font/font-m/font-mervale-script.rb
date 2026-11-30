@@ -4,6 +4,7 @@ cask "font-mervale-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mervalescript/MervaleScript-Regular.ttf"
   name "Mervale Script"
+  desc "Brush script inspired by lettering in 1940s Mary Marvel comics"
   homepage "https://fonts.google.com/specimen/Mervale+Script"
 
   font "MervaleScript-Regular.ttf"

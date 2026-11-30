@@ -4,6 +4,7 @@ cask "font-playwrite-cl-guides" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwriteclguides/PlaywriteCLGuides-Regular.ttf"
   name "Playwrite CL Guides"
+  desc "School handwriting font with guides for Chile"
   homepage "https://fonts.google.com/specimen/Playwrite+CL+Guides"
 
   font "PlaywriteCLGuides-Regular.ttf"

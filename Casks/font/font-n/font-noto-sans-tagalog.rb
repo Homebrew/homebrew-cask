@@ -4,6 +4,7 @@ cask "font-noto-sans-tagalog" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanstagalog/NotoSansTagalog-Regular.ttf"
   name "Noto Sans Tagalog"
+  desc "Sans serif typeface for Tagalog"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Tagalog"
 
   font "NotoSansTagalog-Regular.ttf"

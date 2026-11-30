@@ -4,6 +4,7 @@ cask "font-megrim" do
 
   url "https://github.com/google/fonts/raw/main/ofl/megrim/Megrim.ttf"
   name "Megrim"
+  desc "Display typeface by Daniel Johnson"
   homepage "https://fonts.google.com/specimen/Megrim"
 
   font "Megrim.ttf"

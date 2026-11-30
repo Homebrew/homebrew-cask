@@ -6,6 +6,7 @@ cask "font-inria-serif" do
       branch:    "main",
       only_path: "ofl/inriaserif"
   name "Inria Serif"
+  desc "Modern-face serif typeface by Grégori Vincens and Jérémie Hornus"
   homepage "https://fonts.google.com/specimen/Inria+Serif"
 
   font "InriaSerif-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-signika" do
 
   url "https://github.com/google/fonts/raw/main/ofl/signika/Signika%5BGRAD%2Cwght%5D.ttf"
   name "Signika"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Signika"
 
   font "Signika[GRAD,wght].ttf"

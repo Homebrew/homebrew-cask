@@ -6,6 +6,7 @@ cask "font-palanquin" do
       branch:    "main",
       only_path: "ofl/palanquin"
   name "Palanquin"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Palanquin"
 
   font "Palanquin-Bold.ttf"

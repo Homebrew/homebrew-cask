@@ -4,6 +4,7 @@ cask "font-anka-coder" do
 
   url "https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/anka-coder-fonts/AnkaCoder.#{version}.zip"
   name "Anka/Coder"
+  desc "Monospaced typeface for writing source code"
   homepage "https://code.google.com/p/anka-coder-fonts/"
 
   livecheck do

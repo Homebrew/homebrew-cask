@@ -4,6 +4,7 @@ cask "font-udev-gothic-hs" do
 
   url "https://github.com/yuru7/udev-gothic/releases/download/v#{version}/UDEVGothic_HS_v#{version}.zip"
   name "UDEV Gothic HS"
+  desc "Japanese JetBrains Mono variant with invisible full-width spaces"
   homepage "https://github.com/yuru7/udev-gothic"
 
   font "UDEVGothic_HS_v#{version}/UDEVGothic35HS-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-ibm-plex-sans-kr" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-kr%40#{version}/ibm-plex-sans-kr.zip"
   name "IBM Plex Sans KR"
+  desc "Neo-grotesque sans serif typeface for Korean and Latin"
   homepage "https://github.com/IBM/plex"
 
   livecheck do

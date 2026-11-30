@@ -4,6 +4,7 @@ cask "font-masinahikan" do
 
   url "https://www.languagegeek.com/font/Masinahikan.zip"
   name "Masinahikan"
+  desc "Typeface for Canadian Aboriginal syllabics"
   homepage "https://www.languagegeek.com/font/fontdownload.html"
 
   font "Masinahikan_h.ttf"

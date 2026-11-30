@@ -4,6 +4,7 @@ cask "font-playwrite-cu" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwritecu/PlaywriteCU%5Bwght%5D.ttf"
   name "Playwrite CU"
+  desc "School handwriting model for Cuba"
   homepage "https://fonts.google.com/specimen/Playwrite+CU"
 
   font "PlaywriteCU[wght].ttf"

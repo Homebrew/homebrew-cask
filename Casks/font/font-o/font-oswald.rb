@@ -4,6 +4,7 @@ cask "font-oswald" do
 
   url "https://github.com/google/fonts/raw/main/ofl/oswald/Oswald%5Bwght%5D.ttf"
   name "Oswald"
+  desc "Grotesque sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Oswald"
 
   font "Oswald[wght].ttf"

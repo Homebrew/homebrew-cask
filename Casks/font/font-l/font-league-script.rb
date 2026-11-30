@@ -4,6 +4,7 @@ cask "font-league-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/leaguescript/LeagueScript-Regular.ttf"
   name "League Script"
+  desc "Handwritten typeface by Haley Fiege"
   homepage "https://fonts.google.com/specimen/League+Script"
 
   font "LeagueScript-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-edwin" do
 
   url "https://github.com/MuseScoreFonts/Edwin/archive/refs/tags/v#{version}.tar.gz"
   name "Edwin"
+  desc "Text typeface for words and annotations in musical scores"
   homepage "https://github.com/MuseScoreFonts/Edwin"
 
   font "Edwin-#{version}/Edwin-BdIta.otf"

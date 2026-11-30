@@ -4,6 +4,7 @@ cask "font-juisee" do
 
   url "https://github.com/yuru7/juisee/releases/download/v#{version}/Juisee_v#{version}.zip"
   name "Juisee"
+  desc "Japanese programming font combining JuliaMono and LINE Seed JP"
   homepage "https://github.com/yuru7/juisee"
 
   font "Juisee_v#{version}/Juisee-Bold.ttf"

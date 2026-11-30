@@ -4,6 +4,7 @@ cask "font-ribeye" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ribeye/Ribeye-Regular.ttf"
   name "Ribeye"
+  desc "Display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Ribeye"
 
   font "Ribeye-Regular.ttf"

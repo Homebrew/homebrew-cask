@@ -6,6 +6,7 @@ cask "font-instrument-sans" do
       branch:    "main",
       only_path: "ofl/instrumentsans"
   name "Instrument Sans"
+  desc "Geometric sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Instrument+Sans"
 
   font "InstrumentSans-Italic[wdth,wght].ttf"

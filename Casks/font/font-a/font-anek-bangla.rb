@@ -4,6 +4,7 @@ cask "font-anek-bangla" do
 
   url "https://github.com/google/fonts/raw/main/ofl/anekbangla/AnekBangla%5Bwdth%2Cwght%5D.ttf"
   name "Anek Bangla"
+  desc "Humanist sans serif typeface for Bengali and Latin"
   homepage "https://fonts.google.com/specimen/Anek+Bangla"
 
   font "AnekBangla[wdth,wght].ttf"

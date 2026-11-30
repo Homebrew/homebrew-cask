@@ -6,6 +6,7 @@ cask "font-platypi" do
       branch:    "main",
       only_path: "ofl/platypi"
   name "Platypi"
+  desc "Old-style serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Platypi"
 
   font "Platypi-Italic[wght].ttf"

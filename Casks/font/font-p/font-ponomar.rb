@@ -4,6 +4,7 @@ cask "font-ponomar" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ponomar/Ponomar-Regular.ttf"
   name "Ponomar"
+  desc "Display typeface for Cyrillic and Latin"
   homepage "https://fonts.google.com/specimen/Ponomar"
 
   font "Ponomar-Regular.ttf"

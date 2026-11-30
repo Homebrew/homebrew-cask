@@ -6,6 +6,7 @@ cask "font-karla" do
       branch:    "main",
       only_path: "ofl/karla"
   name "Karla"
+  desc "Grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Karla"
 
   font "Karla-Italic[wght].ttf"

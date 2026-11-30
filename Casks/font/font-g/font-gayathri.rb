@@ -6,6 +6,7 @@ cask "font-gayathri" do
       branch:    "main",
       only_path: "ofl/gayathri"
   name "Gayathri"
+  desc "Rounded sans serif typeface for Malayalam and Latin"
   homepage "https://fonts.google.com/specimen/Gayathri"
 
   font "Gayathri-Bold.ttf"

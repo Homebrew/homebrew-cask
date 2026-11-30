@@ -6,6 +6,7 @@ cask "font-exo" do
       branch:    "main",
       only_path: "ofl/exo"
   name "Exo"
+  desc "Squarish sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Exo"
 
   font "Exo-Italic[wght].ttf"

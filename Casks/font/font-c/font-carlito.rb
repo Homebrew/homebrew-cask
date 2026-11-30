@@ -6,6 +6,7 @@ cask "font-carlito" do
       branch:    "main",
       only_path: "ofl/carlito"
   name "Carlito"
+  desc "Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Carlito"
 
   font "Carlito-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-siemreap" do
 
   url "https://github.com/google/fonts/raw/main/ofl/siemreap/Siemreap.ttf"
   name "Siemreap"
+  desc "Sans serif typeface by Danh Hong"
   homepage "https://fonts.google.com/specimen/Siemreap"
 
   font "Siemreap.ttf"

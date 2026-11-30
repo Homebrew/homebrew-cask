@@ -4,6 +4,7 @@ cask "font-heavy-data-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/HeavyData.tar.xz"
   name "HeavyData Nerd Font (Heavy Data)"
+  desc "Heavy Data patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

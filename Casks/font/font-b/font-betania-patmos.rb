@@ -4,6 +4,7 @@ cask "font-betania-patmos" do
 
   url "https://github.com/google/fonts/raw/main/ofl/betaniapatmos/BetaniaPatmos-Regular.ttf"
   name "Betania Patmos"
+  desc "Upright script typeface by Carolina Giovagnoli"
   homepage "https://fonts.google.com/specimen/Betania+Patmos"
 
   font "BetaniaPatmos-Regular.ttf"

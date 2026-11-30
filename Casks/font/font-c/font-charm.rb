@@ -6,6 +6,7 @@ cask "font-charm" do
       branch:    "main",
       only_path: "ofl/charm"
   name "Charm"
+  desc "Formal script typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Charm"
 
   font "Charm-Bold.ttf"

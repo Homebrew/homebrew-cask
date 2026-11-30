@@ -4,6 +4,7 @@ cask "vagrant-manager" do
 
   url "https://github.com/lanayotech/vagrant-manager/releases/download/#{version}/vagrant-manager-#{version}.dmg"
   name "Vagrant Manager"
+  desc "Menu bar utility for managing Vagrant machines"
   homepage "https://www.vagrantmanager.com/"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check

@@ -4,6 +4,7 @@ cask "font-monaspace" do
 
   url "https://github.com/githubnext/monaspace/releases/download/v#{version}/monaspace-static-v#{version}.zip"
   name "Monaspace"
+  desc "Five monospaced coding families with matching character widths"
   homepage "https://monaspace.githubnext.com/"
 
   livecheck do

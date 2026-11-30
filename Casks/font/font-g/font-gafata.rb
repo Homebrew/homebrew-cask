@@ -4,6 +4,7 @@ cask "font-gafata" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gafata/Gafata-Regular.ttf"
   name "Gafata"
+  desc "Humanist sans serif typeface by Lautaro Hourcade"
   homepage "https://fonts.google.com/specimen/Gafata"
 
   font "Gafata-Regular.ttf"

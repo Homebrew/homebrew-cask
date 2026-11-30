@@ -6,6 +6,7 @@ cask "font-roboto-mono-for-powerline" do
       branch:    "master",
       only_path: "RobotoMono"
   name "Roboto Mono for Powerline"
+  desc "Roboto Mono with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts/tree/master/RobotoMono"
 
   font "Roboto Mono Bold Italic for Powerline.ttf"

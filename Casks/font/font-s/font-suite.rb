@@ -5,6 +5,7 @@ cask "font-suite" do
   url "https://github.com/sun-typeface/SUITE/releases/download/v#{version}/SUITE-otf.zip"
   name "SUITE"
   name "스위트"
+  desc "Geometric Korean typeface for interface headings"
   homepage "https://sun.fo/suite"
 
   font "SUITE-Bold.otf"

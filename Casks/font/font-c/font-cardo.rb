@@ -4,6 +4,7 @@ cask "font-cardo" do
 
   url "https://scholarsfonts.net/cardo#{version.no_dots}.zip"
   name "Cardo"
+  desc "Old-style serif typeface for Latin and Greek"
   homepage "https://scholarsfonts.net/cardofnt.html"
 
   livecheck do

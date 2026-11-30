@@ -6,6 +6,7 @@ cask "font-neuton" do
       branch:    "main",
       only_path: "ofl/neuton"
   name "Neuton"
+  desc "Venetian serif typeface by Brian Zick"
   homepage "https://fonts.google.com/specimen/Neuton"
 
   font "Neuton-Bold.ttf"

@@ -6,6 +6,7 @@ cask "font-scoutie-sans" do
       branch:    "main",
       only_path: "ofl/scoutiesans"
   name "Scoutie Sans"
+  desc "Sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Scoutie+Sans"
 
   font "ScoutieSans-Italic[wght].ttf"

@@ -6,6 +6,7 @@ cask "font-rethink-sans" do
       branch:    "main",
       only_path: "ofl/rethinksans"
   name "Rethink Sans"
+  desc "Grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Rethink+Sans"
 
   font "RethinkSans-Italic[wght].ttf"

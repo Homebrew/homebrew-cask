@@ -4,6 +4,7 @@ cask "font-antonio" do
 
   url "https://github.com/google/fonts/raw/main/ofl/antonio/Antonio%5Bwght%5D.ttf"
   name "Antonio"
+  desc "Humanist sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Antonio"
 
   font "Antonio[wght].ttf"

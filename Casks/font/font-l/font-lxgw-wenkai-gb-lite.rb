@@ -5,6 +5,7 @@ cask "font-lxgw-wenkai-gb-lite" do
   url "https://github.com/lxgw/LxgwWenkaiGB-Lite/releases/download/v#{version}/lxgw-wenkai-gb-lite-v#{version}.zip"
   name "LXGW WenKai GB Lite"
   name "霞鹜文楷 GB 轻便版"
+  desc "Reduced character set of LXGW WenKai with mainland Chinese glyph forms"
   homepage "https://github.com/lxgw/LxgwWenkaiGB-Lite"
 
   livecheck do

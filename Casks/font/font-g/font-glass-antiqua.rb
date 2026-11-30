@@ -4,6 +4,7 @@ cask "font-glass-antiqua" do
 
   url "https://github.com/google/fonts/raw/main/ofl/glassantiqua/GlassAntiqua-Regular.ttf"
   name "Glass Antiqua"
+  desc "Display typeface by Denis Masharov"
   homepage "https://fonts.google.com/specimen/Glass+Antiqua"
 
   font "GlassAntiqua-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-fontawesome" do
 
   url "https://github.com/FortAwesome/Font-Awesome/releases/download/#{version}/fontawesome-free-#{version}-desktop.zip"
   name "Font Awesome"
+  desc "Icon font for interface symbols and brand logos"
   homepage "https://fontawesome.com/"
 
   font "fontawesome-free-#{version}-desktop/otfs/Font Awesome #{version.major} Brands-Regular-400.otf"

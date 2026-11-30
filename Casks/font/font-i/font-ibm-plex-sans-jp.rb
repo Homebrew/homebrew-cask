@@ -4,6 +4,7 @@ cask "font-ibm-plex-sans-jp" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-jp%40#{version}/ibm-plex-sans-jp.zip"
   name "IBM Plex Sans JP"
+  desc "Neo-grotesque sans serif typeface for Japanese and Latin"
   homepage "https://github.com/IBM/plex"
 
   livecheck do

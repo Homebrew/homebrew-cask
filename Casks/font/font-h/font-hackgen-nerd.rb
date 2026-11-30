@@ -4,6 +4,7 @@ cask "font-hackgen-nerd" do
 
   url "https://github.com/yuru7/HackGen/releases/download/v#{version}/HackGen_NF_v#{version}.zip"
   name "HackGenNerd"
+  desc "Japanese Hack variant with Nerd Fonts icons"
   homepage "https://github.com/yuru7/HackGen"
 
   font "HackGen_NF_v#{version}/HackGen35ConsoleNF-Bold.ttf"

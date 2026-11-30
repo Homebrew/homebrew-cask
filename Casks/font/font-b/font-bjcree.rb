@@ -6,6 +6,7 @@ cask "font-bjcree" do
       branch:    "main",
       only_path: "ofl/bjcree"
   name "BJCree"
+  desc "Serif typeface for Canadian Aboriginal syllabics and Latin"
   homepage "https://fonts.google.com/specimen/BJCree"
 
   font "BJCree-Bold.ttf"

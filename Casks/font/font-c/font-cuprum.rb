@@ -6,6 +6,7 @@ cask "font-cuprum" do
       branch:    "main",
       only_path: "ofl/cuprum"
   name "Cuprum"
+  desc "Neo-grotesque sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Cuprum"
 
   font "Cuprum-Italic[wght].ttf"

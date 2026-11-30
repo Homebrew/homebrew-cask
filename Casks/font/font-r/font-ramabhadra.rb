@@ -4,6 +4,7 @@ cask "font-ramabhadra" do
 
   url "https://github.com/google/fonts/raw/main/ofl/ramabhadra/Ramabhadra-Regular.ttf"
   name "Ramabhadra"
+  desc "Grotesque sans serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Ramabhadra"
 
   font "Ramabhadra-Regular.ttf"

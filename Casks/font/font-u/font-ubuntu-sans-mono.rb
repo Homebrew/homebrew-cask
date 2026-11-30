@@ -6,6 +6,7 @@ cask "font-ubuntu-sans-mono" do
       branch:    "main",
       only_path: "ufl/ubuntusansmono"
   name "Ubuntu Sans Mono"
+  desc "Monospaced typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Ubuntu+Sans+Mono"
 
   font "UbuntuSansMono-Italic[wght].ttf"

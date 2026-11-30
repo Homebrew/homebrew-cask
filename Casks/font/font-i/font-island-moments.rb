@@ -4,6 +4,7 @@ cask "font-island-moments" do
 
   url "https://github.com/google/fonts/raw/main/ofl/islandmoments/IslandMoments-Regular.ttf"
   name "Island Moments"
+  desc "Brush script with alternate capitals from Babylonica"
   homepage "https://fonts.google.com/specimen/Island+Moments"
 
   font "IslandMoments-Regular.ttf"

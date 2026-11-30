@@ -4,6 +4,7 @@ cask "font-andika" do
 
   url "https://software.sil.org/downloads/r/andika/Andika-#{version}.zip"
   name "Andika"
+  desc "Sans serif for literacy materials with distinct letter shapes"
   homepage "https://software.sil.org/andika/"
 
   livecheck do

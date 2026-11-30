@@ -4,6 +4,7 @@ cask "font-noto-serif-jp" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifjp/NotoSerifJP%5Bwght%5D.ttf"
   name "Noto Serif JP"
+  desc "Serif typeface for Japanese"
   homepage "https://fonts.google.com/specimen/Noto+Serif+JP"
 
   font "NotoSerifJP[wght].ttf"

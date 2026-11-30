@@ -4,6 +4,7 @@ cask "font-sawarabi-gothic" do
 
   url "https://github.com/google/fonts/raw/main/ofl/sawarabigothic/SawarabiGothic-Regular.ttf"
   name "Sawarabi Gothic"
+  desc "Sans serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Sawarabi+Gothic"
 
   font "SawarabiGothic-Regular.ttf"

@@ -6,6 +6,7 @@ cask "font-content" do
       branch:    "main",
       only_path: "ofl/content"
   name "Content"
+  desc "Blackletter typeface for Khmer"
   homepage "https://fonts.google.com/specimen/Content"
 
   font "Content-Bold.ttf"

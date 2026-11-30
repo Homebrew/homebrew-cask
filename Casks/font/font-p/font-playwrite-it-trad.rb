@@ -4,6 +4,7 @@ cask "font-playwrite-it-trad" do
 
   url "https://github.com/google/fonts/raw/main/ofl/playwriteittrad/PlaywriteITTrad%5Bwght%5D.ttf"
   name "Playwrite IT Trad"
+  desc "School handwriting model for Italy (traditional)"
   homepage "https://fonts.google.com/specimen/Playwrite+IT+Trad"
 
   font "PlaywriteITTrad[wght].ttf"

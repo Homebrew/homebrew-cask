@@ -4,6 +4,7 @@ cask "font-metropolis" do
 
   url "https://www.1001fonts.com/download/metropolis.zip"
   name "Metropolis"
+  desc "Geometric sans serif typeface"
   homepage "https://www.1001fonts.com/metropolis-font.html"
 
   font "Metropolis-Black.otf"

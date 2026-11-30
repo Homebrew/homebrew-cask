@@ -4,6 +4,7 @@ cask "font-rajdhani" do
 
   url "https://github.com/itfoundry/rajdhani/releases/download/v#{version}/rajdhani-#{version.dots_to_underscores}.zip"
   name "Rajdhani"
+  desc "Squarish sans serif typeface for Devanagari and Latin"
   homepage "https://github.com/itfoundry/rajdhani"
 
   font "Rajdhani-Bold.otf"

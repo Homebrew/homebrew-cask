@@ -4,6 +4,7 @@ cask "font-fira-code-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/FiraCode.tar.xz"
   name "FiraCode Nerd Font (Fira Code)"
+  desc "Fira Code patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

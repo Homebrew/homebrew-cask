@@ -4,6 +4,7 @@ cask "font-noto-sans-phoenician" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosansphoenician/NotoSansPhoenician-Regular.ttf"
   name "Noto Sans Phoenician"
+  desc "Sans serif typeface for Phoenician"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Phoenician"
 
   font "NotoSansPhoenician-Regular.ttf"

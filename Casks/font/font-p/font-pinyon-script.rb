@@ -4,6 +4,7 @@ cask "font-pinyon-script" do
 
   url "https://github.com/google/fonts/raw/main/ofl/pinyonscript/PinyonScript-Regular.ttf"
   name "Pinyon Script"
+  desc "Formal script typeface by Nicole Fally"
   homepage "https://fonts.google.com/specimen/Pinyon+Script"
 
   font "PinyonScript-Regular.ttf"

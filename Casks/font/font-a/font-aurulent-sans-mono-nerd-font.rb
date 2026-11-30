@@ -4,6 +4,7 @@ cask "font-aurulent-sans-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/AurulentSansMono.tar.xz"
   name "AurulentSansM Nerd Font (Aurulent Sans Mono)"
+  desc "Aurulent Sans Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

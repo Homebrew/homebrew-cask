@@ -6,6 +6,7 @@ cask "font-bai-jamjuree" do
       branch:    "main",
       only_path: "ofl/baijamjuree"
   name "Bai Jamjuree"
+  desc "Squarish sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Bai+Jamjuree"
 
   font "BaiJamjuree-Bold.ttf"

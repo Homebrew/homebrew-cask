@@ -6,6 +6,7 @@ cask "font-tangerine" do
       branch:    "main",
       only_path: "ofl/tangerine"
   name "Tangerine"
+  desc "Formal script typeface by Toshi Omagari"
   homepage "https://fonts.google.com/specimen/Tangerine"
 
   font "Tangerine-Bold.ttf"

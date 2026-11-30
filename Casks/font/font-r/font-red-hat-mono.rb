@@ -6,6 +6,7 @@ cask "font-red-hat-mono" do
       branch:    "main",
       only_path: "ofl/redhatmono"
   name "Red Hat Mono"
+  desc "Monospaced typeface by MCKL"
   homepage "https://fonts.google.com/specimen/Red+Hat+Mono"
 
   font "RedHatMono-Italic[wght].ttf"

@@ -4,6 +4,7 @@ cask "font-hermit" do
 
   url "https://pcaro.es/d/otf-hermit-#{version}.tar.gz"
   name "Hermit"
+  desc "Monospaced typeface designed for programming"
   homepage "https://pcaro.es/hermit/"
 
   livecheck do

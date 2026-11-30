@@ -4,6 +4,7 @@ cask "font-zilla-slab" do
 
   url "https://github.com/mozilla/zilla-slab/releases/download/v#{version}/Zilla-Slab-Fonts-v#{version}.zip"
   name "Zilla Slab"
+  desc "Humanist slab serif typeface by Typotheque"
   homepage "https://github.com/mozilla/zilla-slab"
 
   font "zilla-slab/otf/ZillaSlab-Bold.otf"

@@ -4,6 +4,7 @@ cask "font-kdam-thmor-pro" do
 
   url "https://github.com/google/fonts/raw/main/ofl/kdamthmorpro/KdamThmorPro-Regular.ttf"
   name "Kdam Thmor Pro"
+  desc "Sans serif typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Kdam+Thmor+Pro"
 
   font "KdamThmorPro-Regular.ttf"

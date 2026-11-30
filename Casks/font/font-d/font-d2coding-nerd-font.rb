@@ -4,6 +4,7 @@ cask "font-d2coding-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/D2Coding.tar.xz"
   name "D2KodingLigature Nerd Font (D2Coding)"
+  desc "D2Coding patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

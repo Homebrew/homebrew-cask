@@ -4,6 +4,7 @@ cask "font-reggae-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/reggaeone/ReggaeOne-Regular.ttf"
   name "Reggae One"
+  desc "Display typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Reggae+One"
 
   font "ReggaeOne-Regular.ttf"

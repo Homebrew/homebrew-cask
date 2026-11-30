@@ -4,6 +4,7 @@ cask "font-hahmlet" do
 
   url "https://github.com/google/fonts/raw/main/ofl/hahmlet/Hahmlet%5Bwght%5D.ttf"
   name "Hahmlet"
+  desc "Transitional serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Hahmlet"
 
   font "Hahmlet[wght].ttf"

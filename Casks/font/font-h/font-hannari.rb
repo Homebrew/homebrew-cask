@@ -4,6 +4,7 @@ cask "font-hannari" do
 
   url "https://github.com/google/fonts/raw/main/ofl/hannari/Hannari-Regular.ttf"
   name "Hannari"
+  desc "Japanese Mincho typeface with brush-style strokes"
   homepage "https://fonts.google.com/specimen/Hannari"
 
   font "Hannari-Regular.ttf"

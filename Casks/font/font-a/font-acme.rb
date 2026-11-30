@@ -4,6 +4,7 @@ cask "font-acme" do
 
   url "https://github.com/google/fonts/raw/main/ofl/acme/Acme-Regular.ttf"
   name "Acme"
+  desc "Humanist sans serif typeface by Juan Pablo del Peral and HT Fonts"
   homepage "https://fonts.google.com/specimen/Acme"
 
   font "Acme-Regular.ttf"

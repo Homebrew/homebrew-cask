@@ -4,6 +4,7 @@ cask "font-kreative-square" do
 
   url "https://github.com/kreativekorp/open-relay/releases/download/#{version}/KreativeSquare.zip"
   name "Kreative Square"
+  desc "Square-cell Unicode font for symbols and text"
   homepage "https://www.kreativekorp.com/software/fonts/ksquare/"
 
   font "KreativeSquare.ttf"

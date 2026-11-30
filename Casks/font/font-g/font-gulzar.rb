@@ -4,6 +4,7 @@ cask "font-gulzar" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gulzar/Gulzar-Regular.ttf"
   name "Gulzar"
+  desc "Transitional serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Gulzar"
 
   font "Gulzar-Regular.ttf"

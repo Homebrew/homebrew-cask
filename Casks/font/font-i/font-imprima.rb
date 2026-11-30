@@ -4,6 +4,7 @@ cask "font-imprima" do
 
   url "https://github.com/google/fonts/raw/main/ofl/imprima/Imprima-Regular.ttf"
   name "Imprima"
+  desc "Humanist sans serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Imprima"
 
   font "Imprima-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-zpix" do
 
   url "https://github.com/SolidZORO/zpix-pixel-font/releases/download/v#{version}/zpix.ttf"
   name "Zpix"
+  desc "Pixel font for Chinese, Japanese and Latin text"
   homepage "https://zpix.vercel.app/"
 
   font "zpix.ttf"

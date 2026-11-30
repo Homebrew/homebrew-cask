@@ -4,6 +4,7 @@ cask "font-bayon" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bayon/Bayon-Regular.ttf"
   name "Bayon"
+  desc "Sans serif typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Bayon"
 
   font "Bayon-Regular.ttf"

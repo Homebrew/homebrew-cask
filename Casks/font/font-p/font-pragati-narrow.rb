@@ -6,6 +6,7 @@ cask "font-pragati-narrow" do
       branch:    "main",
       only_path: "ofl/pragatinarrow"
   name "Pragati Narrow"
+  desc "Narrow grotesque sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Pragati+Narrow"
 
   font "PragatiNarrow-Bold.ttf"

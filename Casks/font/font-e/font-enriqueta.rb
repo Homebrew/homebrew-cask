@@ -6,6 +6,7 @@ cask "font-enriqueta" do
       branch:    "main",
       only_path: "ofl/enriqueta"
   name "Enriqueta"
+  desc "Humanist slab serif typeface by FontFuror"
   homepage "https://fonts.google.com/specimen/Enriqueta"
 
   font "Enriqueta-Bold.ttf"

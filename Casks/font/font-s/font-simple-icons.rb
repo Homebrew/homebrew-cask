@@ -4,6 +4,7 @@ cask "font-simple-icons" do
 
   url "https://github.com/simple-icons/simple-icons-font/releases/download/#{version}/simple-icons-font-#{version}.zip"
   name "Simple Icons"
+  desc "Icon font for brand logos"
   homepage "https://simpleicons.org/"
 
   font "font/SimpleIcons-Fit.otf"

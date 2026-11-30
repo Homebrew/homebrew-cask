@@ -6,6 +6,7 @@ cask "font-cabin" do
       branch:    "main",
       only_path: "ofl/cabin"
   name "Cabin"
+  desc "Humanist sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Cabin"
 
   font "Cabin-Italic[wdth,wght].ttf"

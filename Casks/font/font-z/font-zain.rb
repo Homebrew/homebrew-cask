@@ -6,6 +6,7 @@ cask "font-zain" do
       branch:    "main",
       only_path: "ofl/zain"
   name "Zain"
+  desc "Sans serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Zain"
 
   font "Zain-Black.ttf"

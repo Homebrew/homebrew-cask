@@ -6,6 +6,7 @@ cask "font-akatab" do
       branch:    "main",
       only_path: "ofl/akatab"
   name "Akatab"
+  desc "Humanist sans serif typeface for Tifinagh and Latin"
   homepage "https://fonts.google.com/specimen/Akatab"
 
   font "Akatab-Black.ttf"

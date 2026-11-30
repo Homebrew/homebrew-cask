@@ -4,6 +4,7 @@ cask "font-lugrasimo" do
 
   url "https://github.com/google/fonts/raw/main/ofl/lugrasimo/Lugrasimo-Regular.ttf"
   name "Lugrasimo"
+  desc "Handwritten typeface by The DocRepair Project and Astigmatic"
   homepage "https://fonts.google.com/specimen/Lugrasimo"
 
   font "Lugrasimo-Regular.ttf"

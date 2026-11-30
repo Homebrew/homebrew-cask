@@ -6,6 +6,7 @@ cask "font-kantumruy-pro" do
       branch:    "main",
       only_path: "ofl/kantumruypro"
   name "Kantumruy Pro"
+  desc "Grotesque sans serif typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Kantumruy+Pro"
 
   font "KantumruyPro-Italic[wght].ttf"

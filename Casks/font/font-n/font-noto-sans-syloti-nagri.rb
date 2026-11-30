@@ -4,6 +4,7 @@ cask "font-noto-sans-syloti-nagri" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanssylotinagri/NotoSansSylotiNagri-Regular.ttf"
   name "Noto Sans Syloti Nagri"
+  desc "Sans serif typeface for Syloti Nagri"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Syloti+Nagri"
 
   font "NotoSansSylotiNagri-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-droid-sans-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/DroidSansMono.tar.xz"
   name "DroidSansM Nerd Font (Droid Sans Mono)"
+  desc "Droid Sans Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

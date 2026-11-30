@@ -4,6 +4,7 @@ cask "font-dynalight" do
 
   url "https://github.com/google/fonts/raw/main/ofl/dynalight/Dynalight-Regular.ttf"
   name "Dynalight"
+  desc "Formal script display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Dynalight"
 
   font "Dynalight-Regular.ttf"

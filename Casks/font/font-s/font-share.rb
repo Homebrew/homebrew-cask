@@ -6,6 +6,7 @@ cask "font-share" do
       branch:    "main",
       only_path: "ofl/share"
   name "Share"
+  desc "Humanist sans serif typeface by Carrois Apostrophe"
   homepage "https://fonts.google.com/specimen/Share"
 
   font "Share-Bold.ttf"

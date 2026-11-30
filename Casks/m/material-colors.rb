@@ -4,6 +4,7 @@ cask "material-colors" do
 
   url "https://github.com/romannurik/MaterialColorsApp/releases/download/v#{version}/MaterialColors-#{version}.zip"
   name "Material Colors for Mac"
+  desc "Colour picker for the Material Design palette"
   homepage "https://github.com/romannurik/MaterialColorsApp"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check

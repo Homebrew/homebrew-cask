@@ -6,6 +6,7 @@ cask "font-valley-sans" do
       branch:    "main",
       only_path: "ofl/valleysans"
   name "Valley Sans"
+  desc "Sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Valley+Sans"
 
   font "ValleySans-Italic[wght].ttf"

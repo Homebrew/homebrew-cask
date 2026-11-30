@@ -6,6 +6,7 @@ cask "font-amita" do
       branch:    "main",
       only_path: "ofl/amita"
   name "Amita"
+  desc "Handwritten typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Amita"
 
   font "Amita-Bold.ttf"

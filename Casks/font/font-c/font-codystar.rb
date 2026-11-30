@@ -6,6 +6,7 @@ cask "font-codystar" do
       branch:    "main",
       only_path: "ofl/codystar"
   name "Codystar"
+  desc "Rounded sans serif display typeface by Neapolitan"
   homepage "https://fonts.google.com/specimen/Codystar"
 
   font "Codystar-Light.ttf"

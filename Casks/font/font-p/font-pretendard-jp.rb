@@ -4,6 +4,7 @@ cask "font-pretendard-jp" do
 
   url "https://github.com/orioncactus/pretendard/releases/download/v#{version}/PretendardJP-#{version}.zip"
   name "Pretendard JP"
+  desc "Japanese variant of the Pretendard interface typeface"
   homepage "https://github.com/orioncactus/pretendard"
 
   font "public/static/PretendardJP-Black.otf"

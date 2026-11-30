@@ -4,6 +4,7 @@ cask "font-warnes" do
 
   url "https://github.com/google/fonts/raw/main/ofl/warnes/Warnes-Regular.ttf"
   name "Warnes"
+  desc "Handwritten display typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Warnes"
 
   font "Warnes-Regular.ttf"

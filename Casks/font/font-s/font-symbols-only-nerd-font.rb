@@ -4,6 +4,7 @@ cask "font-symbols-only-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/NerdFontsSymbolsOnly.tar.xz"
   name "Symbols Nerd Font (Symbols Only)"
+  desc "Icon-only font providing Nerd Fonts symbols for terminal fallback"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

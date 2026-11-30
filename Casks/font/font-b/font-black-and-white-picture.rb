@@ -4,6 +4,7 @@ cask "font-black-and-white-picture" do
 
   url "https://github.com/google/fonts/raw/main/ofl/blackandwhitepicture/BlackAndWhitePicture-Regular.ttf"
   name "Black And White Picture"
+  desc "Display typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Black+And+White+Picture"
 
   font "BlackAndWhitePicture-Regular.ttf"

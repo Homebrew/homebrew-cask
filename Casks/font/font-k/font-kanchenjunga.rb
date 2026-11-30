@@ -6,6 +6,7 @@ cask "font-kanchenjunga" do
       branch:    "main",
       only_path: "ofl/kanchenjunga"
   name "Kanchenjunga"
+  desc "Glyphic sans serif typeface for Kirat Rai and Latin"
   homepage "https://fonts.google.com/specimen/Kanchenjunga"
 
   font "Kanchenjunga-Bold.ttf"

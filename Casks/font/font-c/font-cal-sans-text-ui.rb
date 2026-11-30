@@ -6,6 +6,7 @@ cask "font-cal-sans-text-ui" do
       branch:    "main",
       only_path: "ofl/calsanstextui"
   name "Cal Sans Text UI"
+  desc "Sans serif variant of Cal Sans for interface text"
   homepage "https://github.com/calcom/sans"
 
   font "CalSansTextUI-Italic[wght].ttf"

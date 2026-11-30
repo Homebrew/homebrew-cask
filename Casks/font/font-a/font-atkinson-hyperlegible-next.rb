@@ -6,6 +6,7 @@ cask "font-atkinson-hyperlegible-next" do
       branch:    "main",
       only_path: "ofl/atkinsonhyperlegiblenext"
   name "Atkinson Hyperlegible Next"
+  desc "Expanded family of low-vision reading fonts with variable weights"
   homepage "https://fonts.google.com/specimen/Atkinson+Hyperlegible+Next"
 
   font "AtkinsonHyperlegibleNext-Italic[wght].ttf"

@@ -6,6 +6,7 @@ cask "font-iosevka-charon" do
       branch:    "main",
       only_path: "ofl/iosevkacharon"
   name "Iosevka Charon"
+  desc "Monospaced typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Iosevka+Charon"
 
   font "IosevkaCharon-Bold.ttf"

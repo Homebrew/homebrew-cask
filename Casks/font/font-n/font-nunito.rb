@@ -6,6 +6,7 @@ cask "font-nunito" do
       branch:    "main",
       only_path: "ofl/nunito"
   name "Nunito"
+  desc "Rounded sans serif typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Nunito"
 
   font "Nunito-Italic[wght].ttf"

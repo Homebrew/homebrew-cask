@@ -4,6 +4,7 @@ cask "font-original-surfer" do
 
   url "https://github.com/google/fonts/raw/main/ofl/originalsurfer/OriginalSurfer-Regular.ttf"
   name "Original Surfer"
+  desc "Glyphic sans serif display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Original+Surfer"
 
   font "OriginalSurfer-Regular.ttf"

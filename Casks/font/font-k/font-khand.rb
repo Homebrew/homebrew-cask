@@ -6,6 +6,7 @@ cask "font-khand" do
       branch:    "main",
       only_path: "ofl/khand"
   name "Khand"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Khand"
 
   font "Khand-Bold.ttf"

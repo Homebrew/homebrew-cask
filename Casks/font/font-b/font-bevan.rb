@@ -6,6 +6,7 @@ cask "font-bevan" do
       branch:    "main",
       only_path: "ofl/bevan"
   name "Bevan"
+  desc "Humanist slab serif typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Bevan"
 
   font "Bevan-Italic.ttf"

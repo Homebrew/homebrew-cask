@@ -6,6 +6,7 @@ cask "font-be-vietnam-pro" do
       branch:    "main",
       only_path: "ofl/bevietnampro"
   name "Be Vietnam Pro"
+  desc "Neo-grotesque sans serif typeface"
   homepage "https://fonts.google.com/specimen/Be+Vietnam+Pro"
 
   font "BeVietnamPro-Black.ttf"

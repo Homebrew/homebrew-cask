@@ -4,6 +4,7 @@ cask "font-laila" do
 
   url "https://github.com/itfoundry/laila/releases/download/v#{version}/laila-#{version.dots_to_underscores}.zip"
   name "Laila"
+  desc "Serif typeface for Devanagari and Latin"
   homepage "https://github.com/itfoundry/laila"
 
   font "Laila-Bold.otf"

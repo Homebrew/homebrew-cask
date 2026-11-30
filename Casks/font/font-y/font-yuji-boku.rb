@@ -4,6 +4,7 @@ cask "font-yuji-boku" do
 
   url "https://github.com/google/fonts/raw/main/ofl/yujiboku/YujiBoku-Regular.ttf"
   name "Yuji Boku"
+  desc "Serif typeface for Japanese and Latin"
   homepage "https://fonts.google.com/specimen/Yuji+Boku"
 
   font "YujiBoku-Regular.ttf"

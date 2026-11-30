@@ -6,6 +6,7 @@ cask "font-mukta-mahee" do
       branch:    "main",
       only_path: "ofl/muktamahee"
   name "Mukta Mahee"
+  desc "Humanist sans serif typeface for Gurmukhi and Latin"
   homepage "https://fonts.google.com/specimen/Mukta+Mahee"
 
   font "MuktaMahee-Bold.ttf"

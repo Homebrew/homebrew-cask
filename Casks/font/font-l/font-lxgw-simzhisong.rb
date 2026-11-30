@@ -5,6 +5,7 @@ cask "font-lxgw-simzhisong" do
   url "https://github.com/lxgw/SimXiZhi/releases/download/v#{version}/SimZhiSong.ttf"
   name "LXGW SimZhiSong"
   name "新致宋体"
+  desc "Chinese serif typeface compatible with SimSun character widths"
   homepage "https://github.com/lxgw/SimXiZhi"
 
   # The upstream repository was archived on 2026-08-21 and is no longer maintained.

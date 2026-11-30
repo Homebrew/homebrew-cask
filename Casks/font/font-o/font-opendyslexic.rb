@@ -4,6 +4,7 @@ cask "font-opendyslexic" do
 
   url "https://forge.hackers.town/antijingoist/opendyslexic/archive/#{version}.tar.gz"
   name "OpenDyslexic"
+  desc "Typeface designed for dyslexic readers with weighted letter bottoms"
   homepage "https://forge.hackers.town/antijingoist/opendyslexic"
 
   disable! date: "2026-09-27", because: :unreachable

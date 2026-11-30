@@ -6,6 +6,7 @@ cask "font-redaction" do
       branch:    "main",
       only_path: "ofl/redaction"
   name "Redaction"
+  desc "Serif text face based on the typography of US court documents"
   homepage "https://fonts.google.com/specimen/Redaction"
 
   font "Redaction-Bold.ttf"

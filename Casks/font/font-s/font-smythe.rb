@@ -4,6 +4,7 @@ cask "font-smythe" do
 
   url "https://github.com/google/fonts/raw/main/ofl/smythe/Smythe-Regular.ttf"
   name "Smythe"
+  desc "Art Deco display typeface by Vernon Adams"
   homepage "https://fonts.google.com/specimen/Smythe"
 
   font "Smythe-Regular.ttf"

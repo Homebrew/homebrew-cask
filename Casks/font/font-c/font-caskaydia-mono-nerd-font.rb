@@ -4,6 +4,7 @@ cask "font-caskaydia-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/CascadiaMono.tar.xz"
   name "CaskaydiaMono Nerd Font (Cascadia Mono)"
+  desc "Cascadia Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

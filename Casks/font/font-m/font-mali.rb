@@ -6,6 +6,7 @@ cask "font-mali" do
       branch:    "main",
       only_path: "ofl/mali"
   name "Mali"
+  desc "Informal script typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Mali"
 
   font "Mali-Bold.ttf"

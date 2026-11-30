@@ -6,6 +6,7 @@ cask "font-arya" do
       branch:    "main",
       only_path: "ofl/arya"
   name "Arya"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Arya"
 
   font "Arya-Bold.ttf"

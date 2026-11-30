@@ -6,6 +6,7 @@ cask "font-archivo" do
       branch:    "main",
       only_path: "ofl/archivo"
   name "Archivo"
+  desc "Grotesque sans serif typeface with variable weight and width"
   homepage "https://fonts.google.com/specimen/Archivo"
 
   font "Archivo-Italic[wdth,wght].ttf"

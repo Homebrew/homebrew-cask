@@ -4,6 +4,7 @@ cask "font-bungee" do
 
   url "https://github.com/djrrb/bungee/releases/download/v#{version}/Bungee-fonts.zip"
   name "Bungee"
+  desc "Display typeface for horizontal and vertical signage"
   homepage "https://djr.com/bungee/"
 
   font "Bungee-fonts/Bungee_Basic/Bungee-Regular.ttf"

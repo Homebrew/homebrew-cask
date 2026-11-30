@@ -4,6 +4,7 @@ cask "font-noto-sans-linear-b" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notosanslinearb/NotoSansLinearB-Regular.ttf"
   name "Noto Sans Linear B"
+  desc "Sans serif typeface for Linear B"
   homepage "https://fonts.google.com/specimen/Noto+Sans+Linear+B"
 
   font "NotoSansLinearB-Regular.ttf"

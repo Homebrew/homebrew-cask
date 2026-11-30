@@ -6,6 +6,7 @@ cask "font-comic-neue" do
       branch:    "main",
       only_path: "ofl/comicneue"
   name "Comic Neue"
+  desc "Handwritten typeface by Craig Rozynski and Hrant Papazian"
   homepage "https://fonts.google.com/specimen/Comic+Neue"
 
   font "ComicNeue-Bold.ttf"

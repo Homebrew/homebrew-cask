@@ -4,6 +4,7 @@ cask "font-palemonasmufi-bold" do
 
   url "https://mufi.info/q.php?o=mufifontfiledownload&name=PalemMUFI-bd.ttf"
   name "PalemonasMUFI Bold"
+  desc "Typeface for medieval European texts in bold"
   homepage "https://mufi.info/q.php?p=mufi/fonts/fontfamily/6"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-hermeneus-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/hermeneusone/HermeneusOne-Regular.ttf"
   name "Hermeneus One"
+  desc "Display typeface inspired by hand-painted lettering"
   homepage "https://fonts.google.com/specimen/Hermeneus+One"
 
   font "HermeneusOne-Regular.ttf"

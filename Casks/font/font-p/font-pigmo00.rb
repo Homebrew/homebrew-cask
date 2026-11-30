@@ -4,6 +4,7 @@ cask "font-pigmo00" do
 
   url "https://moji-waku.com/download/pigmo00.zip"
   name "Pigmo 00"
+  desc "Japanese display font with kana, kanji and Cyrillic letters"
   homepage "https://moji-waku.com/pigmo/index.html"
 
   font "pigmo00/Pigmo-00.otf"

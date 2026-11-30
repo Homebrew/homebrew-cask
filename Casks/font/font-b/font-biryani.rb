@@ -6,6 +6,7 @@ cask "font-biryani" do
       branch:    "main",
       only_path: "ofl/biryani"
   name "Biryani"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Biryani"
 
   font "Biryani-Black.ttf"

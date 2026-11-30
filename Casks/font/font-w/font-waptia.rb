@@ -4,6 +4,7 @@ cask "font-waptia" do
 
   url "https://moji-waku.com/download/waptia.zip"
   name "WAPTIA"
+  desc "Latin display typeface from Moji-Waku in light and thin weights"
   homepage "https://moji-waku.com/waptia/index.html"
 
   font "waptia/Waptia-Light.otf"

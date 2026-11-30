@@ -4,6 +4,7 @@ cask "font-humor-sans" do
 
   url "http://antiyawn.com/uploads/Humor-Sans-#{version}.ttf"
   name "Humor Sans"
+  desc "Hand-lettered typeface inspired by the xkcd webcomic"
   homepage "https://xkcdsucks.blogspot.com.au/2009/03/xkcdsucks-is-proud-to-present-humor.html"
 
   # Artifact not available over HTTPS

@@ -4,6 +4,7 @@ cask "font-moul" do
 
   url "https://github.com/google/fonts/raw/main/ofl/moul/Moul-Regular.ttf"
   name "Moul"
+  desc "Clarendon-style slab serif display typeface for Khmer and Latin"
   homepage "https://fonts.google.com/specimen/Moul"
 
   font "Moul-Regular.ttf"

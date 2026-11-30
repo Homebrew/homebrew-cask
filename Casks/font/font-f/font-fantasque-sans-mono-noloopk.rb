@@ -4,6 +4,7 @@ cask "font-fantasque-sans-mono-noloopk" do
 
   url "https://github.com/belluzj/fantasque-sans/releases/download/v#{version}/FantasqueSansMono-NoLoopK.zip"
   name "Fantasque Sans Mono NoLoopK"
+  desc "Monospaced coding typeface with a loopless lowercase k"
   homepage "https://github.com/belluzj/fantasque-sans"
 
   font "OTF/FantasqueSansMono-Bold.otf"

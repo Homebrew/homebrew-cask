@@ -4,6 +4,7 @@ cask "font-cica-without-emoji" do
 
   url "https://github.com/miiton/Cica/releases/download/v#{version}/Cica_v#{version}_without_emoji.zip"
   name "Cica without emoji"
+  desc "Monospaced Japanese programming font with emoji glyphs omitted"
   homepage "https://github.com/miiton/Cica"
 
   font "Cica-Bold.ttf"

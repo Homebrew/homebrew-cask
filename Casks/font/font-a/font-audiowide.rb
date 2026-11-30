@@ -4,6 +4,7 @@ cask "font-audiowide" do
 
   url "https://github.com/google/fonts/raw/main/ofl/audiowide/Audiowide-Regular.ttf"
   name "Audiowide"
+  desc "Display typeface by Astigmatic"
   homepage "https://fonts.google.com/specimen/Audiowide"
 
   font "Audiowide-Regular.ttf"

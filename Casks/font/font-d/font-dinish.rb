@@ -4,6 +4,7 @@ cask "font-dinish" do
 
   url "https://github.com/playbeing/dinish/releases/download/v#{version}/dinish-ttf.zip"
   name "DINish"
+  desc "Sans serif typeface based on DIN lettering"
   homepage "https://github.com/playbeing/dinish"
 
   font "DINish[slnt,wdth,wght].ttf"

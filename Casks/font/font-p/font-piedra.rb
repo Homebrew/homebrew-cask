@@ -4,6 +4,7 @@ cask "font-piedra" do
 
   url "https://github.com/google/fonts/raw/main/ofl/piedra/Piedra-Regular.ttf"
   name "Piedra"
+  desc "Distressed display typeface by Sudtipos"
   homepage "https://fonts.google.com/specimen/Piedra"
 
   font "Piedra-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-overused-grotesk" do
 
   url "https://github.com/RandomMaerks/Overused-Grotesk/releases/download/v#{version}/OverusedGrotesk-v#{version}.zip"
   name "Overused Grotesk"
+  desc "Variable sans serif inspired by Swiss neo-grotesque typefaces"
   homepage "https://github.com/RandomMaerks/Overused-Grotesk"
 
   font "otf/OverusedGrotesk-Black.otf"

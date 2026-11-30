@@ -4,6 +4,7 @@ cask "font-architype-renner" do
 
   url "https://fontlot.com/wp-content/uploads/2017/08/archityperenner.zip"
   name "Architype Renner"
+  desc "Geometric sans serif based on Paul Renner’s experimental letterforms"
   homepage "https://fontlot.com/4598/architype-renner/"
 
   livecheck do

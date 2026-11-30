@@ -4,6 +4,7 @@ cask "font-moirai-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/moiraione/MoiraiOne-Regular.ttf"
   name "Moirai One"
+  desc "Display typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Moirai+One"
 
   font "MoiraiOne-Regular.ttf"

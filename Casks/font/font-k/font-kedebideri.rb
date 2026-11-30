@@ -6,6 +6,7 @@ cask "font-kedebideri" do
       branch:    "main",
       only_path: "ofl/kedebideri"
   name "Kedebideri"
+  desc "Humanist sans serif typeface by SIL International"
   homepage "https://fonts.google.com/specimen/Kedebideri"
 
   font "Kedebideri-Black.ttf"

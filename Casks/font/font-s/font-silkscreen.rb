@@ -6,6 +6,7 @@ cask "font-silkscreen" do
       branch:    "main",
       only_path: "ofl/silkscreen"
   name "Silkscreen"
+  desc "Pixel typeface designed for small text on screens"
   homepage "https://fonts.google.com/specimen/Silkscreen"
 
   font "Silkscreen-Bold.ttf"

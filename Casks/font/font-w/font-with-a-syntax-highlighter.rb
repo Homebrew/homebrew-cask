@@ -4,6 +4,7 @@ cask "font-with-a-syntax-highlighter" do
 
   url "https://github.com/hlotvonen/FontWithASyntaxHighlighter/archive/refs/heads/main.tar.gz"
   name "Font with a Syntax Highlighter"
+  desc "Colour font that highlights code using OpenType contextual alternates"
   homepage "https://blog.glyphdrawing.club/font-with-built-in-syntax-highlighting/"
 
   font "FontWithASyntaxHighlighter-main/FontWithASyntaxHighlighter-Black.otf"

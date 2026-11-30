@@ -4,6 +4,7 @@ cask "font-tex-gyre-termes-math" do
 
   url "https://www.gust.org.pl/projects/e-foundry/tg-math/download/texgyretermes-math-#{version.no_dots}.zip"
   name "Termes Math"
+  desc "Mathematics font for TeX Gyre Termes"
   homepage "https://www.gust.org.pl/projects/e-foundry/tg-math"
 
   livecheck do

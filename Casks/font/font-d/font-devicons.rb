@@ -4,6 +4,7 @@ cask "font-devicons" do
 
   url "https://registry.npmjs.org/devicons/-/devicons-#{version}.tgz"
   name "Devicons"
+  desc "Icon font for programming languages, tools and technology logos"
   homepage "https://devicons.io/"
 
   font "package/dist/devicons.ttf"

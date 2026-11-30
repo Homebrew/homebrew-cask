@@ -4,6 +4,7 @@ cask "font-jetbrains-mono" do
 
   url "https://github.com/JetBrains/JetBrainsMono/releases/download/v#{version}/JetBrainsMono-#{version}.zip"
   name "JetBrains Mono"
+  desc "Monospaced coding face with a tall lowercase and programming ligatures"
   homepage "https://www.jetbrains.com/lp/mono"
 
   livecheck do

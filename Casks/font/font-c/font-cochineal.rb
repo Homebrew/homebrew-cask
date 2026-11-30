@@ -4,6 +4,7 @@ cask "font-cochineal" do
 
   url "https://mirrors.ctan.org/fonts/cochineal.zip"
   name "Cochineal"
+  desc "Serif text family derived from Crimson for use with TeX"
   homepage "https://ctan.org/pkg/cochineal"
 
   livecheck do

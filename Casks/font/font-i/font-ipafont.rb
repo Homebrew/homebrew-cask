@@ -4,6 +4,7 @@ cask "font-ipafont" do
 
   url "https://moji.or.jp/wp-content/ipafont/IPAfont/IPAfont#{version.no_dots}.zip"
   name "IPA Fonts"
+  desc "Japanese Gothic and Mincho typefaces from the IPA project"
   homepage "https://moji.or.jp/ipafont/"
 
   livecheck do

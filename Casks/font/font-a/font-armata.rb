@@ -4,6 +4,7 @@ cask "font-armata" do
 
   url "https://github.com/google/fonts/raw/main/ofl/armata/Armata-Regular.ttf"
   name "Armata"
+  desc "Squarish sans serif typeface by Viktoriya Grabowska"
   homepage "https://fonts.google.com/specimen/Armata"
 
   font "Armata-Regular.ttf"

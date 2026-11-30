@@ -4,6 +4,7 @@ cask "majsoul-plus" do
 
   url "https://github.com/MajsoulPlus/majsoul-plus/releases/download/v#{version}/Majsoul_Plus-#{version}-darwin.dmg"
   name "Majsoul Plus"
+  desc "Desktop client for Mahjong Soul with support for extensions"
   homepage "https://github.com/MajsoulPlus/majsoul-plus/"
 
   disable! date: "2026-09-01", because: :fails_gatekeeper_check

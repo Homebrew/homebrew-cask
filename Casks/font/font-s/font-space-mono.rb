@@ -6,6 +6,7 @@ cask "font-space-mono" do
       branch:    "main",
       only_path: "ofl/spacemono"
   name "Space Mono"
+  desc "Monospaced typeface by Colophon Foundry"
   homepage "https://fonts.google.com/specimen/Space+Mono"
 
   font "SpaceMono-Bold.ttf"

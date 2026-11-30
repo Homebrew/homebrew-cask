@@ -4,6 +4,7 @@ cask "font-codicon" do
 
   url "https://registry.npmjs.org/@vscode/codicons/-/codicons-#{version}.tgz"
   name "Codicon"
+  desc "Icon font used in the Visual Studio Code interface"
   homepage "https://github.com/microsoft/vscode-codicons"
 
   font "package/dist/codicon.ttf"

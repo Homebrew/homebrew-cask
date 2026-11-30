@@ -4,6 +4,7 @@ cask "font-italianno" do
 
   url "https://github.com/google/fonts/raw/main/ofl/italianno/Italianno-Regular.ttf"
   name "Italianno"
+  desc "Connected calligraphic script with italic letterforms"
   homepage "https://fonts.google.com/specimen/Italianno"
 
   font "Italianno-Regular.ttf"

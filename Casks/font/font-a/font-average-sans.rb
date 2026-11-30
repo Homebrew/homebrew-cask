@@ -4,6 +4,7 @@ cask "font-average-sans" do
 
   url "https://github.com/google/fonts/raw/main/ofl/averagesans/AverageSans-Regular.ttf"
   name "Average Sans"
+  desc "Humanist sans serif typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Average+Sans"
 
   font "AverageSans-Regular.ttf"

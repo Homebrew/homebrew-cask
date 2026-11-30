@@ -4,6 +4,7 @@ cask "font-go-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Go-Mono.tar.xz"
   name "GoMono Nerd Font (Go Mono)"
+  desc "Go Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

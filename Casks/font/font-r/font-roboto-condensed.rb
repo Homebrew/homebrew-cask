@@ -6,6 +6,7 @@ cask "font-roboto-condensed" do
       branch:    "main",
       only_path: "ofl/robotocondensed"
   name "Roboto Condensed"
+  desc "Condensed neo-grotesque sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Roboto+Condensed"
 
   font "RobotoCondensed-Italic[wght].ttf"

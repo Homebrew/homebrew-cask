@@ -4,6 +4,7 @@ cask "font-fantasque-sans-mono" do
 
   url "https://github.com/belluzj/fantasque-sans/releases/download/v#{version}/FantasqueSansMono-Normal.zip"
   name "Fantasque Sans Mono"
+  desc "Handwriting-inspired monospaced typeface for code"
   homepage "https://github.com/belluzj/fantasque-sans"
 
   font "OTF/FantasqueSansMono-Bold.otf"

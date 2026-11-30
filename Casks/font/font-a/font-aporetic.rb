@@ -4,6 +4,7 @@ cask "font-aporetic" do
 
   url "https://github.com/protesilaos/aporetic/archive/refs/tags/#{version}.tar.gz"
   name "Aporetic"
+  desc "Iosevka variant with customised letterforms and spacing"
   homepage "https://github.com/protesilaos/aporetic"
 
   font "aporetic-#{version}/aporetic-sans-mono/TTF/aporetic-sans-mono-normalbolditalic.ttf"

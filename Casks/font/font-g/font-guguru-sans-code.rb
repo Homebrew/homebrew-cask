@@ -4,6 +4,7 @@ cask "font-guguru-sans-code" do
 
   url "https://github.com/yuru7/guguru-sans-code/releases/download/v#{version}/GuguruSansCode_v#{version}.zip"
   name "Guguru Sans Code"
+  desc "Japanese coding typeface combining Google Sans Code and IBM Plex Sans JP"
   homepage "https://github.com/yuru7/guguru-sans-code"
 
   font "GuguruSansCode_v#{version}/GuguruSansCode/GuguruSansCode-Bold.ttf"

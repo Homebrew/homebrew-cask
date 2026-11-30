@@ -4,6 +4,7 @@ cask "font-gluten" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gluten/Gluten%5Bslnt%2Cwght%5D.ttf"
   name "Gluten"
+  desc "Informal script display typeface with variable weight and slant"
   homepage "https://fonts.google.com/specimen/Gluten"
 
   font "Gluten[slnt,wght].ttf"

@@ -4,6 +4,7 @@ cask "font-computer-modern" do
 
   url "https://downloads.sourceforge.net/cm-unicode/cm-unicode-#{version}-ttf.tar.xz"
   name "Computer Modern"
+  desc "Unicode versions of the Computer Modern typefaces used in TeX"
   homepage "https://cm-unicode.sourceforge.io/"
 
   livecheck do

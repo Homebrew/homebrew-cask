@@ -5,6 +5,7 @@ cask "font-sf-arabic" do
   url "https://devimages-cdn.apple.com/design/resources/download/SF-Arabic.dmg"
   name "San Francisco Arabic"
   name "SF Arabic"
+  desc "San Francisco system typeface for Arabic"
   homepage "https://developer.apple.com/fonts"
 
   depends_on :macos

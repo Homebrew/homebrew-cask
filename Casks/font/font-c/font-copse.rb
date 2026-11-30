@@ -4,6 +4,7 @@ cask "font-copse" do
 
   url "https://github.com/google/fonts/raw/main/ofl/copse/Copse-Regular.ttf"
   name "Copse"
+  desc "Humanist slab serif typeface by Dan Rhatigan"
   homepage "https://fonts.google.com/specimen/Copse"
 
   font "Copse-Regular.ttf"

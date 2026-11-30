@@ -4,6 +4,7 @@ cask "font-victor-mono-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/VictorMono.tar.xz"
   name "VictorMono Nerd Font (Victor Mono)"
+  desc "Victor Mono patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

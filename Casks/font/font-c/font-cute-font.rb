@@ -4,6 +4,7 @@ cask "font-cute-font" do
 
   url "https://github.com/google/fonts/raw/main/ofl/cutefont/CuteFont-Regular.ttf"
   name "Cute Font"
+  desc "Display typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Cute+Font"
 
   font "CuteFont-Regular.ttf"

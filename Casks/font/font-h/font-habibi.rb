@@ -4,6 +4,7 @@ cask "font-habibi" do
 
   url "https://github.com/google/fonts/raw/main/ofl/habibi/Habibi-Regular.ttf"
   name "Habibi"
+  desc "Old-style serif typeface by Magnus Gaarde"
   homepage "https://fonts.google.com/specimen/Habibi"
 
   font "Habibi-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-arimo-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Arimo.tar.xz"
   name "Arimo Nerd Font (Arimo)"
+  desc "Arimo patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-scope-one" do
 
   url "https://github.com/google/fonts/raw/main/ofl/scopeone/ScopeOne-Regular.ttf"
   name "Scope One"
+  desc "Humanist slab serif typeface by Dalton Maag"
   homepage "https://fonts.google.com/specimen/Scope+One"
 
   font "ScopeOne-Regular.ttf"

@@ -4,6 +4,7 @@ cask "font-noto-sans-mono-cjk-hk" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Sans#{version}/15_NotoSansMonoCJKhk.zip"
   name "Noto Sans Mono CJK HK"
+  desc "Monospaced typeface for Hong Kong Chinese"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Sans"
 
   livecheck do

@@ -6,6 +6,7 @@ cask "font-padauk" do
       branch:    "main",
       only_path: "ofl/padauk"
   name "Padauk"
+  desc "Grotesque sans serif typeface for Myanmar and Latin"
   homepage "https://fonts.google.com/specimen/Padauk"
 
   font "Padauk-Bold.ttf"

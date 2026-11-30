@@ -4,6 +4,7 @@ cask "font-googlesanscode-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/GoogleSansCode.tar.xz"
   name "GoogleSansCode Nerd Font (Google Sans Code)"
+  desc "Google Sans Code patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

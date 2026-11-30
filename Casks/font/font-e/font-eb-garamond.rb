@@ -4,6 +4,7 @@ cask "font-eb-garamond" do
 
   url "https://bitbucket.org/georgd/eb-garamond/downloads/EBGaramond-#{version}.zip"
   name "EB Garamond"
+  desc "Old-style serif typeface for Latin, Greek and Cyrillic"
   homepage "https://github.com/georgd/EB-Garamond"
 
   # The Bitbucket downloads page no longer lists any files, so the `Bitbucket`

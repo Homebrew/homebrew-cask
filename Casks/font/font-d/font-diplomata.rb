@@ -4,6 +4,7 @@ cask "font-diplomata" do
 
   url "https://github.com/google/fonts/raw/main/ofl/diplomata/Diplomata-Regular.ttf"
   name "Diplomata"
+  desc "Inline display typeface by Eduardo Tunni"
   homepage "https://fonts.google.com/specimen/Diplomata"
 
   font "Diplomata-Regular.ttf"

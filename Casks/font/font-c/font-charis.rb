@@ -4,6 +4,7 @@ cask "font-charis" do
 
   url "https://software.sil.org/downloads/r/charis/Charis-#{version}.zip"
   name "Charis"
+  desc "Serif text typeface with extensive Latin and Cyrillic coverage"
   homepage "https://software.sil.org/charis/"
 
   livecheck do

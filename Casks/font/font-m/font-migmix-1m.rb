@@ -4,6 +4,7 @@ cask "font-migmix-1m" do
 
   url "https://github.com/itouhiro/mixfont-mplus-ipa/releases/download/v#{version}/migmix-1m-#{version.no_dots}.zip"
   name "MigMix 1M"
+  desc "Monospaced Japanese typeface combining M+ and IPA Gothic"
   homepage "https://itouhiro.github.io/mixfont-mplus-ipa/migmix/"
 
   livecheck do

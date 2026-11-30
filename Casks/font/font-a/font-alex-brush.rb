@@ -4,6 +4,7 @@ cask "font-alex-brush" do
 
   url "https://github.com/google/fonts/raw/main/ofl/alexbrush/AlexBrush-Regular.ttf"
   name "Alex Brush"
+  desc "Connected brush script with short ascenders and descenders"
   homepage "https://fonts.google.com/specimen/Alex+Brush"
 
   font "AlexBrush-Regular.ttf"

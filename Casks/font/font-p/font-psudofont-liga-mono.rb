@@ -4,6 +4,7 @@ cask "font-psudofont-liga-mono" do
 
   url "https://github.com/psudo-dev/psudofont-liga-mono/releases/download/v.#{version}/psudoFont_Liga_Mono_v.#{version}.zip"
   name "psudoFont Liga Mono"
+  desc "Monospaced programming typeface derived from Meslo and IBM Plex Mono"
   homepage "https://github.com/psudo-dev/psudofont-liga-mono"
 
   font "psudoFont_Liga_Mono_V.#{version}/psudoFont_Liga_Mono_-_Bold.ttf"

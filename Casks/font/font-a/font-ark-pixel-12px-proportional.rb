@@ -4,6 +4,7 @@ cask "font-ark-pixel-12px-proportional" do
 
   url "https://github.com/TakWolf/ark-pixel-font/releases/download/#{version}/ark-pixel-font-12px-proportional-otf-v#{version}.zip"
   name "Ark Pixel 12px Proportional"
+  desc "Proportional East Asian pixel font on a 12-pixel grid"
   homepage "https://github.com/TakWolf/ark-pixel-font"
 
   font "ark-pixel-12px-proportional-ja.otf"

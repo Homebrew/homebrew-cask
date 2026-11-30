@@ -4,6 +4,7 @@ cask "font-source-han-code-jp" do
 
   url "https://github.com/adobe-fonts/source-han-code-jp/archive/refs/tags/#{version}.tar.gz"
   name "Source Han Code JP"
+  desc "Japanese monospaced typeface combining Source Code Pro and Source Han Sans"
   homepage "https://github.com/adobe-fonts/source-han-code-jp"
 
   font "source-han-code-jp-#{version}/OTF/SourceHanCodeJP-Bold.otf"

@@ -6,6 +6,7 @@ cask "font-gowun-batang" do
       branch:    "main",
       only_path: "ofl/gowunbatang"
   name "Gowun Batang"
+  desc "Transitional serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Gowun+Batang"
 
   font "GowunBatang-Bold.ttf"

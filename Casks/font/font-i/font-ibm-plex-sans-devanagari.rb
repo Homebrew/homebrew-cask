@@ -4,6 +4,7 @@ cask "font-ibm-plex-sans-devanagari" do
 
   url "https://github.com/IBM/plex/releases/download/%40ibm%2Fplex-sans-devanagari%40#{version}/ibm-plex-sans-devanagari.zip"
   name "IBM Plex Sans Devanagari"
+  desc "Neo-grotesque sans serif typeface for Devanagari and Latin"
   homepage "https://github.com/IBM/plex"
 
   livecheck do

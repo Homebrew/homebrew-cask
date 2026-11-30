@@ -6,6 +6,7 @@ cask "font-amiko" do
       branch:    "main",
       only_path: "ofl/amiko"
   name "Amiko"
+  desc "Humanist sans serif typeface for Devanagari and Latin"
   homepage "https://fonts.google.com/specimen/Amiko"
 
   font "Amiko-Bold.ttf"

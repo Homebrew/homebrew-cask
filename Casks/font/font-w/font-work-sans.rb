@@ -6,6 +6,7 @@ cask "font-work-sans" do
       branch:    "main",
       only_path: "ofl/worksans"
   name "Work Sans"
+  desc "Neo-grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Work+Sans"
 
   font "WorkSans-Italic[wght].ttf"

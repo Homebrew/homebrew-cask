@@ -4,6 +4,7 @@ cask "font-aboriginal-serif" do
 
   url "https://www.languagegeek.com/font/AboriginalSerif.zip"
   name "Aboriginal Serif"
+  desc "Serif typeface for Indigenous North American languages"
   homepage "https://www.languagegeek.com/font/fontdownload.html"
 
   livecheck do

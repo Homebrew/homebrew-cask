@@ -4,6 +4,7 @@ cask "font-pacifico" do
 
   url "https://github.com/google/fonts/raw/main/ofl/pacifico/Pacifico-Regular.ttf"
   name "Pacifico"
+  desc "Informal script typeface for Latin and Cyrillic"
   homepage "https://fonts.google.com/specimen/Pacifico"
 
   font "Pacifico-Regular.ttf"

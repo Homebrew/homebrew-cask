@@ -6,6 +6,7 @@ cask "font-prompt" do
       branch:    "main",
       only_path: "ofl/prompt"
   name "Prompt"
+  desc "Neo-grotesque sans serif typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Prompt"
 
   font "Prompt-Black.ttf"

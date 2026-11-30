@@ -4,6 +4,7 @@ cask "font-noto-serif-gurmukhi" do
 
   url "https://github.com/google/fonts/raw/main/ofl/notoserifgurmukhi/NotoSerifGurmukhi%5Bwght%5D.ttf"
   name "Noto Serif Gurmukhi"
+  desc "Serif typeface for Gurmukhi"
   homepage "https://fonts.google.com/specimen/Noto+Serif+Gurmukhi"
 
   font "NotoSerifGurmukhi[wght].ttf"

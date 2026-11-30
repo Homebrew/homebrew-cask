@@ -4,6 +4,7 @@ cask "font-iansui" do
 
   url "https://github.com/ButTaiwan/iansui/releases/download/v#{version}/iansui.zip"
   name "iansui"
+  desc "Brush script typeface for Traditional Chinese and Latin"
   homepage "https://github.com/ButTaiwan/iansui"
 
   font "Iansui-Regular.ttf"

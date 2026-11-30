@@ -4,6 +4,7 @@ cask "font-ark-pixel-10px-monospaced" do
 
   url "https://github.com/TakWolf/ark-pixel-font/releases/download/#{version}/ark-pixel-font-10px-monospaced-otf-v#{version}.zip"
   name "Ark Pixel 10px Monospaced"
+  desc "Monospaced East Asian pixel font on a 10-pixel grid"
   homepage "https://github.com/TakWolf/ark-pixel-font"
 
   font "ark-pixel-10px-monospaced-ja.otf"

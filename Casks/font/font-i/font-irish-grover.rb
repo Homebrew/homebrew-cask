@@ -4,6 +4,7 @@ cask "font-irish-grover" do
 
   url "https://github.com/google/fonts/raw/main/apache/irishgrover/IrishGrover-Regular.ttf"
   name "Irish Grover"
+  desc "Display typeface by Sideshow"
   homepage "https://fonts.google.com/specimen/Irish+Grover"
 
   font "IrishGrover-Regular.ttf"

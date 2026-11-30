@@ -6,6 +6,7 @@ cask "font-open-sans" do
       branch:    "main",
       only_path: "ofl/opensans"
   name "Open Sans"
+  desc "Humanist sans serif typeface for Latin, Greek and Cyrillic"
   homepage "https://fonts.google.com/specimen/Open+Sans"
 
   font "OpenSans-Italic[wdth,wght].ttf"

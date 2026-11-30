@@ -4,6 +4,7 @@ cask "google-chat" do
 
   url "https://dl.google.com/chat/#{version}/InstallHangoutsChat.dmg"
   name "Chat"
+  desc "Desktop client for Google Workspace messaging and group conversations"
   homepage "https://gsuite.google.com/products/chat/"
 
   disable! date: "2026-01-23", because: :discontinued

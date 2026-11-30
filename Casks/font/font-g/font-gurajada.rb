@@ -4,6 +4,7 @@ cask "font-gurajada" do
 
   url "https://github.com/google/fonts/raw/main/ofl/gurajada/Gurajada-Regular.ttf"
   name "Gurajada"
+  desc "Humanist sans serif typeface for Telugu and Latin"
   homepage "https://fonts.google.com/specimen/Gurajada"
 
   font "Gurajada-Regular.ttf"

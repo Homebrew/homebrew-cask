@@ -4,6 +4,7 @@ cask "font-mrs-saint-delafield" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mrssaintdelafield/MrsSaintDelafield-Regular.ttf"
   name "Mrs Saint Delafield"
+  desc "Handwritten typeface by Sudtipos"
   homepage "https://fonts.google.com/specimen/Mrs+Saint+Delafield"
 
   font "MrsSaintDelafield-Regular.ttf"

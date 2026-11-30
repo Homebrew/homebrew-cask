@@ -4,6 +4,7 @@ cask "font-asta-sans" do
 
   url "https://github.com/google/fonts/raw/main/ofl/astasans/AstaSans%5Bwght%5D.ttf"
   name "Asta Sans"
+  desc "Grotesque sans serif typeface for Korean and Latin"
   homepage "https://fonts.google.com/specimen/Asta+Sans"
 
   font "AstaSans[wght].ttf"

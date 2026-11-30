@@ -4,6 +4,7 @@ cask "font-medio" do
 
   url "https://dotcolon.net/files/fonts/medio_#{version.no_dots}.zip"
   name "Medio"
+  desc "Serif typeface combining modern Roman forms with calligraphic strokes"
   homepage "https://dotcolon.net/fonts/medio/"
 
   # The zip filename includes a version without dots but the version text on

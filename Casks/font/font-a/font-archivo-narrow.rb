@@ -6,6 +6,7 @@ cask "font-archivo-narrow" do
       branch:    "main",
       only_path: "ofl/archivonarrow"
   name "Archivo Narrow"
+  desc "Narrow grotesque sans serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Archivo+Narrow"
 
   font "ArchivoNarrow-Italic[wght].ttf"

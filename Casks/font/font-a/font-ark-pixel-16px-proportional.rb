@@ -4,6 +4,7 @@ cask "font-ark-pixel-16px-proportional" do
 
   url "https://github.com/TakWolf/ark-pixel-font/releases/download/#{version}/ark-pixel-font-16px-proportional-otf-v#{version}.zip"
   name "Ark Pixel 16px Proportional"
+  desc "Proportional East Asian pixel font on a 16-pixel grid"
   homepage "https://github.com/TakWolf/ark-pixel-font"
 
   deprecate! date: "2026-09-26", because: :discontinued

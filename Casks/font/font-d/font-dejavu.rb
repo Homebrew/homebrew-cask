@@ -4,6 +4,7 @@ cask "font-dejavu" do
 
   url "https://downloads.sourceforge.net/dejavu/dejavu-fonts-ttf-#{version}.zip"
   name "DejaVu"
+  desc "Serif, sans serif and monospaced typefaces derived from Bitstream Vera"
   homepage "https://sourceforge.net/projects/dejavu/"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-geostar-fill" do
 
   url "https://github.com/google/fonts/raw/main/ofl/geostarfill/GeostarFill-Regular.ttf"
   name "Geostar Fill"
+  desc "Display typeface by Joe Prince"
   homepage "https://fonts.google.com/specimen/Geostar+Fill"
 
   font "GeostarFill-Regular.ttf"

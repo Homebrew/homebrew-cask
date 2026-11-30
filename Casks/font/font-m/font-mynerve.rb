@@ -4,6 +4,7 @@ cask "font-mynerve" do
 
   url "https://github.com/google/fonts/raw/main/ofl/mynerve/Mynerve-Regular.ttf"
   name "Mynerve"
+  desc "Informal script typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/Mynerve"
 
   font "Mynerve-Regular.ttf"

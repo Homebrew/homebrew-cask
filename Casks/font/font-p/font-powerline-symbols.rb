@@ -4,6 +4,7 @@ cask "font-powerline-symbols" do
 
   url "https://github.com/powerline/powerline/raw/master/font/PowerlineSymbols.otf"
   name "Powerline Symbols"
+  desc "Font of status line separators and symbols for Powerline"
   homepage "https://github.com/powerline/powerline"
 
   font "PowerlineSymbols.otf"

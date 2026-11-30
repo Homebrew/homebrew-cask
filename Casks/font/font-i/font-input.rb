@@ -6,6 +6,7 @@ cask "font-input" do
   # we pass the default parameters, plus the required license agreement.
   url "https://input.djr.com/build/?fontSelection=whole&a=0&g=0&i=0&l=0&zero=0&asterisk=0&braces=0&preset=default&line-height=1.2&accept=I+do"
   name "Input"
+  desc "Type family for source code designed by David Jonathan Ross"
   homepage "https://input.djr.com/"
 
   livecheck do

@@ -4,6 +4,7 @@ cask "font-inria" do
 
   url "https://github.com/BlackFoundry/InriaFonts/archive/refs/heads/master.tar.gz"
   name "Inria"
+  desc "Serif and sans serif families designed for the Inria research institute"
   homepage "https://github.com/BlackFoundryCom/InriaFonts/"
 
   font "InriaFonts-master/fonts/InriaSans/OTF/InriaSans-Bold.otf"

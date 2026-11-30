@@ -4,6 +4,7 @@ cask "font-elstobd" do
 
   url "https://github.com/psb1558/Elstob-font/releases/download/v#{version}/Elstob_#{version}.zip"
   name "ElstobD"
+  desc "Variable typeface for medieval texts"
   homepage "https://github.com/psb1558/Elstob-font"
 
   livecheck do

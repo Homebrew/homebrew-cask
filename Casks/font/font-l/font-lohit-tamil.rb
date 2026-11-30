@@ -4,6 +4,7 @@ cask "font-lohit-tamil" do
 
   url "https://github.com/google/fonts/raw/main/ofl/lohittamil/Lohit-Tamil.ttf"
   name "Lohit Tamil"
+  desc "Tamil typeface from the Fedora Project"
   homepage "https://fonts.google.com/specimen/Lohit+Tamil"
 
   font "Lohit-Tamil.ttf"

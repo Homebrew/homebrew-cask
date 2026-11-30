@@ -4,6 +4,7 @@ cask "font-academicons" do
 
   url "https://github.com/jpswalsh/academicons/archive/refs/tags/v#{version}.tar.gz"
   name "Academicons"
+  desc "Icon font for academic profiles, publications and research services"
   homepage "https://github.com/jpswalsh/academicons"
 
   font "academicons-#{version}/fonts/academicons.ttf"

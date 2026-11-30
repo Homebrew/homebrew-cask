@@ -4,6 +4,7 @@ cask "font-hasklug-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/Hasklig.tar.xz"
   name "Hasklug Nerd Font (Hasklig)"
+  desc "Hasklig patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

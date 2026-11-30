@@ -6,6 +6,7 @@ cask "font-playwrite-gb-s-guides" do
       branch:    "main",
       only_path: "ofl/playwritegbsguides"
   name "Playwrite GB S Guides"
+  desc "School handwriting font with guides for England (semi-joined)"
   homepage "https://fonts.google.com/specimen/Playwrite+GB+S+Guides"
 
   font "PlaywriteGBSGuides-Italic.ttf"

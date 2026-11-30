@@ -4,6 +4,7 @@ cask "font-0xproto-nerd-font" do
 
   url "https://github.com/ryanoasis/nerd-fonts/releases/download/v#{version}/0xProto.tar.xz"
   name "0xProto Nerd Font (0xProto)"
+  desc "0xProto patched with Nerd Fonts developer icons"
   homepage "https://github.com/ryanoasis/nerd-fonts"
 
   livecheck do

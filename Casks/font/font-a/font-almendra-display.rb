@@ -4,6 +4,7 @@ cask "font-almendra-display" do
 
   url "https://github.com/google/fonts/raw/main/ofl/almendradisplay/AlmendraDisplay-Regular.ttf"
   name "Almendra Display"
+  desc "Blackletter typeface by Ana Sanfelippo"
   homepage "https://fonts.google.com/specimen/Almendra+Display"
 
   font "AlmendraDisplay-Regular.ttf"

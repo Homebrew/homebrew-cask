@@ -4,6 +4,7 @@ cask "font-charter" do
 
   url "https://practicaltypography.com/fonts/Charter%20#{version}.zip"
   name "Charter"
+  desc "Serif text face designed by Matthew Carter for low-resolution printing"
   homepage "https://practicaltypography.com/charter.html"
 
   livecheck do

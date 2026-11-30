@@ -6,6 +6,7 @@ cask "font-mirza" do
       branch:    "main",
       only_path: "ofl/mirza"
   name "Mirza"
+  desc "Serif typeface for Arabic and Latin"
   homepage "https://fonts.google.com/specimen/Mirza"
 
   font "Mirza-Bold.ttf"

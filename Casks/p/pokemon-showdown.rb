@@ -4,6 +4,7 @@ cask "pokemon-showdown" do
 
   url "https://pokemonshowdown.com/files/pokemonshowdown-mac.zip"
   name "Pokémon Showdown"
+  desc "Online Pokémon battle simulator and team builder"
   homepage "https://pokemonshowdown.com/"
 
   deprecate! date: "2025-06-07", because: :discontinued

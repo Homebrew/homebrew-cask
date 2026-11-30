@@ -4,6 +4,7 @@ cask "font-noto-serif-cjk-hk" do
 
   url "https://github.com/notofonts/noto-cjk/releases/download/Serif#{version}/11_NotoSerifCJKhk.zip"
   name "Noto Serif CJK HK"
+  desc "Serif typeface for Hong Kong Chinese"
   homepage "https://github.com/notofonts/noto-cjk/tree/main/Serif"
 
   livecheck do

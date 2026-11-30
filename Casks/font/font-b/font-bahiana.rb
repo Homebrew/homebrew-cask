@@ -4,6 +4,7 @@ cask "font-bahiana" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bahiana/Bahiana-Regular.ttf"
   name "Bahiana"
+  desc "Display typeface by Omnibus-Type"
   homepage "https://fonts.google.com/specimen/Bahiana"
 
   font "Bahiana-Regular.ttf"

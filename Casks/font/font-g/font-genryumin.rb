@@ -4,6 +4,7 @@ cask "font-genryumin" do
 
   url "https://github.com/ButTaiwan/genryu-font/releases/download/v#{version}/GenRyuMin#{version.major}-ttc.zip"
   name "GenRyuMin"
+  desc "East Asian Ming-style typeface derived from Source Han Serif"
   homepage "https://github.com/ButTaiwan/genryu-font"
 
   font "GenRyuMin#{version.major}-B.ttc"

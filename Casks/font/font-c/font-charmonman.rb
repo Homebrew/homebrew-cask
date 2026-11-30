@@ -6,6 +6,7 @@ cask "font-charmonman" do
       branch:    "main",
       only_path: "ofl/charmonman"
   name "Charmonman"
+  desc "Formal script typeface for Thai and Latin"
   homepage "https://fonts.google.com/specimen/Charmonman"
 
   font "Charmonman-Bold.ttf"

@@ -4,6 +4,7 @@ cask "font-langar" do
 
   url "https://github.com/google/fonts/raw/main/ofl/langar/Langar-Regular.ttf"
   name "Langar"
+  desc "Display typeface for Gurmukhi and Latin"
   homepage "https://fonts.google.com/specimen/Langar"
 
   font "Langar-Regular.ttf"

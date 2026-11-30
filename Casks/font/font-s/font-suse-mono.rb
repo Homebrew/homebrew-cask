@@ -6,6 +6,7 @@ cask "font-suse-mono" do
       branch:    "main",
       only_path: "ofl/susemono"
   name "SUSE Mono"
+  desc "Monospaced typeface from the SUSE family with variable weight"
   homepage "https://fonts.google.com/specimen/SUSE+Mono"
 
   font "SUSEMono-Italic[wght].ttf"

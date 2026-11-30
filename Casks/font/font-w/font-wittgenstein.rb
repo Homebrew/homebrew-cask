@@ -6,6 +6,7 @@ cask "font-wittgenstein" do
       branch:    "main",
       only_path: "ofl/wittgenstein"
   name "Wittgenstein"
+  desc "Transitional serif typeface with variable weight"
   homepage "https://fonts.google.com/specimen/Wittgenstein"
 
   font "Wittgenstein-Italic[wght].ttf"

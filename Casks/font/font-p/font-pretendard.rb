@@ -4,6 +4,7 @@ cask "font-pretendard" do
 
   url "https://github.com/orioncactus/pretendard/releases/download/v#{version}/Pretendard-#{version}.zip"
   name "Pretendard"
+  desc "Sans serif designed for Korean interface text"
   homepage "https://github.com/orioncactus/pretendard"
 
   font "public/static/Pretendard-Black.otf"

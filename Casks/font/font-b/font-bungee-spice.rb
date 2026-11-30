@@ -4,6 +4,7 @@ cask "font-bungee-spice" do
 
   url "https://github.com/google/fonts/raw/main/ofl/bungeespice/BungeeSpice-Regular.ttf"
   name "Bungee Spice"
+  desc "Colour display typeface with shaded, dimensional lettering"
   homepage "https://fonts.google.com/specimen/Bungee+Spice"
 
   font "BungeeSpice-Regular.ttf"

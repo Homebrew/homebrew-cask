@@ -4,6 +4,7 @@ cask "font-monaspace-var" do
 
   url "https://github.com/githubnext/monaspace/releases/download/v#{version}/monaspace-variable-v#{version}.zip"
   name "Monaspace Var"
+  desc "Variable versions of the five Monaspace programming typefaces"
   homepage "https://monaspace.githubnext.com/"
 
   livecheck do

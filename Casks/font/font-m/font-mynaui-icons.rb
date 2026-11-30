@@ -4,6 +4,7 @@ cask "font-mynaui-icons" do
 
   url "https://github.com/praveenjuge/mynaui-icons/archive/refs/tags/v#{version}.tar.gz"
   name "MynaUI Icons"
+  desc "Interface icon font from Myna UI"
   homepage "https://mynaui.com/icons"
 
   livecheck do

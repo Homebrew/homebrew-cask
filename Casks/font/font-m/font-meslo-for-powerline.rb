@@ -4,6 +4,7 @@ cask "font-meslo-for-powerline" do
 
   url "https://github.com/powerline/fonts/archive/refs/tags/#{version}.tar.gz"
   name "Meslo for Powerline"
+  desc "Meslo with Powerline status line symbols"
   homepage "https://github.com/powerline/fonts"
 
   font "fonts-#{version}/Meslo/Meslo LG L DZ Regular for Powerline.otf"
