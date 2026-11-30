@@ -1,6 +1,6 @@
 cask "cloudflare-warp" do
-  version "2026.8.2115.0"
-  sha256 "1b81c512e9ac1fa28c63f28ff031d2244c6a23fd8c8d500fae14f38938faea5d"
+  version "2026.9.3927.0"
+  sha256 "6e5a3b00be447d5cf64c44ca967fcc522638e07405f38d86814c39eb0056e02d"
 
   url "https://downloads.cloudflareclient.com/v1/download/macos/version/#{version}"
   name "Cloudflare WARP"
@@ -14,7 +14,7 @@ cask "cloudflare-warp" do
 
   auto_updates true
   conflicts_with cask: "cloudflare-warp@beta"
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   pkg "Cloudflare_WARP_#{version}.pkg"
 
