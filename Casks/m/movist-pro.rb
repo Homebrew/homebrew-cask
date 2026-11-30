@@ -1,6 +1,6 @@
 cask "movist-pro" do
-  version "2.21.1"
-  sha256 "1136ad4200a1bfae2f6e348e56d8aaefb5a1645cfabba78f30e830a6badecebf"
+  version "2.21.2"
+  sha256 "a0061c287b99fcf7efc9541308d335923b8142ee248f796998ccbf30f9e2357b"
 
   url "https://update.cocoable.com/MovistPro_#{version}.dmg"
   name "Movist Pro"
