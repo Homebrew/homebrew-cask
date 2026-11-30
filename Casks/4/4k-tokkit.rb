@@ -1,9 +1,9 @@
 cask "4k-tokkit" do
   arch arm: "arm64", intel: "x64"
 
-  version "26.0.0"
-  sha256 arm:   "4240c983f775c86c4585413ed254a69d295c60f0d100f9c416434974daa7f70e",
-         intel: "0b531b5d8e966249f30df773834ad24c1236276a0a6d28ff9ed20f335f20fd0c"
+  version "26.0.1"
+  sha256 arm:   "ca38cc56f20b15e5c0234b43d848f4fb40f04b8fc72501d8fe6c84319ff595c0",
+         intel: "57b5348cc01b6624bec6d7c73ff9a01a821cd440cf48886d068134a0b7a9df0a"
 
   url "https://dl.4kdownload.com/app/4ktokkit_#{version}_#{arch}.dmg"
   name "4K Tokkit"
@@ -18,6 +18,8 @@ cask "4k-tokkit" do
   depends_on macos: :monterey
 
   app "4K Tokkit.app"
+
+  uninstall quit: "com.openmedia.4ktokkit"
 
   zap trash: [
     "~/Library/Application Support/4kdownload.com/4K Tokkit",
