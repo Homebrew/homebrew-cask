@@ -1,9 +1,9 @@
 cask "perforce" do
-  arch arm: "12arm64", intel: "1015x86_64"
+  arch arm: "12arm64", intel: "12x86_64"
 
-  version "2026.1,3141402"
-  sha256 arm:   "1c40dd89db8bb063ef1e51c522bf443ae73b96483a39f543f3e6d447f73f8a2d",
-         intel: "8aa1b4f4d9fb88a611f53121677b5297e2996aab1e78c6e38bcdec2b238a3d59"
+  version "2026.2,3151160"
+  sha256 arm:   "f8d34dce8c0c9254239248dcc49e262164079db95f1d7e69f9f245016cde89e5",
+         intel: "a418d11860bc668855bb7dd6e4fa89de452dfebcfb2ea21568912934ce042f4f"
 
   url "https://filehost.perforce.com/perforce/r#{version.major[-2..]}.#{version.minor}/bin.macosx#{arch}/helix-core-server.tgz"
   name "Perforce Helix Core Server"
