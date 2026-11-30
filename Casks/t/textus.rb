@@ -1,9 +1,9 @@
 cask "textus" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.4.8"
-  sha256 arm:   "c125f95f7ae3f4222810c0d6c4974ba581847391587ef42a5f9dcf288721963b",
-         intel: "e18d275329d58c2d19197b0185a53da2e17d2388fdfaa39b866137ca7b3b7e52"
+  version "1.4.9"
+  sha256 arm:   "6257ec4f071967e13ee8ad2122db095760bec4d0881fa10c56c49e51d406d283",
+         intel: "c94b12b691568ec250151ed8e0c342798375f8c4f3f96de167d4dd5116381aec"
 
   url "https://github.com/CatVinci-Studio/Textus/releases/download/v#{version}/Textus_#{version}_#{arch}.dmg"
   name "Textus"
