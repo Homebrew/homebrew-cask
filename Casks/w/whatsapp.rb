@@ -1,6 +1,6 @@
 cask "whatsapp" do
-  version "26.48.12"
-  sha256 "f1abf5807a03ca16da2be7286cc321770ce0179eb801d2cc5ef1b01edf7f0e9d"
+  version "26.48.14"
+  sha256 "7d96a3b69df65aa78b7b5ea98a829418746f05a4ae77c437607c1fcf246a692d"
 
   url "https://web.whatsapp.com/desktop/mac_native/release/?version=2.#{version}&extension=zip&configuration=Release&branch=master&is_buck=true"
   name "WhatsApp"
