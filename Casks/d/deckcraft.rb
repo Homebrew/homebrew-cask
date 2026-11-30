@@ -23,4 +23,9 @@ cask "deckcraft" do
   name "DeckCraft"
   desc "Presentation editor"
   homepage "https://github.com/storytold/deckcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
