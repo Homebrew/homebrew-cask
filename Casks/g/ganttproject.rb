@@ -1,9 +1,9 @@
 cask "ganttproject" do
   arch arm: "silicon", intel: "intel"
 
-  version "3.3.3323"
-  sha256 arm:   "1a3c1431a90268453fa0c37981087f5dff2fc5c789196a7e5889ee34f98f9375",
-         intel: "573c59d43ed9206b89eae4c439b88ef9531ddb5c27585559fd0b24ac0f5c138d"
+  version "3.4.3400"
+  sha256 arm:   "13d10432d2bfcdaf75e9639029a30eb9266d5e2a233f2bf2f805952dec48cd1a",
+         intel: "aeb3542f8df92719ebc87c70ac2296e8d178ae87ad571b8a9364ef62320fb9e9"
 
   url "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-#{version}/ganttproject-#{version}-#{arch}.dmg"
   name "GanttProject"
