@@ -1,9 +1,9 @@
 cask "docker-desktop" do
   arch arm: "arm64", intel: "amd64"
 
-  version "4.100.1,247138"
-  sha256 arm:   "cb8b2d63b312173df166aef3da4cdb92a8cd6ac66947fba026745fa7890eb5df",
-         intel: "5fbffdf1318564bf23599b7485f45aa734955857f12978588c0650f56fe9b35a"
+  version "4.101.0,247714"
+  sha256 arm:   "cb72602897311a808d84b76f83bfba9c77ac306fd9d17af3b39ab687f3c2dce0",
+         intel: "cdb49be4fe1522a079395e77d418d2282176c54fd61348ef274a20c0c3fd9915"
 
   on_intel do
     binary "#{appdir}/Docker.app/Contents/Resources/bin/com.docker.hyperkit",
