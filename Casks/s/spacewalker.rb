@@ -1,6 +1,6 @@
 cask "spacewalker" do
-  version "1.8.7"
-  sha256 "c6d3b7e7958cc559be6d2a20ee36a394c64362f0ad09fb90c8c84b0360c60199"
+  version "1.8.9"
+  sha256 "c1c6a0648d1f0f9776e3c8b8bdc4aa4029b15e7754b2ca82bba67227477b32ea"
 
   url "https://static.viture.dev/external-file/macOS/SpaceWalker-Installer_v#{version}.dmg"
   name "SpaceWalker"
