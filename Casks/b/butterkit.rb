@@ -1,6 +1,6 @@
 cask "butterkit" do
-  version "3.3.03"
-  sha256 "53152fe32e0e52dd8e83863e39b6b49c420c5758cc25c9a2d033fefcc50acc82"
+  version "3.3.11"
+  sha256 "2ad925022a6a488554c956ac0e79c008e97fc11686e4633e57d1c91033071d9f"
 
   url "https://download.butterkit.app/updates/ButterKit-Direct-#{version}-macOS.zip"
   name "ButterKit"
