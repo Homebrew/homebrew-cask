@@ -1,6 +1,6 @@
 cask "superlist" do
-  version "1.59.2"
-  sha256 "ec331a13e0e0ad8bf1ea246db95f8cd731cfe90b454bde156ace7a5985f5fc75"
+  version "1.59.3"
+  sha256 "c39eaaffb81b19add5c754e902aa1dbf69499171b06645f68c7e09acb8ce20b4"
 
   url "https://storage.googleapis.com/superlist-appcast/beta/updates/Superlist-#{version}.zip"
   name "Superlist"
