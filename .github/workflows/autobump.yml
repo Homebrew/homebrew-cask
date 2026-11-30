@@ -66,6 +66,8 @@ jobs:
     needs: autobump
     if: ${{ !cancelled() && needs.autobump.outputs.artifact != '' }}
     runs-on: ubuntu-latest
+    # Don't fail the whole run when one cask can't be published.
+    continue-on-error: true
     permissions:
       contents: write # for Homebrew/actions/git-try-push
       pull-requests: read
