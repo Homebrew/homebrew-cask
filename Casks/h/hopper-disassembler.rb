@@ -1,6 +1,6 @@
 cask "hopper-disassembler" do
-  version "6.6.3"
-  sha256 "96ea6a11ba099e6ce4fe42dccb45ddd11bc9c761932243fe7eea33af6433227d"
+  version "6.6.4"
+  sha256 "a604d8db448fa71d32ce48886fe6ffc16aeecb24d42ed3d369fbd6042d200001"
 
   url "https://www.hopperapp.com/downloader/public/Hopper-#{version}-demo.dmg",
       user_agent: :browser
