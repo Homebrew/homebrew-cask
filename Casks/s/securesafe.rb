@@ -16,10 +16,14 @@ cask "securesafe" do
 
   pkg "securesafe-#{version}.pkg"
 
-  uninstall pkgutil: [
-    "com.dswiss.securesafe.pkg.sync",
-    "io.macfuse.installer.components.core",
-  ]
+  uninstall launchctl: [
+              "io.macfuse.app.launchservice.broker",
+              "io.macfuse.app.launchservice.daemon",
+            ],
+            pkgutil:   [
+              "com.dswiss.securesafe.pkg.sync",
+              "io.macfuse.installer.components.core",
+            ]
 
   zap trash: [
     "~/Library/Caches/DSwiss/securesafe",
