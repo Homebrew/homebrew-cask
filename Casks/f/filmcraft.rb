@@ -23,4 +23,9 @@ cask "filmcraft" do
   name "FilmCraft"
   desc "Video editor"
   homepage "https://getartcraft.com/apps/filmcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
