@@ -12,7 +12,10 @@ cask "itsypad" do
   app "Itsypad.app"
 
   zap trash: [
+    "~/Library/Application Scripts/com.nickustinov.itsypad",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.nickustinov.itsypad.sfl*",
     "~/Library/Application Support/Itsypad",
+    "~/Library/Containers/com.nickustinov.itsypad",
     "~/Library/Preferences/com.nickustinov.itsypad.plist",
   ]
 end
