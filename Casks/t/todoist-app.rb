@@ -1,9 +1,9 @@
 cask "todoist-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "9.36.4"
-  sha256 arm:   "bd0b57f45e7c7baca0ed839c917ee8cbbebbb965d1c02efd505e5ca30932631d",
-         intel: "f04df6469b8271ce0871e55b2cc23e0fcb26bb5125059a5ad778136c880148c8"
+  version "9.37.0"
+  sha256 arm:   "6a12f8b1b09c94423c1fd8decf95fa46292114e9bbb1f9846b50c906116b4bd8",
+         intel: "1b27f66ce60e457352a8f2ea695960effc02429a661bb9264d12aaebdb037fa8"
 
   url "https://electron-dl.todoist.com/mac/Todoist-darwin-#{version}-#{arch}-latest.dmg"
   name "Todoist"
@@ -16,7 +16,7 @@ cask "todoist-app" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Todoist.app"
 
