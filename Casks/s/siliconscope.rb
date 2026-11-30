@@ -1,6 +1,6 @@
 cask "siliconscope" do
-  version "4.9.2"
-  sha256 "d0e576da67334c2019c7a8826487a18a17bc1f65d1861bbefdb9fc7aef16e92f"
+  version "4.9.3"
+  sha256 "d7d5b419d4da9c17539b63de9b40c1d7a731b9308c75e5497d695308c81e295f"
 
   url "https://github.com/kennss/SiliconScope/releases/download/v#{version}/SiliconScope-#{version}.dmg"
   name "SiliconScope"
