@@ -1,6 +1,6 @@
 cask "airbuild" do
-  version "1.7.190"
-  sha256 "11a71dbcf413264ce8b354794292cc99bf1c541f6c4f159c2b0e51e17e77fca5"
+  version "1.7.195"
+  sha256 "7745d4d501026025ba94ec0b02ac12b89e6debb1d49766cfe0bdb87a8923c5c1"
 
   url "https://release.air.build/macos/AirBuild-macOS-#{version.major_minor}-#{version.patch}.zip"
   name "AirBuild"
