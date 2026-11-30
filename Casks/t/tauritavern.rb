@@ -1,9 +1,9 @@
 cask "tauritavern" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.5.0"
-  sha256 arm:   "727b91c7a5921777511c87d1af3df97d20eb84e633ebd026c02156bdb046411d",
-         intel: "877d1f6785208ad6ddbfbc55f7ec7ffcb6032033cbb40279ae58493f6a8e06f2"
+  version "2.5.1"
+  sha256 arm:   "8e2aab892b4aff92f8211f5dd299f3e915c65f7c38b90053fbb5c43a96dfb389",
+         intel: "089d48d79f7fd3ef2c8e75f999b438411dcda7b43bd139701af7e5f9b6c28cc6"
 
   url "https://github.com/Darkatse/TauriTavern/releases/download/v#{version}/TauriTavern-#{version}-macos-#{arch}.dmg"
   name "TauriTavern"
