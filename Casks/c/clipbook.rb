@@ -1,6 +1,6 @@
 cask "clipbook" do
-  version "2.7.0"
-  sha256 "e19537bed121461656f1a940d164473dd000f80ae60f222393062e42c783177b"
+  version "2.7.2"
+  sha256 "a4c55d3c4ed64b56bdd5eaffbf2a8c35214350da71015d713886cfd2ce484943"
 
   url "https://f005.backblazeb2.com/file/clipbook/ClipBook-#{version}.dmg"
   name "ClipBook"
