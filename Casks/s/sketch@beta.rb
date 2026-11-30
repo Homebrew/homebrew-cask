@@ -1,6 +1,6 @@
 cask "sketch@beta" do
-  version "2026.4.2,238434"
-  sha256 "08d273bff8978407d41ae5976cecfa4f378b0c9dfa379c5eadc54374f29b8ce4"
+  version "2026.4.2,238439"
+  sha256 "0a96862ba65dad09b375f73d5f1527553022043c04f592076e593272a5249951"
 
   url "https://beta-download.sketch.com/sketch-#{version.csv.first}-#{version.csv.second}.zip"
   name "Sketch"
