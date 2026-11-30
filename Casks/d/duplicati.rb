@@ -1,9 +1,9 @@
 cask "duplicati" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.4.1.1,2026-11-25"
-  sha256 arm:   "c976df9fa9fc912e120e5ee444cd49806e4d413c9397762f6ccc4b028f06c162",
-         intel: "f70e7fbf41dfa3c1bcd6f40286593163bbe8b263f3c033ee3b5f515ac3f88567"
+  version "2.4.1.2,2026-11-30"
+  sha256 arm:   "e3fcc3dbbc1899d65d42eb01219ed97a2d8515108d9b038a7ab7c6fcb84896f5",
+         intel: "62e01a3639a2b318d92d892450cc5b27b52a8a1015a03acf4fc29bbfdac93a88"
 
   url "https://updates.duplicati.com/stable/duplicati-#{version.csv.first}_stable_#{version.csv.second}-osx-#{arch}-gui.dmg"
   name "Duplicati"
