@@ -1,9 +1,9 @@
 cask "hive-app" do
   arch arm: "-arm64"
 
-  version "1.3.7"
-  sha256 arm:   "332a1ce74d925a50cda1d09b6dbdef4da344e140d09c8a1854ac375b2794f56c",
-         intel: "b8f4794a224a29988949c7034b570605099ea820044e2f9032a4d20f2a1a64ab"
+  version "1.3.9"
+  sha256 arm:   "4222e98db2da5451a4f30d966643bcc04287a12cef2ba9f22352b035d73d114f",
+         intel: "8be284ec131c4990e903a5bb7b61a2107d11a279b1d2ea883d944ea3a1c165b8"
 
   url "https://github.com/morapelker/hive/releases/download/v#{version}/Hive-#{version}#{arch}.dmg"
   name "Hive"
