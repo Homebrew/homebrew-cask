@@ -1,9 +1,9 @@
 cask "creality-print" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "7.3.2.6412"
-  sha256 arm:   "f83d64021e2c001a6c513d418a5401951eba7e58cf2443637e3829c46900606f",
-         intel: "0f37686e7787e5b4d9d33d492dbd12c0cc69ff8ccd883d8743410abfddb403e1"
+  version "7.3.3.6461"
+  sha256 arm:   "fdcf9b3ebf211d7f59fb9e30048994f2696a56b64afb19015c3e45de9e337dc3",
+         intel: "1f55a60a47e5c08d00d769932f4639166c16b1eaaeccc846089510f6b9092fa8"
 
   release_tag = version.csv.second || version.major_minor_patch
   url "https://github.com/CrealityOfficial/CrealityPrint/releases/download/v#{release_tag}/CrealityPrint-#{version.csv.first}-macx-#{arch}-Release.dmg"
