@@ -1,9 +1,9 @@
 cask "pluralplay-flclashx" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.5.8"
-  sha256 arm:   "e6a1925d5343ab8fad1391fade374f43b561012ccc674ed5f37297ffd8d19f7e",
-         intel: "6b42cacc2e89b393e845d3d5dfd716b19f28bf84a51b433cc0c395ed2ed27853"
+  version "0.5.9"
+  sha256 arm:   "514d28e90d2d079a2bfc9b083e31fd177f50d09700a78f86903b64a605fa97b0",
+         intel: "0f40ea8d0710f8f23743875dba93891085a82b979f4a3ee3edefee1b8bfbb3b3"
 
   url "https://github.com/pluralplay/FlClashX/releases/download/v#{version}/FlClashX-macos-#{arch}.dmg"
   name "FlClashX"
