@@ -1,6 +1,6 @@
 cask "duckduckgo" do
-  version "1.217.0,880"
-  sha256 "8be54248e51b526c6be7eca52d066978f148b185da4db902c16ed34956b26de3"
+  version "1.218.0,888"
+  sha256 "d84cbac916870f3a62233b7930cdb76d346898cd8f57d8dd83e06f6e8cc8bc83"
 
   url "https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-#{version.csv.first}.#{version.csv.second}.dmg"
   name "DuckDuckGo"
