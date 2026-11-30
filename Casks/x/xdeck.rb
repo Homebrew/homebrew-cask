@@ -1,6 +1,6 @@
 cask "xdeck" do
-  version "3.4"
-  sha256 "27ae8ff0141c533bd1b6cdc1d6865663762a7513f58a314ee989afdea4a8674e"
+  version "3.5"
+  sha256 "df98086a936ab111b33d00b452536d64bdab5e729b1f7146f26b12d1a94f277a"
 
   url "https://github.com/morishin/XDeck/releases/download/#{version}/XDeck-#{version}.zip"
   name "XDeck"
