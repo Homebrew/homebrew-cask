@@ -1,6 +1,6 @@
 cask "itsypad" do
-  version "1.18.0"
-  sha256 "d93d98de4e33bffa071f19264bb1f5ed10c3bbde654370b721a4ec6f2cff7bbe"
+  version "1.19.0"
+  sha256 "3e4514ef9c6dbcca49586e287f0cd8744b5552ac2a287e22e86948d56a3637dd"
 
   url "https://github.com/nickustinov/itsypad-macos/releases/download/v#{version}/Itsypad-#{version}.dmg"
   name "Itsypad"
