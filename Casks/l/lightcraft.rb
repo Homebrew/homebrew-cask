@@ -13,7 +13,10 @@ cask "lightcraft" do
   on_macos do
     app "LightCraft.app"
 
-    zap trash: "~/Library/Application Support/LightCraft"
+    zap trash: [
+      "~/Library/Application Support/LightCraft",
+      "~/Library/Preferences/ai.storyteller.lightcraft.plist",
+    ]
   end
   on_linux do
     app_image "lightcraft-#{version}-linux-#{arch}.AppImage", target: "LightCraft.AppImage"
