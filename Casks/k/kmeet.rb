@@ -1,8 +1,8 @@
 cask "kmeet" do
   version "2.1.1"
-  sha256 :no_check
+  sha256 "26ee71dbec64d46ae54bb74fa4929c29144b8b25e218d7804b177adf6932441b"
 
-  url "https://download.storage5.infomaniak.com/meet/kMeet.dmg"
+  url "https://download.storage5.infomaniak.com/meet/kmeet-desktop-#{version}-mac.dmg"
   name "kMeet"
   desc "Client for the kMeet videoconferencing solution"
   homepage "https://kmeet.infomaniak.com/"
@@ -12,7 +12,8 @@ cask "kmeet" do
     strategy :electron_builder
   end
 
-  depends_on :macos
+  auto_updates true
+  depends_on macos: :monterey
 
   app "kMeet.app"
 
@@ -28,8 +29,4 @@ cask "kmeet" do
     "~/Library/Logs/kMeet",
     "~/Library/Preferences/com.infomaniak.meet.plist",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
