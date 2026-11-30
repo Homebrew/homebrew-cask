@@ -9,7 +9,9 @@ cask "hyprmac" do
 
   livecheck do
     url "https://zacharytgray.github.io/HyprMac/appcast.xml"
-    strategy :sparkle, &:short_version
+    strategy :sparkle do |items|
+      items.find { |item| item.channel.nil? }&.short_version
+    end
   end
 
   auto_updates true
