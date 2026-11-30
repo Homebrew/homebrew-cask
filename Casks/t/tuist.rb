@@ -1,6 +1,6 @@
 cask "tuist" do
-  version "4.218.5"
-  sha256 "5a5431cadf2c276ed559f4cacc38748128307d224d3472bbef04e546c8952d39"
+  version "4.218.6"
+  sha256 "96faf3d79fb2aba72c17eec04c0bbf8ab3f8ae3cf43323f48791ad7d1d0f48ee"
 
   url "https://github.com/tuist/tuist/releases/download/#{version}/tuist.zip"
   name "Tuist"
