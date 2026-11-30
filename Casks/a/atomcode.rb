@@ -2,11 +2,11 @@ cask "atomcode" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "5.2.9"
-  sha256 arm:          "700f639091faa0267b8fde34e9e09bf908436902311811a458f5d61554bd99b8",
-         intel:        "2acdfe964dd67a77073db03ce6c35401fecb325855b03a519f24f665f163f964",
-         arm64_linux:  "ea80b6b8951bbdaf5962dba53b08048c11f6f62008748e6fb698b32457af612b",
-         x86_64_linux: "fc7ccb76c548035928acec44e0e13ee06f5ae2d585c55f25e6f0ebb9dbef5480"
+  version "5.2.10"
+  sha256 arm:          "366f25b517bb66647fe0d721f5d98e3acc01cd05f981e8136d8770f73d395b84",
+         intel:        "6154c0136346af1fda00b92ea270f75b0acd9b4f1da58741f815ccff91da3398",
+         arm64_linux:  "faf34eb8210a03e108fbae19150fe60a34083a930314e02f60675c0961d982b5",
+         x86_64_linux: "666b49ea4e950f6cd93a6f2ab15ba6273aab0500cbef65e439fe10d651c833aa"
 
   url "https://atomgit.com/atomgit_atomcode/atomcode/releases/download/v#{version}/atomcode-v#{version}-#{os}-#{arch}.tar.gz"
   name "AtomCode"
