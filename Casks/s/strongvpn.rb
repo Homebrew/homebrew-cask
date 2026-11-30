@@ -25,8 +25,4 @@ cask "strongvpn" do
     "~/Library/Preferences/com.strongvpn.StrongVPN2-Client.plist",
     "~/Library/Saved Application State/com.strongvpn.StrongVPN2-Client.savedState",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
