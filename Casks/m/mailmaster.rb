@@ -1,6 +1,6 @@
 cask "mailmaster" do
-  version "5.7.4.1548"
-  sha256 "83b5301311fff1e4335d5cf66d2f98072f960d9fdf9ce57c885f03013eb86ef5"
+  version "5.7.5.1552"
+  sha256 "2d4ce0475fd477d24862c32c8b596a03687e0caf86fc105687eac1c7d1ab5e92"
 
   url "https://res.126.net/dl/client/macmail/dashi/mail#{version.major}.dmg",
       user_agent: :fake
