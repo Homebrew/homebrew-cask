@@ -1,6 +1,6 @@
 cask "atoll" do
-  version "3.0.1"
-  sha256 "405606984f04e2f103aca760eb0408158fd97b4d0092f71d3d2c933a42035a87"
+  version "3.1.0"
+  sha256 "5325014340144d02db0ff4f1c667c9c3a2cfe84c872c4fc4847967233aeeab2b"
 
   url "https://github.com/Ebullioscopic/Atoll/releases/download/v#{version}/Atoll-#{version}.dmg"
   name "Atoll"
