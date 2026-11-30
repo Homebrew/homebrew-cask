@@ -11,6 +11,8 @@ cask "aigcpanel" do
 
   release_version = version.csv.second || version.csv.first
   on_macos do
+    depends_on macos: :ventura
+
     app "AigcPanel.app"
 
     uninstall quit: "AigcPanel"
