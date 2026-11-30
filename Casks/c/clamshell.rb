@@ -1,6 +1,6 @@
 cask "clamshell" do
-  version "2.0.6,248"
-  sha256 "6f27525932767b6d1dd94fa0cafcc00218677431a16ee2893913b5070b20dd3c"
+  version "2.1.0,250"
+  sha256 "40c771106987bdef1768f865fb9deee9184754e59409218a93b24b2e5342a6f3"
 
   url "https://clamshell.dev/Clamshell-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Clamshell"
@@ -17,6 +17,7 @@ cask "clamshell" do
   depends_on macos: :sonoma
 
   app "Clamshell.app"
+  binary "#{appdir}/Clamshell.app/Contents/Helpers/clamshell"
 
   uninstall launchctl: "com.rathonyi.clamshell.agent",
             quit:      "com.rathonyi.clamshell"
