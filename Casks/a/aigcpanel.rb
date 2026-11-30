@@ -3,14 +3,16 @@ cask "aigcpanel" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.7.0"
-  sha256 arm:          "e002ac444bd893f008889ad4671e875b070f6e4d42567f6f39b05540c74f26eb",
-         intel:        "1c49599df2853038b77dc872f1ab018975c6da32381c2a16bdae586c905983c4",
-         arm64_linux:  "f23f861b6fcc8083de307043f9663a25a9ec2300c57cef2c8f1956dcd6d9f5e4",
-         x86_64_linux: "e4e027f75ef63c7eee842d4d7079f10033429c8a9757b0efb86c94708d6bb896"
+  version "2.8.0"
+  sha256 arm:          "409f5313a6547da69bdc1c04878aa8ac2022e272edab0ae524785e187ac45a6d",
+         intel:        "c8f6490313df75c0c68a44c059f52497a885e6e7f040b59346678bd7ac1dcc5c",
+         arm64_linux:  "a5d7e0224cf71ebdc235f9ad44f9fcd68dbaffcb56b6cf4f23fea73b998c779a",
+         x86_64_linux: "1e2ff65adef57ccdedc1c38ec33163bbd43fd93ffa2e205e13b1397eb743615f"
 
   release_version = version.csv.second || version.csv.first
   on_macos do
+    depends_on macos: :ventura
+
     app "AigcPanel.app"
 
     uninstall quit: "AigcPanel"
