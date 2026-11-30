@@ -1,6 +1,6 @@
 cask "clock-signal" do
-  version "2026-07-23"
-  sha256 "1a4578bc9e6c91aefc127a91963e6314f0e7b1605241322bb9f2327d8ce3191e"
+  version "2026-11-29"
+  sha256 "cef2d391662049c7e6eb90b27fb57b699d794064ba3a7868d82411edab9628b7"
 
   url "https://github.com/TomHarte/CLK/releases/download/#{version}/Clock.Signal.MacOS.#{version}.zip"
   name "Clock Signal"
@@ -14,7 +14,7 @@ cask "clock-signal" do
     strategy :github_latest
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Clock Signal.app"
 
