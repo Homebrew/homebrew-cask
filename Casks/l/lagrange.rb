@@ -2,9 +2,9 @@ cask "lagrange" do
   arch arm: "11.0-arm64", intel: "10.13-x86_64"
   livecheck_arch = on_arch_conditional arm: "arm64", intel: "x86_64"
 
-  version "2.0.4"
-  sha256 arm:   "8bcfeaaba7f2b599f5dad6adce71c2248051aad2857efb1392736f8711a2fd12",
-         intel: "24fc169e51d3af079ff5a685db4d6fa3772991fe765f87736229b363e9191a34"
+  version "2.0.5"
+  sha256 arm:   "cdc358c0a2e8990d865d789e8b6fe25cd2444ec7ce7b396886f7b319004f69a8",
+         intel: "6b6850d55213cd31b838a838072ef5ad9dc33fa762ed2a31dc85f3f66efd080b"
 
   url "https://git.skyjake.fi/gemini/lagrange/releases/download/v#{version}/lagrange_v#{version}_macos#{arch}.tbz"
   name "Lagrange"
