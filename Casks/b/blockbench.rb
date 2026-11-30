@@ -3,10 +3,10 @@ cask "blockbench" do
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
   url_arch = on_system_conditional macos: "#{arch}_"
 
-  version "5.2.3"
-  sha256 arm:          "493af8e5dfdc12768756578454052542cd9960523593811c56752c5a41f99a77",
-         intel:        "6ca31387963eddec146b8802551b7bd7bd36675e68ef23d0d53f9037918a1adf",
-         x86_64_linux: "315a1434ad028b86b9de1cf6b2a83e9d49c466f53c358ac66ec8d4217afa7914"
+  version "5.2.4"
+  sha256 arm:          "0076145d63597d860f80b37fa4481b1104fa3c872a38204ce99c122bf62d377f",
+         intel:        "e6815879858d71371c6493af73caa90251b05591cf505ec1578019f7e8cfe04c",
+         x86_64_linux: "13769af8dae7b4563aec02604db373dd833bc566644523a5214b1fc868a486b7"
 
   on_macos do
     depends_on macos: :monterey
