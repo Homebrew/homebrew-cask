@@ -1,6 +1,6 @@
 cask "strongvpn" do
-  version "2.4.5,142651"
-  sha256 "ad782f44f67e6bb442a988b4deb1bdc88c7179568cfa2e92b36f6440909324ef"
+  version "2.4.6,177540"
+  sha256 "0f9081b434208ae65722b4b41ef4abc2e4f8817fdf35d7a0e8e780b3a607a6ea"
 
   url "https://static.colomovers.com/mac/StrongVPN_v#{version.csv.first}_b#{version.csv.second}.zip"
   name "StrongVPN"
