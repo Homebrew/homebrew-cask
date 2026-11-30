@@ -10,7 +10,7 @@ cask "linkandroid" do
   desc "Open source android assistant"
   homepage "https://linkandroid.com/"
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "LinkAndroid.app"
 
