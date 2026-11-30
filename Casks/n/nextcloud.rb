@@ -11,8 +11,8 @@ cask "nextcloud" do
     end
   end
   on_monterey :or_newer do
-    version "35.0.3"
-    sha256 "8d555eb26caf2868d815ad5ba336ac58619a0dad77c8c8a5bbff5412804710f8"
+    version "35.0.5"
+    sha256 "d4ac56294b8ff1a47cd3e3a35ccef22e37da58da9d1a994bf3297206ce83bff3"
 
     url "https://github.com/nextcloud-releases/desktop/releases/download/v#{version}/Nextcloud-#{version}.pkg"
 
