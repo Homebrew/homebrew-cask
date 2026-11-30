@@ -1,6 +1,6 @@
 cask "superduper" do
-  version "4.0.11"
-  sha256 "caf565346cac38f361be04850c4a0feb65d3d503bc55fff63183d2c30902ce3f"
+  version "4.0.12"
+  sha256 "1a66f2ead8d3bb9f8011842b47e453d067562e0f42a9333ba016a2436581bed5"
 
   url "https://www.shirt-pocket.com/downloads/SuperDuper-#{version}.dmg"
   name "SuperDuper!"
