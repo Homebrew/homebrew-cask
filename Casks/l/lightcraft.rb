@@ -25,4 +25,9 @@ cask "lightcraft" do
   name "LightCraft"
   desc "Photo library manager and raw image developer"
   homepage "https://getartcraft.com/apps/lightcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
