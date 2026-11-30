@@ -1,6 +1,6 @@
 cask "mater" do
-  version "3.0.2"
-  sha256 "59b0f6c5a6c9cb276deecc63a3ea3abaeaa17fea4304e76443a6cdf306bac4b9"
+  version "3.0.3"
+  sha256 "2cdf2e07bb9df2ccc378991f9c5191390b560d9561a1b60da8a7231e19906a6e"
 
   url "https://github.com/jasonlong/mater/releases/download/v#{version}/Mater-v#{version}-macos.zip"
   name "Mater"
