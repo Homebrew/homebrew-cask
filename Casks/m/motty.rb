@@ -7,13 +7,8 @@ cask "motty" do
 
   url "https://github.com/t8y2/motty/releases/download/v#{version}/motty-#{version}-darwin-#{arch}.dmg"
   name "Motty"
-  desc "SSH client with terminal, SFTP, port forwarding and an AI assistant"
+  desc "SSH and SFTP client"
   homepage "https://motty.page/"
-
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
 
   auto_updates true
   depends_on macos: :monterey
