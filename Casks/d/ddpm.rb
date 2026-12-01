@@ -1,6 +1,6 @@
 cask "ddpm" do
-  version "2.3.0.2004"
-  sha256 "65cf087c4a67a589895c1ceaf683ae1088ab0f177f3837b2152c0932eae38b4d"
+  version "2.3.0.2005"
+  sha256 "e6577c3aa9352150c39c1db0df40a953f0c3b2f13163af14e3b8641648ce1bbe"
 
   url "https://clientperipherals.dell.com/DDPM/Mac/Application/DDPMv#{version}.zip",
       user_agent: :browser
