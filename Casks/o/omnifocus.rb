@@ -34,8 +34,8 @@ cask "omnifocus" do
     end
   end
   on_sequoia :or_newer do
-    version "4.10.1"
-    sha256 "2ef1601157c6d5027142d98e3027b15825d2dbb70130e20a3e45f64513ee21da"
+    version "4.10.2"
+    sha256 "6304bb18302be65175b17c4a3ed8125aa61bcbb5b249a2c7e1a021d544e1e4d5"
 
     url "https://downloads.omnigroup.com/software/macOS/15/OmniFocus-#{version}.dmg"
 
