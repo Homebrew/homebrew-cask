@@ -1,6 +1,6 @@
 cask "microsoft-office" do
-  version "16.115.26112215"
-  sha256 "901d5b0027b7c45f3b70e7f98060acaa8367b381de4fe262054faa713246b30b"
+  version "16.115.26112915"
+  sha256 "ee426aa2a06033cb89f3a1186cdfe4c8bd0fee90732bd83a8bf813789c0b75a9"
 
   url "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_365_and_Office_#{version}_Installer.pkg"
   name "Microsoft Office"
