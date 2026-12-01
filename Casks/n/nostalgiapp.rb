@@ -1,6 +1,6 @@
 cask "nostalgiapp" do
-  version "1.2.6.6,220"
-  sha256 "b2e065d5f6cfc78276ce34acbc746628c8e504011c93d059711ed90dfc5798f2"
+  version "1.2.6.7,221"
+  sha256 "262aa92d7bb4957fc5161fc4682fd7293949962068f91a2de6b00b9f4d868a38"
 
   build_suffix = "-b#{version.csv.second}" if version.csv.second
   url "https://www.nostalgi.app/downloads/NostalgiApp-#{version.csv.first}#{build_suffix}.dmg"
