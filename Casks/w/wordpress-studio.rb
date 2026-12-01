@@ -1,4 +1,4 @@
-cask "wordpresscom-studio" do
+cask "wordpress-studio" do
   arch arm: "arm64", intel: "x64"
   folder_arch = on_arch_conditional arm: "silicon", intel: "intel"
 
