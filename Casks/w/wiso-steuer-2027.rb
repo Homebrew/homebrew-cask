@@ -25,6 +25,7 @@ cask "wiso-steuer-2027" do
     "~/Library/Caches/com.BuhlData.WISOsteuerMac2027",
     "~/Library/HTTPStorages/com.BuhlData.WISOsteuerMac2027",
     "~/Library/Preferences/com.buhldata.WISOsteuerMac2027.plist",
+    "~/Library/Preferences/com.BuhlData.WISOsteuerMac2027.sparkle.plist",
     "~/Library/Saved Application State/com.BuhlData.WISOsteuerMac2027.savedState",
     "~/Library/WebKit/com.BuhlData.WISOsteuerMac2027",
   ]
