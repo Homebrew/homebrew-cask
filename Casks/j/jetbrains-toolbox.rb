@@ -2,11 +2,11 @@ cask "jetbrains-toolbox" do
   arch arm: "-arm64"
   os macos: "dmg", linux: "tar.gz"
 
-  version "3.9.2,3.9.2.89815"
-  sha256 arm:          "aadcca519831d9aa18060ad9c89984fc7d69196a9f13f1e7dc17e43c708e0ec2",
-         intel:        "72de2e140ee0905f1fc2fae3359e3c1f78655a4d8c587784de6fd7f8bd8ffef6",
-         arm64_linux:  "d5a973a17b364a1aa83ac863bc98b6be6a7f0bd2a3f48ea82c9171540b4ce3f5",
-         x86_64_linux: "5feaea5e5d7cdddfa020536ef85d97854576e67eaa8590f2e31dcde64b92a5f0"
+  version "3.10,3.10.0.90010"
+  sha256 arm:          "03ec5a0ce108040c786aef44e5ec5f51b78dacd1b5153a7846af29bc72a582ab",
+         intel:        "31b7902354b520e0a8ea7be368c85e7abb807608f2ee255382d2035c7bdfed72",
+         arm64_linux:  "18cb921ed09bd14d0f19797a6c49bb547b775985e5c46bbd881aad143bf27918",
+         x86_64_linux: "fd16b9cd331ca16889ab867c064e896856d42642b1e7ac11a52d27121bb4e9c1"
 
   on_macos do
     app "JetBrains Toolbox.app"
