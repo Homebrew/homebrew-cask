@@ -1,6 +1,6 @@
 cask "lumo" do
-  version "0.5.10"
-  sha256 "87205f30036d6e9463d08c5db8ef34c2e9c2b74e9d34e44f3ea995f18932e50d"
+  version "0.5.11"
+  sha256 "643b3951bebd0dfd5fff2e5d06b6ae9c2ab88023c89a12e06d5f0a0b475ce815"
 
   url "https://proton.me/download/lumo/darwin/#{version}/Lumo-#{version}.dmg"
   name "Lumo"
