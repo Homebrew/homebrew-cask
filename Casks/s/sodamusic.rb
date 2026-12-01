@@ -24,6 +24,7 @@ cask "sodamusic" do
   app "汽水音乐.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.soda.music.sfl*",
     "~/Library/Application Support/SodaMusic",
     "~/Library/Caches/com.soda.music",
     "~/Library/HTTPStorages/com.soda.music",
