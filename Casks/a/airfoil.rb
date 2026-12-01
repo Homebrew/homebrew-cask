@@ -1,5 +1,5 @@
 cask "airfoil" do
-  version "5.13.0"
+  version "5.13.1"
   sha256 :no_check
 
   url "https://cdn.rogueamoeba.com/airfoil/mac/download/Airfoil.zip"
