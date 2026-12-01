@@ -1,6 +1,6 @@
 cask "cc-pocket" do
-  version "1.192.0,354"
-  sha256 "e9f613ea871145db97ce6ea6433e8ee67b776d9733735979b1878386159e6dae"
+  version "1.192.1,355"
+  sha256 "89581ba1bb6349a81f46050e6d2edd6ae288658db99972297d9044eb4d23cca8"
 
   url "https://github.com/K9i-0/ccpocket/releases/download/macos/v#{version.csv.first}%2B#{version.csv.second}/CC-Pocket-macos-v#{version.csv.first}.dmg"
   name "CC Pocket"
