@@ -1,6 +1,6 @@
 cask "audio-modeling-software-center" do
-  version "3.1.2-1154"
-  sha256 "5015e96b718d8025ef583476fe6b74f5d9984952bfea5f89c0705d7abdb7d8a5"
+  version "3.1.3-1169"
+  sha256 "26cf63d892780919e784cffea467c906a7faa908c15375a0be143439d8389ac9"
 
   url "https://static.audiomodeling.com/software_center/AudioModelingSoftwareCenter-#{version}-osx-installer.dmg"
   name "Audio Modeling Software Center"
