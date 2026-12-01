@@ -1,6 +1,6 @@
 cask "lightburn" do
-  version "2.2.01"
-  sha256 "62cea610010c0bc34b7a78269f3da7aacdd3c214da7f46b3ad0c94fb58436412"
+  version "2.2.02"
+  sha256 "f8b11fbff4cffd0277185a55ee6b660167466f95ccc0c65440d0a6c2d7efc567"
 
   url "https://release.lightburnsoftware.com/LightBurn/Release/LightBurn-v#{version}/LightBurn.V#{version}.dmg"
   name "LightBurn"
