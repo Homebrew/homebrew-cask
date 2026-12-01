@@ -1,9 +1,9 @@
 cask "robloxstudio" do
   arch arm: "arm64/"
 
-  version "0.748.0.7481526,c5c97d45b6614310"
-  sha256 arm:   "a0c3c813788823820c43c9dafb0a464d4c9c5df2f5e9b84bea231e5fae435529",
-         intel: "832403bd9d52c830689ac737b26c89f9ed563b4e72dcace338220c997ceac575"
+  version "0.749.0.7491426,988433bc75bf4bec"
+  sha256 arm:   "2ca149e19991dac59ce47e6a748db4ea9dc59ea142b62ad15738eebece86ac3f",
+         intel: "a59c6b943f060038b973803e810c5804cbd97839209550b5af1f297b3c4387ab"
 
   url "https://setup.rbxcdn.com/mac/#{arch}version-#{version.csv.second}-RobloxStudioApp.zip"
   name "Roblox Studio"
