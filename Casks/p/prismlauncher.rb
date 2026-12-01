@@ -10,8 +10,8 @@ cask "prismlauncher" do
     end
   end
   on_monterey :or_newer do
-    version "11.1.1"
-    sha256 "15126a7df57acb4f37fe581dad68cb03c7bb60b70eb82345f8bb3246235600c6"
+    version "12.0.0"
+    sha256 "b39642404030a6200d3b064a5975a47c3dc32bc863e13554c46149a79d6b808b"
 
     url "https://github.com/PrismLauncher/PrismLauncher/releases/download/#{version}/PrismLauncher-macOS-#{version}.zip"
 
@@ -23,6 +23,8 @@ cask "prismlauncher" do
   on_macos do
     app "Prism Launcher.app"
     binary "#{appdir}/Prism Launcher.app/Contents/MacOS/prismlauncher"
+
+    uninstall quit: "org.prismlauncher.PrismLauncher"
 
     zap trash: [
       "~/Library/Application Support/PrismLauncher/metacache",
@@ -36,9 +38,9 @@ cask "prismlauncher" do
   on_linux do
     arch arm: "aarch64", intel: "x86_64"
 
-    version "11.1.1"
-    sha256 arm64_linux:  "88fce57f75405092dac69e21968537083aa2881dbca0bfb3b0d85d9c05f8085b",
-           x86_64_linux: "bb81038c56a09e944659e4b808dbfbc52d52d5e3a3ffe32216689a3ca1508d3d"
+    version "12.0.0"
+    sha256 arm64_linux:  "0a9e5abb2869155f76f9a54c272593816710d747ee2939c4384f63c5706b9a4d",
+           x86_64_linux: "272c0a3278a8035dd3fcee9dc124783cc27d4c8b9f820684704034b0786b6863"
 
     url "https://github.com/PrismLauncher/PrismLauncher/releases/download/#{version}/PrismLauncher-Linux-#{arch}.AppImage"
 
