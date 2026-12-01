@@ -2,11 +2,11 @@ cask "cc-switch" do
   arch arm: "arm64", intel: "x86_64"
   url_end = on_system_conditional macos: "macOS.dmg", linux: "Linux-#{arch}.AppImage"
 
-  version "4.0.45"
-  sha256 arm:          "b3f617dc2815f680ae685d40e400a2e9f0e2dedf39b658c08598e39f95e3790c",
-         intel:        "b3f617dc2815f680ae685d40e400a2e9f0e2dedf39b658c08598e39f95e3790c",
-         arm64_linux:  "122cb4d275670e74a55931c140d1800a439423faf51f7ec2815db62efc0d2de6",
-         x86_64_linux: "df641bceab11d4ec6197ff3b68758576d3cecc4d7b0d7b420d6ec7d056768ec6"
+  version "4.0.46"
+  sha256 arm:          "c531a5736ee0c7a37d92ddb23c7f877dd5adf7549c5874ec8a9e5191d1cd711e",
+         intel:        "c531a5736ee0c7a37d92ddb23c7f877dd5adf7549c5874ec8a9e5191d1cd711e",
+         arm64_linux:  "4ee72233694fdedbeb8c9a9c5937f220024ed8e5a2ec3d021b432d727df08ebf",
+         x86_64_linux: "004ef23dec28badffbe9f4a327af24e28e78dbaaf750a6ec2a1ceb2ef29e87a1"
 
   on_macos do
     depends_on macos: :monterey
