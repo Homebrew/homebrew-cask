@@ -1,6 +1,6 @@
 cask "tcp-viewer" do
-  version "1.27.0,127"
-  sha256 "357c8abf08706a4598b1071da9b9e22a5dd8bfde49e227c45599f9bed2ff7d85"
+  version "1.28.0,128"
+  sha256 "689baeb1885e4d60cd3fc2b10a3ea3c9c70541bc3f806b68f82428fdb7616715"
 
   url "https://assets-tcpviewer.proxyman.com/release/production/#{version.csv.first}/#{version.csv.second}/tcpviewer_#{version.csv.first}_#{version.csv.second}.dmg"
   name "TCP Viewer"
