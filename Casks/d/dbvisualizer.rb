@@ -1,9 +1,9 @@
 cask "dbvisualizer" do
   arch arm: "aarch64", intel: "x64"
 
-  version "26.3"
-  sha256 arm:   "7f9b8736ec66457c97589fdc492cdcc71cd0527a690fd0252a02356d6dc7d8c6",
-         intel: "0365605323bbfcb80b91fea42bff5c82d08c8d9dc4ce54c775161f0072ea819b"
+  version "26.3.1"
+  sha256 arm:   "5e77755fd1cbd87dc145f8b13fc62b231db94057aacb43ef6e960e27ff086860",
+         intel: "ea4e2b91ea0b81da8e0bed3f54ab328d92189102df62e75bc99fa6451637216e"
 
   url "https://www.dbvis.com/product_download/dbvis-#{version}/media/dbvis_macos-#{arch}_#{version.dots_to_underscores}.dmg"
   name "DbVisualizer"
