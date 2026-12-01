@@ -2,7 +2,7 @@ cask "pruneo" do
   version "1.6.1"
   sha256 :no_check
 
-  url "https://pruneo.app/d?ref=brew"
+  url "https://pruneo.app/d"
   name "Pruneo"
   desc "Disk cleaner that quarantines files before deleting them"
   homepage "https://pruneo.app/"
