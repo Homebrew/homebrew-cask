@@ -1,6 +1,6 @@
 cask "langdock" do
-  version "1.1.7"
-  sha256 "e8be7cdaf4be6fb1ff68dfac9aa5c8e5c8f40db32f404d840dd3d1abd050d564"
+  version "1.1.8"
+  sha256 "1a54871f27eefc358d45ade24e408f560c885db628f974dde16af80856c2dba6"
 
   url "https://desktop.langdock.com/global/stable/Langdock-#{version}.dmg"
   name "Langdock"
