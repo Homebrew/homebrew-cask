@@ -1,6 +1,6 @@
 cask "rectangle-pro" do
-  version "3.102"
-  sha256 "25008349bf0339a60303a52a821ca6107b71cfa23df43a3c5b84e02283444619"
+  version "3.104"
+  sha256 "5a4d08bdfb2902d7d0274e46067166708e806f165f49a1faa4cb3dc9859fadc9"
 
   url "https://rectangleapp.com/pro/downloads/Rectangle%20Pro%20#{version}.dmg"
   name "Rectangle Pro"
