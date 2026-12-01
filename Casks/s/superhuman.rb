@@ -1,9 +1,9 @@
 cask "superhuman" do
   arch arm: "-arm64"
 
-  version "1045.0.4"
-  sha256 arm:   "c93a0725281563427698c8bac46f2016ae148a5e66a72a432ce3965e462acbcd",
-         intel: "2cc0d00014a947f7745f7f362b734c0ecf15a1225e69acc4822c8a610b76aed7"
+  version "1045.0.6"
+  sha256 arm:   "90a4e4b8a6e8dc8c90df2bc44b51f58fefa30c1ee34c6222c3cafcdff0c3b52d",
+         intel: "0fc2021e2619564219a1f3af9a289b2dfea03659b4a75981b74e13eda8025657"
 
   url "https://storage.googleapis.com/download.superhuman.com/supertron-update/Superhuman-#{version}#{arch}-latest-mac.zip"
   name "Superhuman"
