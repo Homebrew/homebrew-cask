@@ -7,7 +7,7 @@ cask "renameclick" do
 
   url "https://github.com/noemaVision/renameclick/releases/download/v#{version}/RenameClick-#{version}-#{arch}.dmg"
   name "RenameClick"
-  desc "Local-first AI app for file renaming and organisation"
+  desc "Local-first AI file renamer and organiser"
   homepage "https://rename.click/"
 
   auto_updates true
@@ -22,9 +22,11 @@ cask "renameclick" do
     "~/Library/Application Support/RenameClick",
     "~/Library/Caches/com.renameclick.app",
     "~/Library/Caches/com.renameclick.app.helper",
+    "~/Library/Caches/com.renameclick.app.ShipIt",
     "~/Library/HTTPStorages/com.renameclick.app",
     "~/Library/Logs/RenameClick",
     "~/Library/Logs/renameclick.log",
+    "~/Library/Preferences/ByHost/com.renameclick.app.ShipIt.*.plist",
     "~/Library/Preferences/com.renameclick.app.helper.plist",
     "~/Library/Preferences/com.renameclick.app.plist",
     "~/Library/Saved Application State/com.renameclick.app.savedState",
