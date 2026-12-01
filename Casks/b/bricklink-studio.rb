@@ -1,6 +1,6 @@
 cask "bricklink-studio" do
-  version "2.26.10_1"
-  sha256 "0cfbe47afb9844b4f52ac63e5d82ae4e16aef7000efcf45b6aff0aa3d78148fa"
+  version "2.26.11_1"
+  sha256 "975b543605f369195a7218a3d4242f733a75c043811d7be4dfbae9ab8ab32c31"
 
   url "https://studio.download.bricklink.info/Studio#{version.major}.0/Archive/#{version}/Studio+#{version.major}.0.pkg"
   name "Studio"
