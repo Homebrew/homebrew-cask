@@ -1,5 +1,5 @@
 cask "izip" do
-  version "26.11"
+  version "26.12"
   sha256 :no_check
 
   url "https://www.izip.com/izip.dmg",
