@@ -1,5 +1,5 @@
 cask "pruneo" do
-  version :latest
+  version "1.6.1"
   sha256 :no_check
 
   url "https://pruneo.app/d?ref=brew"
@@ -7,6 +7,14 @@ cask "pruneo" do
   desc "Disk cleaner that quarantines files before deleting them"
   homepage "https://pruneo.app/"
 
+  livecheck do
+    url "https://pruneo.app/version.json"
+    strategy :json do |json|
+      json["version"]
+    end
+  end
+
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Pruneo.app"
