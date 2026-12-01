@@ -45,8 +45,8 @@ cask "propresenter" do
     end
   end
   on_sonoma :or_newer do
-    version "22.0.1,369099010"
-    sha256 "ea8001afa448d5fab4f567151d9906a528a4a0b5612457147050393e3da825ea"
+    version "22.1,369164326"
+    sha256 "a9f5d8602a1f65737aa3551c59ac98066aadd95df6cf1c1c121fe7e5a860f785"
 
     livecheck do
       url "https://api.renewedvision.com/v1/pro/upgrade?platform=macos&osVersion=99&appVersion=0&buildNumber=0&includeNotes=0"
