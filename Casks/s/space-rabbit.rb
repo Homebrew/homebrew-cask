@@ -1,6 +1,6 @@
 cask "space-rabbit" do
-  version "2.6.1"
-  sha256 "7c01f12dc29d83dfe1bfc3c4c157ed8a492b3c6f685bf607e53aa46d7a4a526e"
+  version "2.7.0"
+  sha256 "5c5ac6c7eba03d41acf1a327cd85d7b0a9ef3a853e6067030c164e53e935e809"
 
   url "https://github.com/Tahul/space-rabbit/releases/download/v#{version}/Space-Rabbit.dmg"
   name "Space Rabbit"
