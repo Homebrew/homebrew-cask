@@ -30,7 +30,6 @@ cask "foxit-pdf-editor" do
     "~/Library/Application Support/Foxit Software/Foxit PDF Editor",
     "~/Library/Caches/com.foxit-software.Foxit PDF Editor",
     "~/Library/Preferences/com.foxit-software.Foxit PDF Editor.plist",
-    "~/Library/Preferences/com.foxit-software.Foxit.PDF.Editor.*.plist",
-    "~/Library/Preferences/com.foxit-software.Foxit.PDF.Editor.plist",
+    "~/Library/Preferences/com.foxit-software.Foxit.PDF.Editor*.plist",
   ]
 end
