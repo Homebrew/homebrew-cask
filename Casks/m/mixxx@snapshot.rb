@@ -1,14 +1,14 @@
 cask "mixxx@snapshot" do
   arch arm: "arm", intel: "intel"
 
-  sha256 arm:   "f33099691b4fc670643029f7e22e4b33d3caaf8afc7c86e9dcdc1fb3f007ce70",
-         intel: "d565623fcc663ad21b83d890b81a6f0046fcf64482246d43992d53c3d80c706c"
+  sha256 arm:   "0af07589342a8afb40e89a836869bc91711a5d0d0e35d9d848c2cd81499551b8",
+         intel: "dad73960a52c9568979cdfbc9f9a06ae5993cb17cd46a50565af555957dedaa8"
 
   on_arm do
-    version "2.7-alpha-457-g703ea9e4c4"
+    version "2.7-alpha-458-gc1413b1755"
   end
   on_intel do
-    version "2.7-alpha-457-g703ea9e4c4"
+    version "2.7-alpha-458-gc1413b1755"
   end
 
   url "https://downloads.mixxx.org/snapshots/main/mixxx-#{version}-macos#{arch}.dmg"
