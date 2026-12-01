@@ -9,7 +9,17 @@ cask "prismlauncher" do
       skip "Legacy version"
     end
   end
-  on_monterey :or_newer do
+  on_monterey do
+    version "11.1.1"
+    sha256 "15126a7df57acb4f37fe581dad68cb03c7bb60b70eb82345f8bb3246235600c6"
+
+    url "https://github.com/PrismLauncher/PrismLauncher/releases/download/#{version}/PrismLauncher-macOS-#{version}.zip"
+
+    livecheck do
+      skip "Legacy version"
+    end
+  end
+  on_ventura :or_newer do
     version "12.0.0"
     sha256 "b39642404030a6200d3b064a5975a47c3dc32bc863e13554c46149a79d6b808b"
 
