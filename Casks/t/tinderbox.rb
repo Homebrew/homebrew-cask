@@ -1,6 +1,6 @@
 cask "tinderbox" do
-  version "11.8.0"
-  sha256 "f7173867596f84292fcb26fc3ca59875d109fd67a00282a8f89e5b6a5375e9a9"
+  version "12.0.0"
+  sha256 "2d3e7b1e7a9170a1de74af49f68a619b41e5f4575b4ee55527556efc34b82915"
 
   url "https://www.eastgate.com/download/tbx#{version.no_dots}.dmg"
   name "Tinderbox"
