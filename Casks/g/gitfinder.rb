@@ -1,6 +1,6 @@
 cask "gitfinder" do
-  version "1.7.11"
-  sha256 "7e44b01f839cbf3004af918a18d4479b0962450c7befcf5785ca4c4d28906cce"
+  version "1.7.12"
+  sha256 "cdfa4866755809382c866ad8d7881be313ee62cc4ffdc01ce9b63aa432375d9c"
 
   url "https://gitfinder.com/updates/GitFinder#{version.dots_to_underscores}.dmg"
   name "GitFinder"
