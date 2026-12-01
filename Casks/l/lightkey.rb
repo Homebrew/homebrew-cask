@@ -20,8 +20,8 @@ cask "lightkey" do
     end
   end
   on_sequoia :or_newer do
-    version "6.1.2"
-    sha256 "13bbec62fd326575d38690f6c0e05c3f6406fcc5b6b9dc1b92089069a17e7f39"
+    version "6.2"
+    sha256 "2ef6a189fe7409abb43941e6a6c66fedda36ef39645e5ffdd46f16d48e1c9ffd"
 
     # Upstream also publishes legacy versions (with a lower minor version) in
     # the appcast, so the first `item` after sorting by `pubDate`/`version` may
