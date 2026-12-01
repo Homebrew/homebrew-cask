@@ -1,6 +1,6 @@
 cask "microsoft-edge@dev" do
-  version "160.0.4416.0,2ebb54eb-bca2-46e5-b8a3-c12c3614386c"
-  sha256 "819ec1228d21fd786c06a6d75e9796d4d2bc3b5f117488217a8f19cee79dca1e"
+  version "160.0.4435.0,1662ceae-633c-41de-9825-ccdee7f394ed"
+  sha256 "7f3dd24586bbaaf39d66724a4d677bd939222bee454e61c1f78af530ef97c369"
 
   url "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/#{version.csv.second}/MicrosoftEdgeDev-#{version.csv.first}.dmg"
   name "Microsoft Edge Dev"
