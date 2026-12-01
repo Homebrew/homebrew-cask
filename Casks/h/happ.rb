@@ -1,6 +1,6 @@
 cask "happ" do
-  version "4.8.7"
-  sha256 "471bbb7aa00639b42e8e1ef1ebe86e90aa6436fd912595a62a045c8336f1a823"
+  version "4.8.11"
+  sha256 "1f2b26c48ef9093f32697852f0a137c7833da25eaaeba808278e68b4e99c99a6"
 
   url "https://github.com/Happ-proxy/happ-desktop/releases/download/#{version}/Happ.macOS.universal.dmg"
   name "Happ"
