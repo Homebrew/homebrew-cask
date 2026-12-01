@@ -11,5 +11,8 @@ cask "xdeck" do
 
   app "XDeck.app"
 
-  zap trash: "~/Library/Containers/me.morishin.XDeck"
+  zap trash: [
+    "~/Library/Application Scripts/me.morishin.XDeck",
+    "~/Library/Containers/me.morishin.XDeck",
+  ]
 end
