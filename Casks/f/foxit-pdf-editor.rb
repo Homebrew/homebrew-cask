@@ -1,6 +1,6 @@
 cask "foxit-pdf-editor" do
-  version "14.0.8.69494"
-  sha256 "0116ae809d3d85f2ce2b8b6f043897136f02cb4da07008f6215ee031c35288b1"
+  version "14.0.9.69516"
+  sha256 "b69de014795feb579932468b838c8b8ea355968a9b4ecd2597322d0ec7a13981"
 
   url "https://cdn01.foxitsoftware.com/pub/foxit/editor/desktop/mac/#{version.major_minor_patch}/FoxitPDFEditor#{version.major_minor_patch.no_dots}.L10N.Setup.pkg"
   name "Foxit PDF Editor"
