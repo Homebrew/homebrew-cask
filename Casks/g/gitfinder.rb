@@ -25,6 +25,7 @@ cask "gitfinder" do
 
   zap trash: [
     "~/Library/Application Scripts/ag.zigz.GitFinder*",
+    "~/Library/Application Scripts/MQ76M469AB.ag.zigz.GitFinder",
     "~/Library/Containers/ag.zigz.GitFinder*",
     "~/Library/Group Containers/*.ag.zigz.GitFinder",
   ]
