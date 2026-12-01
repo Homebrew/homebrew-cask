@@ -2,11 +2,11 @@ cask "raindropio" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "dmg", linux: "AppImage"
 
-  version "5.7.9"
-  sha256 arm:          "be2f654e5e978de6925a8636ea11540d783caef3379eb820965b55d06b13c44d",
-         intel:        "43d4a82eabcb597c1b98aa733efe590924d0654087538d4a6f036615b18aa5c6",
-         arm64_linux:  "9d614f61e142fb313561b14dbe485ecc0d56dbf0029c6b21ec6cd960dbf52566",
-         x86_64_linux: "c1024c14c42391e3213addaa138d5c3ca8e33203cd769a90dd818ab4d5a0bd29"
+  version "5.8.7"
+  sha256 arm:          "3cdd90a0373d1b9ca2adb9af7105f7084dc045f9e41122f1f95cca1d91208cd6",
+         intel:        "809f6dc8e47b89c2a38c008e51b95263c54759f94fc2148c93f03c2376fa1e2c",
+         arm64_linux:  "8ced51b3a910d63c1cf8d2c39e8fe34da8f3f10baa4b285d139d8b4383e075a2",
+         x86_64_linux: "f64eb5021f9cd9c889e5c2c254d00dd443e8270d418a684aaad78f683cdb9182"
 
   on_macos do
     depends_on macos: :monterey
