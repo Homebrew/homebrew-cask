@@ -1,9 +1,9 @@
 cask "gitkraken-on-premise-serverless" do
   arch arm: "arm64", intel: "x64"
 
-  version "12.7.0"
-  sha256 arm:   "10bf44f000a1c4efa0eb01c7dcfb5d18517910ee30da1b38f92db9a273f457e1",
-         intel: "b073151e0bbb3d5b98b41c19c2cba70b53c881e6ec1e0d64801bebacccc848bb"
+  version "12.7.1"
+  sha256 arm:   "fdcb5d8c0fee7e0a2e9530415cfc0d131c8c7dae4ae0ff94c31011403c50ba08",
+         intel: "3295464b68c8304e53a44fe046f56279935da331e072058939cf256cd28fc67e"
 
   url "https://api.gitkraken.dev/releases/standalone/production/darwin/#{arch}/#{version}/GitKraken-v#{version}.zip"
   name "GitKraken Serverless"
