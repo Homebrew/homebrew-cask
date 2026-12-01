@@ -1,6 +1,6 @@
 cask "base" do
-  version "3.3.0"
-  sha256 "1e943707779f277848aac9c430a4cf5fe0a67f1403f73334dd5781dccecfcbf6"
+  version "3.4.0"
+  sha256 "81d2f62b97269a99a5363f1659e759cf94da0634d2879d77fdf22139bb3cc2f4"
 
   url "https://files.menial.co.uk/base/Base-#{version}.zip"
   name "Menial Base"
