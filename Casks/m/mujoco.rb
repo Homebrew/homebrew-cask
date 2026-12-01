@@ -1,6 +1,6 @@
 cask "mujoco" do
-  version "4.0.1"
-  sha256 "2616bb30cf48e5603e09f42ef7898e1302c2f99cdaaea650714f0fcfa3b57722"
+  version "4.1.0"
+  sha256 "d32ee72dbb63a9a3e40947fabe89d8f16f19c8709c8a7e18ad43797b0ce4e699"
 
   url "https://github.com/google-deepmind/mujoco/releases/download/#{version}/mujoco-#{version}-macos-universal2.dmg"
   name "MuJoCo"
