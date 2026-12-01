@@ -5,11 +5,11 @@ cask "db-pro" do
   livecheck_file = on_system_conditional macos: "latest-mac.yml", linux: "latest-linux.yml"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.10.2"
-  sha256 arm:          "1b69b018faedde04fe1c7216029f40510c3e7d8d6136605332bf4f354dd7231e",
-         intel:        "5c5c4b5be08c2c5fe5e2a390bfa3dd5acb4cddcbcd3c59d98baab9a6b54355c2",
-         arm64_linux:  "3bea20fa1ec2a17dcbab846b6cde8f9c11e748be0dd978aef59cfbde0c76e9b4",
-         x86_64_linux: "758ab4b78387fe640411e22fe73cb84da53bbdb653718903580d5886b90ce31c"
+  version "2.11.0"
+  sha256 arm:          "d834acfd381a00c06ca5211baca714d515020ff6da9f31517a147d6cc0af5eb1",
+         intel:        "e3ce833e94713f1796c5907aa4c35fb90115a9c267fee6e0193b8e0f4148c43f",
+         arm64_linux:  "8f2c42242a47c1bdcf893ca7134868ee351342b45aff0c52de2a72d890fae6de",
+         x86_64_linux: "daef0adc261edb63a19dc7aa27e6578aad4699dab12d3f54bba6cc2e106fdcec"
 
   on_macos do
     depends_on macos: :monterey
