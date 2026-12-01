@@ -1,9 +1,9 @@
 cask "zcode" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.0.0"
-  sha256 arm:   "a55661770402f80b1d69fd4fc66a2fa3b483810fe3337c636245e1cabf5cd918",
-         intel: "ab5a44862752a910151c6900d15aab47505e08ee88b1e16a01baedc4caeee244"
+  version "4.1.2"
+  sha256 arm:   "a58339c74373c9ee45880eea7be69e3b7b8c7b5147a76473b65447f7f58e1063",
+         intel: "2b6d8ace937dec203cb718eb6b98156c6cf65977a41ecf51b3f4486ff85a2b5b"
 
   url "https://cdn-zcode.z.ai/zcode/electron/releases/#{version}/macos-#{arch}/ZCode-#{version}-mac-#{arch}.dmg"
   name "ZCode"
