@@ -2,11 +2,11 @@ cask "junie" do
   arch arm: "aarch64", intel: "amd64"
   os macos: "macos", linux: "linux"
 
-  version "4171.7"
-  sha256 arm:          "cc00af384815dd1df8489c339185eea201cbb613b38b78a0cd8f4b11d7e5aaa3",
-         intel:        "2a2c6a1084da1d3df6d34ad1b42edd9cf4070392aba5d6c9fdd7eeaf8c0c003c",
-         arm64_linux:  "dccd48c0d148644a16f79665db70cac7c1510f087aab32ab23f6f1d396aba8df",
-         x86_64_linux: "e955e6c20e22856bc017b294d7c4b748eb7dbb26eb24ab6d9f46870234f988c3"
+  version "4231.3"
+  sha256 arm:          "19018a64352ece5647e7c44a96f6c9560e4da26a381dcf9bfe254bbe8113ce8b",
+         intel:        "e0a520a4d5f855deeac1ead69b7ce89a2a83f5149cccc94e5b6ce8876bf90d61",
+         arm64_linux:  "f25716d51928dcc5b9c961e88a9a88b79fc50aeb4dffec5ef02a842557c21221",
+         x86_64_linux: "9f8e2c58e9c309d7a093e82b77bdd24c7f8fee71ee373d7b52062303f102b26c"
 
   on_macos do
     binary "Applications/junie.app/Contents/MacOS/junie"
