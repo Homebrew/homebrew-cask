@@ -1,18 +1,18 @@
 cask "smartsynchronize" do
-  arch arm: "aarch64", intel: "x86_64"
+  arch arm: "arm64", intel: "x86_64"
 
-  version "4.6.3"
-  sha256 arm:   "980d3d4d95d1f19a6eaa15d2564d852107e02ba07cc9c1097e69627b27731c83",
-         intel: "26b7c0aebe3bc75bd86fdd6f9fd95ad3ae1110d8f43b3dfc3bb016b212aa5fd7"
+  version "4.7.0"
+  sha256 arm:   "f4cd6204f72c81ca1803392a98e9adbb75d9fcf0bb3b2dba582ffd62371446f5",
+         intel: "906006633cf951ffdb1a9dfe52ba8169a9a6a6383f88ea76c369b0a0d087865f"
 
-  url "https://www.syntevo.com/downloads/smartsynchronize/smartsynchronize-#{arch}-#{version.dots_to_underscores}.dmg"
+  url "https://download.syntevo.com/smartsynchronize/smartsynchronize-#{version.dots_to_underscores}-macos-#{arch}.dmg"
   name "SmartSynchronize"
   desc "File and directory compare tool"
   homepage "https://www.syntevo.com/smartsynchronize/"
 
   livecheck do
     url "https://www.syntevo.com/smartsynchronize/download/"
-    regex(/smartsynchronize[._-]#{arch}[._-]v?(\d+(?:_\d+)+)\.dmg/i)
+    regex(%r{href=.*?/smartsynchronize[._-]v?(\d+(?:[._]\d+)+)[._-]macos[._-]#{arch}\.dmg}i)
     strategy :page_match do |page, regex|
       match = page.match(regex)
       next if match.blank?
