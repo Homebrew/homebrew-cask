@@ -1,9 +1,9 @@
 cask "flox" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.20.0"
-  sha256 arm:   "e8646e4c26aacb98a9c35c9c10397c2b007860a91c15c3bfd2b5834e4b06cc71",
-         intel: "19c183eb3cb13e4e67de35bff37911142d69da4fb3eceb41642806cd7c20a9f6"
+  version "1.21.0"
+  sha256 arm:   "3004840f2ae030f685d2295252bc42ecd073c32a05d9d2e5b9bfbb340f0cdb2d",
+         intel: "885ef6e3680c640cf9f962d729398d468d6a764251aae04dd9dbba18228d539a"
 
   url "https://downloads.flox.dev/by-env/stable/osx/flox-#{version}.#{arch}-darwin.pkg"
   name "flox"
