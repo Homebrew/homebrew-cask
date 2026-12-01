@@ -1,6 +1,6 @@
 cask "mirai" do
-  version "0.7.6"
-  sha256 "4900413447689d0752ce050c1f4e86fb627b43495ca7019607167f10adcc0229"
+  version "0.7.7"
+  sha256 "1a83a8b33fa6b66bb3a4294203e008615243fa556ff544e847fbb641fe0821cb"
 
   url "https://github.com/trymirai/uzu/releases/download/#{version}/mirai-#{version}-aarch64-apple-darwin.dmg"
   name "Mirai"
