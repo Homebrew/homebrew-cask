@@ -1,6 +1,6 @@
 cask "snippety" do
-  version "11.6.155"
-  sha256 "255980be63523d71ec4f3fd5ae5d985efeac93abc12ed79bd75e86281e2cde41"
+  version "11.7.156"
+  sha256 "c4f6b8e1123a386bc706f2ba7f2b4c59b193e6f36738ef12bb87b55e75cc00f7"
 
   url "https://snippety.app/releases/Snippety-#{version}.dmg"
   name "Snippety"
