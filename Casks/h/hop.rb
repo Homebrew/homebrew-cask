@@ -3,10 +3,10 @@ cask "hop" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.5.5"
-  sha256 arm:          "15f8fa119d2286d51c88bd5c773a136a6fd381c3b205f2ea260cefd554fe83d8",
-         intel:        "9db711e380310619ee8450de0befaf339600d113652a4aa299a55a8167a0d246",
-         x86_64_linux: "c81ada2ecf707b2f611ee1179b2f2fc5710ce4d2e0f1630753dc549a226e6dd1"
+  version "0.5.6"
+  sha256 arm:          "48cc76af39f078875e5808dd161c2cd0e8910f2b083885811d4c2d3d78acfb1c",
+         intel:        "cc82573ddcb87c990efbb408fcd9cecfeb3e6e5e2a31343ca6e63c48f8171896",
+         x86_64_linux: "fb13360711bbdcc7a17ae7c096941e52faab8a87e24e1af52aedb3db95164067"
 
   on_macos do
     depends_on macos: :monterey
