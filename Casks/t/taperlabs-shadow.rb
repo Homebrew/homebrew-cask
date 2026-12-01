@@ -1,6 +1,6 @@
 cask "taperlabs-shadow" do
-  version "2.4.5,162"
-  sha256 "476b0c152695de877f13039b96946835b13745e3244f016d2cfc60dc3fc98b7c"
+  version "2.5.0,163"
+  sha256 "6c368721a2a20760f95c39e1348dc0f32d3251a26cc2f6a8955a4e6553baddb1"
 
   url "https://cdn.shadow.do/releases/mac/latest/#{version.csv.first}-build#{version.csv.second}/Shadow-#{version.csv.first}-arm64.dmg"
   name "Shadow"
