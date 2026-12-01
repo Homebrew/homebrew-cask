@@ -1,6 +1,6 @@
 cask "upload-remote" do
-  version "2.0.3"
-  sha256 "5b1f249b9713fd817e55831c9f68306bf96c8de61437e4a8ad0a7214d2efe683"
+  version "2.0.4"
+  sha256 "b9aa2ec782fab247caaf2a4c61df0b196fdec7c7ed4ecf7de7644eb78ac98f7e"
 
   url "https://www.ntwind.com/files/UploadRemote_#{version}-mac.dmg"
   name "Upload Remote"
