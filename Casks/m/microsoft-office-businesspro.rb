@@ -1,6 +1,6 @@
 cask "microsoft-office-businesspro" do
-  version "16.115.26112215"
-  sha256 "32868b2b6000a63bce4ff3bdf198d370aabb12d182a6d8643404f4bc85d7fa04"
+  version "16.115.26112915"
+  sha256 "0163934ce0de16b9a8d1e26f60cf0b6095b3065b84c1e27f5d7a2219733e3079"
 
   url "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_365_and_Office_#{version}_BusinessPro_Installer.pkg"
   name "Microsoft Office BusinessPro"
