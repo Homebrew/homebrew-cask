@@ -1,6 +1,6 @@
 cask "mac-sai" do
-  version "1.32.0"
-  sha256 "b5829d8af185aafdc14457e9f3a2c5e40082bcb7d61979413fb37511bebc4868"
+  version "1.33.1"
+  sha256 "77f2d7ab13253d1ddba13d97dc91448cdc3df84cc65895ee2761a65887e33883"
 
   url "https://github.com/iliyami/MacSai/releases/download/v#{version}/MacSai-#{version}.dmg"
   name "Mac Sai"
