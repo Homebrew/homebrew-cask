@@ -7,11 +7,6 @@ cask "tinyhand" do
   desc "Hand on a stick for pointing at things on the screen"
   homepage "https://tinyhand.app/"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
   auto_updates true
   depends_on macos: :ventura
 
