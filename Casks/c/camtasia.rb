@@ -1,6 +1,6 @@
 cask "camtasia" do
-  version "2027.0.1"
-  sha256 "1b13d2bb005e9de78fdee325bafaf982c5b4783055f9482b24ab8e6a666f02cd"
+  version "2027.0.2"
+  sha256 "df975f86cdcf1b041ea3152df2738bb6aae91d90401a8a3297aa46cd8bdbe356"
 
   url "https://download.techsmith.com/camtasiamac/releases/#{version}/Camtasia.dmg"
   name "Camtasia"
