@@ -1,9 +1,9 @@
 cask "consul" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.1.0"
-  sha256 arm:   "236d6a579c5fcfb065f416bd3a296ad199a1116c2667481bffdfdc60a5e61468",
-         intel: "40e614b6bf47e85387c7a9f65b97e4f0a6f21057c4e50e1b05cbc4691b338d99"
+  version "2.1.1"
+  sha256 arm:   "f8ab4b38edbabb4fe789491e007711122d47a4ef3c60f81cf1d82f3ce071bad2",
+         intel: "35cc5605dfa97e796b6195944b0be1f7b39571a9b89f5159b36224a50d33c25e"
 
   url "https://releases.hashicorp.com/consul/#{version}/consul_#{version}_darwin_#{arch}.zip"
   name "Consul"
