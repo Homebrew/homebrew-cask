@@ -1,16 +1,16 @@
 cask "tad" do
   arch arm: "-arm64"
 
-  version "0.14.0"
-  sha256 arm:   "18004712674bbd7072137937f2ad02231f71b2b326d48079e72f9a536660d588",
-         intel: "b942fc420a3b19240b52f798d29334bbd78f89ebbf7c7702962668eccc39011e"
+  version "1.0.0"
+  sha256 arm:   "e6ab5f3cca33612c97b1741cc7555db5728acfe3d200523f30549bd629cad511",
+         intel: "f24aac7e2a03e6bc5f3483adf28acd3cc97567b5a4bd92091fab6c523d8bfbbf"
 
   url "https://github.com/antonycourtney/tad/releases/download/v#{version}/Tad-#{version}#{arch}.dmg"
   name "Tad"
   desc "Desktop application for viewing and analyzing tabular data"
   homepage "https://www.tadviewer.com/"
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Tad.app"
   binary "#{appdir}/Tad.app/Contents/Resources/tad.sh", target: "tad"
