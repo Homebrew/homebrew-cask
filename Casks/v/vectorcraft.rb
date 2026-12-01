@@ -28,4 +28,9 @@ cask "vectorcraft" do
   name "VectorCraft"
   desc "Vector editor"
   homepage "https://getartcraft.com/apps/vectorcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
