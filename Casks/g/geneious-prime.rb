@@ -1,6 +1,6 @@
 cask "geneious-prime" do
-  version "2027.0.1"
-  sha256 "51cc78a4de597284aa5ebbfe47e0e44aa351393d1ee205b24219a34e3da58920"
+  version "2027.0.2"
+  sha256 "165850f355cd5aaa017f3567db2b796efba1950a1f920bcb958834cdb8f6ec92"
 
   url "https://assets.geneious.com/installers/geneious/release/Geneious_Prime_mac64_#{version.dots_to_underscores}_with_jre.dmg"
   name "Geneious Prime"
