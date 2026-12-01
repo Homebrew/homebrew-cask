@@ -1,6 +1,6 @@
 cask "textsniper" do
-  version "1.13.1"
-  sha256 "da0b2f44920b3d64cf516ed14b0d7c8ff4a97d9381215ce4e9574eb2ccaba2bd"
+  version "1.13.2"
+  sha256 "c0bc04a522276759e75e2aa567546b0517d4d6d8ddcb786221c04fb3118abc75"
 
   url "https://s3.amazonaws.com/textsniper.app/Gumroad/TextSniper#{version}.dmg"
   name "TextSniper"

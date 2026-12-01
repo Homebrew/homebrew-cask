@@ -1,6 +1,6 @@
 cask "rive" do
-  version "0.9.851"
-  sha256 "1a747e1e8f6c293334b9e7a8d6352e1ba242a0b1b082fc7f984fff290858493b"
+  version "0.9.952"
+  sha256 "85aa5bb0d8f3c5141016c6247af130d291a2dec1686951fd4ef89c7fce6fb489"
 
   url "https://releases.rive.app/macos/#{version}/Rive.dmg"
   name "Rive"

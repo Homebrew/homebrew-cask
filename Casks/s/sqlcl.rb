@@ -1,6 +1,6 @@
 cask "sqlcl" do
-  version "26.3.1.301.1413"
-  sha256 "f3f188ae06f17eb181f77ae0be54f2ae8c165e52056a7cb7401a974cace9e5f2"
+  version "26.3.2.330.1443"
+  sha256 "3b808a192e86b1bba07c9d80c7378c555c6150f72cfe65a7ec3403a873e5bf69"
 
   url "https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-#{version}.zip"
   name "sqlcl"

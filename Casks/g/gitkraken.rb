@@ -2,9 +2,9 @@ cask "gitkraken" do
   arch arm: "arm64", intel: "x64"
   livecheck_arch = on_arch_conditional arm: "-arm64"
 
-  version "12.7.0"
-  sha256 arm:   "9d0f346968f97c4f6726a39138c9868a99624b223197d030ec89137415afcef1",
-         intel: "64a6e9e7eb73df54626e07426119a63203a5638298552af0fd2d47339381f3c7"
+  version "12.7.1"
+  sha256 arm:   "59d4c439fa3372f7a5dd93975af047d1dc0e63bb633a69a3dded310c219bb967",
+         intel: "eaa8b37af8bf52a14782b1cc8496642fe4db3ad15e167e05732da32c567ad33b"
 
   url "https://api.gitkraken.dev/releases/production/darwin/#{arch}/#{version}/GitKraken-v#{version}.zip"
   name "GitKraken"
