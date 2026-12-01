@@ -1,9 +1,9 @@
 cask "foxglove" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.6.1"
-  sha256 arm:   "538a275792e70d337bbd29d58c949861c996d50c0cf87e2c72734d1c15b48ca3",
-         intel: "44c58ad7b62edac451b1942b96e8380d8f43cb0dd4a6cd3f8f605df9b7b98658"
+  version "3.7.0"
+  sha256 arm:   "66e26e5afbf6353af5724def1cd95aa5904f7c193f371765a3327ee5dcd59c90",
+         intel: "e63017c60b97a94646362aea8fcc48c231808cdccf309fda91ad9f89be5975e1"
 
   url "https://get.foxglove.dev/desktop/latest/foxglove-#{version}-mac-#{arch}.dmg"
   name "Foxglove"
@@ -16,7 +16,7 @@ cask "foxglove" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Foxglove.app"
 
