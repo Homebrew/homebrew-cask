@@ -2,11 +2,11 @@ cask "cursor-cli" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "2026.11.30-6facbbb"
-  sha256 arm:          "f694c436d56b767a11bd5ccbc2055be19b046a13bccb4c1d99407a73cfff0e65",
-         intel:        "e7a65265b56a7c85d22247ff95a6e16f48855435980d0e01a6337fd096beb54e",
-         arm64_linux:  "b45db829bac5bdcf1acd3db4b9b7fbfe96780166edc209f3b602f1e61d6028e6",
-         x86_64_linux: "71c552ab0c5cc543fdd4121fa356bb07b8362ffc2f2b948c8a536f3cfcbc8753"
+  version "2026.12.01-2cce722"
+  sha256 arm:          "10c3ec878292238b41ed8830b571b2a53e299e9ef14be8297c58954996b4ff6a",
+         intel:        "fc6164bf17032ed672bbf0b260a4632b2915325492e4cb47e20a9756a1e29923",
+         arm64_linux:  "b0e67e5c4d0c3f21b2d3971be5eec0bb48b8ef8bb1dfd40b88160988c30c4be1",
+         x86_64_linux: "c4eb58806b21affc0e84f52501f3429c5acc3c7d9307282e7924f16975396cb6"
 
   url "https://downloads.cursor.com/lab/#{version}/#{os}/#{arch}/agent-cli-package.tar.gz"
   name "Cursor CLI"
