@@ -1,6 +1,6 @@
 cask "adrafinil" do
-  version "1.14.4"
-  sha256 "74c015fc3b2cad55f57b03906412dbe5c1b93f9567cc741618b7d660c1afb481"
+  version "1.15.0"
+  sha256 "828f1146fcf937bcfc2163ad763ff87a5b4a3a195e2b526046365df2ae893149"
 
   url "https://github.com/kageroumado/adrafinil/releases/download/v#{version}/Adrafinil-#{version}.dmg"
   name "Adrafinil"
