@@ -1,6 +1,6 @@
 cask "ukelele" do
-  version "3.7.1"
-  sha256 "65231a447025a8c6ea4bd50f0c5bf0c3aa4cbe9ea484fb7808ea3ecb9080fe6b"
+  version "3.7.2"
+  sha256 "aa8d869ba6af498bd8e4f10181d1f81c6218e5fe3d054ff74e785b4465e898f4"
 
   url "https://software.sil.org/downloads/r/ukelele/Ukelele_#{version}.dmg"
   name "Ukelele"
