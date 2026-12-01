@@ -1,6 +1,6 @@
 cask "microsoft-onenote" do
-  version "16.115.26112215"
-  sha256 "c4f9a6188d6a107b7068ddfce28a3e9946881c7f25a35c30e28e6869ba510a41"
+  version "16.115.26112915"
+  sha256 "e7003d0939e64f6a90e3963e61fa845cfb68d73b66e1621f616eef21c59b4667"
 
   url "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_OneNote_#{version}_Updater.pkg"
   name "Microsoft OneNote"
