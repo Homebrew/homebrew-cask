@@ -1,6 +1,6 @@
 cask "sol" do
-  version "2.1.364"
-  sha256 "015f2bae94968ad7b5ce837ee4645505f72dabec83655918d58ee8722c051fff"
+  version "2.1.365"
+  sha256 "403225bf49228ba17bba78f7369b542fd91b60ec338be0a4bf9e0759e03dff5a"
 
   url "https://github.com/ospfranco/sol/releases/download/#{version}/#{version}.zip"
   name "Sol"
