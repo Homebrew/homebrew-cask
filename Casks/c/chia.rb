@@ -1,9 +1,9 @@
 cask "chia" do
   arch arm: "-arm64"
 
-  version "2.7.5"
-  sha256 arm:   "92f29c62e9dfe2c51108fdc9aebe7fb68916afa63dc8c73efdd818a8d1c7fcbf",
-         intel: "9da193c9707f525bc7253c90c5ec58ecf02efc9e104d38b6b27c6d7592eb02b7"
+  version "2.7.6"
+  sha256 arm:   "3a8b14d9701eb212caf8cff6ea74b1d27175a92ca04fabe55f668a9227b88beb",
+         intel: "baa0f464e26fed617c647e4eb25519c9df5a6d0b3177b5a1e04646f3f10f383c"
 
   url "https://github.com/Chia-Network/chia-blockchain/releases/download/#{version}/Chia-#{version}#{arch}.dmg"
   name "Chia Blockchain"
