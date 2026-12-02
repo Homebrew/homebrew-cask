@@ -1,6 +1,6 @@
 cask "screendrop" do
-  version "0.40.4"
-  sha256 "4ea933fa4d97409a4b4c8f67e0c8ef9577573e9dc27a2d0900094e7e94c3e80a"
+  version "0.41.0"
+  sha256 "7eb9db500507e92bf795e2296b8d65cc45d6992c182a813068cdcb54bf525dd6"
 
   url "https://github.com/fayazara/Screendrop/releases/download/v#{version}/Screendrop.dmg"
   name "Screendrop"
