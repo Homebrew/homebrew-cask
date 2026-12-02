@@ -1,6 +1,6 @@
 cask "taskade" do
-  version "4.7.3"
-  sha256 "fb0d38802ab42bc54c8ac4e7746f3cc8ebbe0208dba9d36bfcefed744f3ee102"
+  version "4.7.4"
+  sha256 "a24f1101e40e6708628648ca0093a7a033f23e98cadfe26fb2850b84e5f77080"
 
   url "https://apps.taskade.com/updates/Taskade-#{version}-universal.dmg"
   name "Taskade"
