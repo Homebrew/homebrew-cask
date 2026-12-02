@@ -1,6 +1,6 @@
 cask "bitwig-studio" do
-  version "6.1.7"
-  sha256 "a02c24432010b64ab2408e5798dc5ec4c38a8f32ddb0859a1e2d808831dbda00"
+  version "6.1.10"
+  sha256 "e7d3a971cac3446774bcde8bba8074f92861ac6f14eb0189b55ecd8ff3624a8e"
 
   url "https://www.bitwig.com/dl/Bitwig%20Studio/#{version}/installer_mac"
   name "Bitwig Studio"
