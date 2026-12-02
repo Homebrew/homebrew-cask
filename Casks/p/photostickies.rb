@@ -23,6 +23,8 @@ cask "photostickies" do
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/org.grunenberg.PhotoStickies.sfl*",
+    "~/Library/Application Support/PhotoStickies",
+    "~/Library/Caches/org.grunenberg.PhotoStickies",
     "~/Library/Caches/PhotoStickies",
     "~/Library/HTTPStorages/org.grunenberg.PhotoStickies",
     "~/Library/Preferences/org.grunenberg.PhotoStickies.plist",
