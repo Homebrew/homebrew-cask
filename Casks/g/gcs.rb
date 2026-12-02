@@ -1,9 +1,9 @@
 cask "gcs" do
   arch arm: "arm64", intel: "amd64"
 
-  version "5.62.0"
-  sha256 arm:   "78ed4f14d4b9235308e6506ee6611462cf076dc734edf6e7ff6f9254b709dcbe",
-         intel: "cf6948c8c8156054ca0b4eaa96c7c491e12f6f9bdb9c414c8d7b2f2c1a32f47b"
+  version "5.63.0"
+  sha256 arm:   "b3216928efd0e44c0c8fe86615e4fd885d890d2952cf883026e52cb8d719bcd2",
+         intel: "aec886b4a31a8adfd41e369341d06da65b0a0efa821ec7cd3312359ad0cfae7b"
 
   url "https://github.com/richardwilkes/gcs/releases/download/v#{version}/gcs-#{version}-macos-#{arch}.dmg"
   name "gcs"
