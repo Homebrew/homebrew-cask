@@ -1,6 +1,6 @@
 cask "photostickies" do
-  version "6.0.1"
-  sha256 "8b653653c51bea69e0b46f177da770fdee8dc3a41e01a18a68165f226a618236"
+  version "7.0"
+  sha256 "0974611dd58c7f4d944a247bec81aab3ca7165ec8c2081f361b0f65ab256a253"
 
   url "https://download.devontechnologies.com/download/freeware/photostickies/#{version}/PhotoStickies.app.zip"
   name "PhotoStickies"
@@ -17,7 +17,7 @@ cask "photostickies" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :sequoia
 
   app "PhotoStickies.app"
 
