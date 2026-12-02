@@ -1,6 +1,6 @@
 cask "proton-pass" do
-  version "1.44.1"
-  sha256 "4e0dbf4dd4907de748286e2bd6c43dd3c30661333414a713ef34c6ff7ff3579e"
+  version "1.45.0"
+  sha256 "c51c3eade4be5f0f5dbd7cf3ba70fadff711a8cb4a617246a278bf91bd8e01ef"
 
   url "https://proton.me/download/pass/macos/ProtonPass_#{version}.dmg"
   name "Proton Pass"
