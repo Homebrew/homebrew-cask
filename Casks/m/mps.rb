@@ -1,6 +1,6 @@
 cask "mps" do
-  version "2026.2,262.11879.701"
-  sha256 "3bd01adf7cf04c51e6b3478a7f1370af7df511012ed7b87902755ad0e2806cc5"
+  version "2026.2.1,262.12573.776"
+  sha256 "f4252c4d278c9c8e8eea0c0f57fbe42b8d6de559ac2aaa301c0c7d6ad53fa160"
 
   url "https://download.jetbrains.com/mps/#{version.major_minor}/MPS-#{version.csv.first}-macos-aarch64.dmg"
   name "JetBrains MPS"
