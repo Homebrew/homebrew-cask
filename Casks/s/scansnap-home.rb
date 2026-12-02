@@ -1,6 +1,6 @@
 cask "scansnap-home" do
-  version "4.1.0"
-  sha256 "7b5c5ad3caa7a9f7d370d6be2057fc571319407e34f8159250f06d40bb0f7a82"
+  version "4.2.0"
+  sha256 "883e80491f952aa9e71ddc1ce73a47c790753c1b36ef91e2aa9626a99e328f10"
 
   url "https://origin.pfultd.com/downloads/ss/sshinst/m-#{version.no_dots}/MacSSHOfflineInstaller_#{version.dots_to_underscores}.dmg"
   name "ScanSnap Home"
