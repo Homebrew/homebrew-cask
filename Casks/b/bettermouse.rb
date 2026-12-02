@@ -1,6 +1,6 @@
 cask "bettermouse" do
-  version "1.7,9092"
-  sha256 "3fdad25aa5f68c091f33d708158f468a4f93dc24020ad586ddc6741a43efddce"
+  version "1.7,9171"
+  sha256 "25fbb46bc0954fadcd44ab22af3d78dd8fd4c54d17001b3e9b181a60b8519650"
 
   url "https://better-mouse.com/wp-content/uploads/BetterMouse.#{version.csv.first}.#{version.csv.second}.zip"
   name "BetterMouse"
