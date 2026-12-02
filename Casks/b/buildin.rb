@@ -1,9 +1,9 @@
 cask "buildin" do
   arch arm: "-arm64"
 
-  version "2.1.4"
-  sha256 arm:   "ac2b915e1eb125f53724062ef30603234e26fb48c2affd72ab9f58efd1755ac3",
-         intel: "0d3c92366743f8ca6f7b64e9cee1dc913d8b9cfdbe087de4ac9ed4679a3da1e1"
+  version "2.1.5"
+  sha256 arm:   "8fc2f331d2c87c05609474d7ae47f6a70e48bede24be36ee4663286a9057c64b",
+         intel: "2cae41c9997df99832c7f25161828add3549cb6d9afdb63c00dcb21f9af517d8"
 
   url "https://cdn2.buildin.ai/website-oversea/download/Buildin-#{version}#{arch}.dmg"
   name "Buildin"
