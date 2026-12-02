@@ -2,496 +2,496 @@ cask "libreoffice-still-language-pack" do
   arch arm: "aarch64", intel: "x86-64"
   folder = on_arch_conditional arm: "aarch64", intel: "x86_64"
 
-  version "26.2.7"
+  version "26.8.3"
 
   language "af" do
-    sha256 arm:   "5431a0b59a820aaeb41bb67a643c57fd13f4cbd5a0afe4a7cb8f34e087ddf678",
-           intel: "8f68cb3622ac6699660d45cfec74b9a5332be1b19e7a7ac203909772bddd3601"
+    sha256 arm:   "5f3455290daee6add74c40142b856a6664e6c398d18a174355c6ce161f0f27b4",
+           intel: "5fcfd12e2c5574a1a244b2bde99f0700f352c6945c22c471eba3b2fcbc6705fd"
     "af"
   end
   language "am" do
-    sha256 arm:   "6f2b4463e8b0c371319ea5c347df24cce8fa5a054c3c2175742ed5139a385b90",
-           intel: "4afdb780b166ac7aa349d4ca049f8c6b1b98887237b7ab52fedafb655d56931b"
+    sha256 arm:   "e486d77ee60533733e3bbcbd460837087ef26ba4bc74ee8af1ce5c5da0094e2c",
+           intel: "ce58c51e52480047e785c1a034fe552a54680f8cb2ecb586411a245cf42bbc32"
     "am"
   end
   language "ar" do
-    sha256 arm:   "9bb2d1d8affaa0a0ab2d6d89e8443348dc02bdb9521281c1ddfe7a487d5aa251",
-           intel: "4518b3fdea7ac8942f28827f29d4d284b2c66fe15d2b9ee87027e62fab8b0705"
+    sha256 arm:   "e25c9ac877dfd9080db40a847bf0841dcdd6d515a648f56c3cc4f98778863929",
+           intel: "1f1ee2b7cdc9d222b9ae9cfec07e316a3cfb9823ac768d84148239e5257850bf"
     "ar"
   end
   language "as" do
-    sha256 arm:   "b17b624ca3e0c72502d692295f7e09671b03a4dc698968e0bb30c91305514da6",
-           intel: "7b2403b07cde7fb675eb23c40d037540da2f77bba5951e3badfac4edab1cc536"
+    sha256 arm:   "7e46054e9426d9514d24c56d09069d9821f6459d1f60562696d3c6ffae41647a",
+           intel: "bf17301aa25b244b156c6c2fda123916bb90a2f1732cf38841c36b3e19c60111"
     "as"
   end
   language "be" do
-    sha256 arm:   "d8282adcca0bdd0f62100babd786370a1350b2905630e73e4b8fab7a375179c5",
-           intel: "0a5fecdbc25e5938048f8884fb28d96a82bbe692ed352ce2fa2723df2c9751eb"
+    sha256 arm:   "42047053841357c888a036f0a1b41ebf68a51ffba6bc42b8cf09e7e7e51757cf",
+           intel: "b935ef54789b6336706520d3f805797e5206cabc8ae50d04fa358c728c56d79f"
     "be"
   end
   language "bg" do
-    sha256 arm:   "b8632370dc8a1b20cf070c82a9660603092371422a237f5197a7215a55535279",
-           intel: "4aa150f96484c848b9159ae5280c0b4ec04f95e9edfdf0f2f7e5100dbdcc1d54"
+    sha256 arm:   "ebc2831db497322e8cb584e5854e8d3a42e8fa1a8b6bfe485c10e832981ec24d",
+           intel: "9db39852a4a1b7d2baf6a340f441dc5c7d8ea0283eb7f47d03b3b4c9d7916588"
     "bg"
   end
   language "bn-IN" do
-    sha256 arm:   "2005fc92d9fed332a7d05ec2ba17f566261827c501e57eee6ee1114215ef32d2",
-           intel: "2b75bb62668a9cb33ab23e2b53d17dced9c1190ce8d666bd96e88ba1c132161c"
+    sha256 arm:   "6decc5c38105754dac15464e586375dff3b0bfb94aa46764d4a3a112ff10ae89",
+           intel: "46b6e5ecd50e0cb7a50af9acbebb6c6378580a8fb644aeb3d2707b7c6c658416"
     "bn-IN"
   end
   language "bn" do
-    sha256 arm:   "3cf1216919da979e025309b7465fb03a0e74b1251e8688e3fe5d435e3881d95c",
-           intel: "382d643d7a24b7807fc81228f5fb68b57c44d6623f863dc260fa0314ba44bc17"
+    sha256 arm:   "125f019f246d04cc178289a5aaf81fa19996116318fccfd57684696afbd62f58",
+           intel: "dedc6c04d8440828d2be44dcf0380a86ef968627bc6f7efc4dd16a3fbb3ee2c8"
     "bn"
   end
   language "bo" do
-    sha256 arm:   "10fbda0144d05dacc66ff409b1205ea57c8373e89f08d8f197ee5ceb7a23b00f",
-           intel: "d73679b450c034ce82b4622f2c6c8b0a21674d7bbfa61435d07ac78d7cc55eed"
+    sha256 arm:   "f970f2b1f4af901bc176eb4a34757805cfa3c7982f7a9f0c23fc79b1e2ebaa00",
+           intel: "113a5ebc544e72d3de14674cd9185f4dd62553623f38da1b06caa54bdb4a7b85"
     "bo"
   end
   language "br" do
-    sha256 arm:   "b8c59d8ca831c654331111bf1c501f2d0e4ba1fc3a2c22264fd54c1e022c062e",
-           intel: "83456155a53ee157cf6d5db69d3668c7c2831900db556622d3a0897ca29691e8"
+    sha256 arm:   "ca227e53228451628322f54d7ca1cbfa5f0fc5068be82046ed3cffcd8b31c696",
+           intel: "d885635cf33e8a54b51c7d5462b0875937875523379a2148d8916a1e466565fa"
     "br"
   end
   language "bs" do
-    sha256 arm:   "3b932fea0cf5c7c42dd9fe425832796facbb1cec153943ac6db06ccd12fbea4f",
-           intel: "ee294ffb836684ab22841fd704b8cca2d23568c610f1d714653468dea0795912"
+    sha256 arm:   "1bba29997cb8a9c9893017d6e10e39e3061e596b5f8dde4c230ca89469b34af3",
+           intel: "4624477de961bb8ebdc5b1846c6d7713b582796cc36a256c4714bc77c51b3dae"
     "bs"
   end
   language "ca" do
-    sha256 arm:   "8186dc1f2d67d56037a115310a93cc9e3363c3777c9b26d4c47a2c0ef30614f2",
-           intel: "a3e16f16c3c5999eec316b6af5ebc48cb394723e7a767b0756b64d1f3ecd7983"
+    sha256 arm:   "56c65e465628d1e282a0e371c0588408ab6058e6c42bc02f4c344d55a0f80770",
+           intel: "a7553907cd9237ccf14ebc4475ade3c2c4294d33dcb578ffdf71433fd853b81d"
     "ca"
   end
   language "cs" do
-    sha256 arm:   "fe280437bf343e8185a92085f9de3aaa164f95074dc15039eae25453caa5a02e",
-           intel: "967a5ceb77581d99a0b7d2738e4e8319f926a15ecc23fc3e442a2926bfe908f3"
+    sha256 arm:   "0cd5ebeaca6764525958496f95e65fb3a2330686942ef1dc778b3ca7d5a8f0db",
+           intel: "065078e5a3775dc65bbd1a23d6e065daee521abc30002d70f0be42543a328819"
     "cs"
   end
   language "cy" do
-    sha256 arm:   "841bd8617522586afa297b31b7886e179db8cc3d755eac6605b3836d03750222",
-           intel: "bc541cf2d58f9b626aa5e05d9298e8c1c6e07108e539b5b8d558de4dcaaab31d"
+    sha256 arm:   "32addb5f5d89e572eebef49fb70bddf32fdd7eedde5bc632cd9dcbbdb9d0a8b8",
+           intel: "7e0296a43e12a32c900ecfa6c083c8108f9778194c16d596c6ee65ecd558ae92"
     "cy"
   end
   language "da" do
-    sha256 arm:   "75706f063be571f791354c2fb41f836543899ffef4c6a8613d4c95dd39f06207",
-           intel: "6b7d1dcfc727a6a2d1d3d5aeea7d9790ad06daf001fba27120ac02312e2836b8"
+    sha256 arm:   "d4ee5f4a429da90160f851fd0af749aa684b7964f336fd3a2126e88737532e7b",
+           intel: "93c63c27e51e28b3ee5fba804ddedee33fecc45c92da9f01da152d5264044bb6"
     "da"
   end
   language "de" do
-    sha256 arm:   "a0ee9863c050e8328c583acadb116d1e96485243ba13636eca5a2a79f4f7fabe",
-           intel: "c0fc1a31e2af0e079c4c109e03f0a6806142e94115c6ee740e11f574441e93c2"
+    sha256 arm:   "aaabb9914e9d5efdf1ee0ac4d6fe698def1f6a2537ee9c5682bf3ae79b4ee9c1",
+           intel: "062e573a9eec455027800d8f9db7a66fc92aad85bc8ccee315e952569029e175"
     "de"
   end
   language "dz" do
-    sha256 arm:   "15cfa394d14933e850423ba642fd3ed50eb1d46d5241bff56d37105d4614290f",
-           intel: "cbdf7736cebca6afb299ae5054db6e1f102340f0656f8dd1dea86239f186defc"
+    sha256 arm:   "a0cc05789214b2fa3a607452d70e1da8458e4c325598a9c130313975f2ebfdc9",
+           intel: "8252f8cbceabd0622f85ec0f78694ed26cde66df98fad2be85a9df9db61d0b9a"
     "dz"
   end
   language "el" do
-    sha256 arm:   "b2a637ddd92c131162cc936e29cb6b0f584fbfdbae1585b96d2438488b96cf0f",
-           intel: "b0de124d4a69957ea3975aff4c660437d27228b916c6e4ec149350dc93660f79"
+    sha256 arm:   "930d71c035ea8649e1ea377964a3ea613d3f5cca25f71a7ce25922a289767541",
+           intel: "978b24bd34efa31ea924539ecefc6d9ba3ed118258f026bd497f92d86fba2528"
     "el"
   end
   language "en-GB", default: true do
-    sha256 arm:   "d5abc959a60acde68fe05a0a2451da3ba7b829950bb74a18f6538f18db9aeea1",
-           intel: "cd7489163f7f94e914eb9df235a41928d97cec29297e79b7ee80ef773eb220d5"
+    sha256 arm:   "6ebd9b80f07d39ed1ef7fe1b14d8384e0a0f5d7c5c8ded8c9a6c3b035e4ac3c9",
+           intel: "1776a44659a92dc058fb70d2a4f9ed3272d185ed1a6aa86b94ec5cbdedf559df"
     "en-GB"
   end
   language "en-ZA" do
-    sha256 arm:   "842bbd0a954b22420ff50067c2dba44659b777319da2fdc922ec4b7efb6a25d2",
-           intel: "6de4f81143cb51b20f92538fdf0cee32bb5b274b4a967d2da612bdf40321504c"
+    sha256 arm:   "566f011f62c30556c972eb9c55e0f623dabc934c5d4c410a46524da3ebcc2d28",
+           intel: "a8cdbba0115b0c5e4e23b5b0c32f58761fdebd8b6ab4ed66ed91efdd245fe3b4"
     "en-ZA"
   end
   language "eo" do
-    sha256 arm:   "64285630f8c3c5e6676e19904036fa97e348e4f2f3da21bba0f24c7515cb6059",
-           intel: "502a5f5924dc5941aefd548889305c3c4946953279a9dbf51fb7561c5fc4581b"
+    sha256 arm:   "9dc026948cdbdec152f520f18ac21bc8448918d4dab7eb3b011526f86ae62d2e",
+           intel: "e06f0e3e746e9e87980cfcc0df0a7e4df4313aa54e81cdbc72c38660357187ed"
     "eo"
   end
   language "es" do
-    sha256 arm:   "3b250de65fe41697a6dd0927036cad280748813e48d036cda8181ef5e8342ee7",
-           intel: "d232fcba286e91a55c90ab93cf6759a0f3024e3ce7b3cba05b0ada75f014e3e1"
+    sha256 arm:   "0b53d24dfa2b5343852f5ee4bdedc3b97b198824512c70e8a1f58d3e77546491",
+           intel: "ed46e71da18c492506780678d21f7dbfac2383b226727644c800bfa45f8df787"
     "es"
   end
   language "et" do
-    sha256 arm:   "e4d49d57a7f380308a43662cefb772be71d52fb6051e46be0bac26b27fe9b654",
-           intel: "11ca8e0f3ff1d43fbb4600998940bc19acf104a2a26423feb37f4e6c9b5ad39a"
+    sha256 arm:   "e3136147c931caa66a4f56fdc8503c93e937a31dfb45f8f2f3ab0afa9af8aa0a",
+           intel: "0242efbf189ff58e62caa8e71f428825612ed98545dff457eb832034cdb4fc8b"
     "et"
   end
   language "eu" do
-    sha256 arm:   "808f5ffa6529a5bacdca84a4e938a8c0f0cb0e947e71444e34cf8fca42209714",
-           intel: "e8dbbb87353957390b2fe46d3919fb250ff25568da628845c2a6649352c0bf66"
+    sha256 arm:   "972e2c05f473469e47f25a673ae59580bf60511455f2ca462ad556dc6242ac69",
+           intel: "eb75a190621ab4ceb9b3f76b7d9f579d201d0b99c985bbac2795478a998ff82f"
     "eu"
   end
   language "fa" do
-    sha256 arm:   "ccf580c307e4863eece9d90ab48210076adc452cd1bd51cc3a3419199646c278",
-           intel: "6a5f5dce2e73c57e79d9d8a004f11a38a555eee3fea967d71cb71e7af723f12f"
+    sha256 arm:   "697dcbc04c756acd590b20570c1e300450b318a9fc632c44a3530d405269f259",
+           intel: "03f62505c85c7d9ba59b31ef7381e13714927e8c05bd11bab26973a2c11e6bc9"
     "fa"
   end
   language "fi" do
-    sha256 arm:   "4008ab4b1538a12c5e65ced59cbea8011b32a3dd91b1c911b88fe88f3c6a1fe1",
-           intel: "e7ed8b808daa43a2d1f4e3675fae34e99b09228bda3e42fa56700b1fb7590bab"
+    sha256 arm:   "cb684aca4fab7c0d2d0dff34cceae7d7c037c4876267b8ed4e9035fafb22120d",
+           intel: "ccaa43fef4f2550f5bace1d817a2ec011a3e306a17b342ca2a7d2e762b700664"
     "fi"
   end
   language "fr" do
-    sha256 arm:   "8233cfd8bfb8ed99b2e6f5e2795f9f1a270c51b039d10c4ade6e47f603cc73ed",
-           intel: "38dd713e98b72f371d7a089072548a8a3e4bf8361b5b42794437748464af0931"
+    sha256 arm:   "48d6fe4adf495c70a5589e6f5facf2481fb563aa9ec0541f3a5429fb5d110fd6",
+           intel: "2cfd0ef20b344313f2e7003690c10a26c7d3ad9c312a3ad236ffc47ba115449f"
     "fr"
   end
   language "fy" do
-    sha256 arm:   "094335b713785f39baedf1896b991ea48959689dc321ee1f2923811b9b5d04d0",
-           intel: "6d5f3abb78093de48cc9539fc07646904b19cb603aff372f3d40af7d0bb52872"
+    sha256 arm:   "2f9df2004b45c6b618489859f36b9670da3a6b9bf66c90b1ba5cfd3822a47934",
+           intel: "a09cbcf97123d89f6c89ffcfde419cdf42c38e3b17e2d6d5522975ebe677a255"
     "fy"
   end
   language "ga" do
-    sha256 arm:   "0d9df90bb33524d57afc8e4fff7c0bfaba911f10e8e8e920bb96c01fa82251fe",
-           intel: "a5a745b487d4e353e988889994ead686aea96e6a936f92eacac4c9d66bf483a4"
+    sha256 arm:   "a1fa96a9db209eb056f1ffac2e8f3168572ca3b443e8d64f4055ed038b39524a",
+           intel: "d273933a0d2ab7044fca0d239209a3723f9379005814a78c68b06e20d519e53c"
     "ga"
   end
   language "gd" do
-    sha256 arm:   "221fb5436574d10008232fa5df4e995493dd269ad235025d16208810d606280f",
-           intel: "454bb837cfaf188876dc5f34437af9f4f0a15b23e21eb5295f34553c4673409c"
+    sha256 arm:   "14e491091f1b4267cf2a8dd7735d12d0dc7791bec24bed8daec18171987b82e2",
+           intel: "b35b4726a20a14d971625626b5c701c60c6acafdffd34cc60dcad8b5b944a677"
     "gd"
   end
   language "gl" do
-    sha256 arm:   "e002fe49f4be0d06488acba78900d0878cb7c31bf2f71c2dbfb315c11aedc787",
-           intel: "b06359538ab861c127aafbeeb6b48c0de59a5bd782552783bc93682478887eb4"
+    sha256 arm:   "411d4a56e4669f9c38ca721c5bffa53f7d39b1131911da6a2f515383fb9f5fa4",
+           intel: "7cc80090f61b359c35d82dee5898b6af0217b7cca4b7acbc30923570fd753ca0"
     "gl"
   end
   language "gu" do
-    sha256 arm:   "51affeca759277f7956ff6169f9f4e190a9549ea90aef15e8eb85d13b791f3d3",
-           intel: "0121872db8685ff76b2cfac41749745e7c413fe0bd9cfdbc73621d1dfbee9c96"
+    sha256 arm:   "6ebca8d404533f54de7e6a997f8058a879d5677911be74453a3f34acdf058612",
+           intel: "5919c1cde8cd6441ba029c02c6ac4f31f058271e95a2fd4d083330eb9ef36f1d"
     "gu"
   end
   language "he" do
-    sha256 arm:   "15dcf725071523e9c58087451296458816f2bb4afc7ea4ef6d2b67a5d3e5bbc0",
-           intel: "6f058e0bc13f1f0f9c970934b86c2d6959e10fc3ff99ce0a90c51c3068293ea1"
+    sha256 arm:   "84d81a26c79a3034e65c88f91fe18636b00bf0be5196ae1bd4841d81e3a12280",
+           intel: "b71104302dfffe001db8ec89810df06c4aed0857e0cbbad61e22643d56b762c1"
     "he"
   end
   language "hi" do
-    sha256 arm:   "ec2f0f8ba70385900d0613d0d995a2d44a9985fa459bef781d536fac088bdbf6",
-           intel: "651bcaa5921fe8f0d05135758e421f9427dc21903f00a9d7e6af18a61fe53c33"
+    sha256 arm:   "e25b5dc4c7be34e9fa5579fb121203f1df7f03f031e8fef61a0bb884b7ad802b",
+           intel: "7cf4ef661069624064233ec148e143c443e34e3fbc12727b6d238aa18b795b2c"
     "hi"
   end
   language "hr" do
-    sha256 arm:   "cbf36a6e34bba4f14d365773750ff986aeb16f1d1d9ea85a4b30c8e0d0806e14",
-           intel: "93d1c098a8a9c9f12f420bb891580d9c5ea82ce1020f33c1f7ea8c6a9184ed2e"
+    sha256 arm:   "2f008dc09394af4c8df286315f857330452cfe44bd3d28182252b3896c1679ab",
+           intel: "7a3c7da32e27e5d69382a001fd65d1945db0a775ce806c53693c217b13f6d961"
     "hr"
   end
   language "hu" do
-    sha256 arm:   "62798a95bf6867939ba06af04e7a7c359f2a7af2580b581ba17c1a6efdfca30a",
-           intel: "17fd922b408def3d78ebe9855671a60153c87ad070ac405cd0b90632a605a172"
+    sha256 arm:   "78ba8212a52da79d6a73ff924216be006d93ff01d6a8a0c2e2fd56bf25f5f5f7",
+           intel: "24ea438d38c61a0acfb01009632914598055be90fed094e04b2e38173ec087cf"
     "hu"
   end
   language "id" do
-    sha256 arm:   "7a6586a98965f40e96e684b2dc107cfc2df1c2b1b420f4cb000cf7b767a1a6b7",
-           intel: "070a6bffc4cd85c6ba4e9da6c14308ae8f569a9df1555bb291dfe4c798eb47a9"
+    sha256 arm:   "fc8c0a9ece963097509d6efffed2126a110e3ad50b5b5fd4aeddc3e8bfe85012",
+           intel: "96f187202fbd6b4285ed78db66e3df17d0d1c2269a8eacfdfaf12cc5ec297289"
     "id"
   end
   language "is" do
-    sha256 arm:   "07dff6a4687d162e82dd5051773d39876efee1cc95539f255e09b003be882cc9",
-           intel: "6bb7adbe4f1a12e85695c6640b62ffa931e5c9056b2f3fbc7af4870e1623d2f9"
+    sha256 arm:   "47536eca271d769988133143f7d3104d428a8f0a228d711df31dc9f8ab618d39",
+           intel: "e09d8bcd3318b83f27f317c3925401ae984c5a70ebabd45ff277be0fac668d59"
     "is"
   end
   language "it" do
-    sha256 arm:   "d9379f4c9e71bc7f89df9b560e6d2409f9c0afdffa288bd9780b437ccf07f260",
-           intel: "da0ee3cfcb063fe7c71e9671d0ed510aff974761c6b734c8a1d31a81d61e3c13"
+    sha256 arm:   "03adc3216219f956e53c23771245846e9cc7f03638630a2cabffda1db2d6c7df",
+           intel: "f065c0ab14a6ac41ba60ee7edfedfa9a9ac4f4148957b354dba1154ededbea65"
     "it"
   end
   language "ja" do
-    sha256 arm:   "26ab874ce1dc8ac3a59f7bbd58420df9afb328e98b888daf5033632fa888812b",
-           intel: "80e091b7c9c8ffb6e001aafd3c2d129564aa7ec5d7fcf3790272d8b3b624559f"
+    sha256 arm:   "e1cb0c0ab35cd643723269ce2c65978eda3f5a84c83e3582cc5e2c49c537db44",
+           intel: "9715a442ed3c4d7209681aec3326b6b57dbc900bed4ffdb9b1ebb85f630d2440"
     "ja"
   end
   language "ka" do
-    sha256 arm:   "9a321d8de6d144586d376f912b8f77a3a6634309a2ce2f8f98ca022d152c11dd",
-           intel: "e898bfe1e6cf31acae0861f8f9ba9de0da4165e44788572b2c08d816a9d84ae4"
+    sha256 arm:   "3c4703054a493a97893bade01134a92bc0ccd793142534901b0a9d575dc0d41b",
+           intel: "7e963cdcf79c171616a998b7d68e089e50f78a2ed43392fa905bf66f4f9c67c0"
     "ka"
   end
   language "kk" do
-    sha256 arm:   "060648ba8c49360b0da33e6da509a7c3f990ed21b674d609bbe85976af3a96d2",
-           intel: "65331b39f429f42b97fbf4493101351ace5dbe44778d5d22f87e6aa7110e2cce"
+    sha256 arm:   "6e681f538c8d11d9cd53a7e5b0fd46bbd26a5bfddb1397af862967e898ccf666",
+           intel: "b7fede9f98b3baa82b6ad208757c731d9442964aec1a3503257480e8fc1bc386"
     "kk"
   end
   language "km" do
-    sha256 arm:   "079c191d8609052ec45ae6dd480b314041856114811f4407d749b2565bb78154",
-           intel: "c2e8beb9cdbb6b75b4d4da42cea6be729e3df9d4b0fa7c25be1289413549c9c0"
+    sha256 arm:   "74ce90208959e8e95f9af6781c110d75eaeb478ae910656a5261345694cd2c7c",
+           intel: "60ba9e723415ed42d2da8547bffc669beb3ed00455ca0cebc37c42bfe6b1110d"
     "km"
   end
   language "kn" do
-    sha256 arm:   "d2c0eb0fae67bcc4b9c8f38d0f4f0b6132c4e6ccc58868b426d42125eed37339",
-           intel: "e10aa42d6af647ce9dcf2bbb08168862121aa03569ddd16df036e7c8bdeb3e69"
+    sha256 arm:   "48c54006fa090008d243b6566317600d288dac816b8e6f0df02163ad08c4a027",
+           intel: "f8c30631f2900580e82a6bc01e3a2d7c282648f62c93a4966d14fee2ec34b409"
     "kn"
   end
   language "ko" do
-    sha256 arm:   "cbc9479d07787e00dbf2644f2293182fea3a789568c8600a7775c64f8cd8a044",
-           intel: "ef9589efd3d21832576d0ecf1406181cfc1fc1e6afd5d0b0dd839083c53654bf"
+    sha256 arm:   "5378472cd401f5225d745d512083bb9bc4f2b41637663fd23b84cd0bb78cf8af",
+           intel: "a28e05510d8d547ecb44dc522ffe1b167e75b0b2f887319b1774af41dede56d8"
     "ko"
   end
   language "ks" do
-    sha256 arm:   "efd70ed84b89aeb3a138fbfb94586732867cf3b3ee3084ab6dde095dc5e73f89",
-           intel: "24938780cf0a398a5aa0d31b72ee623d6169b54d3f69c3feca29582649369180"
+    sha256 arm:   "4a635ea2301fec4c9598fdcf4e4f105672c4a45fd931effbcd24b38e23c8f85a",
+           intel: "c0bb3aaa2f666d114cae0ce86bab3cac38fa338322160eb6523dbc60b13b6ae4"
     "ks"
   end
   language "lb" do
-    sha256 arm:   "eadf97b80d14bb6714cf3cbbe70338e3dd37fc2088490a2b1a2adb6fb7ecd32a",
-           intel: "03212c75c12912959667cb3d4298cbb06ce41fbefb2ff98c5e1f91b8ff6861db"
+    sha256 arm:   "f5416a62b67a18b093caf9e78e26bffdabe12b784bcb37fbf8c24ec11f4a975c",
+           intel: "c74ca6fda2902102bc33a1a4479aef10270504ca6d5038d65f3e055969948dc6"
     "lb"
   end
   language "lo" do
-    sha256 arm:   "f84ff9c17115d71a8511af14d3a91a40b0cb0db642c8a2f5bda23f9491eb6436",
-           intel: "39bfae227de1902d927bdf4ebd2b9de2cb7611a6b6d1b0bb1991267b8749e009"
+    sha256 arm:   "4b71c670fecd99b5fe74a04a6333357ec6c2a1921bb377b06218edd7c41e4ddd",
+           intel: "ac072414da325c0500d9ba195e7945e49467948aeeb06207dd7c93261b6dcf49"
     "lo"
   end
   language "lt" do
-    sha256 arm:   "afd7e68637ec1a452ba8b0d55e3af462cb7cff2479a3acf5af3429f25487cd04",
-           intel: "7b5bce58dd35f17325cd714a6810895d557cdd158aa8b3d9e01b27d38360144c"
+    sha256 arm:   "a990a57c40e7e9819566590f5151ea846dd17c5829e9f12a4dc019856d6b115d",
+           intel: "15b9a760b6399cfb0edf0a24e517ffc9a0c4efbffd19213088365a87fb68254a"
     "lt"
   end
   language "lv" do
-    sha256 arm:   "82731b5d69cc48cba514d5b6a2ce8cea0ddf66ba256e41717066416a579f9220",
-           intel: "5df207446d6bcc5b8374691ed1aea6d43bb7dc2d041dc7b8376f086fe84f4929"
+    sha256 arm:   "88b2b105ed7c541a90700ab6ca346a62db9c4efed82e6291ec3958a07aa1c7a1",
+           intel: "2105d0b6f05ca4b9233e73726aa48333bf9c54d7fb22b5fab8476345981fc7a0"
     "lv"
   end
   language "mk" do
-    sha256 arm:   "e82efa007849fe3406f29a0cd17858454496be102a9d809ae208119f08be3c3f",
-           intel: "84151613c963b7aa85e5ad2e20ca58c2c4aeeaa6ba9734225bdeccfe0f0e98c6"
+    sha256 arm:   "f70eb9c3927bf8181f0f98b7b9ccce566190509386cee19ce5b387a640789933",
+           intel: "733509ddb4e6d59371cc04da5fb494e84379e7a28b92fba4c9e57b8ea5fe527f"
     "mk"
   end
   language "ml" do
-    sha256 arm:   "f828cd3decdf838ace7aa5a0b7fa9907c1a3bbb1fd7b5f9c7ef58a571004bbec",
-           intel: "d6d8b80647e6f7cb9f2da6aaaca6160b0e9e8c7e74331fadd2da06ffd11da164"
+    sha256 arm:   "45c2a83e2f45f99b7fcad8754d04e227dcf799690a7f9e5dba2b48a22e5b0210",
+           intel: "6543df6217533bd55c60535bce04a77d14c1cce784f75b95a37dd011bcdd1e2e"
     "ml"
   end
   language "mn" do
-    sha256 arm:   "f272b3459d4834870807df0e328bf0d59f47fc831d1fecd737fb1927894f8912",
-           intel: "5d20c5c7bbe1088f8edaa4f348d829bd56dc593a8c0e0f10f0ce67ae8ecf3b47"
+    sha256 arm:   "f4d7f1c61351dec4af5cb87fd37ad52589aeabd0d3636200bed72d6c01051329",
+           intel: "462b4031851f9aa3b0a02d6fefd3eb1a4d3959e8183fe2c8c7cbed04be3effa9"
     "mn"
   end
   language "mr" do
-    sha256 arm:   "b2f8d2b7a37678cba682dc9b1e4e9c0db326436ddddbfd02e535cb4fc927696b",
-           intel: "57cd76c1ec73dc07d5026f5cb56160ef1d267ad58289b97130b3c34861ab66d2"
+    sha256 arm:   "8e6dc290067e47316a31396e15db802816cb17f0ea955baf1151057295c8db50",
+           intel: "b1f17d274a1f0320f1dfb017a866037d3f2b957c7683513107987e89e80211c2"
     "mr"
   end
   language "my" do
-    sha256 arm:   "f469e4f3ecf1890312f36c9a9dd2616672c898e94da0aab277df073cbdf9a82b",
-           intel: "7030f2bed276348d85b7249bc752d3a0b2a032ca6c7ee5aa0a800f5daf503832"
+    sha256 arm:   "22d70ed5be221b6817021a40926b5577df6ece92e9498f6c79db906b5b5fdfd7",
+           intel: "7ad103749d7ac7bfbd56a384c2490e10c1f08d8e6ec6dd1c99fc74f823ed595a"
     "my"
   end
   language "nb" do
-    sha256 arm:   "60f4c524f7a052f126dd135092f164c58984e2e66e1bf9778dd3cb3a013afd71",
-           intel: "a3935d471549742bd558d54757d650b03cfef2c5ab1ba8f58cc94f2e32844eab"
+    sha256 arm:   "ff0405e327d867ca0abaaa171b3f19e0240394d407e2848e3e73c0604be6b692",
+           intel: "cf7eb7506ee69d2c6a7cfa4fb2232232f919edb1d7ad107afd278334d03afb72"
     "nb"
   end
   language "ne" do
-    sha256 arm:   "d6155e5f03159f5cd5862638476ed67392e8e307d690edb1304146aed7686cc6",
-           intel: "4e13f7f5ab814a4d176596e7b545ae81d38436425da49acd073c839991213c85"
+    sha256 arm:   "14ab6044fbf05fd64df36d154af157516f8eff414f4da506d71b94717cedd15c",
+           intel: "daaaee839b66294683450d854336bc1bbd2f979c38219e1fa0e0c7ecc5043593"
     "ne"
   end
   language "nl" do
-    sha256 arm:   "b82824c89831648bef1d64b050b2ad24220558a28da9dc2f5563de0c979546cb",
-           intel: "0a65cae1a5b707a79eecd39926a922436bec5bbf51abc1faefd77471474588b7"
+    sha256 arm:   "e8b67f80bd4863663bdc506c1e697cc076b1358251679ebb7c8ce2e4e59b430c",
+           intel: "bc53214bb873d88d28af7eb9876eeef2510803e0814bd1a14e9e3eee023d2ad7"
     "nl"
   end
   language "nn" do
-    sha256 arm:   "d4a56cb92bb3e91854dd473e41892b8c82e057aa68287cd4ba98f7cb8ad11514",
-           intel: "650a94b08e8f948813c76d5d5734702c771e4b9fab3d84d1d527cc79b6d45caf"
+    sha256 arm:   "cc7647c8b787f0ce40fcbc21ab41d55a30cafb95f63cc15cbb9327926fe15676",
+           intel: "4b56845ecadd372d5ffe3958aad21739f6f616cec102db275f6b299694f47b7d"
     "nn"
   end
   language "nr" do
-    sha256 arm:   "1c76fbf639bf38ae614f131fac2b555ea1fea6aad7cb82ba94452fd22f1a3f53",
-           intel: "b4624fb2979585525adb1a43954c4627a2c8be028085aed5d0642332712d3b3d"
+    sha256 arm:   "d825c4247f7c447f56a2436e863f161e2b9bfedfe0f44da866673829ebddabd4",
+           intel: "c08babadb3b93958f545bdcca1f6847ccfee338e929c41bd006e2ea2be05f7d1"
     "nr"
   end
   language "oc" do
-    sha256 arm:   "bf71d1cb0fb35d08d31987acf756fd191e91bb1747c84eb2f5e20dc97599715c",
-           intel: "a3226e6007fd3b47c2f12e1ad3d8538980414310f7b2a25e6f40f58d1f34e3ab"
+    sha256 arm:   "617fd789d87b6e7b54ae6c98e55b3c3400811591f6c1eb952ab1d00c155db4de",
+           intel: "5b0072eb46dd1e4ec85008225c5e71679aff7852d8d917c6a59d13baf297d106"
     "oc"
   end
   language "om" do
-    sha256 arm:   "5ded6ffb8d2949b72d48d0fd9f456dd571944cfed4f7d65c2275deeaaa59434a",
-           intel: "cda682adc82407ff1f605310e4b40bc3290659157524fc23b9779e783f6b49cf"
+    sha256 arm:   "e52f6434d772698cfa996e47a2344d8f99ae8fd0f8f2d89348ec513e08d31a3a",
+           intel: "4c099ce17494b0e012988ba77c72c3d3cc40d2888ee264f1e872e5e762d6a5c1"
     "om"
   end
   language "or" do
-    sha256 arm:   "0c8b84d5e960d50e37f962cfa11e0203ed583443968eed6a9d9d30b8c9b754c3",
-           intel: "6e6104ebe3b009ed13cad49b29fad304a4c6dc15aa07502aac7fa7f35f056e5a"
+    sha256 arm:   "d94bfa79d59b213b0954f2186e0d0f3e9cfc951076866391e6af9309437474d8",
+           intel: "d75e309a42449aa731f4bf7d09e89c0093869ced3e10c9e76ac0fce62731cf61"
     "or"
   end
   language "pa-IN" do
-    sha256 arm:   "4d644b71ec6c083a81b3e05edf6d1c50e8a9eb2366c986caf2247384269a27c2",
-           intel: "c2c606869a7a78271b7139593b59206614163620fedd4257c85a4fcadacd2681"
+    sha256 arm:   "14f2c93258861f34ed11d54f84b968f46ea2e83b174494ddd61f9af7fa1f48a7",
+           intel: "2cbfdc28dee067fce70c6209564451e3a42fd0bb8164054cc5af93ca853254c1"
     "pa-IN"
   end
   language "pl" do
-    sha256 arm:   "bc25c79a3da131260af0b2d90ab955db85311ffe0f624bfc22a40392060a850f",
-           intel: "7d14cbc9f1b2338e4c720a2ee11cc09ec9a3d4f65baa5ab74c33b690019ee90a"
+    sha256 arm:   "d0bdd244029f2081db72a7fba79d433ffc173b80ea1146fc6fe29763e3859312",
+           intel: "4867acce39e3bb598f7d4434a7388e0c17df57f3c49a7b75fd78f76e0ffb706d"
     "pl"
   end
   language "pt-BR" do
-    sha256 arm:   "3cd7b72e6402b83cd1ac50a3ac5444ed41ec47188c06421c7b9fb28d55547a07",
-           intel: "566212afb0076ff88298fdb51979bc8458351f76fb6642d5fd4956990ba6c8db"
+    sha256 arm:   "81c9c9206ec671e56811cbb574d424ff1555640f864251458c7bbe63356d2c62",
+           intel: "3a22817057ac730d6f20c010d15178a49bc7c98fd1925c6f05900752157e2c79"
     "pt-BR"
   end
   language "pt" do
-    sha256 arm:   "794c079fac81d68248c33149fb39f9c77df3df0d9b431580b17a3c704e89fa35",
-           intel: "9d6b1a8263b5bd90a5218e6a9c1e7fdf241105a871b2a2e558e6f29f7df9adfb"
+    sha256 arm:   "0495e22d29ec006cd6631dfbe205d75f99f96212944ee6e385139af6f0d6f16c",
+           intel: "5880f3fc7c43476d991f9b20b635cbdbe51a0030a3c4d13f92a22490ee9fa153"
     "pt"
   end
   language "ro" do
-    sha256 arm:   "5671212e759cce5907e4784f38d3b1e93119a73645321ff950fdb9a90f033cdf",
-           intel: "267fff3fe861910df7e876bee04ae89d291866c3a6658d5266922ff7577f2018"
+    sha256 arm:   "c59650d290a8b7d80da7df869ad2affa8dd5d90964051195f7ecf1883ae87316",
+           intel: "00b561c41db131c003d489b7f00e740ec1ee34cddecb0133706b16ffcf7be55c"
     "ro"
   end
   language "ru" do
-    sha256 arm:   "fdadc1a055ff797924881c0f967db02027b40ea4c4fa238d10825da0444d7aec",
-           intel: "b149ccf0d266c819fda8293d0915833257e6de47c5004a2c027881b37bac9df9"
+    sha256 arm:   "b43285e2cdc58946dff47785bb2ed840c0b20a2a3be38f8c3def207acd8653bb",
+           intel: "ed97e5bab7c98fa822dd9812d52f9db2c67a45e6fb685de1f35e7275086ee3f2"
     "ru"
   end
   language "rw" do
-    sha256 arm:   "57123c1abcd2a659232b140c97a72253e3bea173cfdf75519c609c59d1ec362a",
-           intel: "bbf2512ec164b2d0c48ac2d8be6254130ed034dd635d8572328c6478c965b1ff"
+    sha256 arm:   "6828f2fd8eea53ab70a175faa4cdc9a2d6b259e445f017ff2a33ce180735fc6b",
+           intel: "60711546a674aa783cca886b5a3e762b2b9a4e5ca13376d2f0bd4a25184b5ac4"
     "rw"
   end
   language "sa-IN" do
-    sha256 arm:   "06e7d5495b53d3b03b71b35e512741bd641f21e106d99b3ec3ac414229d348f7",
-           intel: "bbbfbc01fa05638178a172112c049026efe3dba0012f98d08b0c63593efb048d"
+    sha256 arm:   "a572f342a58c6548044b6371e1cd30eac1b71c1d0ab47d4f96b7f44ddebdb501",
+           intel: "7be61f4de1504ac50ee688a01000c27d3b68a46a6e07cbc1e9f49fade3032dec"
     "sa-IN"
   end
   language "sd" do
-    sha256 arm:   "39cd14dcda44ce44b65c535613d688c714379d9b61797246f451088aeb77dced",
-           intel: "bfcd637df11e45341c52385320b4ac725a7f123b3de309de59bfd3b2ec2af087"
+    sha256 arm:   "a9f4fccfd37fbdf81a7f156c8ecea234a18311a3bcaa7bf57a9eb1abb8d53c62",
+           intel: "923b740c3f5cf408858e6e1ecde9d482524835d074935ce4c84ca45a51e53496"
     "sd"
   end
   language "si" do
-    sha256 arm:   "e4d0ed70e043d42c6c447e603124f3d30175a280a3b85db9d2819cb656452068",
-           intel: "fef953c97b5fe397fbea72c17386696d4fe3045fe71f11a91584bc9c1c2af64a"
+    sha256 arm:   "ec0c40f8be51a66e5d71126ce0749d9b7882a347b913526deefcae502a68edbd",
+           intel: "75dc8a1dd5432733fd7e4e08958e8627253f07003bb1ae6b6981c6ed5f61eab9"
     "si"
   end
   language "sk" do
-    sha256 arm:   "cb3a7f32bd8b6980b3eb0479394eb4d7c913ed7856e6add2f4d63104a345e74b",
-           intel: "b5573546a8c5ac9deabef8aca10cf86c5c1f42644d57abf2fdff3f6a668b0fab"
+    sha256 arm:   "d57e3f5f8cb21ffbea394be5e83841c782e82972df5ab705c7d84e52728eb91d",
+           intel: "0cf415b6b8fed75fe427af534e0811a1faf197e1d51af67244f3b931f9603e4f"
     "sk"
   end
   language "sl" do
-    sha256 arm:   "be28ee63c00d5c8b6aea7cda36a6e702b2ac344b5a458eb9982c8cdbf911d256",
-           intel: "ac2abeed904c89c0ff1f70e455fea47f00651a82bf1d48dbd109d5197c77195f"
+    sha256 arm:   "fe034ddf79ad4ae254e117efdacf05e64ede82fd04b05658f7c3ebc4f7cbfaea",
+           intel: "dcff4cecbc0ee0883ef2cb0ad3927e737c544027b609e35014d99910e80f7e8d"
     "sl"
   end
   language "sq" do
-    sha256 arm:   "2f29dc44454f6805d3772090911a6ab312ccea952d08660b497125aebffd03ff",
-           intel: "85ebc1a1cebb4aea778b2883a1d1c79b19fa63860e75d90414ce78a88446e2de"
+    sha256 arm:   "7c46b8b74a61148fe6f9b391c828ae2909c95f6be248fc07b51144e7aeb94a40",
+           intel: "9872c9a55fe6f1d7749417daabf8236444f57eeef3a9a4805cb2c871d622a664"
     "sq"
   end
   language "sr" do
-    sha256 arm:   "129afe99470aaf2f9922cb07dff59a715e6d2bbec152f24b28a9d8451d61cf56",
-           intel: "6d2f367bdb117446e757053deb9be5645247ba52bb2872367ca9869fcd90991d"
+    sha256 arm:   "7d692d402f7bd8afabd09d3ae6044648672beae73e920f7b898684bd26a6c8c0",
+           intel: "9fb8353f717830f7ff0755800b1e2d93125e6e1615289f5e889aff3924abe4bf"
     "sr"
   end
   language "ss" do
-    sha256 arm:   "164643f85d60fc3e31de8f672202ac987123fa60fb3d1abb1b4c644112dea4b2",
-           intel: "4b0ab4297a95a0a2c45b99a3fec3dcbefb5f87781672f482669f12cd6275b235"
+    sha256 arm:   "1fef370db3e62d7b8a512553391cb6d63b51190c3e8f37f53db4de998ed9d66d",
+           intel: "204b6f020eed8f0ba204277c60be13770477e20c98b239336ba5fbcc720cf018"
     "ss"
   end
   language "st" do
-    sha256 arm:   "53ad1c92ca51b33721be96f1d94f8b9835a9b04290664c3f5110faaabc6c70da",
-           intel: "6f8f36e4fb17ce683a08b118552aa87f6a92d997a89f413135dbac30b0d5fa69"
+    sha256 arm:   "4ccbd34bfe3f8cc092ed48f91d02e3158d253f03cf158a1793f169721c3657b5",
+           intel: "8fe03fff3a83e8031d57b1e6ab9197bbd276edfddf3ccc303618c433cc5da8fd"
     "st"
   end
   language "sv" do
-    sha256 arm:   "904f22b7488a87db261beb5d6e96e057bc6c0e9e1bbeff1fd60a82c565f0de1e",
-           intel: "ef3eebc10514cf3dc33983af31f3b96e5116f9374f43a21cf878e4f9522341ea"
+    sha256 arm:   "2c6b5a1a29449f4c9732465451cb0c979e88081a37f6e649a1c5245d1210c7c7",
+           intel: "8cc566e387b55bf6b7811440d7b3db3d4663f28a1d22606a060955fe62d012f7"
     "sv"
   end
   language "sw-TZ" do
-    sha256 arm:   "30d303535db6ad4bd304ec0491d7e54c6478d779301f5de4e387d09c5f042202",
-           intel: "38dc5594ad4f9462b9b11ea4f6ce242d454da202d29a1c4a7432a671cdeed635"
+    sha256 arm:   "510804709672cf834a830e53f14db9795bd1eae65fa7d5fc50ce157fb1f6ac35",
+           intel: "28f8607fba391eedef4a6fefe421f5d49cc21c3b9e3289bef9786ebf99070180"
     "sw-TZ"
   end
   language "ta" do
-    sha256 arm:   "ab8c01c62cc5ccaa1f9426f52d91ef69762a7cd38bb3f2fabdfbda9ec35674a3",
-           intel: "0e99390d802e85e5458518357794d94545cd850782ae9abf2e3312bf2e34cd06"
+    sha256 arm:   "c0599c6d0781276fd2b3e315ab881976c9f58633cf1802c1335f19d2749abf27",
+           intel: "d32c2a63a80d331160d7e4e48ce1fed9ac17d3c5cc63529649fad0508f66a85a"
     "ta"
   end
   language "te" do
-    sha256 arm:   "d247f548446f6fe75483915d75e6f7baedd58a96b787b22a4f1dd7d7728d7662",
-           intel: "951c84b88519238909a1e2807b6fd5cb936b9ca42e4fc3d38407a85edc665ca2"
+    sha256 arm:   "7a1af9d621844fa3f1eaf918b8e20d636266cbf3277f6915c0895d8e9243f36a",
+           intel: "c8ca7dc28ce7f3e4719cdc0b560f1be55df5c64317efff5301f2e94116336755"
     "te"
   end
   language "tg" do
-    sha256 arm:   "0732d67f36a9d4c169475a580cce57315eeb92237e90440d709988088cec9542",
-           intel: "7791c531a9412a3bcdcbce9848baedac6f02619d37fc197c88c69c0f12a2c215"
+    sha256 arm:   "eb475ac58c4eb917abaea987d17c725ca751cba99f40e8597fb511c66a1d33e9",
+           intel: "7a6f840f5d2cf0e70fbdb46239a7c9f545a8143662d354d124d3fea77bd54c31"
     "tg"
   end
   language "th" do
-    sha256 arm:   "5f5e6a2ca85530a677517212a493161359d10e06cc40196eb06ef30730220d6c",
-           intel: "d33d93484077b207cd94835af408a03b29f17e30bc85a8f4e54fb1b65cc19522"
+    sha256 arm:   "3abab39730710d5e76c238b222858da924c976fa83241aa5ab12168a2640f043",
+           intel: "7fcdf8a59f19d37e05e38c1768163f194fa79d8d02030be67cbc2535e13a2a20"
     "th"
   end
   language "tn" do
-    sha256 arm:   "487244f138e8ce03f232db490a320b75775c863bd6da062707931f354ba6450b",
-           intel: "6f8918c43d6abb78586e47b73b8073acc2f211a7ce587a261199c14c58b24a4d"
+    sha256 arm:   "99719f6eaeecacd014ab3db4a87422441792e007720bcf081fff1de2fdc106ca",
+           intel: "74ef53c00ed131ebe7b008070f1eb3863a4b36d7d4f838a7ec5a9bac64e0ea3d"
     "tn"
   end
   language "tr" do
-    sha256 arm:   "1307601b0ad5030133be9c1ce1a152a9ff6b89ed0e0e4da8aaf9326af3f0800a",
-           intel: "92f66a4a9f9ddc8cd471aec3a49b3ffb80eaa1e6f9635dcd4e7fb05a65e53f11"
+    sha256 arm:   "a0d4e6e550081538f3af642415d772dcfd376c342aa3d7a767b445a477c01703",
+           intel: "f9a97032c3aa076e57c2b4321a960eb5b0b61cbfeb1b39789ec721d8211c5fc8"
     "tr"
   end
   language "ts" do
-    sha256 arm:   "0b602e7d21e8def69c3442f9ed69e5ce2619878a49b6d69a1395d81a31fd76c9",
-           intel: "e9e4e63a5b47e22a18f6f1ec03f3d80db54e6066a7ec15df66928b7cc9932dad"
+    sha256 arm:   "136c898ccbdd0db60f44a2030fd23d3252e715d93dae4e02bdcbbb9e1463f950",
+           intel: "c581196c068730e8b2a1f1e5b6c4354a00d56a62ba3d4f3eb2f8c412bf4c6d20"
     "ts"
   end
   language "tt" do
-    sha256 arm:   "93b3366270dc72f3b1aea9045299bfa9712207d381985f6954442600f7e44da4",
-           intel: "d4ad027a66a49e5dea0848ae341530009ace3e1f6ada3e8646675b6c1b158660"
+    sha256 arm:   "967db7af32fb7c9ba5d1a0d29c9b98944af66cdef02398958c1c53c2d0520ab5",
+           intel: "aaafdbd6dd95c3042f3b5bdea2551a00aaa8a358530dd304f3e392d2d01e8f0a"
     "tt"
   end
   language "ug" do
-    sha256 arm:   "71560a937e531f4ed610d845f7dcf32261d3a25750c722d980e6ac61733f6de3",
-           intel: "82cea2d468f8fb414c8364a5e93f8ee74da2614d095fd8f7d494e72712277fae"
+    sha256 arm:   "13df12a60a1604a625eba3e38a453e138fedf4bbc6ca2b6f5af637abbefb458e",
+           intel: "dde3bfef839a62be8501ee7954f76eaddc87eb39f43901ed77ad46bc44dbd524"
     "ug"
   end
   language "uk" do
-    sha256 arm:   "3f9b0867e446e9cd38bb45111178e66f35061f3117befe5d4dd05cf5a053c9ca",
-           intel: "0dc5ef15bec11022ced18c064dc858c3f1f451838dd63f52d25cdc57b64bc093"
+    sha256 arm:   "faeef57a57338216237dba3a5e73c6d2b14df6250baf51517a24dfbd4659077e",
+           intel: "159f8e6e5ab798fe2fcc72f8b54ce48ab8d20e6b6ff3d02d309a24a04cd52c87"
     "uk"
   end
   language "uz" do
-    sha256 arm:   "d4add1bfa16c56a6a0d46d670a6dbcaf523e0fc221909f1c33fedc1fae9ea674",
-           intel: "ba27a7f53b97bc774779ca35701a78a076da22e8a935ce33e8afda23c52fe356"
+    sha256 arm:   "51add2f97b7bb6445245ca0ed4e7e093da15f849203dd6b4df792d12baa497ad",
+           intel: "7b1b8d1796f452db779e95f078d688ebd6b88e8dcffd1e7ad69c5150cda34664"
     "uz"
   end
   language "ve" do
-    sha256 arm:   "de12e312d9b86645c0ebb233ada0f3392288aa51dcf54e10b9bfcbe8c0e9dc23",
-           intel: "9939ccc7e8243df5397944bca746d77aaa11f0a017acb5f1dd7712c376867623"
+    sha256 arm:   "1e6f3586e6487da1e8d3dc0aa3c6f6dcf574457975079c70242902eb0f2360a1",
+           intel: "d189b054cef47e266ae7771902830c7a8548517cdc230d42da8c5052f820cec2"
     "ve"
   end
   language "vi" do
-    sha256 arm:   "cb247ba3103df789278ecc2f1680d318db5d34add3a21b76e753074c8b6ad259",
-           intel: "6d3e389e142c38bfdbbc309ac7bf9a72c35181a018c32993d8bb701a792ece5d"
+    sha256 arm:   "ac05398ef45750bb42dd87a675b71c29d75f3711a413f61a0e924402e1a2b6e9",
+           intel: "1da2b6bc12361f1b2d2c52f16f76f48f03c7de069bd94133c32b356e9e9fe8a2"
     "vi"
   end
   language "xh" do
-    sha256 arm:   "5cd71718ad865e567da58529d768163672bd5aae73eefa9b5bb73014dc4d1b5d",
-           intel: "c9eff8ee34923a1554c96c6291f14b0b3b0249dd45c6742e8b68cd9bd91f2895"
+    sha256 arm:   "05076497d83a836d44172a54637b40042ba7ed97fe5c019d77533209268a2792",
+           intel: "85d5db532c69bbc07884f27b380f4a567c8409a92f0b28dfc7df7414c91c7113"
     "xh"
   end
   language "zh-CN" do
-    sha256 arm:   "2a1e2df912c228291056c096b3f91864f15a8458b2092a020e147b644e1fd516",
-           intel: "72d72d0e1d396bb5fdb94a402b3a1c72ba79547e881e9de8ef92f8b968297a25"
+    sha256 arm:   "14db617510520b415c00ee9d3dea28de3907b8e63bb9b711db24f7c6a09456a3",
+           intel: "928a024c1ff290b53d9b725c8f3ad770a53119a1749a02df1d87959fe370719f"
     "zh-CN"
   end
   language "zh-TW" do
-    sha256 arm:   "fa7e2ca0317e428b7b39c217b713e3d2f299386cb4a17c2c8772c99c60f82996",
-           intel: "e017a6fa8647c45b7abd942148ed39319b0df65b80174be63d8c51a3abf6e40c"
+    sha256 arm:   "85aa2ce78ca07fb5109ca4305e39de161b7728fd4db4913af1b884bc5c2e77c2",
+           intel: "61c0818355dd518500ac33401422a53136dbbe10eb7d678441805b1af056e82a"
     "zh-TW"
   end
   language "zu" do
-    sha256 arm:   "28c0e10e8ee68a43f54549e8550c9b13ef3a635a48d5c954b82ac25bf9cea9c0",
-           intel: "653bd705b15e32dc187dd1f1f6adc51769e408e82fcefbbb30e850129e3de746"
+    sha256 arm:   "8aea82c5c013a176ef44c0b676405078a0e915193c4c134d243b2956f2396a4c",
+           intel: "5ba92e4ac80100ceadf9850a7ba66af4af873a09c58c9a777493b579cbddf1d4"
     "zu"
   end
 
