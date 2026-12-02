@@ -41,8 +41,8 @@ cask "bing-wallpaper" do
     end
   end
   on_sonoma :or_newer do
-    version "2.0.30.0,f0b50590-a340-456e-acc8-628291b903da"
-    sha256 "09c67574fce90675b5fe2e23462cb462c637afc8e60345870ee92a4cbdcf5d1f"
+    version "2.0.31.0,48cd582b-e416-443f-896e-2fbb9ea511cb"
+    sha256 "aac6d202049b7c9e5fc6f64724f4904005f1932c51545e7bb69e898abaac4823"
 
     url "https://download.microsoft.com/download/#{version.csv.second}/MicrosoftBingWallpaper_#{version.csv.first}.pkg"
 
