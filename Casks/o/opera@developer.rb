@@ -1,6 +1,6 @@
 cask "opera@developer" do
-  version "142.0.6095.0"
-  sha256 "db00c9bdf076cac04f56e0a0c1f443b0ea99e67226b5a7413ecc000455c23586"
+  version "143.0.6102.0"
+  sha256 "0019e21d92e0049cd85bf4ef5ba9f1db2afba7f458af97947768c78ba6270782"
 
   url "https://get.geo.opera.com/pub/opera-developer/#{version}/mac/Opera_Developer_#{version}_Setup.dmg"
   name "Opera Developer"
