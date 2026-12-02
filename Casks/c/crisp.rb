@@ -1,6 +1,6 @@
 cask "crisp" do
-  version "1.7.1"
-  sha256 "b24ebe3e78158abd437b3026b1c36f70259741bc9aa046a131d4072d97bcaf56"
+  version "1.8.1"
+  sha256 "36776fb864f224c095c1e3b0fa28126bc81585ca204f2f08cc3913379c6a52e9"
 
   url "https://github.com/didriksg/Crisp/releases/download/v#{version}/Crisp.dmg"
   name "Crisp"
