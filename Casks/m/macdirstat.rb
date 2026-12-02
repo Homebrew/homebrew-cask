@@ -1,6 +1,6 @@
 cask "macdirstat" do
-  version "0.4.1"
-  sha256 "3e81a72aae518af6b6611bfe383f255846b929b4f65eb3b2f3c9d0e7d73b56cf"
+  version "0.5.1"
+  sha256 "f2bce53b63615bf89a9c646d91915b058d54c7f60a7e7e9fa6f02b9aa9f7cae3"
 
   url "https://github.com/phalladar/MacDirStat/releases/download/v#{version}/MacDirStat.zip"
   name "MacDirStat"
