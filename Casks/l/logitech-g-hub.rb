@@ -1,5 +1,5 @@
 cask "logitech-g-hub" do
-  version "2026.7.1011216"
+  version "2026.8.1032159"
   sha256 :no_check
 
   url "https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer.zip"
