@@ -1,6 +1,6 @@
 cask "gdevelop" do
-  version "5.6.287"
-  sha256 "1560d94a01caaa44f145ace7eb0c3a32428fa8edc8bc9e41e6394d3a9203b75c"
+  version "5.6.288"
+  sha256 "86c68e3e91dcb70a881fde2db00d346d39da08cb2fd4a7a12553112cae24cdd6"
 
   url "https://github.com/4ian/GDevelop/releases/download/v#{version}/GDevelop-#{version.major}-#{version}-universal.dmg"
   name "GDevelop"
@@ -12,7 +12,7 @@ cask "gdevelop" do
     strategy :github_latest
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "GDevelop #{version.major}.app"
 
