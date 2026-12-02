@@ -1,9 +1,9 @@
 cask "visual-studio-code@insiders" do
   arch arm: "-arm64"
 
-  version "1.150.0-insider,1796144679824,3fc6c732c2169dcd4467366be08123c0a7ed419b"
-  sha256 arm:   "ac4f8e2a2e2d72a1a8b4629d3307580b17168f6e76f94f29b37a5d7c6cf03739",
-         intel: "8e60fd73770d971939859297ef473887a81837fa4952cb8f265c89b283c45800"
+  version "1.150.0-insider,1796187903558,aaed1d59c26b612ed7495a34b0e154da910b0bcc"
+  sha256 arm:   "f288b7b3ae9506ca60e4eb790ff18b81fbb8a9298ff8521bc0e342bfc9f06a89",
+         intel: "cc10af6d676676f2eaaa2164bb281079d54a323bd2b9321f983e4aed97cb0eb7"
 
   url "https://vscode.download.prss.microsoft.com/dbazure/download/insider/#{version.csv.third}/VSCode-darwin#{arch}.zip"
   name "Microsoft Visual Studio Code Insiders"
