@@ -1,6 +1,6 @@
 cask "lattice" do
-  version "0.20.5"
-  sha256 "5b18f4270abf06e4121246ee8468dc918ecf24d8d5ca20669f8b5faf2f6c6d36"
+  version "0.20.6"
+  sha256 "169b01b8e3daf772065adda630292a4d34fee09589c8547c388de64c0f5dcb39"
 
   url "https://github.com/leo1oel/lattice/releases/download/v#{version}/Lattice_#{version}_aarch64.dmg"
   name "Lattice"
