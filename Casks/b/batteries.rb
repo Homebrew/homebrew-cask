@@ -1,6 +1,6 @@
 cask "batteries" do
-  version "3.1.6"
-  sha256 "d86f863fe1921db018e8cb55a099556131af73c9bdcd9280b113aa69b4f8ff41"
+  version "3.1.7"
+  sha256 "adb8b05ab22e1d09ba3343bdf2e674e0e82c5ead9e71654123db56f988c4ebd5"
 
   url "https://github.com/ronyfadel/BatteriesReleases/releases/download/v#{version}/Batteries.dmg"
   name "Batteries"
