@@ -1,6 +1,6 @@
 cask "mplabx-ide" do
-  version "6.35"
-  sha256 "3bc7fac105ac522f435e0e81eae45ac773566c6828e60f28e70df5f9b33ccfe6"
+  version "6.35.1"
+  sha256 "ceef3d0f0b4d552892531a654a97d3d2d20f3929235d67de7df92a4e56c32678"
 
   url "https://ww1.microchip.com/downloads/aemDocuments/documents/DEV/ProductDocuments/SoftwareTools/MPLABX-v#{version}-osx-installer.dmg",
       referer: "https://www.microchip.com/"
@@ -54,7 +54,7 @@ cask "mplabx-ide" do
             },
             delete: [
               # The below version number needs to be updated manually each time this Cask is updated
-              "/Applications/microchip/mplabcomm/3.56.00",
+              "/Applications/microchip/mplabcomm/3.56.01",
               "/Applications/microchip/mplabx/#{version}",
             ],
             rmdir:  [
