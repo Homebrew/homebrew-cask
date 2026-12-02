@@ -1,5 +1,5 @@
 cask "google-chrome@canary" do
-  version "160.0.8195.4"
+  version "161.0.8196.0"
   sha256 :no_check
 
   url "https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg"
