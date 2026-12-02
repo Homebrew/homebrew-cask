@@ -1,9 +1,9 @@
 cask "readyapi" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.3.1"
-  sha256 arm:   "46eccd1e132460d5716c6b8f23ef4d605c8c6fd09eb7163df0c6e21d865cd4e8",
-         intel: "5135b1c61959ecbf4a2b264f37045bd7e83e1529dbab680feed2aa0d02b93b29"
+  version "4.4.0"
+  sha256 arm:   "8b8a5a3fd16bb3a935548c75747d2a9045fe883f267fbf10f4f66f67d14dff0e",
+         intel: "a15eb2485534f5a75032141550a635c83dc24994247f85975e77e50f67b56715"
 
   url "https://dl.eviware.com/ready-api/#{version}/ReadyAPI-#{arch}-#{version}.dmg"
   name "ReadyAPI Desktop"
