@@ -1,6 +1,6 @@
 cask "bambusuite" do
-  version "01.06.00.00,20261103_165339_121"
-  sha256 "26d038442446658c5172acbbdb612fbd4fc084b23bda437a28ed3d3108ef9732"
+  version "01.06.01.00,20261124_170530_749"
+  sha256 "6997fc2763ac4c5d9df1790e8cc55f44611c974287ed109e627a6e1971e43b4b"
 
   url "https://public-cdn.bblmw.com/general_pkg/prod/setup/#{version.csv.second}/Bambu_Suite_Public_Mac_#{version.csv.first}.dmg"
   name "Bambu Suite"
