@@ -1,6 +1,6 @@
 cask "engine-dj" do
-  version "5.3.0,d41cd81e67f225bf,df4eb4ab46"
-  sha256 "fe9220c80b96d22c6a069c32595ba61c09a548e70693646ae6121adcbfaa6533"
+  version "5.4.0,dfc200413d8b1d63,37ba517494"
+  sha256 "fc8be7378879c92799f74e42819b0981a9b4666d32e6b34d044ff34cfb789976"
 
   url "https://public.inmusiccdn.com/Engine/#{version.csv.first}/RELEASE/#{version.csv.second}/Engine_DJ_#{version.csv.first}_#{version.csv.third}_Setup.dmg"
   name "Engine DJ Desktop"
