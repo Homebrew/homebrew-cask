@@ -1,6 +1,6 @@
 cask "pst-archive-viewer" do
   version "1.1.2"
-  sha256 :no_check
+  sha256 "8af66cce607c3222c0a0281e13cb0573934795f69e5077af0ad33889394aa917"
 
   url "https://downloads.pstviewer.app/PST-Archive-Viewer-#{version}.dmg"
   name "PST Archive Viewer"
