@@ -1,6 +1,6 @@
 cask "mountmate" do
-  version "6.7"
-  sha256 "747a9d6f1c6e6d2eb34b10a565355ce6c222dc90a5b37306a78527bbe7224cde"
+  version "6.8"
+  sha256 "e3bfdcdfd2e74d0dade403849b962a7654be6d4225b632ffad47a752c9a475fd"
 
   url "https://github.com/homielab/mountmate/releases/download/v#{version}/MountMate_#{version}.dmg"
   name "MountMate"
