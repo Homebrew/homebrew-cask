@@ -1,9 +1,9 @@
 cask "voiden@beta" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.5.0-beta.1"
-  sha256 arm:   "e2f576b2c44fc2c3ba297dc8d656e4b0309fb4c32696c2bfde3abd98c58c71ea",
-         intel: "7dde97537d6f5831b172ae526f7446883e52cd781ad14baa49201a2d846fc9eb"
+  version "2.5.0-beta.2"
+  sha256 arm:   "2740612a4dbe778e5eb7d584fcba8ab88e989e2dcd1bd65df46469cead84c7b3",
+         intel: "a7bc9ce9853dd3de6979e3220a7593c32c807e1b27337dde2ae63723e096d11b"
 
   url "https://voiden-beta-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/#{arch}/Voiden-darwin-#{arch}-#{version}.zip"
   name "Voiden Beta"
