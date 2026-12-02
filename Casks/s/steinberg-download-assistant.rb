@@ -1,6 +1,6 @@
 cask "steinberg-download-assistant" do
-  version "1.40.1,b1287-424e60f3-94d9-4868-9d78-9a4e59e7829a"
-  sha256 "48d1da57bba4f28141ec58333958233e3a0a2bdbcf7c5bea262b6e9ae76870db"
+  version "1.40.2,b1489-782da0e7-607f-412b-ae30-cc4ce6e5af5c"
+  sha256 "56e3296f1553bb9c66fec667e35ce521e35c65f234960d63d2dacd8f36062649"
 
   url "https://download.steinberg.net/automated_updates/sda-selfupdate/releases/absolute-downloader-#{version.csv.first}-#{version.csv.second}/mac/Steinberg_Download_Assistant_#{version.csv.first}_Installer_mac.dmg"
   name "Steinberg Download Assistant"
