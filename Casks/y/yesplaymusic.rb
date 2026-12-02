@@ -1,9 +1,9 @@
 cask "yesplaymusic" do
   arch arm: "macos", intel: "macos-x64"
 
-  version "3.1.0"
-  sha256 arm:   "29e0d64f1cb042e140658c2d77e163066d45ac7f749a31f6330cceca177565b5",
-         intel: "4b2a3f11d43f228ab8069dd384980fb65f8a7165aec58fbb79a21973d760a422"
+  version "3.1.1"
+  sha256 arm:   "073b67d35dea5fff8b7a9d4cfd812a250f6f3c5a268ad382139dced9e87290bb",
+         intel: "8d3ede76a04ca936bedf90de4b9d097eac27a4848a974d1a16c2623cd8b1a82a"
 
   url "https://github.com/qier222/YesPlayMusic/releases/download/v#{version}/YesPlayMusic-#{version}-#{arch}.dmg"
   name "YesPlayMusic"
