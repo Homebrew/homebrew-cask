@@ -1,6 +1,6 @@
 cask "sketchup" do
-  version "2027.0.277.186"
-  sha256 "83164a6acfdece31a4e881c1c62959618c54bc9f05793017a719fc80762bceb7"
+  version "2027.0.300.211"
+  sha256 "b014e2286ce7198dfc470c8da3ff67c691bffff2c4ae4c1bdbea3c0081fa5c2c"
 
   url "https://download.sketchup.com/SketchUp-#{version.dots_to_hyphens}.dmg"
   name "SketchUp"
