@@ -2,9 +2,9 @@ cask "brave-browser" do
   arch arm: "arm64", intel: "x64"
   folder = on_arch_conditional arm: "stable-arm64", intel: "stable"
 
-  version "1.100.59.0,200.59"
-  sha256 arm:   "976e78ec17ee5bc5e758acb7a7ece8fbd36ae0134cfd4e523b2f411b4fcefc02",
-         intel: "717ccf8b7aacc31d940c57a59e39ea695be26b6668f64446177dbe938f457f20"
+  version "1.100.62.0,200.62"
+  sha256 arm:   "b49aec1b061a386c57449b8c00271cf88c32c7f77f9fbbb508f2b642748d1316",
+         intel: "5d8444ab4093548f0649ee355ba0bd2d396692d6f4b98bb6ba4d63634df13fdc"
 
   url "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/#{folder}/#{version.csv.second}/Brave-Browser-#{arch}.dmg"
   name "Brave"
