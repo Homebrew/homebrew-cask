@@ -1,9 +1,9 @@
 cask "salt" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3008.5"
-  sha256 arm:   "36f053be9a6aa7809a9b83b0f278ac6e72a817b163dcbfd2c2422871709c1f5b",
-         intel: "f6cc9109d767ac101fa76dbbc0d152f55af24a48fca8f0e8f649e6136b2b0e7e"
+  version "3008.6"
+  sha256 arm:   "dfe08c4e87f6b7a04d10045a737cb7e746f1c70ab863ddfbbc313a213e450e5d",
+         intel: "08f7590629a13d7c46fb4c20df1005f74bae0ef2d721d82ed9577c72f10aa8ff"
 
   url "https://packages.broadcom.com/artifactory/saltproject-generic/macos/#{version}/salt-#{version}-py3-#{arch}.pkg"
   name "Salt"
