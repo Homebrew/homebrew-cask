@@ -28,6 +28,7 @@ cask "send-anywhere" do
             quit:      "com.estmob.osx.sendanywhere"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.estmob.osx.sendanywhere.sfl*",
     "~/Library/Application Support/Send Anywhere",
     "~/Library/Logs/Send Anywhere",
     "~/Library/Preferences/com.estmob.osx.sendanywhere.plist",
