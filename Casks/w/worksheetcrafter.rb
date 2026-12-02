@@ -1,6 +1,6 @@
 cask "worksheetcrafter" do
-  version "2026.3.6"
-  sha256 "e2565f2536a6d1600f2f3ff5e9f2f70232ad3ae74f3d75cbdd6f646fcd26d580"
+  version "2026.3.8"
+  sha256 "172ad11d8a7c89cfbd8e3fa58c881d174740d2946f77c7306a03fbcfcf125089"
 
   url "https://website.cdn.getschoolcraft.com/downloads/worksheet-crafter_#{version}.pkg"
   name "WorksheetCrafter"
