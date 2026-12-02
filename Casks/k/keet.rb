@@ -1,9 +1,9 @@
 cask "keet" do
   arch intel: "-Intel"
 
-  version "4.26.3"
-  sha256 arm:   "548e5fe67d3d4822a3177fcbc047a0d0ce21d7140453064980351dfa3310e104",
-         intel: "70d010aacb8de2f0fb5c005fe6e96b081bdc28474842f72ac03c2a2225e8b139"
+  version "4.27.0"
+  sha256 arm:   "57d1192e556b5777969bfbfdc1bdd43c307c1d138159f458c0b6c1951ba273f0",
+         intel: "5b5c91f39dfcad980525acdb04905f3b1348b8362a2f76118793f420a090666f"
 
   url "https://static.keet.io/downloads/#{version}/Keet#{arch}.dmg"
   name "keet"
@@ -16,7 +16,7 @@ cask "keet" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Keet.app"
 
