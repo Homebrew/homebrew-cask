@@ -1,9 +1,9 @@
 cask "touchdesigner" do
   arch arm: "arm64", intel: "intel"
 
-  version "2025.33230"
-  sha256 arm:   "d53e49b0e7ade48ddfeda6cf7dd7f6baeb249266691692279c2122f4e05c62fd",
-         intel: "ab54a8c69f58befa472ee97a7b34877d8bae8a088f55affb5e2dfa80dbe2b53e"
+  version "2025.33500"
+  sha256 arm:   "46535bcc7f0ca7edec1f191a6593b02d446744fb7c7c83664275b1836a469cdb",
+         intel: "0fb0bb9805a91571fac680f8ce3181a63bd57c227a40bb222014de56936f7bb2"
 
   url "https://download.derivative.ca/TouchDesigner.#{version}.#{arch}.dmg"
   name "Derivative TouchDesigner"
