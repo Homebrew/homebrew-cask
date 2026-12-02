@@ -1,6 +1,6 @@
 cask "steermouse" do
-  version "5.8.2"
-  sha256 "783c56c18aea2aef2a33aa393d9b55387db773128e99b0fdd013cbc5d2aa842f"
+  version "5.8.3"
+  sha256 "90730bd03bab6f0f8eecf011eca4167b233160a3f5260448dadd7104e09179c3"
 
   url "https://plentycom.jp/ctrl/files_sm/SteerMouse#{version}.dmg"
   name "SteerMouse"
