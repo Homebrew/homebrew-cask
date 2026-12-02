@@ -2,14 +2,14 @@ cask "font-pt-mono" do
   version :latest
   sha256 :no_check
 
-  url "https://api.paratype.com/api/download/ofl/pack/3763",
-      referer: "https://www.paratype.com/"
+  url "https://github.com/google/fonts.git",
+      branch:    "main",
+      only_path: "ofl/ptmono"
   name "PT Mono"
   desc "Monospaced typeface for Latin and Cyrillic"
-  homepage "https://www.paratype.com/fonts/pt/pt-mono"
+  homepage "https://fonts.google.com/specimen/PT+Mono"
 
-  font "PT/PT/PT-Mono/pt-mono_bold.ttf"
-  font "PT/PT/PT-Mono/pt-mono_regular.ttf"
+  font "PTM55FT.ttf"
 
   zap :not_required
 end
