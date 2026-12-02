@@ -1,6 +1,6 @@
 cask "tuple" do
-  version "3.4.4,2026-11-27,b6469818c1"
-  sha256 "58e2be9823b4678c3b8fa693694464de432f0a86eb369d2f4db4a2899de5b739"
+  version "3.4.5,2026-12-02,97677fd1e0"
+  sha256 "f34dd81190a143280d871b4602a048271b25179c6b3ff63c34055e0282855ceb"
 
   url "https://d32ifkf9k9ezcg.cloudfront.net/production/sparkle/tuple-#{version.tr(",", "-")}.zip"
   name "Tuple"
