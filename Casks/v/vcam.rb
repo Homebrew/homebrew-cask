@@ -1,6 +1,6 @@
 cask "vcam" do
-  version "5.2.0"
-  sha256 "e9285ab7647cf51585ed3747b3fc0c3003fedc4fdbf24d394d3312cc12990b3c"
+  version "5.2.1"
+  sha256 "21c1e6d8102589d8ce69f55351c3b91c1b07e57030e01d9be6ac1f29ef468e63"
 
   url "https://installers.vcam.ai/VCam_#{version}.pkg"
   name "VCam"
