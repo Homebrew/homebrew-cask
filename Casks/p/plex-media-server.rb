@@ -1,6 +1,6 @@
 cask "plex-media-server" do
-  version "1.43.5.11079,b3b13e506"
-  sha256 "8ce69b4ca2ab80f6a04bf93621f61111b4605dc3b66883cd59edacc2458bc476"
+  version "1.43.6.11212,fa660d0cd"
+  sha256 "696a0ef5c971ac3212e178aa69a3bac6d9e1a038327afcc04a9c87654656f0d4"
 
   url "https://downloads.plex.tv/plex-media-server-new/#{version.csv.first}-#{version.csv.second}/macos/PlexMediaServer-#{version.csv.first}-#{version.csv.second}-universal.zip"
   name "Plex Media Server"
