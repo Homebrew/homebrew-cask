@@ -2,8 +2,7 @@ cask "atzu" do
   version "1.6.1"
   sha256 "1c3d2a52791be8d2214299bdd2219683da73116e03bc04ff6ac2cf8794326b1e"
 
-  url "https://downloads.refreshyourmac.com/RefreshYourMac-#{version}.dmg",
-      verified: "downloads.refreshyourmac.com/"
+  url "https://downloads.refreshyourmac.com/RefreshYourMac-#{version}.dmg"
   name "Atzuno Safe Data Cleaner"
   desc "Disk cleaner that rates what is safe to delete before removing anything"
   homepage "https://www.atzuno.com/safe-data-cleaner/"
