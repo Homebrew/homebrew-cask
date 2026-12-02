@@ -1,9 +1,9 @@
 cask "screaming-frog-log-file-analyser" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "7.1"
-  sha256 arm:   "911b40730adc5450f0c360def36df9cf9b896b014d23308524838b2f840fb883",
-         intel: "9e3d82746769bab0243b0c9616a5338074ef59e7d4aabd6f52c72323c5682a7a"
+  version "7.3"
+  sha256 arm:   "6efcb829c6168957d626bfd94666a30407669f7036b8e321d369de2cbeb86349",
+         intel: "dd9fa85e6c34c818149fa95880c120eae60e61bf6e21aa7d16c389fdf8f8d030"
 
   url "https://download.screamingfrog.co.uk/products/log-file-analyser/ScreamingFrogLogFileAnalyser-#{version}-#{arch}.dmg"
   name "Screaming Frog Log File Analyser"
@@ -19,6 +19,8 @@ cask "screaming-frog-log-file-analyser" do
   depends_on :macos
 
   app "Screaming Frog Log File Analyser.app"
+
+  uninstall quit: "uk.co.screamingfrog.logfileanalyser"
 
   zap trash: [
     "~/.ScreamingFrogLogfileAnalyser",
