@@ -1,6 +1,6 @@
 cask "pake-app" do
-  version "1.14.0"
-  sha256 "d52715f681158f8eb4763f40b8de047acadde58807a1570a33e459a9516b9eb0"
+  version "1.14.1"
+  sha256 "64c510faa2ee094dee95e3c4950eda5acaa5097c3f7d4b2ba296b8457a624a9d"
 
   url "https://pake.run/updates/mac/Pake-#{version}.dmg"
   name "Pake"
