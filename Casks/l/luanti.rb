@@ -1,9 +1,9 @@
 cask "luanti" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "5.18.0,12.3"
-  sha256 arm:   "789614c1f02d94ba0352b4ada54f38185aa0ea466f26d2266bc027e78c265c77",
-         intel: "e5aad530f69de1dfdb92c4bd236af297037425be26db6ebb4f76a89fcd3fa20f"
+  version "5.18.1,12.3"
+  sha256 arm:   "97d520040c8ac7079b7e085a129be15691c088e0396d00add248603a1891d673",
+         intel: "f27d22eb62971e3678e7aa114b8bde799e064e4b8fd39d1634ccdc7032197292"
 
   url "https://github.com/luanti-org/luanti/releases/download/#{version.csv.first}/luanti_#{version.csv.first}_macos#{version.csv.second}_#{arch}.zip"
   name "Luanti"
