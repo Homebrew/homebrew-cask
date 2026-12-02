@@ -1,6 +1,6 @@
 cask "pixelsnap" do
-  version "2.6.4"
-  sha256 "0a3b1f964891900a2f7f7e6bd319651a1ed379275e7532bc32109a649fb6312d"
+  version "2.6.5"
+  sha256 "72a75e8be630601bb990a19c9199a1ff8ec893262e7d0714c39f2a2288c26190"
 
   url "https://updates.getpixelsnap.com/v#{version.major}/PixelSnap-#{version.major}-#{version}.dmg"
   name "PixelSnap"
@@ -19,7 +19,7 @@ cask "pixelsnap" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "PixelSnap #{version.major}.app"
 
