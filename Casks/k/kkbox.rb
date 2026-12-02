@@ -1,6 +1,6 @@
 cask "kkbox" do
-  version "26.11.12"
-  sha256 "60e01da168db10c4535bbb9ae087ba81bc705cf55f54609c794a9476259e2135"
+  version "26.12.1"
+  sha256 "f260bc2ff96ed2794be90fab89c927676be81cfdb86c4bad1d048701b19cbe29"
 
   url "https://dl-universal-v2.kfs.io/KKBOX-#{version}-universal.dmg"
   name "KKBOX"
