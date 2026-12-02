@@ -1,6 +1,6 @@
 cask "bezel" do
-  version "5.5.1"
-  sha256 "439227ff7bbd8782f33f72e945d087f645af72b227bfb2a8a1461d2ce963d9dd"
+  version "5.6.0"
+  sha256 "614fad7ba57aec2e59b36c14e3838980f5c264b3d7e557c9f4bf08900d3a010c"
 
   url "https://download.nonstrict.eu/bezel/Bezel-#{version}.zip"
   name "Bezel"
