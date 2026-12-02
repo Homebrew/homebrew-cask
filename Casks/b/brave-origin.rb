@@ -2,9 +2,9 @@ cask "brave-origin" do
   arch arm: "arm64", intel: "x64"
   folder_arch = on_arch_conditional arm: "-arm64"
 
-  version "1.100.59.0,200.59"
-  sha256 arm:   "0087e265246147a8d8fd46dc880cf07912b58ffcbf375090acda404276f15779",
-         intel: "5de4cdfcf3c31afc43575ad977eff8ac6ee086784a3135d854a82a499ccb214c"
+  version "1.100.62.0,200.62"
+  sha256 arm:   "69a7e540d9d3a3d718d9ee267fb25ef78a05ed3881bdc3aa0beb52edee8cf292",
+         intel: "534e4b975606edc19a21a52789dd10a67eb52fe359d4ab8f390d040d7e4f1130"
 
   url "https://updates-cdn.bravesoftware.com/sparkle/Brave-Origin/stable#{folder_arch}/#{version.csv.second}/Brave-Origin-#{arch}.dmg"
   name "Brave Origin"
