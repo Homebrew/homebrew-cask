@@ -10,11 +10,6 @@ cask "quiet-md" do
   desc "Local-first editor for Markdown notes, documents, tables and boards"
   homepage "https://quiet.md/"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
   auto_updates true
   conflicts_with cask: "quiet"
   depends_on macos: :ventura
