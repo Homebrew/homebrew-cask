@@ -1,6 +1,6 @@
 cask "rencal" do
-  version "0.10.0"
-  sha256 "3b4d7bd1d2401fb4ebe990d9749128a08826b828a37f77b7d4ad893bc10066c7"
+  version "0.10.1"
+  sha256 "fbf10e620fea1c959b8c3dbe3ed494552d6098632c6fc60a826b1b905da0947d"
 
   url "https://github.com/t4t5/rencal/releases/download/v#{version}/renCal_#{version}_aarch64.dmg"
   name "renCal"
