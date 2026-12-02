@@ -3,11 +3,11 @@ cask "db-browser-for-sqlcipher@nightly" do
   os macos: "universal_"
   url_end = on_system_conditional macos: ".dmg", linux: "-#{arch}.AppImage"
 
-  version "20261123"
-  sha256 arm:          "577d1997f1a30bcf7065ecf89d70f4d9947f45737f22a9458b5b82f3230e1d17",
-         intel:        "577d1997f1a30bcf7065ecf89d70f4d9947f45737f22a9458b5b82f3230e1d17",
-         arm64_linux:  "74e44bdd92b497eab39b77674b0cd087ec2c532985c9098e279dbe74b2e6622b",
-         x86_64_linux: "fb66b7a3d971c59fdbda1e99a08a07d51700c7decd4652d80a4f6ee73d64f403"
+  version "20261202"
+  sha256 arm:          "e50d87416cfe59ced2514d769183340cd51cae1d6524b072a93664fb41e32b93",
+         intel:        "e50d87416cfe59ced2514d769183340cd51cae1d6524b072a93664fb41e32b93",
+         arm64_linux:  "e077cfaa79201e1df5588eb9b24473e43c1bb678f420ff61408231efbae20016",
+         x86_64_linux: "c1896e3e0e64376db1d58ca7b4e7dea44d194af44f993dab7755bdbf384998e3"
 
   on_macos do
     app "DB Browser for SQLCipher Nightly.app"
