@@ -1,6 +1,6 @@
 cask "dnclient" do
-  version "1.0.1"
-  sha256 "043d9da67f13d15847c1b0bc88301f9297557c4e9ae63e982cc7d7d8b24af5ab"
+  version "1.1.0"
+  sha256 "98f967d3df5c4b0268fa02845fcf38e6d5496b81dcf7a4cd94681d5709d8d57b"
 
   url "https://dl.defined.net/stable/binaries/dnclient/v#{version}/macos/DNClient-Desktop.dmg"
   name "DNClient"
