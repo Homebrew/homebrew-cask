@@ -22,8 +22,8 @@ cask "microsoft-excel" do
     end
   end
   on_sequoia :or_newer do
-    version "16.115.26112215"
-    sha256 "892c2a5f6676118bba6d4b9f3af22c1aa0b6667c556071ba7e4bbad85edee1e3"
+    version "16.115.26112915"
+    sha256 "ac76af6e6872c2c0260e3af461c41ec34706b6a3f65789437beb6ebcf2dbbd4a"
 
     livecheck do
       url "https://go.microsoft.com/fwlink/p/?linkid=525135"
