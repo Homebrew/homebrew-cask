@@ -1,6 +1,6 @@
 cask "send-anywhere" do
-  version "24.6.1,1783999839"
-  sha256 "d8a490fb48d2edcb91c9783f95648f2063262403a2a293b28617b068b8d08807"
+  version "24.6.2,1796173552"
+  sha256 "8ac22ae55184b3e3d9b1a68f7248ed96669023d150cc6a76590908c60fc91a8f"
 
   url "https://update.send-anywhere.com/osx_downloads/SendAnywhere_#{version.csv.second}.dmg"
   name "Send Anywhere"
@@ -24,7 +24,11 @@ cask "send-anywhere" do
 
   app "Send Anywhere.app"
 
+  uninstall launchctl: "com.estmob.osx.sendanywhere.loginhelper",
+            quit:      "com.estmob.osx.sendanywhere"
+
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.estmob.osx.sendanywhere.sfl*",
     "~/Library/Application Support/Send Anywhere",
     "~/Library/Logs/Send Anywhere",
     "~/Library/Preferences/com.estmob.osx.sendanywhere.plist",

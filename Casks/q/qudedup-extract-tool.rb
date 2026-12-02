@@ -1,6 +1,6 @@
 cask "qudedup-extract-tool" do
-  version "1.1.7,26043"
-  sha256 "7e5c1712c209f566d9159ed4dae0c85037ad15e4c7ce483a7aea470dad53bffa"
+  version "1.1.8,26253"
+  sha256 "e5459ec04ddf4d108cab807597377e0187c4d1fd76809d9de346d2a074df1d72"
 
   url "https://download.qnap.com/Storage/Utility/QNAPQuDedupExToolMac-#{version.csv.first}.#{version.csv.second}.dmg"
   name "Qnap QuDedup Extract Tool"

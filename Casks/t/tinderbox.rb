@@ -17,8 +17,10 @@ cask "tinderbox" do
   app "Tinderbox #{version.major}.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.eastgate.tinderbox-#{version.major}.sfl*",
     "~/Library/Application Support/Tinderbox",
     "~/Library/Caches/com.eastgate.Tinderbox-#{version.major}",
+    "~/Library/HTTPStorages/com.eastgate.Tinderbox-#{version.major}.binarycookies",
     "~/Library/Preferences/com.eastgate.Tinderbox-#{version.major}.plist",
     "~/Library/Preferences/Tinderbox™ Preferences",
     "~/Library/Saved Application State/com.eastgate.Tinderbox-#{version.major}.savedState",

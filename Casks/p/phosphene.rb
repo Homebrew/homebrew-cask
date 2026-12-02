@@ -15,6 +15,7 @@ cask "phosphene" do
 
   zap trash: [
     "~/Library/Application Scripts/glass.kagerou.phosphene.extension",
+    "~/Library/Application Support/Phosphene",
     "~/Library/Caches/glass.kagerou.phosphene",
     "~/Library/Containers/glass.kagerou.phosphene.extension",
     "~/Library/Containers/glass.kagerou.phosphene.wallpaper-extension",

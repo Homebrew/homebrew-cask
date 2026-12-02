@@ -17,9 +17,11 @@ cask "simplenote" do
   app "Simplenote.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.automattic.simplenote.sfl*",
     "~/Library/Application Support/Simplenote",
     "~/Library/Caches/com.automattic.simplenote",
     "~/Library/Caches/com.automattic.simplenote.ShipIt",
+    "~/Library/Preferences/com.automattic.simplenote.plist",
     "~/Library/Saved Application State/com.automattic.simplenote.savedState",
   ]
 end

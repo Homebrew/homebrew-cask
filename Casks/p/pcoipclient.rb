@@ -1,6 +1,6 @@
 cask "pcoipclient" do
-  version "26.05.6"
-  sha256 "d72125ccf16b170248b190cad6e31ce09ac49db841780cd066d9fe80e0859f04"
+  version "26.05.7"
+  sha256 "cc3818bea13d7b9de7bafa756a2497c988729f088c30523df2ee61637a32fc2a"
 
   url "https://dl.anyware.hp.com/pcoip-client/raw/names/pcoip-client-dmg/versions/#{version}/pcoip-client_#{version}.dmg"
   name "Teradici PCoIP Software Client for macOS"

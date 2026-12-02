@@ -1,6 +1,6 @@
 cask "timing" do
-  version "2026.6.1"
-  sha256 "643b740355d6cbecfcdf8223bc6c244e12f7b414aa3334bc44452578a8309612"
+  version "2026.7"
+  sha256 "951fade2150fe3ac38f370e36caa4e33f14accdeb42405d3ce77c3a0b3b39897"
 
   url "https://updates.timingapp.com/download/Timing-#{version}.dmg"
   name "Timing"

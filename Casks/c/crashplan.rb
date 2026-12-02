@@ -1,6 +1,6 @@
 cask "crashplan" do
-  version "12.1.1,2"
-  sha256 "c83cbff8585b8961469be86a068baee73a3aa21a3ca6a22393a28faa64f29c31"
+  version "12.2.0,135"
+  sha256 "ad77376b25121b26e70d0a0b1628cdb7b885956c8ea19036acac65ad4b3f7506"
 
   url "https://download.crashplan.com/installs/agent/cloud/#{version.csv.first}/#{version.csv.second}/install/CrashPlan_#{version.csv.first}_#{version.csv.second}_Mac.dmg"
   name "CrashPlan"

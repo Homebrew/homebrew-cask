@@ -1,6 +1,6 @@
 cask "godspeed" do
-  version "1.9.22"
-  sha256 "14b552d706ce31cf4eb8a8448856b47b95bd38973434676b607a78a6ea781002"
+  version "1.9.24"
+  sha256 "5ac11480162b3b0d313e197ee06806f5d6c6379e397778fb5726327eb89fe149"
 
   url "https://app-updates.godspeedapp.com/#{version}%2FGodspeed.zip"
   name "Godspeed"
