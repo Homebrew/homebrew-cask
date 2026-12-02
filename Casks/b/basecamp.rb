@@ -1,6 +1,6 @@
 cask "basecamp" do
-  version "5.2.4"
-  sha256 "bc85ad29c6ed98014a08dd76a8452122c67819a7796e9ce8826bf9f152a0502c"
+  version "5.2.5"
+  sha256 "b9cb6b22d23327b9c866059383030effee261866c8918f64ead2d3c3029303fd"
 
   url "https://basecamp.com/desktop/Basecamp-#{version}-mac.zip"
   name "Basecamp"
