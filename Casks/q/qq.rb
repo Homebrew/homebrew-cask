@@ -7,16 +7,7 @@ cask "qq" do
   desc "Instant messaging tool"
   homepage "https://im.qq.com/index/#/macos"
 
-  livecheck do
-    url "https://im.qq.com/proxy/domain/cdn-go.cn/qq-web/im.qq.com_new/latest/rainbow/pcConfig.json"
-    regex(%r{/QQNT/(\d+(?:\.\d+)+)/release/(\h+)/QQ[._-]v?(\d+(?:[._]\d+)+)\.dmg}i)
-    strategy :json do |json, regex|
-      match = json.dig("macOS", "downloadUrl")&.match(regex)
-      next if match.blank?
-
-      "#{match[3]},#{match[1]},#{match[2]}"
-    end
-  end
+  disable! date: "2026-12-02", because: "requires a signed download URL, which is not supported by Homebrew"
 
   auto_updates true
   depends_on :macos
