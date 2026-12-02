@@ -1,6 +1,6 @@
 cask "overview" do
-  version "1.3.0-beta"
-  sha256 "57a6418a5d7f9b1f319192b0efd36cfc535efe770977ab4476140b5416999e71"
+  version "1.4.0-beta"
+  sha256 "51cb1a514faac44e9fb4c5319f46534a12d2d87ed3c5a0fba68c00abcfb4f8c9"
 
   url "https://williampierce.io/overview/releases/v#{version}/Overview.dmg"
   name "Overview"
