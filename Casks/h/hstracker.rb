@@ -1,6 +1,6 @@
 cask "hstracker" do
-  version "3.7.6"
-  sha256 "ee2e9f346b773411f8b8b5a7f5a90ccf449b65dd8dee95971d87eb6da977be93"
+  version "3.7.7"
+  sha256 "66bc5467fed69e2e2ebdd42204d0a54e96172820d07ead76b3e6908d86ccce99"
 
   url "https://github.com/HearthSim/HSTracker-Releases/releases/download/#{version}/HSTracker.app.zip"
   name "Hearthstone Deck Tracker"
