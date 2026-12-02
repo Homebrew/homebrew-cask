@@ -1,6 +1,6 @@
 cask "font-mengshen-handwritten" do
-  version "2.0.0,20261202-041802"
-  sha256 "fc3028607b0059d9a1123aa261baa819ef702dc81c1b1610fd2d865c4ae3a991"
+  version "2.0.0,20261202-152845"
+  sha256 "498c24f812923ae2f66cc85c1d3c1bffb97bd5ce960b5d42a396ed279e4d5841"
 
   url "https://github.com/MaruTama/Mengshen-pinyin-font/releases/download/v#{version.csv.second}/Mengshen-Handwritten.ttf"
   name "Mengshen Pinyin Handwritten"
