@@ -1,6 +1,6 @@
 cask "mozregression-gui" do
-  version "7.7.0"
-  sha256 "1e8d1a9414725087d58f7b3879d851f7262e6c6f19d999926510fd514da98884"
+  version "7.8.0"
+  sha256 "511f59b95437d50905499330dab5fb133523c0b62d070f3b73f3c855655fc54b"
 
   url "https://github.com/mozilla/mozregression/releases/download/#{version}/mozregression-gui.dmg"
   name "mozregression-gui"
