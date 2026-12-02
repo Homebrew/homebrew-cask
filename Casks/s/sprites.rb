@@ -2,10 +2,10 @@ cask "sprites" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "2026-11-03"
-  sha256 arm:          "711d6af3948077a1c3e47658a74c1d8e7e7d31fbc628345e90ca32ab4e9ab960",
-         arm64_linux:  "c82c83bfed28e4b67c2c6bf63b0aecb9addc4c568eccb6aef399f21bfcc6d486",
-         x86_64_linux: "731af477ecf7328fd188c67b3649874c9107b6f0097c25888d0dd17aad823527"
+  version "2026-12-02"
+  sha256 arm:          "9b09630ab38e50f2caa2a46214e10eacdb2a8810afb1af8e718d76838d9b32eb",
+         arm64_linux:  "69047918e86346c3ea7e5dd78c7fd62aa89d8f547a89f575f907007fd25931e2",
+         x86_64_linux: "81669fd39b92fccaceb4d4eeabc8812a4558f6709094da89a91264825c470f10"
 
   on_macos do
     depends_on arch: :arm64
