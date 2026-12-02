@@ -1,6 +1,6 @@
 cask "tor-browser@alpha" do
-  version "16.0a14"
-  sha256 "237c56cc974756f0e2430bfaf2eb002ad2782fb33739008e87a8f75c8a7f93c7"
+  version "17.0a1"
+  sha256 "f0d5d2d1f099557496869b0917cd30dc001681cab3238504a0139e27d4a1d967"
 
   url "https://dist.torproject.org/torbrowser/#{version}/tor-browser-macos-#{version}.dmg"
   name "Tor Browser"
