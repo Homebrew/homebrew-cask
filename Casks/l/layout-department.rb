@@ -1,9 +1,9 @@
 cask "layout-department" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.1"
-  sha256 arm:   "5fac36efccd268ae74d51720baa6d17a5d6ddaab0d351b69a389ec1bca3b95f9",
-         intel: "734642fb8b562af7d4d0cf26715aa404e5898ee10186f924b4131b395c2f1096"
+  version "0.10.0"
+  sha256 arm:   "de94a6ee9c395f44ce50a3606fcef583ae3a105fac7c89e41b2d9c5630427f45",
+         intel: "1b83e7712c86342dee7802c6fd237482e3291aa2610ed02c2f01f4eee56cf262"
 
   url "https://downloads.layoutdepartment.com/Layout%20Department-Mac-#{version}-#{arch}.zip"
   name "Layout Department"
