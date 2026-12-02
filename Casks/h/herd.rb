@@ -1,7 +1,7 @@
 cask "herd" do
   on_arm do
-    version "2.2.1"
-    sha256 "f01fdb484635fb2b5c383c6e2074ffee8dc0bf19b1fe4088a33da8f9e87c093a"
+    version "2.3.0"
+    sha256 "7f024abc4a7dfadc7f6450b4d697c2490d923693ac3726694237da75e81e33d6"
 
     # The appcast may exclude newer versions if a `build` parameter is omitted.
     livecheck do
