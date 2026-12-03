@@ -1,6 +1,6 @@
 cask "pangolin" do
-  version "0.14.0"
-  sha256 "ef65bc2e6be466d33247ec452450bb3a814f791283ff446cf5c347e0a24ae003"
+  version "0.15.0"
+  sha256 "3bada2bd8a48c28ec77ce44aa99ff24a1f661a7caef4a0b7f14dc4f9eae051f4"
 
   url "https://pangolin.net/api/downloads/proxy?url=https%3A%2F%2Fgithub.com%2Ffosrl%2Fapple%2Freleases%2Fdownload%2Fmac-#{version}%2FPangolin_Installer_#{version}.dmg"
   name "Pangolin"
