@@ -1,6 +1,6 @@
 cask "telegram" do
-  version "13.4.0,283638"
-  sha256 "050b3bb52d4d48abadf4f8ea9e530b7eef3f1787afadc6a5916645931b45f13a"
+  version "13.4.0,283645"
+  sha256 "1cf0f8edc022693978b67d62e90cc40c8d2fa5e22272d29a2e48406d4a46cce1"
 
   url "https://osx.telegram.org/updates/Telegram-#{version.csv.first}.#{version.csv.second}.app.zip"
   name "Telegram for macOS"
@@ -27,13 +27,11 @@ cask "telegram" do
   zap trash: [
     "~/Library/Application Scripts/*.ru.keepcoder.Telegram",
     "~/Library/Application Scripts/*.ru.keepcoder.Telegram.TelegramShare",
-    "~/Library/Application Scripts/ru.keepcoder.Telegram",
-    "~/Library/Application Scripts/ru.keepcoder.Telegram.TelegramShare",
+    "~/Library/Application Scripts/ru.keepcoder.Telegram*",
     "~/Library/Application Support/ru.keepcoder.Telegram",
     "~/Library/Caches/com.plausiblelabs.crashreporter.data/ru.keepcoder.Telegram",
     "~/Library/Caches/ru.keepcoder.Telegram",
-    "~/Library/Containers/ru.keepcoder.Telegram",
-    "~/Library/Containers/ru.keepcoder.Telegram.TelegramShare",
+    "~/Library/Containers/ru.keepcoder.Telegram*",
     "~/Library/Cookies/ru.keepcoder.Telegram.binarycookies",
     "~/Library/Group Containers/*.ru.keepcoder.Telegram",
     "~/Library/Group Containers/*.ru.keepcoder.Telegram.TelegramShare",
