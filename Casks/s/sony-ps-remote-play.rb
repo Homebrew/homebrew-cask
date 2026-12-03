@@ -14,6 +14,7 @@ cask "sony-ps-remote-play" do
     end
   end
 
+  auto_updates true
   depends_on macos: :monterey
 
   pkg "RemotePlayInstaller.pkg"
