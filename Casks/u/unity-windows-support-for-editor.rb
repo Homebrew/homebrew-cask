@@ -1,6 +1,6 @@
 cask "unity-windows-support-for-editor" do
-  version "6000.6.11f1,34837772f4f8"
-  sha256 "2c5827a01d07a290e86d91978b954ef08400d6a4c15af1babf5ccb9721627cf0"
+  version "6000.6.12f1,ab2f669eaf9f"
+  sha256 "8e5f1f454133be291b00774349125757a8ec88573d817e4567bdc037d25cf985"
 
   url "https://download.unity3d.com/download_unity/#{version.csv.second}/MacEditorTargetInstaller/UnitySetup-Windows-Mono-Support-for-Editor-#{version.csv.first}.pkg"
   name "Unity Windows (Mono) Build Support"
