@@ -19,5 +19,8 @@ cask "firealpaca" do
 
   uninstall quit: "com.firealpaca"
 
-  zap trash: ["~/Library/Caches/FireAlpaca", "~/Library/Application Support/FireAlpaca"]
+  zap trash: [
+    "~/Library/Application Support/FireAlpaca",
+    "~/Library/Caches/FireAlpaca",
+  ]
 end
