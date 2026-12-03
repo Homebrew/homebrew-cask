@@ -3,12 +3,12 @@ cask "zspace" do
   folder = on_arch_conditional arm: "ARM"
 
   on_arm do
-    version "2.46.2026101501,1792552569,101619"
-    sha256 "cc362d4e25120ccec88804a3f6e823c7d8d961c4462868f1e4740ada2b583d75"
+    version "2.47.2026112701,1796205420,112716"
+    sha256 "1bd040302fa851a7b354e49234e20fe85b1671dd8da685e8e56fa452ec336323"
   end
   on_intel do
-    version "2.46.2026101501,1792552541,101619"
-    sha256 "93ec079544936a625c2f32cb01401493f24b87c1d7977b362dce8ee1c304cce3"
+    version "2.47.2026112701,1796204830,112716"
+    sha256 "e56443d61635ff7e91546047cc71ecaf6c0166466c5d79929abd35f6c58ff128"
   end
 
   url "https://update.zenithspace.net/app/APP_ZSPACE_DESKTOP_MAC#{folder}/V#{version.csv.first}/zspace/#{version.csv.second}/zspace_mac_#{arch}_#{version.csv.first}_#{version.csv.third}.dmg"
