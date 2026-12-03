@@ -1,6 +1,6 @@
 cask "rocket-chat" do
-  version "4.19.4"
-  sha256 "ab957a55efa8d0f9fce5541170f3dc82e9ffd20d1fafb83eae40a5c506431173"
+  version "4.19.5"
+  sha256 "c09ef76d952017a2230c11cdcbbf72acd09025ccf810a6b9155a239e8af4fb6f"
 
   release_version = version.csv.second || version.csv.first
   url "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/#{version.csv.first}/rocketchat-#{release_version}-mac.dmg"
