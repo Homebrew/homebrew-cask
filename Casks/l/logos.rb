@@ -23,7 +23,11 @@ cask "logos" do
   app "Logos.app"
 
   uninstall launchctl: "com.logos.LogosIndexer",
-            quit:      ["com.logos.desktop.logos", "com.logos.desktop.logossplashscreen", "com.logos.Logos"]
+            quit:      [
+              "com.logos.desktop.logos",
+              "com.logos.desktop.logossplashscreen",
+              "com.logos.Logos",
+            ]
 
   zap trash: [
     "~/Library/Application Support/Logos4",
