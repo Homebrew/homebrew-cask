@@ -1,6 +1,6 @@
 cask "marked-app" do
-  version "3.2.39,1262"
-  sha256 "d4b858875b86d9bed37957ea036f37422ef5b5a4a289e1ed60181e33962aefa3"
+  version "3.2.40,1265"
+  sha256 "73c9a146ec6da6db4a8a55a14505fa5fb69d0d8d534d0e1660c2ab91e057110e"
 
   url "https://updates.markedapp.com/updates/Marked%20#{version.csv.first}-#{version.csv.second}.zip"
   name "Marked"
