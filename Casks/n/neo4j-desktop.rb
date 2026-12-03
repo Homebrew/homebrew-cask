@@ -1,7 +1,7 @@
 cask "neo4j-desktop" do
   # NOTE: "4" is not a version number, but an intrinsic part of the product name
-  version "2.3.2"
-  sha256 "8b97ce56121417c75cb4bddaca95f644fdcceee8ee1c6b81a02364f3d0af23fd"
+  version "2.3.3"
+  sha256 "f1c3370d9c41dba8d31fcac934f5e9abe5d5678d9678246d06283405d1ade77b"
 
   url "https://dist.neo4j.org/neo4j-desktop-#{version.major}/mac/neo4j-desktop-#{version}-universal.dmg"
   name "Neo4j Desktop"
