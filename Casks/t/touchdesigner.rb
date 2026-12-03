@@ -22,6 +22,7 @@ cask "touchdesigner" do
   uninstall quit: "ca.derivative.TouchDesigner"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/ca.derivative.touchdesigner.sfl*",
     "~/Library/Application Support/Derivative/TouchDesigner099",
     "~/Library/Saved Application State/ca.derivative.TouchDesigner.savedState",
   ]
