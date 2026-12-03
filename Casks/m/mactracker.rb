@@ -1,6 +1,6 @@
 cask "mactracker" do
-  version "8.3.3"
-  sha256 "c0ab75f1a016575b405fe5a499dadc258f43b461824f5410b756949b0a9cd93c"
+  version "8.4"
+  sha256 "989615d7f1cb7eebc46d0a5457bf2b3afca0d0c34faedb6433ad3c12ed4e0c1b"
 
   url "https://mactracker.ca/downloads/Mactracker_#{version}.zip"
   name "Mactracker"
