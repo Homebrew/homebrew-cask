@@ -3,12 +3,12 @@ cask "wechatwork" do
   livecheck_folder = on_arch_conditional arm: "_arm64"
 
   on_arm do
-    version "5.0.13.95049"
-    sha256 "270732ce1c236b14bdc680ea5a4bd07c939558f646ab62203cc1a243917723d4"
+    version "5.0.16.95149"
+    sha256 "b06c87e968603ea32754f9a10e4e3e72e1e9ece41902383cf66d24907dcf6c53"
   end
   on_intel do
-    version "5.0.13.91309"
-    sha256 "b627f1d28403dbe590e7254e05772092495990ab3b25697497b82b8974a04a07"
+    version "5.0.16.91372"
+    sha256 "f7f5f03109b04035c38b8f15a488d472ccae336ff128b133867d28db3a9b7dab"
   end
 
   url "https://dldir1.qq.com/foxmail/wecom-mac/updatebzl/WeCom_#{version}_#{arch}.dmg"
