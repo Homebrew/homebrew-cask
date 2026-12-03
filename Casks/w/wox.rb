@@ -1,9 +1,9 @@
 cask "wox" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.5.0"
-  sha256 arm:   "414f940b389a390391a0309dea6033f313842adc1f2c2c153303c3fcf7a62486",
-         intel: "9782775263dd9dc1456cc5227e021c00ed9234875d4fbcb7027c0bb007d412a6"
+  version "2.5.1"
+  sha256 arm:   "7d18207c5ec0976360cd407a87f28d1c3314b7a8c7a6116e9324c53412421a19",
+         intel: "eb8e29f7b489925633cafb69f2e4be52807cb860981913b516c84a5c6c3960ab"
 
   url "https://github.com/Wox-launcher/Wox/releases/download/v#{version}/wox-mac-#{arch}.dmg"
   name "Wox"
