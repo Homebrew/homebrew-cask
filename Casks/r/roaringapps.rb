@@ -2,7 +2,7 @@ cask "roaringapps" do
   version "1.8.0"
   sha256 "ff6134fd5ba5d55ebacb48e8bc8d56ce8da299c0e55ad1a0611bbf9b390878d7"
 
-  url "https://roaringapps.com/downloads/RoaringApps-#{version}.zip"
+  url "https://s3.us-east-1.amazonaws.com/s3.roaringapps.com/download/RoaringApps-#{version}.zip"
   name "RoaringApps"
   desc "Show installed app compatibility information"
   homepage "https://roaringapps.com/mac-app"
