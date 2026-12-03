@@ -1,9 +1,9 @@
 cask "ghost-downloader" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "4.6.3"
-  sha256 arm:   "323e3c2e4b72212c5b888ec1f49349432f15268a3cdbbf4af0874a506fc56479",
-         intel: "66c3ef6737654c0b4c8a34ed0b870f91564a04ef689d8e5c440e7c8b77767d54"
+  version "4.6.4"
+  sha256 arm:   "9919ad9acd6e3929d6ad056a7a4d5949bb2acb4e54b9eb67a21a531c5253baf5",
+         intel: "8b18dc22075f374ac4c701cb953e537f16dfd64b11a9a94990da0a135cf266df"
 
   url "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v#{version}/Ghost-Downloader-v#{version}-macOS-#{arch}.dmg"
   name "Ghost Downloader"
