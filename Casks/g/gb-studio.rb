@@ -1,9 +1,9 @@
 cask "gb-studio" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "4.3.2"
-  sha256 arm:   "1b5e2c4402350223cf2810bd917a98025d85b350a48e449d1da3bb4486ff91eb",
-         intel: "d56a850c7585f22c99b09d9c03af231fd76604a402b1f6c556979e72aefdba7c"
+  version "4.3.3"
+  sha256 arm:   "b907582e3f68bfe64f98683b0d81af616b80e805087b01c77c16420240fa5d79",
+         intel: "16787630a4a2b801217a1400d160cf2593b3cf9aa85ebe30718be446678421de"
 
   url "https://github.com/chrismaltby/gb-studio/releases/download/v#{version}/gb-studio-mac-#{arch}.zip"
   name "GB Studio"
