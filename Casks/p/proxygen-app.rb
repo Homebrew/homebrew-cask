@@ -1,5 +1,5 @@
 cask "proxygen-app" do
-  version "6.5.2"
+  version "6.6"
   sha256 :no_check
 
   url "https://download.proxygen.app/Proxygen.dmg"
