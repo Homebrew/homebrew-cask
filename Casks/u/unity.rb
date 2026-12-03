@@ -2,9 +2,9 @@ cask "unity" do
   arch arm: "Arm64"
   livecheck_arch = on_arch_conditional arm: "ARM64", intel: "X86_64"
 
-  version "6000.6.11f1,34837772f4f8"
-  sha256 arm:   "2a6d076bcecb7999b511703b2d4b171d282bcb4bbd247da63cbcde5b6b6414a1",
-         intel: "9a2dcfd6f42010cb4120d617bc27d8c55c5b2fb005364787289fe10914447859"
+  version "6000.6.12f1,ab2f669eaf9f"
+  sha256 arm:   "8a2034e097df5233daf7662ab8b02e5041c53334448e5ef8b9ee1d102880ba63",
+         intel: "4d91f488ea1fb6787224b2f6aa315713e39fd8a1a093e1d1c00ca08853ec618b"
 
   url "https://download.unity3d.com/download_unity/#{version.csv.second}/MacEditorInstaller#{arch}/Unity-#{version.csv.first}.pkg"
   name "Unity Editor"
