@@ -16,9 +16,10 @@ cask "logseq" do
 
     zap trash: [
       "~/.logseq",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.logseq.logseq.sfl*",
       "~/Library/Application Support/Logseq",
       "~/Library/Logs/Logseq",
-      "~/Library/Preferences/com.electron.logseq.plist",
+      "~/Library/Preferences/com.*.logseq.plist",
       "~/Library/Saved Application State/com.electron.logseq.savedState",
       "~/logseq",
     ]
