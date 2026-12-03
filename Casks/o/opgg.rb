@@ -1,6 +1,6 @@
 cask "opgg" do
-  version "3.4.2"
-  sha256 "46c49d03d0bc41e28a3910a2c419a48dba11782bfd23fc075779e4d5a0261e67"
+  version "3.4.4"
+  sha256 "e5073cdd407dd3fd4d1093581e7c60e94fee8104f4935e3472e34c494404b3a9"
 
   url "https://desktop-patch.op.gg/update/general/OP.GG-#{version}-universal.dmg"
   name "OP.GG Desktop"
