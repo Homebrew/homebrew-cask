@@ -1,8 +1,8 @@
 cask "blocs" do
-  version "5.2.9"
-  sha256 "326c8698ef845c177184dd41900f7697da05e58fcf6492c92f1db02c266866a7"
+  version "7.0.1"
+  sha256 :no_check
 
-  url "https://blocsapp.com/download/archives/blocs-#{version.major}/Blocs#{version}.zip"
+  url "https://blocsapp.com/update/v#{version.major}/Blocs.zip"
   name "Blocs"
   desc "Visual web design software"
   homepage "https://blocsapp.com/"
@@ -13,8 +13,7 @@ cask "blocs" do
   end
 
   auto_updates true
-  depends_on :macos
-  container nested: "Blocs/Blocs-#{version.major}.dmg"
+  depends_on macos: :monterey
 
   app "Blocs.app"
 
