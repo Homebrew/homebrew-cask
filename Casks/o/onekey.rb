@@ -1,9 +1,9 @@
 cask "onekey" do
   arch arm: "arm64", intel: "x64"
 
-  version "6.7.0"
-  sha256 arm:   "62c5bd5c52623bae7c56d2551f99682ca4287558aaf08354acae4c7d034d86c8",
-         intel: "beb4997f17d6b1dfff30dbbcbecbf0fbc76e9d69e5f79492ed7accf42fe9e309"
+  version "6.8.0"
+  sha256 arm:   "9eac893792831a3ca80b0b393cd7d586bd0e7b66559e8becc844f8046a774ad1",
+         intel: "4d1239ccc2049d7df52dfe39338e57936afaa2394f8ea64282c6da9af0bf0827"
 
   url "https://github.com/OneKeyHQ/app-monorepo/releases/download/v#{version}/OneKey-Wallet-#{version}-mac-#{arch}.dmg"
   name "OneKey"
