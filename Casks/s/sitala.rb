@@ -1,6 +1,6 @@
 cask "sitala" do
-  version "2.1.2"
-  sha256 "971e8dfc5a78a3f29be0046ea5c7d7d4582fc8cc04f54dcccc44d721f0bfdceb"
+  version "2.1.3"
+  sha256 "ba8ec59ba945341e4684768b012854417cd4ad9023cb02cb6d42f0b1447aaaef"
 
   url "https://decomposer.de/sitala/releases/Sitala-#{version}.dmg"
   name "Sitala"
