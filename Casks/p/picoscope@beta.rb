@@ -8,7 +8,8 @@ cask "picoscope@beta" do
   homepage "https://www.picotech.com/"
 
   livecheck do
-    url "https://www.picotech.com/downloads/picoscope#{version.major}-early-access"
+    url "https://www.picotech.com/downloads/picoscope#{version.major}-early-access",
+        user_agent: :curl
     regex(/href=.*?PicoScope[._-][^"' >]*?[._-]v?(#{version.major}(?:\.\d+)+)[^"' >]*?\.pkg/i)
   end
 
