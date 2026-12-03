@@ -20,6 +20,7 @@ cask "jaikoz" do
 
   zap trash: [
     "~/Library/Logs/Jaikoz",
+    "~/Library/Preferences/com.jthink.jaikoz.plist",
     "~/Library/Preferences/Jaikoz",
     "~/Library/Reports/Jaikoz",
     "~/Library/Saved Application State/com.jthink.jaikoz.savedState",
