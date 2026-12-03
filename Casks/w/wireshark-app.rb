@@ -18,8 +18,8 @@ cask "wireshark-app" do
     end
   end
   on_monterey :or_newer do
-    version "4.6.10"
-    sha256 "1fa2b3cca5da747eedb83cb023f46b876edbf54dcc234b7d2a80863f417f036b"
+    version "5.0.0"
+    sha256 "a4545aa5d53239ffe5ade902ccb016fe178bd7f80bf917e60482b0c23168bb4a"
 
     url "https://www.wireshark.org/download/osx/all-versions/Wireshark%20#{version}.dmg"
 
@@ -71,7 +71,6 @@ cask "wireshark-app" do
   manpage "#{appdir}/Wireshark.app/Contents/Resources/share/man/man1/ciscodump.1"
   manpage "#{appdir}/Wireshark.app/Contents/Resources/share/man/man1/dumpcap.1"
   manpage "#{appdir}/Wireshark.app/Contents/Resources/share/man/man1/editcap.1"
-  manpage "#{appdir}/Wireshark.app/Contents/Resources/share/man/man1/etwdump.1"
   manpage "#{appdir}/Wireshark.app/Contents/Resources/share/man/man1/mergecap.1"
   manpage "#{appdir}/Wireshark.app/Contents/Resources/share/man/man1/mmdbresolve.1"
   manpage "#{appdir}/Wireshark.app/Contents/Resources/share/man/man1/randpkt.1"
