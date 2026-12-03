@@ -1,6 +1,6 @@
 cask "sqlpro-for-mysql" do
-  version "2026.331"
-  sha256 "dd012a7506aa358955fd64642394bc7c26e866c5f50399396163a850152d33b1"
+  version "2026.337"
+  sha256 "82386f59ef9e41a84f4ed2d6336b9b86c2e120d06a3668031dfa6c10712d4b0e"
 
   url "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.#{version}.dmg"
   name "SQLPro for MySQL"
