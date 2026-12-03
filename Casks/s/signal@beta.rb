@@ -1,9 +1,9 @@
 cask "signal@beta" do
   arch arm: "arm64", intel: "x64"
 
-  version "8.37.0-beta.1"
-  sha256 arm:   "1e7644d6e04850c218b0399187a71d05b1ced1c973585bc6a39a308dd89e1c85",
-         intel: "0726a712eb85aa7478ea4698d8249b47e738b847c915c49f91eb5bc83adc3f77"
+  version "8.38.0-beta.1"
+  sha256 arm:   "7853ffac19fb10792d9668a445df841e80e57c4efda346ef0239e71d44c17c03",
+         intel: "092f4a740ab139ea139045937d99817575ae72b13d63092b32c6c05b90bbb998"
 
   url "https://updates.signal.org/desktop/signal-desktop-beta-mac-#{arch}-#{version}.zip"
   name "Signal Beta"
