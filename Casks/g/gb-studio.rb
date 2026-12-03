@@ -15,6 +15,7 @@ cask "gb-studio" do
   app "GB Studio.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/dev.gbstudio.gbstudio.sfl*",
     "~/Library/Application Support/GB Studio",
     "~/Library/Preferences/dev.gbstudio.gbstudio.plist",
     "~/Library/Saved Application State/dev.gbstudio.gbstudio.savedState",
