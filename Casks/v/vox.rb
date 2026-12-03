@@ -1,8 +1,8 @@
 cask "vox" do
-  version "3.7.7,3770.1"
-  sha256 "287159bc31c99a46f71bcad02b73edd2f8fa3926d4bc1bbcfaea3beb7e03a96d"
+  version "3.8.1,3810.7"
+  sha256 "705e2ab12eacd423cbcabd0844c338f419af4aaf4ab446a044148c453a66cb5b"
 
-  url "https://cdn.vox.rocks/vox-player/releases/versions/VOX-#{version.csv.second}.dmg"
+  url "https://cdn.vox.rocks/vox-player/releases/versions/VOX-#{version.csv.second}.zip"
   name "VOX"
   desc "Music player for high resolution (Hi-Res) music through the external sources"
   homepage "https://vox.rocks/mac-music-player"
