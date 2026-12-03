@@ -1,6 +1,6 @@
 cask "gamemaker@beta" do
-  version "2026.200.0.1220"
-  sha256 "798d565198e06b53c94b7883d1af24baa1523d9e9855de09c7e0f3efcb090969"
+  version "2026.200.0.1222"
+  sha256 "9c57141e1c2df4097e07b79dfdfff67c81769d7acad43c4ac992b8e9994e2263"
 
   url "https://gms.yoyogames.com/GameMaker-#{version}.pkg"
   name "GameMaker Beta"
