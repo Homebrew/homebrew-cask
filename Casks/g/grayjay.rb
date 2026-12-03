@@ -1,9 +1,9 @@
 cask "grayjay" do
   arch arm: "arm64", intel: "x64"
 
-  version "20"
-  sha256 arm:   "aef951b755973ab7bedc2d94dd73830726df184ce58d1150586c6d8f360d2270",
-         intel: "3a274a52cb81c298102f6d9b70f7f642bb822e4ac9c32235c419bc9b1ceeea6b"
+  version "25"
+  sha256 arm:   "9ce2f8a55fb6352dbe2126f44dbb1e723a6c10cf6e403a1c89069ace9cc5658e",
+         intel: "b5400985375913f758b03b6c3d4d16e7878c79cb33c10c9b2f94653344bfacc4"
 
   url "https://updater.grayjay.app/Apps/Grayjay.Desktop/#{version}/Grayjay.Desktop-osx-#{arch}-v#{version}.zip"
   name "Grayjay desktop"
