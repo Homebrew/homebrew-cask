@@ -1,6 +1,6 @@
 cask "webull" do
-  version "9.19.0,9000300137"
-  sha256 "b068f9342bac02125762b0eb905568999acf3a2b0d56d028b024ebdfd5b5234f"
+  version "9.19.6,90001900024"
+  sha256 "b0ddb1ab739596f82c02d341b81ad7c6a49b51c0341a53b4d6361f652e2162cf"
 
   url "https://u1sweb.webullfintech.com/us/Webull%20Desktop_#{version.csv.first}_#{version.csv.second}_global_universalsigned.dmg"
   name "Webull"
