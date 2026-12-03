@@ -3,11 +3,11 @@ cask "github-copilot-app" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.5.0"
-  sha256 arm:          "6f7cb456e00b7849e19f1071c05d2dad64d82db7e950e056a018dd8934bf7c70",
-         intel:        "3bebe692121aaf81823e0441f63edcff3cbffa66f4f0a69d6813a6f62373381f",
-         arm64_linux:  "6bf0600e3b1ef9568a68412ce2ebd40172d048f9464639d00e707c8ba7456e00",
-         x86_64_linux: "b2af91140b0c8cbe5c4807f0706dca187569bc9d985b93e791e1c4a057fbb7e7"
+  version "1.6.0"
+  sha256 arm:          "b167836c09d87f6a0568cc823d9bf70d62a8d9edc7d30f778036eeac8f56d068",
+         intel:        "961d8af5295e3ca164fc6bed0f3d2ab8ccabf5e871807624afade8dfaf123b3f",
+         arm64_linux:  "0f4686f61006e43809f89fb5fc4016146f312740343f8dddea4eb902c6713f9c",
+         x86_64_linux: "aa995090609ba2fccdd637350ce5f5aef0aa03e7ead8f4ab825f347d16b0f7d7"
 
   on_macos do
     auto_updates true
