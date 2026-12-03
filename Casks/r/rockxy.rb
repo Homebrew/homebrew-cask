@@ -1,6 +1,6 @@
 cask "rockxy" do
-  version "0.42.0,63"
-  sha256 "63bb22fb1edd60da47d9c23ba7593f8d2654d49932dc1e6869680cd04903b3d2"
+  version "0.42.1,64"
+  sha256 "4fda8307631189e6645ea8fb5ec581ad9f6313e731cc5b82af4ab6c0a5fa63c7"
 
   url "https://github.com/RockxyApp/Rockxy/releases/download/v#{version.csv.first}/Rockxy-#{version.tr(",", "-")}.dmg"
   name "Rockxy"
