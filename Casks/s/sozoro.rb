@@ -1,11 +1,11 @@
-cask "cc-pocket" do
-  version "1.195.1,359"
-  sha256 "59dcf2b9e6104a45a093544e73f92271d537a282118dbe1ec82881c7dede5c00"
+cask "sozoro" do
+  version "1.196.1,361"
+  sha256 "dd46015cc9804f660fd96412b74bd539e4bea2cdfe3493e87ecc0cf78ce7e20f"
 
-  url "https://github.com/K9i-0/ccpocket/releases/download/macos/v#{version.csv.first}%2B#{version.csv.second}/CC-Pocket-macos-v#{version.csv.first}.dmg"
-  name "CC Pocket"
+  url "https://github.com/K9i-0/sozoro/releases/download/macos/v#{version.csv.first}%2B#{version.csv.second}/Sozoro-macos-v#{version.csv.first}.dmg"
+  name "Sozoro"
   desc "Remote client for Codex and Claude coding agents"
-  homepage "https://k9i-0.github.io/ccpocket/install/"
+  homepage "https://sozoro.k9i.app/"
 
   livecheck do
     url :url
@@ -23,9 +23,10 @@ cask "cc-pocket" do
   end
 
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: :monterey
 
-  app "CC Pocket.app"
+  app "Sozoro.app"
 
   zap trash: [
     "~/Library/Application Scripts/com.k9i.ccpocket",
