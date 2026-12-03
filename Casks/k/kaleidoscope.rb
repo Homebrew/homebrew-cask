@@ -1,6 +1,6 @@
 cask "kaleidoscope" do
-  version "7.1.1,11287"
-  sha256 "747294bb9f28fb8c729e5bb0102df82376260bffbf88efaf01b20ba8141433e8"
+  version "7.1.2,11309"
+  sha256 "6e300f182b6d33ecdc382af85deadf54951eb542ed4a35557eac4250a42ed7f4"
 
   url "https://updates.kaleidoscope.app/v#{version.major}/prod/Kaleidoscope-#{version.csv.first}-#{version.csv.second}.app.zip"
   name "Kaleidoscope"
