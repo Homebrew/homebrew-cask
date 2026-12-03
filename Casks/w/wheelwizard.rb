@@ -1,9 +1,9 @@
 cask "wheelwizard" do
   arch arm: "arm64", intel: "intel"
 
-  version "2.6.4"
-  sha256 arm:   "f397b6926cc1635b3a4af6b2bdc19acca2bd56e2bdc08d303d7909a5a3ca5f30",
-         intel: "b5cdd91ed3ee1d2c46b1b5a5f820db247484e29b25566041e2c9413ced26f45d"
+  version "2.6.5"
+  sha256 arm:   "bb157e0318645c97f791362593114c56752bfe11ca19aeaeca9b5a3edb2a9117",
+         intel: "e2269b188e2d163855e0e068d395560a62e750a8a58bb01e2de079929f8f7e1a"
 
   url "https://github.com/TeamWheelWizard/WheelWizard/releases/download/v#{version}/WheelWizard-macOS#{arch}.dmg"
   name "Wheel Wizard"
