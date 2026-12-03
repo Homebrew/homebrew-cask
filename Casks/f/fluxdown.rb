@@ -20,8 +20,7 @@ cask "fluxdown" do
 
   app "FluxDown.app"
 
-  uninstall launchctl: "dev.zerx.fluxdown.desktop",
-            quit:      ["com.fluxdown.app", "com.fluxdown.app.agent"]
+  uninstall quit: ["com.fluxdown.app", "com.fluxdown.app.agent"]
 
   zap trash: [
     "~/Library/Application Support/fluxdown",
