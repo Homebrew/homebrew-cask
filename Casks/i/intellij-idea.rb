@@ -1,9 +1,9 @@
 cask "intellij-idea" do
   arch arm: "-aarch64"
 
-  version "2026.3.0.1,263.7307.353"
-  sha256 arm:   "b855345099ee8402e2e6c529d69467d1581dd90a65477e7a76b0b119f21fda4e",
-         intel: "d334d0d4dd394db59c4c08db452ce601ce655df3d842e1845263d7fbdf80d3c0"
+  version "2026.3.1,263.8311.190"
+  sha256 arm:   "89d8c21ea4022bb97f491cb8bec23e4df2290bd9cebb41591b2ca6e946f26d30",
+         intel: "652f448ad40200a44246ddb79f37a659858bb0d5334f161970633e0384748947"
 
   url "https://download.jetbrains.com/idea/ideaIU-#{version.csv.first}#{arch}.dmg"
   name "IntelliJ IDEA Ultimate"
