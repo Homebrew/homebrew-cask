@@ -29,8 +29,8 @@ cask "opencloud" do
     "~/Library/Application Scripts/eu.opencloud.desktopclient.FinderSyncExt",
     "~/Library/Application Support/OpenCloud",
     "~/Library/Caches/eu.opencloud.desktopclient",
-    "~/Library/Containers/eu.opencloud.desktopclient.FinderSyncExt",
-    "~/Library/Group Containers/9B5WD74GWJ.eu.opencloud.desktopclient",
+    "~/Library/Containers/eu.opencloud.desktop*.FinderSyncExt",
+    "~/Library/Group Containers/*eu.opencloud.desktop*",
     "~/Library/Preferences/eu.opencloud.desktopclient.plist",
     "~/Library/Preferences/OpenCloud",
   ]
