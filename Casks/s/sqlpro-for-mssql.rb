@@ -1,6 +1,6 @@
 cask "sqlpro-for-mssql" do
-  version "2026.331"
-  sha256 "3d374e252b5939a30f972e46f7b3870efe3a960068fbd8f4c648c6f9542b5892"
+  version "2026.337"
+  sha256 "9bdbb393df79f398358804e85d34c7b22f30ab53391d18e7361c4dbae197fffd"
 
   url "https://d3fwkemdw8spx3.cloudfront.net/mssql/SQLProMSSQL.#{version}.dmg"
   name "SQLPro for MSSQL"
