@@ -1,6 +1,6 @@
 cask "pastebot" do
-  version "3.2,32001"
-  sha256 "6e440fb6d7afeacb56c05e1a20e13983e5dcad6343b479ca65c6dd5b0ada447a"
+  version "3.2.1,32100"
+  sha256 "4dd3cc839503199f7cdbf77264ec997e467791d22a5ddf751172e5cb8f29343c"
 
   url "https://tapbots.net/pastebot#{version.major}/Pastebot.#{version.csv.second}.dmg"
   name "Pastebot"
