@@ -2,11 +2,11 @@ cask "notion-cli" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-musl"
 
-  version "0.23.31"
-  sha256 arm:          "b83331f482c43d109e5f5c48b8c5f3c3bf63a06f06844437193801e8f23ef1d5",
-         intel:        "15dd7b5475568b4230c3e64233fca4a494f9d748c40403c55a2880604bd81458",
-         arm64_linux:  "0b833b776bfd4fb209f838f02956950f91c282deb54e035b7664abdc05b67544",
-         x86_64_linux: "05158fa909a5f442df158f2a24c12ce4b1abb9f99046c3aedfb471b305d18c68"
+  version "0.23.35"
+  sha256 arm:          "83d3e4cb407cf7b0c1917ab69c4cd81bf0874e708fccc6e156f62a91d980e43d",
+         intel:        "452f355afac1dac7e30c19d6fdb9a9677c7f85d300e4b18d9017acdd7010fdbc",
+         arm64_linux:  "7e0f2e7984c9166b07d15660a3e3f6c66bb9112960de439a423432b43ab9d8ad",
+         x86_64_linux: "559569552326723ec0a0c1e25d526582e761612cfc0a456a1880e65bab957e9b"
 
   url "https://ntn.dev/releases/v#{version}/ntn-#{arch}-#{os}.tar.gz"
   name "Notion CLI"
