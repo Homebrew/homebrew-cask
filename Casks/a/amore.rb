@@ -1,6 +1,6 @@
 cask "amore" do
-  version "0.1,54"
-  sha256 "e4a8c6cc978e851bf6c57e56d5a3eac1dea07527c84fe5067dca302c08f52664"
+  version "0.1,56"
+  sha256 "9cc576abf7c04378ffe0898cfa90b21710aca02a61fadb9e8b7015bb68c8f446"
 
   url "https://cdn.amore.computer/releases/com.lucas-fischer.Amore/#{version.csv.first}-#{version.csv.second}/Amore.dmg"
   name "Amore"
