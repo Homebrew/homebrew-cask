@@ -1,6 +1,6 @@
 cask "read-ai" do
-  version "1.48.0"
-  sha256 "bde5da29a87143b56ed43404b0cffa3a38049407ea7780f9d2af34202895133d"
+  version "1.49.0"
+  sha256 "1915d3f82704676d92742a8e643f1b081735fc798ab8c9e81163323fcca867ff"
 
   url "https://desktop.read.ai/installers/darwin/aarch64/#{version}/Read+AI_#{version}_aarch64.dmg"
   name "Read AI"
