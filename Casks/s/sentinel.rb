@@ -2,11 +2,11 @@ cask "sentinel" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.41.0"
-  sha256 arm:          "1ce9485f96ad51520cf19a74ce4ed4a4edc3ffc988fd537a26a4bd937662bf65",
-         intel:        "a011fa4c759fa6b1d677a39fe3c92d9a50c61a30e0828c5d36cae26b4000aabc",
-         arm64_linux:  "e4735fcfcc3f2ef161ff2b17207da2f9235ca38ba92609be43e45199f807f1b4",
-         x86_64_linux: "357ca824c9ac3ab11520a5ad2c2547b34aeb01dd4e3b9f1c7dc325d0be8a9935"
+  version "0.41.1"
+  sha256 arm:          "52bc7058e460d39abbb36b53f02bf5c75a847dc6f861294c962b57c95f8a47af",
+         intel:        "d426d3b4b7b599505eaa8be2516e8fc016dbcdd9a4a51008c4b1fbf50a5b699b",
+         arm64_linux:  "a2d609a59e051a57e7e335d8114a0adf035847d5a84853c4d8019407f75b5810",
+         x86_64_linux: "c8b4e94aff4b9bcf62d2ede7f8f22829337b29ed9c8f52704e9d42d43a904822"
 
   url "https://releases.hashicorp.com/sentinel/#{version}/sentinel_#{version}_#{os}_#{arch}.zip"
   name "Sentinel"
