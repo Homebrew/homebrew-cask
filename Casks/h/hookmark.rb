@@ -1,6 +1,6 @@
 cask "hookmark" do
-  version "7.3.1"
-  sha256 "e73f2f93cc441f9f62160a08c925cb89577e4b64ac83392d9942309224010227"
+  version "7.4"
+  sha256 "5b4fe85f8a74f458a83453deb8412c7274e37dc22f9140b9c00faecf722fc041"
 
   url "https://updates.hookproductivity.com/downloads/Hookmark-app-#{version}.dmg",
       user_agent: :browser
