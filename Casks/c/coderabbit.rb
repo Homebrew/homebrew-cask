@@ -2,11 +2,11 @@ cask "coderabbit" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "0.9.7"
-  sha256 arm:          "3195debaf9c685bc835c793a1d306c25848699c68100cc8692a132faa2520bd1",
-         intel:        "f32bbf673de1292b30107ae892da32fa65c1a1f1bb790047da99fd7a3a7f0668",
-         arm64_linux:  "33382874cbdb201109ea140f4b41f14143491c3a116458d471e92640a87e6a67",
-         x86_64_linux: "1382d81b6b98bfbde6e7afbd529c3ab1f3154cbb6cbdf5d8beb388318ab59c5c"
+  version "0.9.8"
+  sha256 arm:          "9181f07946b9e820b1f97c1e19400d8e63891801567adac36612ae8efe5fa1e7",
+         intel:        "4a9e9a0c0617f9a1f673f73aa50509a391eac4ecc44aa9625d9aa872ee1724e0",
+         arm64_linux:  "83c84383469ca77612c41c89b01d2eb6d356b9743922a9a0183d382a1b34daa4",
+         x86_64_linux: "35d726eb827d26fa9efc002f3e20337a067d268b27379a93612dffd166e66885"
 
   url "https://cli.coderabbit.ai/releases/#{version}/coderabbit-#{os}-#{arch}.zip"
   name "CodeRabbit"
