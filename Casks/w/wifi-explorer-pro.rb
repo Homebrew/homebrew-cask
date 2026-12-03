@@ -1,6 +1,6 @@
 cask "wifi-explorer-pro" do
-  version "3.11"
-  sha256 "c7425023c222209eb7249a6186202a6cc731f084fbba3489c4ed391da0dc9d5c"
+  version "3.12"
+  sha256 "0f36b394fd7c39db5f1f67a356e1c86e1634db91e666f373fe14eb41f01fadf0"
 
   url "https://www.intuitibits.com/downloads/WiFiExplorerPro_#{version}.pkg"
   name "WiFi Explorer Pro"
