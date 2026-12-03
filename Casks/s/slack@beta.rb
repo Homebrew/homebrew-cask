@@ -1,9 +1,9 @@
 cask "slack@beta" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.53.292"
-  sha256 arm:   "b358a20e933a889e76faa46c581e3d9c59f036dd3be1692eb593db900646006a",
-         intel: "2b792eaa69d55fd466248a2f59bde219b0bc9f7569ec02eee6307d0097e0ae51"
+  version "4.53.304"
+  sha256 arm:   "70da5cd541b5f7843f496e152c5e18e9f00dbc7a49bd192262e8c39c26710ba3",
+         intel: "de19f84225e41153dce07ba1a1f2672c5d4936814dca2c8023d9a8c134fc8b89"
 
   url "https://downloads.slack-edge.com/desktop-releases/mac/#{arch}/#{version}/Slack-#{version}-macOS.dmg"
   name "Slack"
