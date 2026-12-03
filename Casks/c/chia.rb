@@ -24,6 +24,7 @@ cask "chia" do
   zap trash: [
     "~/.chia",
     "~/Library/Application Support/Chia Blockchain",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.chia.blockchain.sfl*",
     "~/Library/Caches/Chia Blockchain",
     "~/Library/Preferences/net.chia.blockchain.plist",
     "~/Library/Saved Application State/net.chia.blockchain.savedState",
