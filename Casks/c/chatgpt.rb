@@ -2,9 +2,9 @@ cask "chatgpt" do
   arch arm: "arm64", intel: "x64"
   livecheck_arch = on_arch_conditional intel: "-x64"
 
-  version "26.1123.92249"
-  sha256 arm:   "a67e5722b0ec0a6c8e695a4f31d65761dcf61b4009abf3ba48023b5d0893c475",
-         intel: "242a564dc46d9662bc3df517796cf2d0795733dbda8451ec3439ddaf2dc4f0f5"
+  version "26.1123.101703"
+  sha256 arm:   "272edeae16bc702b6e25eeb040153b10cde26604645e8af14ee9ded0bc8fe34a",
+         intel: "1c5bf03c88ad9a29a6b1c04c04ae461c3c55702f99f555d7ad621e2eaa9edf07"
 
   url "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-#{arch}-#{version}.zip"
   name "ChatGPT"
