@@ -2,11 +2,11 @@ cask "unity-cli" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "1.2.0"
-  sha256 arm:          "0eb15090c8d563c3edda128088ecc7109b68bc3d09ca8acbc6f5c03fa235a79d",
-         intel:        "e49d2c3947324f4a6a1b1c5723998a7602a47af9ee7dba1fe410e9ffc19136cd",
-         arm64_linux:  "a10d350ace6ae825ec68fee509ae9c17d2bc71a2d28bc8246a7ed0ab2fa44f6b",
-         x86_64_linux: "108046a0291524df1f5bd35bd682e135e2a57e2b8824364f0db98d3b744ed190"
+  version "1.3.0"
+  sha256 arm:          "478c4a4accd7724657b9912b8444f85942c160e1c4108cb0b00c35ec3b1ea6ac",
+         intel:        "81063ce4650d9e63cd2fc6487b62f070295fd8126cf2144e9add65f13baba6df",
+         arm64_linux:  "c5f23f957121ed4f4a3b24be98dc91c5f291ce5a7eb5b64d1201131887a709c9",
+         x86_64_linux: "6b2e2faf63b068d0b46316bf6a98c81fb1402b7b3587f55dd5d70e25f3c38fd0"
 
   on_macos do
     zap trash: "~/Library/Application Support/UnityHub"
