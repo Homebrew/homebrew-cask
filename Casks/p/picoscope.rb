@@ -11,7 +11,8 @@ cask "picoscope" do
   homepage "https://www.picotech.com/"
 
   livecheck do
-    url "https://www.picotech.com/downloads/_lightbox/picoscope-#{version.major}-stable-for-macos"
+    url "https://www.picotech.com/downloads/_lightbox/picoscope-#{version.major}-stable-for-macos",
+        user_agent: :curl
     regex(%r{href=.*?/PicoScope[._-]#{version.major}[._-]T(?:and|n)M[._-]v?(\d+(?:\.\d+)+)(?:[._-]x64)?\.pkg}i)
   end
 
