@@ -2,11 +2,11 @@ cask "musescore" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: ".dmg", linux: "-#{arch}.AppImage"
 
-  version "4.7.7.261109195,4.7.7"
-  sha256 arm:          "16a6b33bb12f4a54cd97dfe8e7bc2f21477b9897e4c503e26fa3e332e4ddf8ad",
-         intel:        "16a6b33bb12f4a54cd97dfe8e7bc2f21477b9897e4c503e26fa3e332e4ddf8ad",
-         arm64_linux:  "39c62201afe179f5d6eed1cf4cc5a7e3431088792421fdf2a1eba4073ce87778",
-         x86_64_linux: "8597105814359676483807ce4c4051eaf439bd723ebccaa9160632f56c05a02d"
+  version "4.7.8.261202124,4.7.8"
+  sha256 arm:          "9d6f24d9cdf7293a1c6e9c5486e8f281ea18c91bf6794c48bc20ded255e63207",
+         intel:        "9d6f24d9cdf7293a1c6e9c5486e8f281ea18c91bf6794c48bc20ded255e63207",
+         arm64_linux:  "384b02f16147eb1dcdf7f75fd41f6dbee8faaa1cd7aa0d2b9e396e1b6b204eba",
+         x86_64_linux: "afd44bd4917225b6ec6e7030ed2e9085250ac5f33e5ff617d7f9cdab7b4d5979"
 
   on_macos do
     app "MuseScore #{version.major}.app"
