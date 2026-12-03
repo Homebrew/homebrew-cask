@@ -1,6 +1,6 @@
 cask "box-drive" do
-  version "2.54.172"
-  sha256 "06d4fd378b5afe3f6184d6e9bfc69cb1f2b6eb9044b0a936377fd64b40dd6d73"
+  version "2.56.271"
+  sha256 "d4223d66bbcbb367d35ce43e4f27dc0ba2669364482b1f73f7296c8c93df7247"
 
   url "https://e3.boxcdn.net/desktop/releases/mac/BoxDrive-#{version}.pkg"
   name "Box Drive"
@@ -8,14 +8,14 @@ cask "box-drive" do
   homepage "https://www.box.com/drive"
 
   livecheck do
-    url "https://cdn07.boxcdn.net/Autoupdate6.json"
+    url "https://cdn07.boxcdn.net/Autoupdate9.json"
     strategy :json do |json|
       json.dig("mac", "free", "version")
     end
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :sequoia
 
   pkg "BoxDrive-#{version}.pkg"
 
