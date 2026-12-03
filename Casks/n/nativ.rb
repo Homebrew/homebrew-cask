@@ -14,10 +14,15 @@ cask "nativ" do
   app "Nativ.app"
 
   zap trash: [
+    "~/Library/Application Support/ai.neywalabs.nativ.mac",
     "~/Library/Application Support/Nativ",
+    "~/Library/Caches/ai.neywalabs.nativ.mac",
     "~/Library/Caches/io.github.blaizzy.nativ",
     "~/Library/Caches/Nativ",
+    "~/Library/HTTPStorages/ai.neywalabs.nativ.mac*",
     "~/Library/HTTPStorages/io.github.blaizzy.nativ*",
+    "~/Library/Preferences/ai.neywalabs.nativ.mac.plist",
     "~/Library/Preferences/io.github.blaizzy.nativ.plist",
+    "~/Library/WebKit/ai.neywalabs.nativ.mac",
   ]
 end
