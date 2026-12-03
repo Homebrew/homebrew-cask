@@ -1,6 +1,6 @@
 cask "rekordbox" do
-  version "7.2.20,20261119142403"
-  sha256 "feef3dd24673f913edd5135535a60cfd481a44abf1e9b59f63b87258b877cfb3"
+  version "7.3.0,20261127144217"
+  sha256 "b43d73b8c0bb718da3ec41d40a5d46ead44ac70d296122baa49ede5f63372633"
 
   url "https://cdn.rekordbox.com/files/#{version.csv.second}/Install_rekordbox_#{version.csv.first.dots_to_underscores}.pkg_.zip"
   name "rekordbox"
