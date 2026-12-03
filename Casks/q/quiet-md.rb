@@ -7,7 +7,7 @@ cask "quiet-md" do
 
   url "https://github.com/s1dashu/quiet-md/releases/download/v#{version}/quiet-md-#{version}-macos-#{arch}.dmg"
   name "Quiet"
-  desc "Local-first editor for Markdown notes, documents, tables and boards"
+  desc "Markdown editor"
   homepage "https://quiet.md/"
 
   auto_updates true
