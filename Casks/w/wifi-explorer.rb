@@ -1,6 +1,6 @@
 cask "wifi-explorer" do
-  version "3.7"
-  sha256 "e36c45d96958dd5387367a1e008913838677b238caa64ae0e8cd4d04a1f55589"
+  version "3.8"
+  sha256 "d622b95824af229d03c63248d921d6bcc19da58d399850939436533d39126051"
 
   url "https://www.intuitibits.com/downloads/WiFiExplorer_#{version}.dmg"
   name "WiFi Explorer"
