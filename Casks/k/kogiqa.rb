@@ -1,6 +1,6 @@
 cask "kogiqa" do
-  version "0.5.1240"
-  sha256 "237af4a34bfd68ffbb54e007a18859119cf144acc6ed22b0300409c607635032"
+  version "0.5.1253"
+  sha256 "8e8ec032ac0f6fe81870b75d184d71aa34dd728addbedce7dcb2ebf34f147aee"
 
   url "https://updater.kogiqa.com/release/kogi-qa-#{version}-universal.dmg"
   name "kogiQA"
@@ -13,7 +13,7 @@ cask "kogiqa" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "kogiQA.app"
 
