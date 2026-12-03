@@ -1,9 +1,9 @@
 cask "figma" do
   arch arm: "mac-arm", intel: "mac"
 
-  version "126.11.11"
-  sha256 arm:   "d52d56de2bf91e5e5d6feb2215c14d49a009a2cee9a3e5708e24f54f514bc2cc",
-         intel: "a24750da90bd989c75ca13964e71358924a0f300ce677e4a1e15d5eaa92dec59"
+  version "126.12.8"
+  sha256 arm:   "509a12ff25844f51e0ba11b5bc2fb109b3ba9bced110f8b346f546ae26f9a25a",
+         intel: "d5a292a1b80d3d9d88326a1e41470977236b409d891f28af4f22302073e119b4"
 
   url "https://desktop.figma.com/#{arch}/Figma-#{version}.zip"
   name "Figma"
