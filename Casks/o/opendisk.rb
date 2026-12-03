@@ -1,6 +1,6 @@
 cask "opendisk" do
-  version "1.5.7"
-  sha256 "9ca1a1ae215edb83d9893c53611e481bf7e93f3e2372095e5b93b8943a723cbf"
+  version "1.5.8"
+  sha256 "697925764b1bf6991d728ce9437c6fc78de452c28c46feb134155860e317f149"
 
   url "https://github.com/137137137/OpenDisk/releases/download/v#{version}/OpenDisk-#{version}.zip"
   name "OpenDisk"
