@@ -2,11 +2,11 @@ cask "franz" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "dmg", linux: "AppImage"
 
-  version "6.12.0"
-  sha256 arm:          "221a8d6af72b836163de4ec81c3cabd8117c492032584a2b17124545052c05ac",
-         intel:        "5be04fc3e9bf0bf95db6232c84d141b094ba9d03c2300e61bb73ffa062110346",
-         arm64_linux:  "f8916a207a133976e6ef3b42b64a9f71aee6e7855fb7e2475410422bf44c6514",
-         x86_64_linux: "d911aa4f028b7f52fa92e04b6dfd73c39f05f2ffce2b0f3099a9a6ae0f6d8afa"
+  version "6.12.1"
+  sha256 arm:          "70c0d7890fd6d1ba2554e06fbab2b33dff387bad507d8e1f24b12859d0c83bda",
+         intel:        "6167e119f7585e429b97c3422a72dc805381f46a07e80f00af1eb56c3e98bf37",
+         arm64_linux:  "b932403e5660457d99fed769fae27f6566be966018d12698f2247acdac5e1d6f",
+         x86_64_linux: "5462532e47ec1371ad04a45930e692fb7d3748d4ec08b8110f56cfe4b8fd362c"
 
   on_macos do
     depends_on macos: :ventura
