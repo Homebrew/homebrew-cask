@@ -1,6 +1,6 @@
 cask "setshot" do
-  version "1.0.1"
-  sha256 "14f218e4b01df745c6ecb7edfa45716e10af7eb155aef950e913ab8739cf18ed"
+  version "1.1"
+  sha256 "711ff5121b444cd74136f7c03b1e77652f9e0ec8c70d37a7abf59cde016cfb6d"
 
   url "https://github.com/adamengst/setshot-app/releases/download/v#{version}/SetShot-#{version}.zip"
   name "SetShot"
