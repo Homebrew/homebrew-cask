@@ -5,7 +5,7 @@ cask "cloudroom" do
   url "https://github.com/davidondrej/cloudroom/releases/download/gui-v#{version}/Cloudroom-v#{version}-arm64.zip"
   name "Cloudroom"
   desc "Cloud sandboxes for coding agents"
-  homepage "https://github.com/davidondrej/cloudroom"
+  homepage "https://www.cloudroom.dev/"
 
   livecheck do
     url :url
