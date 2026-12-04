@@ -1,6 +1,6 @@
 cask "memory-cleaner" do
-  version "5.5.4,276"
-  sha256 "7115196e0a529dca67b401247a69416666fa54ccc423dc107237c445b8124957"
+  version "5.5.5,280"
+  sha256 "315abffee4aed44c6d901052dab1c823360d68f396e2a348929a1f8ea96db968"
 
   url "https://download.nektony.com/download/memory-cleaner/dmg/memory-cleaner.dmg?build=#{version.csv.second}"
   name "Memory Cleaner"
@@ -13,7 +13,7 @@ cask "memory-cleaner" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Memory Cleaner #{version.major}.app"
 
