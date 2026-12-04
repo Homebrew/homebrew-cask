@@ -3,11 +3,11 @@ cask "logseq" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.0.3"
-  sha256 arm:          "8c60691da32234584d503d99aebcbc1bd2e606244f2cefc1bcf43c1c4e26dc79",
-         intel:        "54c8ebe48967b56fa9fe4faef258c089a3952e1aec87f23b55458b6d72f179bf",
-         arm64_linux:  "8092101de574fbcd4e4a631f12f845e472dd32a920940eb0688045450e3aa36a",
-         x86_64_linux: "d01f5dfc0c0eda998e4b9ce3affc12495735c52f26611dee5b530ca8c5b8d4ac"
+  version "2.0.4"
+  sha256 arm:          "6e91d3d1d6a4700319453cf9e91c641fbda841ed556e111a1d8c7f6a37540693",
+         intel:        "14b31edcf0bb2fdc098c0f7f9a6941a2fc7f4ec99fae9300ba835ecc3f232aec",
+         arm64_linux:  "b3e367704ba315bba0c14f44ba3a9b6f6e10138408ff2c0a7930d5e15266d62e",
+         x86_64_linux: "3d470c2b8b765bcbc3632b0b8801f3f7b2a41511283aaa434cd92a9a95748c7b"
 
   on_macos do
     depends_on macos: :monterey
