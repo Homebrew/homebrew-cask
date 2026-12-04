@@ -2,9 +2,9 @@ cask "github@beta" do
   arch arm: "arm64", intel: "x64"
   platform = on_arch_conditional arm: "darwin-arm64", intel: "darwin"
 
-  version "3.7.2-beta2-132ab02b"
-  sha256 arm:   "4f95356010d7e87d0b5a89fee1ce3baf1fcc5b989d46cb135cc816ab7fac0b2c",
-         intel: "3aa0ddc3b9483db3005e6f2a6e5bcc515097dd085f7cc8bef1d57014cfd1a2e7"
+  version "3.7.3-beta1-312a5802"
+  sha256 arm:   "2081f991f3763fbfe733b0ac49899ed3e1bf9039c7765b5c43d3ead57ac7aaa1",
+         intel: "74f2731e63558fdb2f43163b3fee115d1cba8c6b5261363ed35089009a7005c8"
 
   url "https://desktop.githubusercontent.com/releases/#{version}/GitHubDesktop-#{arch}.zip"
   name "GitHub Desktop"
