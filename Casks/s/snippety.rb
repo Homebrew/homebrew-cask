@@ -27,5 +27,6 @@ cask "snippety" do
     "~/Library/Logs/snippety.txt",
     "~/Library/Preferences/group.pl.wojciechkulik.Snippety.firebase.plist",
     "~/Library/Preferences/pl.wojciechkulik.Snippety.plist",
+    "~/Library/Preferences/pl.wojciechkulik.Snippety.revenuecat.plist",
   ]
 end
