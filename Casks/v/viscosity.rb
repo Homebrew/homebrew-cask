@@ -25,8 +25,10 @@ cask "viscosity" do
             ]
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.viscosityvpn.viscosity.sfl*",
     "~/Library/Application Support/Viscosity",
     "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.viscosityvpn.Viscosity",
+    "~/Library/Caches/com.viscosityvpn.Viscosity",
     "~/Library/HTTPStorages/com.viscosityvpn.Viscosity",
     "~/Library/Preferences/com.viscosityvpn.Viscosity.plist",
   ]
