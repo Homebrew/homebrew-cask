@@ -1,6 +1,6 @@
 cask "filefillet" do
-  version "2.11.2"
-  sha256 "bc165081e0d9dd94c18ac006802e9f8f20cdab9ccd6daa1f87887a0d558c36db"
+  version "2.11.3"
+  sha256 "9fdc26f2d6ebc077f96e8c95dab6c675432176ab3b057bb60bb3efd41ae0e19e"
 
   url "https://filefillet-releases.s3.eu-central-1.amazonaws.com/FileFillet_v#{version}.zip"
   name "FileFillet"
