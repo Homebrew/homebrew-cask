@@ -1,6 +1,6 @@
 cask "coconutbattery" do
-  version "4.4.1,275"
-  sha256 "4aff5e5a481fc0878250f80436fa952fbdc12bad44e8597e62ea6bb9a9988de0"
+  version "4.4.2,277"
+  sha256 "01e9a05f5e6ccf46c71627e659c75e9023cfcff68891814c9099c8f44b06372e"
 
   url "https://www.coconut-flavour.com/downloads/coconutBattery_#{version.csv.first.no_dots}_#{version.csv.second}.zip"
   name "coconutBattery"
