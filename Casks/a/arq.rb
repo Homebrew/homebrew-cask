@@ -1,6 +1,6 @@
 cask "arq" do
-  version "7.52"
-  sha256 "05f9c98ed8bfeefbee932f2373a9c98f485d223cdc2949f5681d33dd2f06ddbc"
+  version "7.53"
+  sha256 "6a463fe1d43f2b0020256274a326374c549508e00321d9295574c870d2737dc6"
 
   url "https://www.arqbackup.com/download/arqbackup/Arq#{version}.pkg"
   name "Arq"
