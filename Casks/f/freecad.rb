@@ -1,16 +1,29 @@
 cask "freecad" do
-  arch arm:   on_system_conditional(macos: "arm64", linux: "aarch64"),
-       intel: "x86_64"
-  os macos: "macOS", linux: "Linux"
-  url_end = on_system_conditional macos: "dmg", linux: "AppImage"
+  platform = nil
 
-  version "1.1.4"
-  sha256 arm:          "071343b4abb70492b75c973f41eaf1d2528f9b9c7ea018d22a4f46ae14d27ac0",
-         intel:        "e173d0dcf47a5166b59cbb33adccf54cd751eb9ceaa2c86486230d0d079648c1",
-         arm64_linux:  "675d1a4295b2183e0e1d816a4b5557dcb63aeced4e60aaa28d6c3686f4c71dc9",
-         x86_64_linux: "f6dc6ba676e5ac96a565ebc8d657232f94c6158e85b4352141bd1a46f6b43434"
+  version "26.3"
 
   on_macos do
+    on_arm do
+      on_sonoma :or_older do
+        platform = "macOS11-arm64"
+
+        sha256 "3b296b443528135074378be6fea5ed7c69d507e9bb6f3605eeeae6163b550ce8"
+      end
+      on_sequoia :or_newer do
+        platform = "macOS15-arm64"
+
+        sha256 "ae6e50eac61e826b7beb48502f612f7ab7b28c0306a79f4e6c9625f047dfbb42"
+      end
+    end
+    on_intel do
+      platform = "macOS10-x86_64"
+
+      sha256 "77a6b4b424a71227ed71fc09c05acb9f7becdd08df55fee8d2792cadb667d00b"
+    end
+
+    url "https://github.com/FreeCAD/FreeCAD/releases/download/#{version}/FreeCAD_#{version}-#{platform}.dmg"
+
     app "FreeCAD.app"
 
     zap trash: [
@@ -21,7 +34,14 @@ cask "freecad" do
     ]
   end
   on_linux do
-    app_image "FreeCAD_#{version}-#{os}-#{arch}-py311.AppImage", target: "FreeCAD.AppImage"
+    arch arm: "aarch64", intel: "x86_64"
+
+    sha256 arm64_linux:  "6615a77b55c613bb5b9faeff87c37ef74cd6c67458b3c2af619fa1ebdfe8c181",
+           x86_64_linux: "e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2"
+
+    url "https://github.com/FreeCAD/FreeCAD/releases/download/#{version}/FreeCAD_#{version}-Linux-#{arch}.AppImage"
+
+    app_image "FreeCAD_#{version}-Linux-#{arch}.AppImage", target: "FreeCAD.AppImage"
 
     zap trash: [
       "~/.cache/FreeCAD",
@@ -30,7 +50,6 @@ cask "freecad" do
     ]
   end
 
-  url "https://github.com/FreeCAD/FreeCAD/releases/download/#{version}/FreeCAD_#{version}-#{os}-#{arch}-py311.#{url_end}"
   name "FreeCAD"
   desc "3D parametric modeller"
   homepage "https://www.freecad.org/"
