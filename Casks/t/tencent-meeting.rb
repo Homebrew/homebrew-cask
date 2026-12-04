@@ -2,12 +2,12 @@ cask "tencent-meeting" do
   arch arm: "arm64", intel: "x86_64"
 
   on_arm do
-    version "3.48.1.401,3243fe53565109349a347594d6ad42e9"
-    sha256 "3871f957d03fb9c2492af020cb65ff3e20689d4d85b53c8ec643a7a58dec0016"
+    version "3.49.4.405,41413ccd4ad522415222033c11034d22"
+    sha256 "8f07a7307f97987271e30524e090fe64fd00460687bd22b1e5dfdfcbd3f9eeb1"
   end
   on_intel do
-    version "3.48.1.401,d453425bc9c5f92ef3f63dc6545be76d"
-    sha256 "07ed9cc09eba97233e748a07f800083bf023a57f4ce7122f6840fdfc7b39deaa"
+    version "3.49.4.405,99522126eec9081334bc3cca34788c46"
+    sha256 "4b86ae7ba73593395033eeb1d7b80a7a320db5239ad40a6471f59205aee5d9aa"
   end
 
   url "https://updatecdn.meeting.qq.com/cos/#{version.csv.second}/TencentMeeting_0300000000_#{version.csv.first}.publish.#{arch}.officialwebsite.dmg"
