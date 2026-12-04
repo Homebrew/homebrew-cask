@@ -9,12 +9,12 @@ cask "paper" do
 
   livecheck do
     url "https://updates.paperapp.net/direct/appcast.xml"
-    regex(%r{/pap\.er_v(\d+(?:\.\d+)+)_(\d+)_([0-9a-f]{14})\.dmg\z}i)
+    regex(/pap\.er[._-]v?\d+(?:\.\d+)+[._-]\d+[._-](\h+)\.dmg/i)
     strategy :sparkle do |item, regex|
-      captures = item.url&.match(regex)&.captures
-      next if captures&.first(2) != [item.short_version, item.version]
+      match = item.url.match(regex)
+      next if match.blank?
 
-      captures.join(",")
+      "#{item.short_version},#{item.version},#{match[1]}"
     end
   end
 
