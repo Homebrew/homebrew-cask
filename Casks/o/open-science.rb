@@ -3,10 +3,10 @@ cask "open-science" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.4.1"
-  sha256 arm:          "98b78e977fa882e56f4d08225cd3a1c389548a0f95adcb5d3e1160704e550479",
-         intel:        "ad7c3ee2e6178bdb56eccce479b8cb5608db95c61374f75620e4b949b53c4e89",
-         x86_64_linux: "d73c9616729c2c005fe995f962fe76aec785da6035f929c021d63bfb5c78a34b"
+  version "1.4.2"
+  sha256 arm:          "8bd2150261e20f35e486956c26269865e1d7f85e35bd0e822f8816d27724ab7a",
+         intel:        "922d3b2215a1a23768ad53d466bff9e3696aaafca79909ada80234b284d14c82",
+         x86_64_linux: "3ed5281a2b3edfd9147b254b8c7aa9e7b75a2caa57e6cd77066b47de1a99e6c3"
 
   on_macos do
     depends_on macos: :monterey
