@@ -1,6 +1,6 @@
 cask "microsoft-edge@beta" do
-  version "159.0.4402.36,9756b388-60c4-4467-aab9-f188f2315c7e"
-  sha256 "11ef426e1652bdb384ba1219f8fcc3223340dded7ad9e981ed39ef0b0d279a6c"
+  version "159.0.4402.43,1be0781d-38f3-4936-aef5-6deed0212a04"
+  sha256 "64648d0bed0d299db7fab3abb254335f5fcc46b7dd74a8971f1c80e3fa9e116a"
 
   url "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/#{version.csv.second}/MicrosoftEdgeBeta-#{version.csv.first}.dmg"
   name "Microsoft Edge Beta"
