@@ -1,6 +1,6 @@
 cask "clip-studio-paint" do
-  version "5.2.0"
-  sha256 "0188e71fe7d1a701c51d4c3efc6d4c5d879021ca1bfaa4230c8d87f7c5c25396"
+  version "5.2.1"
+  sha256 "143c41fcb6dd05d3ca5274164e8fc3da66aa5f29f50b59529a5f44fd12366fb3"
 
   url "https://vd.clipstudio.net/clipcontent/paint/app/#{version.no_dots}/CSP_#{version.no_dots}m_app.pkg"
   name "Clip Studio Paint"
