@@ -1,6 +1,6 @@
 cask "duplicate-file-finder" do
-  version "9.2.4,1099"
-  sha256 "68e6f509205f2ee6b42868d32d8ee4093f1be66f866e9297bd2e1d0b8d66470b"
+  version "9.2.5,1146"
+  sha256 "5016580da53a2a4addf27b7d8a76934b24d529dd931924d85821a47342dffd90"
 
   url "https://download.nektony.com/download/duplicate-file-finder/duplicate-file-finder.dmg?build=#{version.csv.second}"
   name "Duplicate File Finder"
@@ -13,7 +13,7 @@ cask "duplicate-file-finder" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Duplicate File Finder #{version.major}.app"
 
