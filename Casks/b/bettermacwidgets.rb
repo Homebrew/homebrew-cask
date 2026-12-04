@@ -1,6 +1,6 @@
 cask "bettermacwidgets" do
-  version "2.23.0"
-  sha256 "d6936fb1b027fe38500a2c3428e3be819ec9bb0705a3e211021c1fe87130fe50"
+  version "2.24.0"
+  sha256 "47f7f5c30fb4586cd9db24a7fcdd2bf46b0be3732fca102698ef4978d39d5341"
 
   url "https://bettermacwidgets.de/BetterMacWidgets-#{version}.dmg"
   name "BetterMacWidgets"
