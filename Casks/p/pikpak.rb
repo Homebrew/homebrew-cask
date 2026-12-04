@@ -1,9 +1,9 @@
 cask "pikpak" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.7.2.2492"
-  sha256 arm:   "e1a0ee9926f2a351218ec907d277289f8a1cb7cc8b1d27d8a6063d9b436eff61",
-         intel: "09622994022da74a48d28fbf95537dbec207bc34c3df0376896ef08dd6b19049"
+  version "2.7.3.2497"
+  sha256 arm:   "be1a4edc71999b1085dacf3ec727e59a7c21025f04067f9137116f3c30e50de0",
+         intel: "1241450d24078af1463573fa8eeeb99e1c80ad86081f537105fe97a607a867f6"
 
   url "https://static.mypikpak.com/mac/PikPak-v#{version}-#{arch}.zip"
   name "PikPak"
