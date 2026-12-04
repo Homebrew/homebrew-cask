@@ -18,8 +18,7 @@ cask "textsniper" do
   app "TextSniper.app"
 
   uninstall launchctl: "com.valerijs.boguckis.gumroad.TextSniper-LaunchAtLoginHelper",
-            quit:      "com.valerijs.boguckis.gumroad.TextSniper",
-            delete:    "/Applications/TextSniper.app"
+            quit:      "com.valerijs.boguckis.gumroad.TextSniper"
 
   zap trash: [
     "~/Library/Application Scripts/com.valerijs.boguckis.gumroad.TextSniper-LaunchAtLoginHelper",
