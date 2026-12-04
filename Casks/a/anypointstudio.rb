@@ -1,9 +1,9 @@
 cask "anypointstudio" do
   arch arm: "Arm", intel: "64"
 
-  version "7.29.0"
-  sha256 arm:   "06c2b4b8691ddaae6bdf66263491351d53e67919e14db570daf0a2143befe021",
-         intel: "babeb31667d2ba00d0c7eab75a91105a81c008aa29001fb1e95ee5719f8e2f98"
+  version "7.29.2"
+  sha256 arm:   "fc098b285b904f3ca2a1f4d6cb72de57c030dc80a2a45fa76b30b5a04edb7f68",
+         intel: "d934cf87e02d1ee34f060d81bb8fb58dda97d3ecfc5b72b573cfe7b48ad663b4"
 
   url "https://www.mulesoft.com/downloads/studio/latest/AnypointStudio-#{version}-macos#{arch}.zip",
       referer: "https://www.mulesoft.com/api/products"
@@ -20,7 +20,8 @@ cask "anypointstudio" do
 
   app "AnypointStudio.app"
 
-  uninstall delete: "/Library/Logs/DiagnosticReports/AnypointStudio*.diag"
+  uninstall quit:   "studio.product",
+            delete: "/Library/Logs/DiagnosticReports/AnypointStudio*.diag"
 
   zap trash: "~/Library/Preferences/studio.product.plist"
 end
