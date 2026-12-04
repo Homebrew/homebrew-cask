@@ -1,5 +1,5 @@
 cask "uu-booster" do
-  version "2.9.2"
+  version "2.9.3"
   sha256 :no_check
 
   url "https://adl.netease.com/d/g/uu/c/gw?type=mac&direct=1"
