@@ -4,11 +4,11 @@ cask "wordcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.20.0"
-  sha256 arm:          "2718fc820d56e9f1a62dd1803a482f8f339a8068144abc4af779bc15c0f4cfbb",
-         intel:        "2718fc820d56e9f1a62dd1803a482f8f339a8068144abc4af779bc15c0f4cfbb",
-         arm64_linux:  "5b630603bc3d01e3da3c91219bbbf444af4683c1cead77805178d72be7c5021b",
-         x86_64_linux: "c1c7f874ad6b4cdcffc62014eaf44f7f0b582963d96a6cdc35886cc45cc20741"
+  version "0.20.1"
+  sha256 arm:          "7729c6a2e8bcdd959193f4ad31e5489b98eec1835996518d132fa83436f86d0f",
+         intel:        "7729c6a2e8bcdd959193f4ad31e5489b98eec1835996518d132fa83436f86d0f",
+         arm64_linux:  "195ae1f038d7aa84efd3458d765e7ff9f24ff6c7c1239194a2ccf261ca59e2b2",
+         x86_64_linux: "4937537f356aac2b9948db95c91e33e6e64d50c4cbd9adf7f1afa088d77f4fc0"
 
   on_macos do
     app "WordCraft.app"
