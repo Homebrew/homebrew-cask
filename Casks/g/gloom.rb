@@ -20,7 +20,10 @@ cask "gloom" do
   binary "#{appdir}/Gloom.app/Contents/Resources/gloom", target: "gloom"
   binary "#{appdir}/Gloom.app/Contents/Resources/gloomberb", target: "gloomberb"
 
-  uninstall quit: ["com.vincelwt.gloomberb", "sh.gloom.desktop"]
+  uninstall quit: [
+    "com.vincelwt.gloomberb",
+    "sh.gloom.desktop",
+  ]
 
   zap trash: [
     "~/.gloomberb",

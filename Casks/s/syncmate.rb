@@ -17,7 +17,10 @@ cask "syncmate" do
   app "SyncMate.app"
 
   uninstall launchctl: "com.eltima.SyncMate.com.eltima.SyncMateService",
-            quit:      ["com.eltima.SyncMate", "com.eltima.SyncMate.com.eltima.SyncMateService"]
+            quit:      [
+              "com.eltima.SyncMate",
+              "com.eltima.SyncMate.com.eltima.SyncMateService",
+            ]
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.eltima.syncmate.com.eltima.syncmateservice.sfl*",

@@ -11,7 +11,10 @@ cask "power-monitor" do
 
   pkg "PowerMonitor_#{version}.pkg"
 
-  uninstall launchctl: ["corp.sap.PowerMonitorDaemon", "Power"],
+  uninstall launchctl: [
+              "corp.sap.PowerMonitorDaemon",
+              "Power",
+            ],
             pkgutil:   "corp.sap.PowerMonitor.pkg"
 
   zap trash: [

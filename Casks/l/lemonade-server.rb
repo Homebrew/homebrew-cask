@@ -23,7 +23,10 @@ cask "lemonade-server" do
               "com.lemonade.server",
               "com.lemonade.tray",
             ],
-            pkgutil:   ["ai.lemonadeserver.server.*", "com.lemonade.server.*"]
+            pkgutil:   [
+              "ai.lemonadeserver.server.*",
+              "com.lemonade.server.*",
+            ]
 
   zap delete: [
         "/Library/Application Support/Lemonade",

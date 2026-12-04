@@ -27,7 +27,10 @@ cask "unity-version-control" do
               "com.codicesoftware.plasticscm.server",
               "com.codicesoftware.unityvcstray",
             ],
-            quit:      ["com.codicesoftware.plasticscm", "com.codicesoftware.unityvcstray"],
+            quit:      [
+              "com.codicesoftware.plasticscm",
+              "com.codicesoftware.unityvcstray",
+            ],
             pkgutil:   [
               "com.codicesoftware.plasticscm.macplastic",
               "com.codicesoftware.plasticscm.server",

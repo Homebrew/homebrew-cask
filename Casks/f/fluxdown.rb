@@ -20,7 +20,10 @@ cask "fluxdown" do
 
   app "FluxDown.app"
 
-  uninstall quit: ["com.fluxdown.app", "com.fluxdown.app.agent"]
+  uninstall quit: [
+    "com.fluxdown.app",
+    "com.fluxdown.app.agent",
+  ]
 
   zap trash: [
     "~/Library/Application Support/dev.zerx.FluxDown",

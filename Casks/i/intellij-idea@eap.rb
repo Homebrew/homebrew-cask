@@ -34,7 +34,10 @@ cask "intellij-idea@eap" do
   binary "#{appdir}/IntelliJ IDEA.app/Contents/MacOS/idea"
 
   uninstall launchctl: "application.com.jetbrains.app.daemon.*",
-            quit:      ["com.jetbrains.intellij-EAP", "com.jetbrains.intellij"]
+            quit:      [
+              "com.jetbrains.intellij",
+              "com.jetbrains.intellij-EAP",
+            ]
 
   zap trash: [
     "~/Library/Application Support/JetBrains/IntelliJIdea#{version.csv.first}",
