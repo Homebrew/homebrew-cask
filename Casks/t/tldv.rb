@@ -1,9 +1,9 @@
 cask "tldv" do
   arch arm: "-arm64"
 
-  version "3.0.459"
-  sha256 arm:   "a42afc12e1360a9e309f25484107ea4456711727e5eef737aabbc1eb8d852eda",
-         intel: "4c5ec95e617658d6fd0c649449afb4e4384cfaa6730060bfa132449708c17885"
+  version "3.0.478"
+  sha256 arm:   "2931a4b092b05c82ba8dac931860a0811c9c8b0dff03abe8d270f8916d674cc1",
+         intel: "cee11ec11488ffbddfb98c3d96bcaaab56341154a88744c1b3c4940235c91222"
 
   url "https://releases.tldv.io/tldv-#{version}#{arch}.dmg"
   name "tl;dv"
