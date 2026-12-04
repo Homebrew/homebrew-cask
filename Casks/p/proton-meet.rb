@@ -1,6 +1,6 @@
 cask "proton-meet" do
-  version "1.0.14"
-  sha256 "864645e613ed69336693a962485cca6a05d266c088e36fc51b52ea4c08d3c626"
+  version "1.0.15"
+  sha256 "c08e0e9e5a3c6e569d51a1bdf5dcddad7aa660b670540f18648f944a47aa2771"
 
   url "https://proton.me/download/meet/macos/#{version}/ProtonMeet-desktop.dmg"
   name "Proton Meet"
