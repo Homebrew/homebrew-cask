@@ -1,6 +1,6 @@
 cask "funter" do
-  version "7.1.3,382"
-  sha256 "c2e10d648b5edb02b221e2a69c259b0da01160324d50daeebc8789e8885e5ffb"
+  version "7.1.4,386"
+  sha256 "b25254e3e596c7d5ca53f58894756a2b4ae2da5bf4247b7edf3b0bc36e9829cb"
 
   url "https://download.nektony.com/download/funter/Funter.dmg?build=#{version.csv.second}"
   name "Funter"
@@ -12,7 +12,7 @@ cask "funter" do
     strategy :sparkle
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Funter #{version.major}.app"
 
