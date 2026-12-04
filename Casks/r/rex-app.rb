@@ -16,6 +16,7 @@ cask "rex-app" do
   end
 
   auto_updates true
+  conflicts_with cask: "rex-app@snapshot"
   depends_on macos: :sequoia
 
   app "Rex.app"
