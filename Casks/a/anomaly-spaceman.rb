@@ -1,6 +1,6 @@
 cask "anomaly-spaceman" do
-  version "0.3.8,9ee66afc7858364b3436ec690c2c44802c450e337f956ba651bff92e5546c994"
-  sha256 "9ee66afc7858364b3436ec690c2c44802c450e337f956ba651bff92e5546c994"
+  version "0.3.9,06e011fb5535cd813cb1cdbed49ef25e6d2a7d9c3a5d90a5cd49116ddbc5623a"
+  sha256 "06e011fb5535cd813cb1cdbed49ef25e6d2a7d9c3a5d90a5cd49116ddbc5623a"
 
   url "https://anoma.ly/release/spaceman/files/#{version.csv.second}/Spaceman.zip"
   name "Spaceman"
