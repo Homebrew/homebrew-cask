@@ -1,6 +1,6 @@
 cask "claudebar" do
-  version "0.5.31"
-  sha256 "2e14d30b492ed7c000e4fdab2dd85f44960f7bc6b06f5db8703515b61dd810b4"
+  version "0.5.33"
+  sha256 "6c66aec64d66e312a187d2be3b09358976430d651e5298ca2131b092e820d026"
 
   url "https://github.com/tddworks/ClaudeBar/releases/download/v#{version}/ClaudeBar-#{version}.dmg"
   name "ClaudeBar"
@@ -19,6 +19,7 @@ cask "claudebar" do
         "~/Library/Logs/ClaudeBar",
         "~/Library/Preferences/ClaudeBar.plist",
         "~/Library/Preferences/com.tddworks.claudebar.plist",
+        "~/Library/WebKit/com.tddworks.claudebar",
       ],
       rmdir: "~/.claudebar"
 end
