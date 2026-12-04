@@ -2,11 +2,11 @@ cask "beekeeper-studio" do
   arch arm: "-arm64"
   os macos: "dmg", linux: "AppImage"
 
-  version "6.3.4"
-  sha256 arm:          "df1475a1c2249710926da33d7ce158f08b8a7c1d7a2ea360bc18e2ce48ae8097",
-         intel:        "f22de5c1acc4275b20a6296194dc086ae9a5803296d8530b49820f0299c79565",
-         arm64_linux:  "c739d9181a19910e7e37c42216d0587fef4e0a69c6cc91894d9e72d3a0cf04cf",
-         x86_64_linux: "1d98d91da631a1ac40c097351c941c70491487955530fd36a3d562b1ebe865bc"
+  version "6.3.5"
+  sha256 arm:          "95fda554a45ffbc5b666fa3bf82d1c419434f8c465eb5faee0c06e1fa09781fb",
+         intel:        "07d652ad3be0a0e7afdb4a35901e82eef1068d3f7b4c0bda728eceeab52713f4",
+         arm64_linux:  "a9d77a9ad824a6f1f9a9cd263a78f4094e1f2aab254d63a494af790dfd01ab8f",
+         x86_64_linux: "89ddb6e274e04432a33341e7db0e5e81cecef4a387cffd9f32c4a44e6c3c4985"
 
   on_macos do
     auto_updates true
