@@ -11,7 +11,7 @@ cask "openwork" do
 
   on_macos do
     auto_updates true
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "OpenWork.app"
 
