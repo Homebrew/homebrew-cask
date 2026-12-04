@@ -23,6 +23,7 @@ cask "crest-browser" do
     "~/Library/Application Scripts/SA6A94K2Y4.com.zack40x.crest",
     "~/Library/Application Support/Crest",
     "~/Library/Caches/com.pauldavis.crest",
+    "~/Library/Caches/Crest",
     "~/Library/Containers/com.zack40x.crest.safari",
     "~/Library/Group Containers/SA6A94K2Y4.com.zack40x.crest",
     "~/Library/HTTPStorages/com.pauldavis.crest",

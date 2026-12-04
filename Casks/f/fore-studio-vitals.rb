@@ -27,8 +27,10 @@ cask "fore-studio-vitals" do
             quit:      "com.forestudio.Vitals"
 
   zap trash: [
+    "~/Library/Application Scripts/com.forestudio.Vitals.controls",
     "~/Library/Application Support/Vitals",
     "~/Library/Caches/com.forestudio.Vitals",
+    "~/Library/Containers/com.forestudio.Vitals.controls",
     "~/Library/HTTPStorages/com.forestudio.Vitals",
     "~/Library/Preferences/com.forestudio.Vitals.plist",
     "~/Library/WebKit/com.forestudio.Vitals",

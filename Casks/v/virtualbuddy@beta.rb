@@ -22,6 +22,7 @@ cask "virtualbuddy@beta" do
                                        "--generate-completion-script"
 
   zap trash: [
+    "~/Library/Application Support/codes.rambo.VirtualBuddy",
     "~/Library/Application Support/VirtualBuddy",
     "~/Library/Caches/codes.rambo.VirtualBuddy",
     "~/Library/HTTPStorages/codes.rambo.VirtualBuddy",

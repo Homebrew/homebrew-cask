@@ -16,5 +16,11 @@ cask "lunacy" do
 
   app "Lunacy.app"
 
-  zap trash: "~/.local/share/Icons8/Lunacy"
+  zap trash: [
+    "~/.local/share/Icons8/Lunacy",
+    "~/Library/Application Scripts/com.icons8.Lunacy",
+    "~/Library/Application Scripts/L87ZGZ3STE.icons8.Lunacy",
+    "~/Library/Containers/com.icons8.Lunacy",
+    "~/Library/Group Containers/L87ZGZ3STE.icons8.Lunacy",
+  ]
 end

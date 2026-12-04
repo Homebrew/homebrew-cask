@@ -18,10 +18,12 @@ cask "thecommander" do
   app "TheCommander.app"
 
   zap trash: [
+    "~/Library/Application Support/CrashReporter/TheCommander_*.plist",
     "~/Library/Application Support/de.die-gutbrods.TheCommander",
     "~/Library/Application Support/TheCommander",
     "~/Library/Caches/de.die-gutbrods.TheCommander",
     "~/Library/HTTPStorages/de.die-gutbrods.TheCommander",
+    "~/Library/Logs/DiagnosticReports/TheCommander-*.ips",
     "~/Library/Preferences/de.die-gutbrods.TheCommander.plist",
     "~/Library/Saved Application State/de.die-gutbrods.TheCommander.savedState",
   ]
