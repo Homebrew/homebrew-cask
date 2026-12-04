@@ -3,11 +3,11 @@ cask "grok-build-app" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "3.33.17,b4e9523beb0e43cb5d43c9f131b378ae54351879"
-  sha256 arm:          "3f8d932218b6bb6f55498742f39b49cdb68643ad7e032789250677a5d8136b47",
-         intel:        "90cd1bf12a83da08af598661af7e574d5f7cd2fc75a544f71702ab13a61083e8",
-         arm64_linux:  "6f837210593f09c8a463f90e700eb0290687825e88847d8dad52fa11ae889388",
-         x86_64_linux: "8700f49ecb6460f943617ee1d6d4337dd647121213e77c11fd0bccbd48b931cf"
+  version "3.33.23,2e11a4762cfadb754c867325465bb36973a214ed"
+  sha256 arm:          "42587543ac30d04887ce697d45f2583040c3a80ee7aeaaaca5fef2c7bda100d6",
+         intel:        "521ae371daa4cad933740e467e0e0f5eaac32db609f166be4422c54b3344ea71",
+         arm64_linux:  "c20302f855157c8af5080726ed76898eacbfb1f2d0544c884b5db216b90bd42d",
+         x86_64_linux: "394c45a612378a11675b9cd9434c3191631b17342135c20f39a10c8e64ae043c"
 
   on_macos do
     url "https://downloads.cursor.com/production/#{version.csv.second}/#{os}/#{arch}/Cursor-darwin-#{arch}.#{url_end}"
