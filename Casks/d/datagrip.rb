@@ -1,9 +1,9 @@
 cask "datagrip" do
   arch arm: "-aarch64"
 
-  version "2026.3.0.1,263.7307.336"
-  sha256 arm:   "a607bf625b54ba6846abdc3b5021a738310707bb1aca4d95e6af1857ef0d02f8",
-         intel: "5a0dad8c158013c070abf1ee668689ff5d29e0d5d4fdb03206ecb2d2d808495c"
+  version "2026.3.1,263.8311.197"
+  sha256 arm:   "7daf495068c745d423df5f55da69ed8b19734d7ea9b6b32e4b4b51b8e785fc53",
+         intel: "082f2558f831ec18af5f9eb7d9c0eb9aca04312402df5dc84fe14207e423e95d"
 
   url "https://download.jetbrains.com/datagrip/datagrip-#{version.csv.first}#{arch}.dmg"
   name "DataGrip"
