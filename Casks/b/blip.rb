@@ -1,6 +1,6 @@
 cask "blip" do
-  version "1.2.8,20261029214736"
-  sha256 "1109ced4e804026c73bb108c2a9b1ae1324d99a94b9d7f1725d7c1f191b37825"
+  version "1.2.9,20261203141723"
+  sha256 "da9ea995a621f0aeec38c99e388eeb87f4177e335ed4c014d5ab49dbf987a6d3"
 
   url "https://f000.backblazeb2.com/file/push-mac/Blip-#{version.csv.second}.zip"
   name "blip"
