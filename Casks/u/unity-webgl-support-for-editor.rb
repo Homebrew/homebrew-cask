@@ -1,6 +1,6 @@
 cask "unity-webgl-support-for-editor" do
-  version "6000.6.11f1,34837772f4f8"
-  sha256 "28625427b3d8bd540889cfd0e2d6962027d8939d5e722e9e574d0d6d31f89858"
+  version "6000.6.12f1,ab2f669eaf9f"
+  sha256 "63b8fd91701497711351dafdbe2d2066a53d52a3f609082d57b469f345fbde7d"
 
   url "https://download.unity3d.com/download_unity/#{version.csv.second}/MacEditorTargetInstaller/UnitySetup-WebGL-Support-for-Editor-#{version.csv.first}.pkg"
   name "Unity WebGL Build Support"
