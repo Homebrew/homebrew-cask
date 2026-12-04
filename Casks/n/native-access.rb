@@ -29,6 +29,7 @@ cask "native-access" do
             ]
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.native-instruments.nativeaccess2.sfl*",
     "~/Library/Application Support/CrashReporter/Native Access_*.plist",
     "~/Library/Application Support/Native Access",
     "~/Library/Application Support/Native Instruments",
