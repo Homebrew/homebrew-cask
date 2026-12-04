@@ -1,6 +1,6 @@
 cask "font-gnu-unifont" do
-  version "18.0.01"
-  sha256 "eab60847aac34c8768765cecc7821faf50de2636187b452b9b5fa50a12b00bc3"
+  version "18.0.02"
+  sha256 "a36f000d6f465880a285c0b9aa45bcbed66fb9a217e9d593efc81e8b7066f8c7"
 
   url "https://ftpmirror.gnu.org/gnu/unifont/unifont-#{version}/unifont-#{version}.tar.gz"
   name "GNU Unifont"
