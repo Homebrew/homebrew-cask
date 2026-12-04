@@ -1,6 +1,6 @@
 cask "maccleaner-pro" do
-  version "4.0.5,665"
-  sha256 "792783097e492ffc84ac33e7c965101e64cb51ba9532f41727f74fc30ce58eb8"
+  version "4.0.6,687"
+  sha256 "a720adc88fc7377e42854efff1f0f44aa7dbd02207d3d33a02915004da8048d1"
 
   url "https://nektony.com/download/mac-cleaner-pro/dmg/mac-cleaner-pro.dmg?build=#{version.csv.second}"
   name "Nektony MacCleaner Pro"
