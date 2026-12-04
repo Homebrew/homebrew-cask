@@ -19,6 +19,8 @@ cask "rex-app" do
   depends_on macos: :sequoia
 
   app "Rex.app"
+  binary "#{appdir}/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS/rex"
+  generate_completions_from_executable "#{HOMEBREW_PREFIX}/bin/rex", "completion"
 
   uninstall launchctl: "com.superlogical.rex.server.*",
             quit:      "com.superlogical.rex"
