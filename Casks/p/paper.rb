@@ -17,7 +17,8 @@ cask "paper" do
       captures.join(",")
     end
   end
-   auto_updates true
+
+  auto_updates true
   depends_on :macos
 
   app "pap.er.app"
