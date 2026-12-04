@@ -15,6 +15,9 @@ cask "p2p-kiwi" do
 
     zap trash: [
       "~/Library/Application Support/bananas",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/kiwi.p2p.desktop.sfl*",
+      "~/Library/Application Support/p2p.kiwi",
+      "~/Library/Preferences/kiwi.p2p.desktop.plist",
       "~/Library/Preferences/net.getbananas.app.plist",
       "~/Library/Saved Application State/net.getbananas.app.savedState",
     ]
