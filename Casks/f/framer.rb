@@ -1,9 +1,9 @@
 cask "framer" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026.46.10"
-  sha256 arm:   "d5225e4ab58e736438c9a2b18cd66e12d0ed89848a237f7af752fb9fae14eda6",
-         intel: "c9fe2096b69aea80ee51cd2bc1768020d71014cf934aede33018054a214a7563"
+  version "2026.48.1"
+  sha256 arm:   "1f7e0c09bc3073837cbb03a0a0b5808e9267572cf607134c4d48f805263b3b87",
+         intel: "601d4218ed6c69d8655bbbc05f504ef6bdbf0e17eabf211aa09c9b9962b53405"
 
   url "https://updates.framer.com/electron/darwin/#{arch}/Framer-#{version}.zip"
   name "Framer"
