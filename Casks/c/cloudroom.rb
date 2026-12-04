@@ -1,6 +1,6 @@
 cask "cloudroom" do
-  version "184"
-  sha256 "640d64180d8782f98833e8a2cc0b77d84911920906f8b7fdd7e2de8b514dda32"
+  version "185"
+  sha256 "eef63f615926569d1104697ef20cd5b69ef52e48850d4b536930831fcb3320c8"
 
   url "https://github.com/davidondrej/cloudroom/releases/download/gui-v#{version}/Cloudroom-v#{version}-arm64.zip"
   name "Cloudroom"
@@ -10,7 +10,6 @@ cask "cloudroom" do
   livecheck do
     url :url
     regex(/^gui[._-]v?(\d+(?:\.\d+)*)$/i)
-    strategy :github_releases
   end
 
   auto_updates true
@@ -18,6 +17,8 @@ cask "cloudroom" do
   depends_on macos: :ventura
 
   app "Cloudroom.app"
+
+  uninstall launchctl: "dev.cloudroom.gui.ShipIt"
 
   zap trash: [
     "~/.cloudroom",
