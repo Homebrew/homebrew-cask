@@ -3,8 +3,8 @@ cask "libreoffice" do
   folder = on_arch_conditional arm: "aarch64", intel: "x86_64"
 
   version "26.8.3"
-  sha256 arm:   "de943203795e5057785f65515063e2db5eb60b0bb6d8e2534fec59e5cc5fb988",
-         intel: "bb3c35d628780510915ad9e759d7ed898094d7985d01b2181bd1d4ecd94fd159"
+  sha256 arm:   "66524a2350123ab7dfd48c76be86f3e8e371fb2e2acb606cd0e734e9aa455454",
+         intel: "b9d0061af6f447c2aa3a866a11a77d66e56fe1b7cbd7020442ade7a92a3a6f6b"
 
   url "https://download.documentfoundation.org/libreoffice/stable/#{version}/mac/#{folder}/LibreOffice_#{version}_MacOS_#{arch}.dmg"
   name "LibreOffice"
