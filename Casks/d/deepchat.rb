@@ -1,9 +1,9 @@
 cask "deepchat" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.4"
-  sha256 arm:   "e63b0d18e7cf0a26e9d80084cc2e3b50df1aa87d82cff3494e28e001ad766055",
-         intel: "1b50fa8f288f550b0dbdfca40f5f6d6cf611d9b96fc3af22b3eb9418c7541fc2"
+  version "1.1.5"
+  sha256 arm:   "98562add1115e3aa8c20ab00399248272eda1ff2aa422eb3acb0142706c4e955",
+         intel: "94965bb1f69b517855caba34806e026a722e26c655ae4dc1aa7f371c3d65cea9"
 
   url "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v#{version}/DeepChat-#{version}-mac-#{arch}.dmg"
   name "DeepChat"
