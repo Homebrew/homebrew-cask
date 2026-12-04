@@ -1,14 +1,14 @@
 cask "deepseek-harness" do
-  version "0.2.3-alpha.2"
-  sha256 "8831dd5f05804afd38f9ea7a3b9bcfd8d416cfba5f94f20fd1b97062cc99ad8c"
+  version "0.2.2-rc.5"
+  sha256 "388e6afbaf60df3e1e9871a25b6b105920a82b56ac66dcd451177aec70e04b09"
 
-  url "https://download.deepseek.com/dsh-desk/bin/mac-arm64/deepseek-harness-#{version}-mac-arm64.zip"
+  url "https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-#{version}-mac-arm64.zip"
   name "DeepSeek Harness"
   desc "Plugin-based AI agent desktop application"
   homepage "https://www.deepseek.com/harness/"
 
   livecheck do
-    url "https://download.deepseek.com/dsh-desk/feeds/mac-arm64/nightly-mac.yml"
+    url "https://download.deepseek.com/dsh-desk/feeds/mac-arm64/stable-mac.yml"
     strategy :electron_builder
   end
 
