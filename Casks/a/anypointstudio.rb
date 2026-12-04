@@ -20,7 +20,8 @@ cask "anypointstudio" do
 
   app "AnypointStudio.app"
 
-  uninstall delete: "/Library/Logs/DiagnosticReports/AnypointStudio*.diag"
+  uninstall quit:   "studio.product",
+            delete: "/Library/Logs/DiagnosticReports/AnypointStudio*.diag"
 
   zap trash: "~/Library/Preferences/studio.product.plist"
 end
