@@ -1,6 +1,6 @@
 cask "onedrive" do
-  version "26.213.1101.0009"
-  sha256 "4d7247e0ec87db428bc05fe111107a0265bfa6aa2294b42a4450956633056de3"
+  version "26.218.1108.0006"
+  sha256 "ccc1ff5bcab3ce7a1d47d9e783f6766648a73cf4a15000bed28213745f91c363"
 
   url "https://oneclient.sfx.ms/Mac/Installers/#{version}/universal/OneDrive.pkg"
   name "OneDrive"
