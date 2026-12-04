@@ -1,9 +1,9 @@
 cask "phpstorm" do
   arch arm: "-aarch64"
 
-  version "2026.3.0.1,263.7307.352"
-  sha256 arm:   "abc8e790281748c08e5fd8919bdcedd0cc27771d862747051b81bc0a1e6db279",
-         intel: "8dcb6f6a78cf0da0180f78280dc7dc6150d13d601d04b4721437438a1a9e9aa8"
+  version "2026.3.1,263.8311.189"
+  sha256 arm:   "f3a57b6fc83ee85a5c8a4b81282f0b7ff530fd9b7275ecd7a583b5060e37cc4f",
+         intel: "e038f9fd4c9943d746d9e5d4c11be6ceef6c0b724c91ecf91ae54eabd9aeb92c"
 
   url "https://download.jetbrains.com/webide/PhpStorm-#{version.csv.first}#{arch}.dmg"
   name "JetBrains PhpStorm"
