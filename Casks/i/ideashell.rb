@@ -1,6 +1,6 @@
 cask "ideashell" do
-  version "0.9.38"
-  sha256 "bee41692700f2c6163f1cd2adaed7f6841be7e2c9e46e6478f4177a16e072977"
+  version "0.9.41"
+  sha256 "47a7aa3ea298bbb857105f756a32b4c5f3da411fd8b01029a21a3bce625de2c5"
 
   url "https://static.ideashell.com/desktop/artifacts/stable/darwin/arm64/#{version}/ideaShell-global-darwin-arm64-#{version}.zip"
   name "ideaShell"
