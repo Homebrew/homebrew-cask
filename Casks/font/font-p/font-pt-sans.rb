@@ -2,20 +2,17 @@ cask "font-pt-sans" do
   version :latest
   sha256 :no_check
 
-  url "https://api.paratype.com/api/download/ofl/pack/3762",
-      referer: "https://www.paratype.com/"
+  url "https://github.com/google/fonts.git",
+      branch:    "main",
+      only_path: "ofl/ptsans"
   name "PT Sans"
   desc "Humanist sans serif typeface for Latin and Cyrillic"
-  homepage "https://www.paratype.com/fonts/pt/pt-sans"
+  homepage "https://fonts.google.com/specimen/PT+Sans"
 
-  font "PT/PT/PT-Sans/pt-sans_bold-italic.ttf"
-  font "PT/PT/PT-Sans/pt-sans_bold.ttf"
-  font "PT/PT/PT-Sans/pt-sans_caption-bold.ttf"
-  font "PT/PT/PT-Sans/pt-sans_caption-regular.ttf"
-  font "PT/PT/PT-Sans/pt-sans_italic.ttf"
-  font "PT/PT/PT-Sans/pt-sans_narrow-bold.ttf"
-  font "PT/PT/PT-Sans/pt-sans_narrow-regular.ttf"
-  font "PT/PT/PT-Sans/pt-sans_regular.ttf"
+  font "PT_Sans-Web-Bold.ttf"
+  font "PT_Sans-Web-BoldItalic.ttf"
+  font "PT_Sans-Web-Italic.ttf"
+  font "PT_Sans-Web-Regular.ttf"
 
   zap :not_required
 end
