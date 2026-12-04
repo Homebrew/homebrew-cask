@@ -1,6 +1,6 @@
 cask "mozilla-vpn" do
-  version "2.40.1"
-  sha256 "b6bb58a73e0c76f000ceabde5c808c2ffca221cded2e5436e2377a6f69f5b031"
+  version "2.41.0"
+  sha256 "4ded37c544aef1c3cbdcf9a3c7721d0cfb774880fc4e51a276d86a94ebb3e2ba"
 
   url "https://archive.mozilla.org/pub/vpn/releases/#{version}/mac/MozillaVPN.pkg"
   name "Mozilla VPN"
