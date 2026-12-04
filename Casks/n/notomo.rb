@@ -1,6 +1,6 @@
 cask "notomo" do
-  version "1.4.0"
-  sha256 "00004bfd5077770acb8dd6633a2f8ab2eed7796680e0256121a94fcb0817bdb1"
+  version "1.4.1"
+  sha256 "86091e66655003045767c2656aa78b60ff693115670ed216582c66c7dae90e75"
 
   url "https://notomo.app/Notomo-#{version}.dmg"
   name "Notomo"
