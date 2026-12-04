@@ -1,6 +1,6 @@
 cask "openaudible" do
-  version "5.3"
-  sha256 "4d0e9950c59982c14e97009c585780c3629e4e5909f234970674fbbdf4d1295e"
+  version "5.4"
+  sha256 "86a448900d664e36376bf2dd64cc36b13d5cbd3c49240d00cbab8fcfd705e5a5"
 
   url "https://github.com/openaudible/openaudible/releases/download/v#{version}/OpenAudible_#{version}.dmg"
   name "OpenAudible"
