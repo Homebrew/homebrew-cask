@@ -23,8 +23,10 @@ cask "fluxdown" do
   uninstall quit: ["com.fluxdown.app", "com.fluxdown.app.agent"]
 
   zap trash: [
+    "~/Library/Application Support/dev.zerx.FluxDown",
     "~/Library/Application Support/fluxdown",
     "~/Library/LaunchAgents/dev.zerx.fluxdown.desktop.plist",
+    "~/Library/Preferences/com.fluxdown.app.agent.plist",
     "~/Library/Preferences/com.fluxdown.app.plist",
     "~/Library/Saved Application State/com.fluxdown.app.savedState",
   ]
