@@ -1,9 +1,9 @@
 cask "rubymine" do
   arch arm: "-aarch64"
 
-  version "2026.3.0.1,263.7307.350"
-  sha256 arm:   "b4025788dd9eb0fe227444d56590c80661456f18fb4a79047a1dffef0dca9f53",
-         intel: "83f87ef239cce33055a69369c4d9ecb1de92137b89dd880087027cafc24ba0a2"
+  version "2026.3.1,263.8311.191"
+  sha256 arm:   "4800f84fbbdc78de3371e6dda65126703906dc592c5aaaa8d54ddb88a0bc7ef6",
+         intel: "43c05e424583e9a833f8e0f047667cb1627863f23085b07e3488cb666149e074"
 
   url "https://download.jetbrains.com/ruby/RubyMine-#{version.csv.first}#{arch}.dmg"
   name "RubyMine"
