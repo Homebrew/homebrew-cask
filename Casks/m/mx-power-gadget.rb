@@ -17,7 +17,9 @@ cask "mx-power-gadget" do
   app "Mx Power Gadget.app"
 
   zap trash: [
+    "~/Library/Application Support/CrashReporter/Mx Power Gadget_*.plist",
     "~/Library/Caches/com.fabriceleyne.MxPowerGadget",
+    "~/Library/Logs/DiagnosticReports/Mx Power Gadget-*.ips",
     "~/Library/Preferences/com.fabriceleyne.MxPowerGadget.plist",
   ]
 end
