@@ -3,15 +3,15 @@ cask "openwork" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.18.75"
-  sha256 arm:          "2aad47fcb8c8f5a5f5603f591291f61ca064c61d838918f05249c55d32d3d83c",
-         intel:        "84612f85e37c495f08d687d177c8fb9607dfd1d8d86a5de74cfa5d2886af2bc6",
-         arm64_linux:  "69b3d75cba57df6bc3312a9dcfa253407001ed83dc8fe44176480b653a76d511",
-         x86_64_linux: "9f286f1f47cd54e7b3c87eee5e77a84d2502ebedf2b11b88ae5ceb52750c44d8"
+  version "0.18.76"
+  sha256 arm:          "02714c644816778c454401c560dbc009d01791e3a54e54042b10ed6445ca05dc",
+         intel:        "6ad5a715d1e10205ba6c87e5795d828c25e3cdec2447c45d36f1bdda87ffa307",
+         arm64_linux:  "1d1db38f776b4eb258782f3498daace49ed3b39b61778f3aa58457f1a491ba95",
+         x86_64_linux: "ac71dcf3e9ea7db2c857a651df234577b138458c2383244435dc7e0886920ab5"
 
   on_macos do
     auto_updates true
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "OpenWork.app"
 
