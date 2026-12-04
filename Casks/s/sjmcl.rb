@@ -3,11 +3,11 @@ cask "sjmcl" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: ".dmg", linux: "_portable"
 
-  version "1.4.1"
-  sha256 arm:          "475ca26358be279d47738933859c59fb623c1fa6ff55366575c55c32f6c739ed",
-         intel:        "56b4a51ee2b1a5b4606f8465b27133cbd78d351d42de83f3e990b282d855aafe",
-         arm64_linux:  "9a75f91e3d8ebed08fd3a7d8ad64c0c06ebb3c9a98a31a6effc5fa02b4864118",
-         x86_64_linux: "b5b15d0d7a94dff77829777c9ce7fc18ebee5fc6685a4b98d75bcc114ea90c6d"
+  version "1.5.0"
+  sha256 arm:          "9632965cdfaf908fa4562821eda0e8d541e25d2ee68a14c03127575b73a65ca2",
+         intel:        "f1ab5d9239d28357a2088940532d2702d9d353b8f016f53306f95f7720c9d667",
+         arm64_linux:  "cd9480b2a67291c97fdcc24640ede28a0d32409f0cdb203100dbbd040c4cf1e0",
+         x86_64_linux: "7f5ae1d4f9c85df7bd44608090225be938b0276a2335e3f00d174a2f7463dc53"
 
   on_macos do
     app "SJMCL.app"
