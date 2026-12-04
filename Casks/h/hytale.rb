@@ -1,6 +1,6 @@
 cask "hytale" do
-  version "2026.11.23-8717529"
-  sha256 "1470347eaa3884334aba9de73e220b64b0bb7270f9bcbf0c90b6da7ee7ea5c07"
+  version "2026.12.03-bbec887"
+  sha256 "a12a6681d41118401528a121a5022bdd323c2842a49afaf0f053277e6da5af15"
 
   url "https://launcher.hytale.com/builds/release/darwin/arm64/hytale-launcher-#{version}.dmg"
   name "Hytale"
@@ -16,7 +16,7 @@ cask "hytale" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Hytale Launcher.app"
 
