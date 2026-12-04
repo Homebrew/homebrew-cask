@@ -1,6 +1,6 @@
 cask "missive" do
-  version "11.40.0"
-  sha256 "f5fc8c1e6c24459c6678d6bd24d1f7b72d0f7960be6ed42cdb2f2f212663b696"
+  version "11.41.0"
+  sha256 "12b59e67373fd180a6b64d7697ba76f34ee8afffee9010b358ff5979086e224f"
 
   url "https://downloads.missiveapp.com/#{version}/Missive-#{version}.dmg"
   name "Missive"
