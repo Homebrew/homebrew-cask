@@ -1,6 +1,6 @@
 cask "sqlpro-for-postgres" do
-  version "2026.331"
-  sha256 "c84d33aabd087127bfca8cf96c41610db86557f30f488231f9ea67d4c12d6beb"
+  version "2026.337"
+  sha256 "9e830bb01ff165cb8d87ebe4fe91a6ebf7a29626bf87de823fa2358d017f85b5"
 
   url "https://d3fwkemdw8spx3.cloudfront.net/postgres/SQLProPostgres.#{version}.dmg"
   name "SQLPro for Postgres"
