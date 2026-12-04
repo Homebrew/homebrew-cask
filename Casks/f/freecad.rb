@@ -36,8 +36,8 @@ cask "freecad" do
   on_linux do
     arch arm: "aarch64", intel: "x86_64"
 
-    sha256 arm:   "6615a77b55c613bb5b9faeff87c37ef74cd6c67458b3c2af619fa1ebdfe8c181",
-           intel: "e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2"
+    sha256 arm64_linux:  "6615a77b55c613bb5b9faeff87c37ef74cd6c67458b3c2af619fa1ebdfe8c181",
+           x86_64_linux: "e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2"
 
     url "https://github.com/FreeCAD/FreeCAD/releases/download/#{version}/FreeCAD_#{version}-Linux-#{arch}.AppImage"
 
