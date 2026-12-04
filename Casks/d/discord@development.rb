@@ -1,6 +1,6 @@
 cask "discord@development" do
-  version "1.0.1043"
-  sha256 "cec448f3cc6116778e3275dff3a895bcb9df66adc995bfae10e62ebdaa198997"
+  version "1.0.1048"
+  sha256 "91e01ea0ff26a37a3591f0980891688cd82174851c050cc7c01968828df3d2ae"
 
   url "https://development.dl2.discordapp.net/distro/app/development/osx/universal/#{version}/DiscordDevelopment.dmg"
   name "Discord Development"
