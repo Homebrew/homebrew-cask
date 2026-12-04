@@ -1,6 +1,6 @@
 cask "moment" do
-  version "1.5.1,152"
-  sha256 "e4d22bde68503708193d9b838f9517840b408aefa52ba8a930af10b03f456734"
+  version "2.0,161"
+  sha256 "59cdd5f790d556f837188ec097e0db296c2a7d7884929a6adcf93372e9329287"
 
   url "https://fireball.studio/api/release_manager/downloads/studio.fireball.moment/#{version.csv.second}.zip"
   name "Moment"
@@ -13,7 +13,7 @@ cask "moment" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "Moment.app"
 
