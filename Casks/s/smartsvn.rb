@@ -1,18 +1,18 @@
 cask "smartsvn" do
-  arch arm: "aarch64", intel: "x86_64"
+  arch arm: "arm64", intel: "x86_64"
 
-  version "14.5.1"
-  sha256 arm:   "bc39635559d13a9fbe49f132e6753705c44b11eff697845c3b685a1bcaf64cca",
-         intel: "b413c1cd049e304c066a6fcc978dd6faf76300f3d4d7289d31400130b6e89a0d"
+  version "14.6.0"
+  sha256 arm:   "66d9cc4f62d4eebf00d1c1162d5e982fe5046f15f6c63f7ee7e3a7ff34a853c8",
+         intel: "1acdba42ed4283a6c079d5bd9d6d47d71edae2319a7bc43fef990d1a54fb867d"
 
-  url "https://www.smartsvn.com/downloads/smartsvn/smartsvn-#{arch}-#{version.dots_to_underscores}.dmg"
+  url "https://download.syntevo.com/smartsvn/smartsvn-#{version.dots_to_underscores}-macos-#{arch}.dmg"
   name "SmartSVN"
   desc "Subversion client"
   homepage "https://www.smartsvn.com/"
 
   livecheck do
     url "https://www.smartsvn.com/download/"
-    regex(/smartsvn[._-]#{arch}[._-]v?(\d+(?:[._]\d+)+)\.dmg/i)
+    regex(/smartsvn[._-]v?(\d+(?:[._]\d+)+)[._-]macos[._-]#{arch}\.dmg/i)
     strategy :page_match do |page, regex|
       page.scan(regex).map { |match| match[0].tr("_", ".") }
     end
