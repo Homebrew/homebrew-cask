@@ -1,9 +1,9 @@
 cask "loom" do
   arch arm: "-arm64"
 
-  version "0.389.1"
-  sha256 arm:   "1a0880724120b2e65efda721443b78ca7e834db3675546bdb5a81539d6d8da68",
-         intel: "c7ab648544287ccbb9e1e1472578f214d6271ad3d7e99021ff0c46b026acbe61"
+  version "0.390.0"
+  sha256 arm:   "1a1b0b1da0ea815ff7cd905a598243bf57ed187131d9cd31057d0d2ccf8a6ad0",
+         intel: "0d196c318c7577971e37aacd2ca973001fc2e10e12b0e473ec0976eff32d5838"
 
   url "https://packages.loom.com/desktop-packages/Loom-#{version}#{arch}.dmg"
   name "Loom"
