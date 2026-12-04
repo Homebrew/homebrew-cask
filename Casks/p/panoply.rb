@@ -1,9 +1,9 @@
 cask "panoply" do
   arch arm: "arm64-"
 
-  version "5.10.4"
-  sha256 arm:   "c6e5fabf33b215931bca1442492180990724070313bde5a757049ac4880ca1f3",
-         intel: "eeba1feeaea045ac711c95a92e590a36f0e5c66eebd632eca51bba6c9add3e81"
+  version "5.10.5"
+  sha256 arm:   "c1d9fb73b04441c716064e604f0ace68ea8ce897bae150550f5671003cd70185",
+         intel: "a566aee75526a17147761637c8db11b3a978f8d3b5c7f1afb245e6fe08de5376"
 
   url "https://www.giss.nasa.gov/tools/panoply/download/PanoplyMacOS-#{arch}#{version}.dmg"
   name "Panoply netCDF, HDF and GRIB Data Viewer"
