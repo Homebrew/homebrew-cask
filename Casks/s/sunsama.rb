@@ -1,9 +1,9 @@
 cask "sunsama" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.5.10,261203gghtk7bxg"
-  sha256 arm:   "c433e95e76bb642072e29186708aa47c246f3fef93c0224d37eb0249f6a59313",
-         intel: "d7928feb069d48d024473b46d6a6dceeeb109e4e277d8712ad61552ea5159ed4"
+  version "3.5.11,261204uisiv3pgc"
+  sha256 arm:   "ee85c43a52b0a2448bdf7a2380548b7a2d76bc2152d383eef593a77f91949d15",
+         intel: "c79fd9040522309cadb3d33ecec8a17679b769f595645d7136279c4690cb3d6d"
 
   url "https://download.todesktop.com/2003096gmmnl0g1/Sunsama%20#{version.csv.first}%20-%20Build%20#{version.csv.second}-#{arch}-mac.zip"
   name "Sunsama"
