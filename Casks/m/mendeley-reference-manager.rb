@@ -1,6 +1,6 @@
 cask "mendeley-reference-manager" do
-  version "2.151.0"
-  sha256 "251615fa09307215fdf17c67f13500712f37b353215ad3ed3687ed6f371f1690"
+  version "2.153.0"
+  sha256 "0e678a5e1e937a9641c59e8eaa2656bae1dbb84acf223c2463b9315ae7a4213c"
 
   url "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-#{version}-universal.dmg"
   name "Mendeley Reference Manager"
