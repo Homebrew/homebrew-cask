@@ -1,6 +1,6 @@
 cask "disk-expert" do
-  version "6.0.3,599"
-  sha256 "ef8fb3773e72eaca557938a8351f4c80f1a4332608530977f80978919953ce2c"
+  version "6.0.4,638"
+  sha256 "3d9926b26004e196a1edede9b60e47b950b07f77c529427372ffbd960d5f4081"
 
   url "https://download.nektony.com/download/diskexpert/disk-space-analyzer.dmg?build=#{version.csv.second}"
   name "Disk Expert"
@@ -13,7 +13,7 @@ cask "disk-expert" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Disk Expert #{version.major}.app"
 
