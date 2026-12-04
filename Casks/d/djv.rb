@@ -1,6 +1,6 @@
 cask "djv" do
-  version "3.7.7"
-  sha256 "60342c6c5e6f8ed1ecb81aab3fc5b11c780550f2176f2ef1cabb6170015db2aa"
+  version "3.8.0"
+  sha256 "784aff06c94821c113de851366909a32681a678a8b55201e45c76fb827f78b11"
 
   url "https://github.com/grizzlypeak3d/DJV/releases/download/#{version}/DJV-#{version}-macOS-arm64.dmg"
   name "DJV"
@@ -13,7 +13,7 @@ cask "djv" do
   end
 
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "djv.app"
 
