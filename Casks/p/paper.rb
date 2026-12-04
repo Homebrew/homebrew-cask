@@ -11,15 +11,13 @@ cask "paper" do
     url "https://updates.paperapp.net/direct/appcast.xml"
     regex(%r{/pap\.er_v(\d+(?:\.\d+)+)_(\d+)_([0-9a-f]{14})\.dmg\z}i)
     strategy :sparkle do |item, regex|
-      match = item.url&.match(regex)
-      next unless match
-      next if match[1] != item.short_version || match[2] != item.version
+      captures = item.url&.match(regex)&.captures
+      next if captures&.first(2) != [item.short_version, item.version]
 
-      match.captures.join(",")
+      captures.join(",")
     end
   end
-
-  auto_updates true
+   auto_updates true
   depends_on :macos
 
   app "pap.er.app"
