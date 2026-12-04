@@ -1,6 +1,6 @@
 cask "fellow" do
-  version "5.7.30"
-  sha256 "2c0c725d8b2d3c39ec587d36ff6c9d36000543674f97340d5602d3afefad505b"
+  version "5.7.34"
+  sha256 "f2ec430e08b1fee6f538f7ddfca0519846da12f5b4ecfcd933fb7dc11a3222d6"
 
   url "https://cdn.fellow.app/desktop/#{version}/darwin/stable/universal/Fellow-#{version}-universal.dmg"
   name "Fellow"
