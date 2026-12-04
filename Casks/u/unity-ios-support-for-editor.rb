@@ -1,6 +1,6 @@
 cask "unity-ios-support-for-editor" do
-  version "6000.6.11f1,34837772f4f8"
-  sha256 "1b2efb960bea49486c0d2d1c268fd8ffaf5fa431242a176fd0aee213e7d3aa81"
+  version "6000.6.12f1,ab2f669eaf9f"
+  sha256 "e5327fd714896bc300f767188a8ffd5902d595dc58c92a2215d11b812302830b"
 
   url "https://download.unity3d.com/download_unity/#{version.csv.second}/MacEditorTargetInstaller/UnitySetup-iOS-Support-for-Editor-#{version.csv.first}.pkg"
   name "Unity iOS Build Support"
