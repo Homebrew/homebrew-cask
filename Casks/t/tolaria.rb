@@ -2,10 +2,10 @@ cask "tolaria" do
   arch arm: "Silicon", intel: on_system_conditional(macos: "Intel", linux: "amd64")
   os macos: "_macOS_#{arch}.dmg", linux: "_#{arch}.AppImage"
 
-  version "2026.11.29"
-  sha256 arm:          "4913e62aff1e8821e72d9b20919c6d8327d301fe326c5f8554f9737badef8ecd",
-         intel:        "cb6048fdf1b35f3d6873ae5e4825f1a8866a642b9b5aa8c21415b264a42d562f",
-         x86_64_linux: "0d3356687aded1ae3f8a44cbf3ecb983ce19f1a3ca01bb0d655f1ae63e5455f6"
+  version "2026.12.04,2026.12.4"
+  sha256 arm:          "15cd53b206521f85836a95b0d3847f6401cd37cb62574fb53406caddd51b6133",
+         intel:        "744b46b7d83b326bfd3d2c6e3418ba70702a06de94a8557f0c2fdd76114a7ed6",
+         x86_64_linux: "fccd62efd8bffaa7fa8223d2a4f06af3d90b72c53dd61b4e769f8d77622c62cc"
 
   release_tag = version.csv.second || version
   on_macos do
