@@ -1,9 +1,9 @@
 cask "embyserver" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.10.2.0"
-  sha256 arm:   "6f4afc702d4f62b5879b543151dd327e41ec994c4b23038b42b583b13ff155c1",
-         intel: "5d825a353b65ed662206b620c5f2267a7a10043b91a6f8da47dd49375ee25a82"
+  version "4.10.3.0"
+  sha256 arm:   "0e6498a03696f3918c51e911bf668970da61405b41e4896529be2307a7dc5881",
+         intel: "47c7b5b43c724cef82ed828997ee2680182e89d1db1de8b47119fe4be5764286"
 
   url "https://github.com/MediaBrowser/Emby.Releases/releases/download/#{version}/embyserver-osx-#{arch}-#{version}.zip"
   name "Emby Server"
