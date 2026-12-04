@@ -2,11 +2,11 @@ cask "confluent-cli" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "4.83.0"
-  sha256 arm:          "5e3aeaf2d6ae58ffe16a0d628d438ebac9ce3e7f2e39e460faa09aae67c9820e",
-         intel:        "6dbc6a1c9ef45783349036e5f49449153ae64ca9056ef92b6c6a853fa971cc71",
-         arm64_linux:  "e3ebcb93702d35ca71340413e3082464d94d78e77e4a6c6844e1b07d3f954607",
-         x86_64_linux: "bbc31c70cb747e7f4d78bf3518548563c5357535f35a8d1d2e9b8c38eaee8c44"
+  version "4.84.0"
+  sha256 arm:          "f62db44029160062b66cc361c00613b1a7a7ad1550b4ad041a346120e1f73d14",
+         intel:        "3ecf428dd8e93a4f0567421cd9764ea64dc90d7aac4cd5a3c48c61f1eac56566",
+         arm64_linux:  "b66840067e1970b10028d7f50b74c97a19bb90571be89202885f6260ac3e26d6",
+         x86_64_linux: "fc35372d92a7560bed7549ebf13d688a4d245ece684de8e9134916956ab1f4c5"
 
   url "https://s3-us-west-2.amazonaws.com/confluent.cloud/confluent-cli/archives/#{version}/confluent_#{version}_#{os}_#{arch}.tar.gz"
   name "Confluent CLI"
