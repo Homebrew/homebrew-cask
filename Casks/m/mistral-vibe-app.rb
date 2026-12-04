@@ -1,6 +1,6 @@
 cask "mistral-vibe-app" do
-  version "1.7.0"
-  sha256 "58c3015d334743c777825395f8e432563641987eab8a41efe749867718023019"
+  version "1.8.0"
+  sha256 "bf7cdfb64a37e9bcf860cfa3923e886300f434dc479f18dd63e998dc554e1be5"
 
   url "https://storage.googleapis.com/mistralai-ci-desktop-app/vibe-#{version}.dmg"
   name "Mistral Vibe"
