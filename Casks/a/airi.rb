@@ -1,8 +1,8 @@
 cask "airi" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.15.5"
-  sha256 "eaffefbd39fab3ebc60012b44075dc2bf3cec64eb5186abe0f3b941a60996ca9"
+  version "0.16.0"
+  sha256 "3694b51d25bf8badeb30a231419bacb5a145f3880a37d5e39875b18c4459d72a"
 
   url "https://github.com/moeru-ai/airi/releases/download/v#{version}/AIRI-#{version}-darwin-#{arch}.dmg"
   name "AIRI"
