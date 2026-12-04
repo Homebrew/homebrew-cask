@@ -20,6 +20,7 @@ cask "roaringapps" do
     "~/Library/Application Support/RoaringApps",
     "~/Library/Caches/com.brycecameron.RoaringApps",
     "~/Library/Cookies/com.brycecameron.RoaringApps.binarycookies",
+    "~/Library/HTTPStorages/com.brycecameron.RoaringApps*",
     "~/Library/Preferences/com.brycecameron.RoaringApps.plist",
   ]
 end
