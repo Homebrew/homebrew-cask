@@ -19,5 +19,8 @@ cask "grayjay" do
 
   app "Grayjay.app"
 
-  zap trash: "~/Library/Application Support/Grayjay"
+  zap trash: [
+    "~/Library/Application Support/Grayjay",
+    "~/Library/Caches/Grayjay",
+  ]
 end
