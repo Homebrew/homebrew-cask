@@ -2,10 +2,10 @@ cask "android-cli" do
   arch arm: "arm64", intel: "x86_64"
   os macos: "darwin", linux: "linux"
 
-  version "1.1.16919734"
-  sha256 arm:          "3a7992f7b56974cddadeaeac66b2282c097a41c7660b39ead21a1cc8cc195143",
-         intel:        "282ffe82646446137ab9ac1227375353783750823a0d0af4e953fae0eceea0b6",
-         x86_64_linux: "2aabb936c5e67d580ba164a9ee6c01e5142db55e2cd567b5c57a25d92b1b84cf"
+  version "1.1.17123800"
+  sha256 arm:          "c9fb067299a6a86489d71ca2727655640ae7bfe0db4b812d995b32a73ba944fe",
+         intel:        "9e0eb769c8590f652234b81dfd9dd5f51f3d5857418471602c7365c7c0298535",
+         x86_64_linux: "fb2d7340b3169e54e456b44ad332dbb9295a6d47128db87d0f9810e729d23d3d"
 
   on_linux do
     depends_on arch: :x86_64
