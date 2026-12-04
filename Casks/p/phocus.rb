@@ -1,6 +1,6 @@
 cask "phocus" do
-  version "4.1.1"
-  sha256 "b6870f12c9c8e880bc2d2db19627acaf8152f06ad372c834f980ea726b34007b"
+  version "4.3"
+  sha256 "1cf8286cd35a97dd08aa0d0d8f383bb1b6ab49b47e40ac9f5dd37df981bd4bf2"
 
   release_version = version.csv.second || version.csv.first
   url "https://cdn.hasselblad.com/software/Phocus_for_Mac/#{version.csv.first}/Phocus_#{release_version}.dmg"
