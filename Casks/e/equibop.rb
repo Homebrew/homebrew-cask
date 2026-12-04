@@ -1,6 +1,6 @@
 cask "equibop" do
-  version "3.3.4"
-  sha256 "7af68c2c1554207ac8edf47c58086674ede355307eb7603784a634247f9f7e7d"
+  version "3.3.5"
+  sha256 "2eb6f60d5a1039d54b57c085ac078cd7ae5e2dfc8ef52b1a3a57b93bc5c64137"
 
   url "https://github.com/Equicord/Equibop/releases/download/v#{version}/Equibop-#{version}-universal.dmg"
   name "Equibop"
