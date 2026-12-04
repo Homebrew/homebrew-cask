@@ -1,6 +1,6 @@
 cask "sqlpro-for-sqlite" do
-  version "2026.331"
-  sha256 "639dd5952abc53991f7a7a2184260a4e429b6358f06df4eac8aa67987e6ab51c"
+  version "2026.337"
+  sha256 "fbcbca3e4809fd80fc8f5a0ec27f88ec698cc28cd22b6e075ecf246effc9819a"
 
   url "https://d3fwkemdw8spx3.cloudfront.net/sqlite/SQLProSQLite.#{version}.dmg"
   name "SQLPro for SQLite"
