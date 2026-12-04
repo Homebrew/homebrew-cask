@@ -1,6 +1,6 @@
 cask "viscosity" do
-  version "1.13.2"
-  sha256 "31f9452b3e7f8961505f93517eb98d258da2ccdd571daffa1550e78e38ead66a"
+  version "1.13.3"
+  sha256 "04babd968d35c9ebd1066fe7786454443ccf734a72777b8f91cafc0efb4866ef"
 
   url "https://swupdate.sparklabs.com/download/mac/release/viscosity/Viscosity%20#{version}.dmg"
   name "Viscosity"
