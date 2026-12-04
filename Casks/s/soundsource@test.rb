@@ -1,6 +1,6 @@
 cask "soundsource@test" do
-  version "6.2.1,1,20261202,1702,6217001"
-  sha256 "d762f4aa17dde1af4b7d3078af50bcbbda237d9be9c70461eec5753e66d22c5a"
+  version "6.2.1,3,20261204,1324,6217003"
+  sha256 "95161ba35acfc0d8e987a8590034ec687e1e041c79022c256c22533ba40981da"
 
   url "https://download.rogueamoeba.com/builds/SoundSource/SoundSource_#{version.csv.fifth}_#{version.csv.third}_#{version.csv.fourth}.zip"
   name "SoundSource"
