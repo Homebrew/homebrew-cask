@@ -1,9 +1,9 @@
 cask "fluxdown" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.9"
-  sha256 arm:   "197d6d8238518bceeddbfc5f6ae264ee4c147976de3ea64166b5287303c8bb97",
-         intel: "ab601685e4508dd920b895e4191691b69ff3625da916a328b19010f786f75910"
+  version "0.6.10"
+  sha256 arm:   "b52479a5ec44d5baf0065bbf88e776bcabeef352197c314e5d831be8592fbd9b",
+         intel: "cbeba53da9065be651cb326b3ffd9d9827107e151c012efe93db02bc2aabf1b3"
 
   url "https://github.com/zerx-lab/FluxDown/releases/download/v#{version}/FluxDown-#{version}-macos-#{arch}.dmg"
   name "FluxDown"
@@ -24,6 +24,7 @@ cask "fluxdown" do
 
   zap trash: [
     "~/Library/Application Support/dev.zerx.FluxDown",
+    "~/Library/Application Support/dev.zerx.fluxdown",
     "~/Library/Application Support/fluxdown",
     "~/Library/LaunchAgents/dev.zerx.fluxdown.desktop.plist",
     "~/Library/Preferences/com.fluxdown.app.agent.plist",
