@@ -1,6 +1,6 @@
 cask "status-trio" do
-  version "1.10.6"
-  sha256 "87a630c2ea075a0c966442daaabc750d7a6f28088bf4a4aa1c7a2e3bf4bf6bc6"
+  version "1.11.1"
+  sha256 "4ae0f1cb191c51a5d67ba47010e4479312ee50f4f72cc111de240c2fbf3fe5f0"
 
   url "https://github.com/lingyired/status-trio/releases/download/v#{version}/StatusTrio-#{version}.dmg"
   name "Status Trio"
