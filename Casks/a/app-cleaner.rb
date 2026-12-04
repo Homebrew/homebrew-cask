@@ -1,6 +1,6 @@
 cask "app-cleaner" do
-  version "10.0.3,2406"
-  sha256 "50dc89fce06d24f5cd70a1a25cd214b1a90d01f437ce3276fa1a269f16f49b5c"
+  version "10.0.4,2442"
+  sha256 "aa7184e4b25bc02402da816a7deace2b76aa6c19e1501dee798b3ce2482df4e7"
 
   url "https://download.nektony.com/download/app-cleaner-uninstaller/app-cleaner-uninstaller.dmg?build=#{version.csv.second}"
   name "Nektony App Cleaner & Uninstaller"
@@ -13,7 +13,7 @@ cask "app-cleaner" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "App Cleaner #{version.major}.app"
 
