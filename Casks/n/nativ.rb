@@ -1,6 +1,6 @@
 cask "nativ" do
-  version "1.0.0"
-  sha256 "67fdb7c634b5d4f4119b3f24d3af4defbc2605a6bc5345a63e7d9b78146e619e"
+  version "1.0.1"
+  sha256 "f9f275494810cf30d3230486dadae47b7f5b739e7acb272d368dab1145b3ebb8"
 
   url "https://github.com/Neywa-Labs/nativ/releases/download/v#{version}/Nativ-#{version}.dmg"
   name "Nativ"
