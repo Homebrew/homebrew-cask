@@ -1,6 +1,6 @@
 cask "dayflow" do
-  version "2.9.9"
-  sha256 "8ebf4dae8de53580850a03643d30194e445573cc0f209c318f04d144d1cd8124"
+  version "2.9.10"
+  sha256 "64a4224c186ad301495e4a2b47f0cbd8af5dace6fac73323886325b166fa2a75"
 
   url "https://github.com/JerryZLiu/Dayflow/releases/download/v#{version}/Dayflow.dmg"
   name "Dayflow"
