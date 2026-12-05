@@ -1,9 +1,9 @@
 cask "mcreator" do
   arch arm: "aarch64", intel: "64bit"
 
-  version "2026.3.48716"
-  sha256 arm:   "fb3aded2537384d033708d09675d0a0c349c5dccfb002ba20ffac94799243c9d",
-         intel: "fdc84b626b088372439ff4c7eb95e72050b2202f1b6bbf4a44c4cfbdd8e1d39e"
+  version "2026.3.49611"
+  sha256 arm:   "3f8e915eb7d5e1a138e0841358fedba8078193d67b8f17164a7d2da52cbaef1f",
+         intel: "2bcf3039af21356d818ddf699f932577e6a9764e82da0f233c0f7ed9c86763ac"
 
   url "https://github.com/MCreator/MCreator/releases/download/#{version}/MCreator.#{version.major_minor}.Mac.#{arch}.dmg"
   name "MCreator"
