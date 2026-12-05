@@ -1,9 +1,9 @@
 cask "aptible" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.0.7"
-  sha256 arm:   "db3e6e7f0c7ebf23dffbea4d4d83a2a09acb6e27edada483abc8e7571c9cdc68",
-         intel: "d301c4b6d6270da338d6515464047da407edcac184e17621d677c36e9c00a120"
+  version "1.0.8"
+  sha256 arm:   "11f010f6cffc635710c09f730dbf9c4650edc387d06c924b916ec617c79500cb",
+         intel: "101a207d8eb69baa36026d651aa8504a38c060d60dcd98b6ba26ce3283cf0c95"
 
   url "https://omnibus-aptible-toolbelt.s3.amazonaws.com/release/aptible-cli-go/aptible-cli-go_#{version}_darwin_#{arch}.pkg"
   name "Aptible Toolbelt"
