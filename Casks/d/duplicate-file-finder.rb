@@ -19,12 +19,13 @@ cask "duplicate-file-finder" do
 
   zap trash: [
     "~/Library/Application Scripts/com.nektony.Duplicate-File-Finder-SII*",
-    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.nektony.duplicate-file-finder-siii.sfl*",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.nektony.duplicate-file-finder-sii*.sfl*",
     "~/Library/Application Support/com.nektony.Duplicate-File-Finder-SII*",
     "~/Library/Caches/com.nektony.Duplicate-File-Finder-SII*",
     "~/Library/Cookies/com.nektony.Duplicate-File-Finder-SII.binarycookies",
     "~/Library/HTTPStorages/com.nektony.Duplicate-File-Finder-SII*",
     "~/Library/Preferences/com.nektony.Duplicate-File-Finder-SII*.plist",
     "~/Library/Saved Application State/com.nektony.Duplicate-File-Finder-SII*.savedState",
+    "~/Library/WebKit/com.nektony.Duplicate-File-Finder-SII*",
   ]
 end
