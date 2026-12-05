@@ -1,6 +1,6 @@
 cask "microblog" do
-  version "4.3.4"
-  sha256 "3e7b92f1bc0999d09513521d23d4be2ec3208bf784904ff3b578ec05397f4a44"
+  version "4.3.5"
+  sha256 "e85fcc4761be5cb4406ddd5bf7437f256f7d839a8e792d0ad8a81c83747e08b2"
 
   url "https://s3.amazonaws.com/micro.blog/mac/Micro.blog_#{version}.zip"
   name "Micro.blog"
