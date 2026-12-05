@@ -7,7 +7,7 @@ cask "tscr" do
 
   url "https://github.com/DMJV-Tech/TSCR-Releases/releases/download/v#{version}/TSCR-linux-#{arch}.zip"
   name "TSCR - Top Secret Chrono Crypt"
-  desc "Data encryption, secrets and identity security platform"
+  desc "Cross-platform hybrid data, secrets & identity security platform"
   homepage "https://tscr.x10.mx/"
 
   livecheck do
