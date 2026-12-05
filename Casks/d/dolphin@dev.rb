@@ -1,6 +1,6 @@
 cask "dolphin@dev" do
-  version "2609-342,24,61"
-  sha256 "830e2991c03952b87f8e38e2ff82e153de9da5a982a7c4a2d65ebf28b9bba294"
+  version "2609-344,58,4c"
+  sha256 "8a9e68173e0933584968a02b251d5e63114c4cca7b9c89f83d631237a199f55c"
 
   url "https://dl.dolphin-emu.org/builds/#{version.csv.second}/#{version.csv.third}/dolphin-master-#{version.csv.first}-universal.dmg"
   name "Dolphin Dev"
