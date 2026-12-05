@@ -1,6 +1,6 @@
 cask "protokol" do
-  version "0.6.9,142"
-  sha256 "864569f8a811e026b2798e10bf8bbea5731977f92fb1f800ebb16f8ec26e8b26"
+  version "0.7.0,144"
+  sha256 "14b1e46665331f9273d6454c933fef2446846a38647ebb9896f94ddeb01a08b8"
 
   url "https://hexler.net/pub/protokol/protokol-#{version.csv.first}.#{version.csv.second}-macos.dmg"
   name "protokol"
