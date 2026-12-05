@@ -23,4 +23,9 @@ cask "pdfcraft" do
   name "PdfCraft"
   desc "PDF editor"
   homepage "https://getartcraft.com/apps/pdfcraft"
+
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 end
