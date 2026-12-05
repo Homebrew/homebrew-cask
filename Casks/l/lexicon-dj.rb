@@ -1,9 +1,9 @@
 cask "lexicon-dj" do
   arch arm: "aarch64", intel: "amd64"
 
-  version "1.12.6"
-  sha256 arm:   "08f40c2f87e8593e5098ef636f614e7a1c7478465bd48ce9854c77fb354a2f5e",
-         intel: "37679a52602fcfb3d7d1d99e85ee06672d679d6fb669647a48b66dff7bc5b450"
+  version "1.12.8"
+  sha256 arm:   "17ae791f323d6449cab533e9a1ac75ce63e16722ae8c86cd256b6d4c39205d8a",
+         intel: "124c7ea66609eb89571201ee9b0ce43c633780c7b40082b01ada6a8ba6135556"
 
   url "https://update.rekord.cloud/releases/lexicon/latest/lexicon-#{version}-mac-#{arch}.zip"
   name "Lexicon"
