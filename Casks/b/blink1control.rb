@@ -3,10 +3,10 @@ cask "blink1control" do
   arch arm: "arm64", intel: "x64"
   url_end = on_system_conditional macos: "mac-#{arch}.dmg", linux: "linux-x86_64.AppImage"
 
-  version "2.4.0"
-  sha256 arm:          "cb7719c01eb3c5418315c56c36d0dfae28d28766eac24f432f45588817f16e37",
-         intel:        "52247a22e36c4458d3db1ca4223b032fe29f183762694151a58fcc14795aaa94",
-         x86_64_linux: "0c785a2466af31d7843dceef0605c35908eb46541ca64478af02ce0311e57422"
+  version "2.4.1"
+  sha256 arm:          "0a415d6dd1e984f82691739b761139333334a5a618541d1c5691f813dfc39fb8",
+         intel:        "019a81f577c7ff8e3d55529af926740201ab29845b099b16eb6610785c66feef",
+         x86_64_linux: "ee935f021c36231595dc80a7bfc7954bc9d93b8a2e0a490a0f3de69382482538"
 
   on_macos do
     depends_on macos: :monterey
