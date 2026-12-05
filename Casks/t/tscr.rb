@@ -18,4 +18,9 @@ cask "tscr" do
   depends_on :linux
 
   binary "TSCR", target: "tscr"
+
+  zap trash: [
+    "~/.cache/DMJV/TSCR",
+    "~/.cache/TSCR",
+  ]
 end
