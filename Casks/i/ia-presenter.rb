@@ -1,6 +1,6 @@
 cask "ia-presenter" do
-  version "2.1.6,21031"
-  sha256 "f3660e1665d4610b0357f8340d8cd9ac2dbeaed9cd355c95cb93109638a9fb44"
+  version "2.1.7,21033"
+  sha256 "24a2154ee24f82fc822f8b7b5597de3ade9f380b06bd87f6d1a926d16b688ebd"
 
   url "https://files.ia.net/presenter/release/iA-Presenter-#{version.csv.first}-#{version.csv.second}.zip"
   name "iA Presenter"
