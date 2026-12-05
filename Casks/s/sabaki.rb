@@ -3,11 +3,11 @@ cask "sabaki" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.60.0"
-  sha256 arm:          "b088788113a84748d75f63067efb99a98e95e0229dfb03d565295c70c524ed50",
-         intel:        "c44b9f253351e84d91b40cfd51257d12fc6772980791fbdf42e253f7f17ca992",
-         arm64_linux:  "ceb8eb4c67385f8275822f35ece3879ae7164bf00ae21e411e6828901f49c467",
-         x86_64_linux: "51105f5308b4f563ffd9284e17508fe2a52a3662457ed8a0c3f23308d4a026ff"
+  version "0.60.3"
+  sha256 arm:          "ab36bc11fd971bedb704f56d6880d29d91c6edd052c6b0e1f180df3e67788d98",
+         intel:        "80a1c16c45f1ede28a30a846e001ed35657ed0be6f1aaaedf13060beb5d2d524",
+         arm64_linux:  "584f92ba3304ba1a9af2a08f7ef3ccbbbc1b0417a5882a2684826ad4b0391a73",
+         x86_64_linux: "73d4371ee31a7f98a311e69f859b9c926d3f5d993451a143f4b535030b86e7c2"
 
   on_macos do
     depends_on macos: :monterey
