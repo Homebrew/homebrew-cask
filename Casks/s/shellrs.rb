@@ -1,9 +1,9 @@
 cask "shellrs" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.21"
-  sha256 arm:   "6cce31380df1be8d16cedc18f0309ff06c20fc46f940341a8d11588b6df6319c",
-         intel: "510f7e50c6de8ff8d5342a03b91b48aad4efbf44eb69434801153fdbc05e3a7e"
+  version "0.1.22"
+  sha256 arm:   "0a9c80ffabf03d494b8aaf01eb1e7cb99067102bb58b578d7131b0475b350556",
+         intel: "72100eff67e3240e9ea361ca50ef3e49a753d7d259206917e70bbbfef9d47246"
 
   url "https://github.com/since2006/shell-rs/releases/download/v#{version}/ShellRS-#{version}-macos-#{arch}.dmg"
   name "ShellRS"
