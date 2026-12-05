@@ -19,6 +19,7 @@ cask "moment" do
 
   zap trash: [
     "~/Library/Application Scripts/*.studio.fireball.moment",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/studio.fireball.moment.sfl*",
     "~/Library/Application Support/Moment",
     "~/Library/Caches/studio.fireball.moment",
     "~/Library/Group Containers/*.studio.fireball.moment",
