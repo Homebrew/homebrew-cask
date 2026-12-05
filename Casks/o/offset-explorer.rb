@@ -17,5 +17,8 @@ cask "offset-explorer" do
 
   app "Offset Explorer #{version.major}.app"
 
-  zap trash: "~/.kafkatool#{version.major}"
+  uninstall quit: "com.install4j.8590-9381-8680-5625.23"
+
+  zap trash: ["~/.kafkatool#{version.major}",
+              "~/Library/Preferences/com.install4j.8590-9381-8680-5625.23.plist"]
 end
