@@ -1,6 +1,6 @@
 cask "macskk" do
-  version "2.23.0"
-  sha256 "567d2fceaada47cd9a933b4e2e3da4eedc91f4268125dd5c947d2dae451cf723"
+  version "2.23.1"
+  sha256 "f94ddd4d8d267bee35f7da98407b42430b7382633c51be79a299e931a45a8ade"
 
   url "https://github.com/mtgto/macSKK/releases/download/#{version}/macSKK-#{version}.dmg"
   name "macSKK"
