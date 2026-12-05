@@ -1,10 +1,10 @@
 cask "fedistar" do
   url_end = on_system_conditional macos: "universal.dmg", linux: "amd64.AppImage"
 
-  version "1.13.3"
-  sha256 arm:          "b870479014611fcb795673cfcb9321a9a805375b28f6e3a931bbacc85c5d7591",
-         intel:        "b870479014611fcb795673cfcb9321a9a805375b28f6e3a931bbacc85c5d7591",
-         x86_64_linux: "88d166524444179f92796c8483d3b319927b72acd2a94d78fab273ab894e542b"
+  version "1.13.4"
+  sha256 arm:          "f0dadba664235e5aa5c85357dc776db8817b143becb2c697d4a99d06e8515266",
+         intel:        "f0dadba664235e5aa5c85357dc776db8817b143becb2c697d4a99d06e8515266",
+         x86_64_linux: "6a8831af8430c709f54c50f6801f540d04731479f1a643a0d1de49f65b057c12"
 
   on_macos do
     depends_on macos: :sonoma
