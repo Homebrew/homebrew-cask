@@ -25,6 +25,8 @@ cask "istherenet" do
   zap trash: [
     "~/.config/istherenet",
     "~/Library/Application Scripts/com.lowtechguys.IsThereNet",
+    "~/Library/Caches/com.lowtechguys.IsThereNet",
+    "~/Library/HTTPStorages/com.lowtechguys.IsThereNet",
     "~/Library/Preferences/com.lowtechguys.IsThereNet.plist",
     "~/Library/WebKit/com.lowtechguys.IsThereNet",
   ]
