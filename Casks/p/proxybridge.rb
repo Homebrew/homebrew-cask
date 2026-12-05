@@ -1,6 +1,6 @@
 cask "proxybridge" do
-  version "4.2.0,4.2.0_Macos"
-  sha256 "969a6b0b6baf957a977c9e7226f7a1136555597604727d63ca3a9949e831b11c"
+  version "4.3.0,4.3.0_Macos"
+  sha256 "acc5c06c8a06ebe8d7ef99d3472bc0dbc2e15e7651c7a1191de81af668e457d2"
 
   release_version = version.csv.second || version.csv.first
   url "https://github.com/InterceptSuite/ProxyBridge/releases/download/v#{release_version}/ProxyBridge-v#{version.csv.first}-Universal-Installer.pkg"
