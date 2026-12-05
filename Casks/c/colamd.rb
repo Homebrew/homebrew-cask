@@ -1,9 +1,9 @@
 cask "colamd" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.8.2"
-  sha256 arm:   "b607ff4c9d310d26a5597b103752d9849b3ebe89ab603e6836245bbc3572e929",
-         intel: "687b9666649444b8486e8847b7e2b593c82a6e7b8002b9ff1d5b7b92b5e518b2"
+  version "2.8.3"
+  sha256 arm:   "3337917c11fe85d91d7569215a5d3dac07ca3ff60fe0c896e38e638bca2fbf85",
+         intel: "17fd35a55ba62a9f5277e58414724ba520638a2d918960175419f34b5e35b045"
 
   url "https://github.com/marswaveai/ColaMD/releases/download/v#{version}/ColaMD-#{version}-#{arch}.dmg"
   name "ColaMD"
