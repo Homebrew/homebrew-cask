@@ -1,6 +1,6 @@
 cask "bloopemail" do
-  version "1.7.78"
-  sha256 "24a53cb6597857a0c27b9396815d27272231ce5224f4564507ee1227eab12196"
+  version "1.7.79"
+  sha256 "affb2b61d7933a0e0c3086d0203f30970f48a5c4cc8ceca271da1003f84e9757"
 
   url "https://25aickwyk13jptn2.public.blob.vercel-storage.com/releases/Bloop.email-#{version}.zip"
   name "Bloop.email"
