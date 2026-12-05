@@ -3,11 +3,11 @@ cask "altair-graphql-client" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "8.5.11"
-  sha256 arm:          "d74cf19dee99c46cceede89e5165011362e2eef17f1cb0000c1b52f8eff317a0",
-         intel:        "520ddbe1c32634c54c787f48b4401047c4ad0eeceda20b40736db780df33113a",
-         arm64_linux:  "8dce62ca484d9c54109c094abff47febbc9913b4d7c0614d75a519dcd13bde20",
-         x86_64_linux: "591025b2b0dcc3fc4dc1b16f115bd1fc4ad96b86b29df8fc74144c11536b23bf"
+  version "8.5.12"
+  sha256 arm:          "505d135ece5145204edf0bfa972ae22ea96e28d4551d02bbc42d8c0212876c07",
+         intel:        "8800f5ad5d2e90eb197764b5d9ac34c380a86fffcf0127113a7238b33206ccf5",
+         arm64_linux:  "4adc511fe061171640b996eba5e6a5ce38f76750e410b8826b0316fd9b2f82d7",
+         x86_64_linux: "da1d3efcb2822ca0e7772387eb6155265378114604d7bfedb97eb502d950e5c5"
 
   on_macos do
     depends_on macos: :monterey
