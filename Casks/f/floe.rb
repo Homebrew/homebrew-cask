@@ -16,10 +16,11 @@ cask "floe" do
 
   zap trash: [
     "~/Library/Application Support/Floe",
+    "~/Library/Caches/Floe",
     "~/Library/HTTPStorages/com.thaw.floe",
     "~/Library/HTTPStorages/Floe",
     "~/Library/HTTPStorages/org.thaw.floe",
-    "~/Library/Preferences/Floe.plist",
+    "~/Library/Preferences/org.thaw.floe.plist",
     "~/Library/WebKit/org.thaw.floe",
   ]
 end
