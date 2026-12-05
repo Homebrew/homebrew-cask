@@ -22,9 +22,10 @@ cask "syncthing-app" do
   uninstall quit: "com.github.xor-gate.syncthing-macosx"
 
   zap trash: [
-    "~/Library/Application Support/Syncthing-macOS",
+    "~/Library/Application Support/Syncthing*",
     "~/Library/Caches/com.github.xor-gate.syncthing-macosx",
     "~/Library/Cookies/com.github.xor-gate.syncthing-macosx.binarycookies",
+    "~/Library/HTTPStorages/com.github.xor-gate.syncthing-macosx",
     "~/Library/Preferences/com.github.xor-gate.syncthing-macosx.plist",
   ]
 end
