@@ -1,6 +1,6 @@
 cask "xmplify" do
-  version "1.11.11"
-  sha256 "ed2bbb1f77bf83fd64f209ad487495cb03c05d7f61512e40e2e6b98dc93910ee"
+  version "1.11.12"
+  sha256 "eab7ffdf4b7841a93b451c70c27b6963573cb64d38fcd31a1316ba4db0893b82"
 
   url "https://xmplifyapp.com/releases/Xmplify-#{version}.dmg"
   name "Xmplify"
@@ -12,7 +12,7 @@ cask "xmplify" do
     strategy :sparkle
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Xmplify.app"
 
