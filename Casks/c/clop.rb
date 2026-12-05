@@ -1,6 +1,6 @@
 cask "clop" do
-  version "3.8.3"
-  sha256 "b0f0d54a0eb62550fd2bffb20b4bb4b3d685d2a6183098df9afdb6df6ba672d1"
+  version "3.8.4"
+  sha256 "d5835d549bc1d890b930ac414efb8ea1a08296e43e9baab9a114a9a0dd9f8b27"
 
   url "https://files.lowtechguys.com/releases/Clop-#{version}.dmg"
   name "Clop"
