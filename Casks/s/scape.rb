@@ -21,6 +21,7 @@ cask "scape" do
   app "Scape.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.todesktop.250714ze0s6yf.sfl*",
     "~/Library/Application Support/Scape",
     "~/Library/Caches/scape-desktop-updater",
     "~/Library/Logs/Scape",
