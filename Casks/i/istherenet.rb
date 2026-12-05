@@ -1,6 +1,6 @@
 cask "istherenet" do
-  version "1.7.1"
-  sha256 "dd2febaa9a8991e252153b4114921746947cb2c5b5a673ec4e285427837ceb4c"
+  version "1.7.3"
+  sha256 "2ea37b232fa894cc6ef7542ccb580b308160f15bb150e757ad65d637412c3267"
 
   url "https://files.lowtechguys.com/releases/IsThereNet-#{version}.dmg"
   name "IsThereNet"
@@ -15,7 +15,7 @@ cask "istherenet" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "IsThereNet.app"
 
