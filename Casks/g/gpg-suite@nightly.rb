@@ -1,6 +1,6 @@
 cask "gpg-suite@nightly" do
-  version "3633n"
-  sha256 "16fa6c1dfa6b440e900632618a6ebaac7d974c3faed3a0e14ce3d1ee6826c9c5"
+  version "3638n"
+  sha256 "fd060317a679dbc37a963f6f87fef9ea3176b9e90132a35a7c0e889cd670c961"
 
   url "https://releases.gpgtools.org/nightlies/GPG_Suite-#{version}.dmg"
   name "GPG Suite Nightly"
