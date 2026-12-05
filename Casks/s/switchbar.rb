@@ -1,6 +1,6 @@
 cask "switchbar" do
-  version "34.5.0"
-  sha256 "faf2f25832afcd5e9937376424f38a930d22713510e73374177fb154a67acab1"
+  version "35.2.0"
+  sha256 "64cc8e2887ed29121efda4cb269784e05131b4137e2fa36db3873bdce730edd4"
 
   url "https://cdn-2.webcatalog.io/switchbar/Switchbar-#{version}-universal.dmg"
   name "Switchbar"
