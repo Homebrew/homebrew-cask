@@ -33,6 +33,7 @@ cask "productive" do
   app "Productive.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/io.productive.sfl*",
     "~/Library/Application Support/productive",
     "~/Library/Caches/io.productive",
     "~/Library/Caches/io.productive.ShipIt",
