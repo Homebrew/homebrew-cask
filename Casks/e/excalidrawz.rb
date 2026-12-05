@@ -1,6 +1,6 @@
 cask "excalidrawz" do
-  version "2.5.1"
-  sha256 "290cbaf9226c94728a6e2d71d201c0e9b0be48d06186dce2c744220aebabeb63"
+  version "3.0.1"
+  sha256 "15d40d27cc0f7e354de3079afb9c07010e43ca2168b22d4f0452d73b0865b075"
 
   url "https://github.com/chocoford/ExcalidrawZ/releases/download/v#{version.csv.first}/ExcalidrawZ.#{version}.dmg"
   name "ExcalidrawZ"
