@@ -1,6 +1,6 @@
 cask "easydict" do
-  version "2.26.0"
-  sha256 "b88e29e8ffb62ecad2159964e2b2c06150c522c1de34f41c62faadd750d5715e"
+  version "2.27.0"
+  sha256 "af770491554485dec81d66b5438c4170b36038e787105837c49abfcecc792c57"
 
   url "https://github.com/tisfeng/Easydict/releases/download/#{version}/Easydict.dmg"
   name "Easydict"
