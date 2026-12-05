@@ -1,9 +1,9 @@
 cask "picgo" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.0.4"
-  sha256 arm:   "11c06eb99255279238f794a89c63ef9d57f7051c1ffdb31f2b7e6b903902da74",
-         intel: "30893c9a1d76de348baf149ca2fe15136e33f18a4d304e6129218c3ac4206f46"
+  version "3.0.5"
+  sha256 arm:   "a98a87a9fb2a6d52c981ab9c70e0dedf87d711289d2fa040676231e13b2bdf6e",
+         intel: "8d25999fa88e73c750800d2e2926b16e45e5f4a07e39e55b3996518b8dfc981d"
 
   url "https://github.com/Molunerfinn/PicGo/releases/download/v#{version}/PicGo-#{version}-#{arch}.dmg"
   name "PicGo"
