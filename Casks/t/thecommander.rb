@@ -1,6 +1,6 @@
 cask "thecommander" do
-  version "1.13.1"
-  sha256 "ddd754c3fc2510deb1d1ac151f960ea68d8377a5eb39c16a23bc3c6fdd37149e"
+  version "1.14.0"
+  sha256 "e4a8adf0abcc6e27e68290cec035c1dcc39f13f6ca62a07f3e41bcd8a68be82b"
 
   url "https://die-gutbrods.de/thecommander/updates/TheCommander-#{version}.dmg"
   name "TheCommander"
