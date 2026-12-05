@@ -1,6 +1,6 @@
 cask "rstudio@daily" do
-  version "2026.12.0-daily-283"
-  sha256 "82b0ccc2a2e5025ddaeaee9430d07d0fdc85be44b2c33f9e9d5945508656fb50"
+  version "2026.12.0-290"
+  sha256 "93a24b77225663e53ece164c94fe737e8f949785fb2c9421514443b8782a971a"
 
   url "https://rstudio-ide-build.s3.amazonaws.com/electron/macos/RStudio-#{version}.dmg"
   name "RStudio Daily"
