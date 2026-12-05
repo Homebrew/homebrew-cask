@@ -1,6 +1,6 @@
 cask "font-libron" do
-  version "0.32"
-  sha256 "41686314e349fd80326149b9d7d791ffb7cb547a5e8356dae819831b47b1fd9f"
+  version "0.33"
+  sha256 "ba1d39c9446804acf4ddca95fb6b0a1580b92bad65f3a06552429ed53f458ac4"
 
   url "https://github.com/nicoverbruggen/libron/releases/download/v#{version}/Libron.zip"
   name "Libron"
