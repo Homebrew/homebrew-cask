@@ -1,7 +1,7 @@
 cask "incy" do
   arch arm: "arm64", intel: "intel"
 
-  version "3.9.1"
+  version "3.9.5"
   sha256 :no_check # required as upstream package is updated in-place
 
   url "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v#{version}/incy-macos-#{arch}.dmg"
@@ -19,7 +19,7 @@ cask "incy" do
 
   depends_on macos: :ventura
 
-  app "incy.app"
+  app "INCY.app"
 
   uninstall quit:   "llc.itdev.incy",
             delete: [
