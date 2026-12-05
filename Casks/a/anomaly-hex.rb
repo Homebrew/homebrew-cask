@@ -1,6 +1,6 @@
 cask "anomaly-hex" do
-  version "3.6.0"
-  sha256 "b24d1d819291c26944532a0c6ae7efc0d402e32122a3e7f093ec86d6e92ad0d5"
+  version "3.6.1"
+  sha256 "569fc3d07e963dbd3035a42237725d466b12e03a6769ba0955c325924db41998"
 
   url "https://github.com/anomalyco/hex/releases/download/v#{version}/hex-#{version}-macos-arm64.dmg"
   name "Hex"
