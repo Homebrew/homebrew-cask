@@ -1,6 +1,6 @@
 cask "busycal" do
-  version "2026.4.8,2026-12-05-07-26-38"
-  sha256 "26dae79964f4957641d5429ec53f26b6b0bc091a2316840a9687eabea2291d53"
+  version "2026.4.8,2026-12-05-17-04-28"
+  sha256 "4e7ed3054baefcdf3d9c784fa6a19dd09063c7edcdb6a3e41409dfd3d9d52dcd"
 
   url "https://downloads.busymac.com/bcl-#{version.csv.first}-#{version.csv.second}.zip"
   name "BusyCal"
