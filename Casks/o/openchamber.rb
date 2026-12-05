@@ -18,6 +18,7 @@ cask "openchamber" do
       "~/.config/openchamber",
       "~/Library/Application Support/ai.opencode.openchamber",
       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/dev.openchamber.desktop.sfl*",
+      "~/Library/Application Support/dev.openchamber.desktop",
       "~/Library/Application Support/OpenChamber",
       "~/Library/Caches/ai.opencode.openchamber",
       "~/Library/Logs/OpenChamber",
