@@ -7,12 +7,12 @@ cask "cra" do
 
   url "https://github.com/VictorKildahl/cra/releases/download/v#{version}/Cra#{arch}.dmg"
   name "Cra"
-  desc "Open-source browser with Arc's spaces, pinned tabs and shortcuts"
+  desc "Chromium-based web browser"
   homepage "https://crabrowser.app/"
 
   livecheck do
     url :url
-    strategy :github_latest
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
   auto_updates true
