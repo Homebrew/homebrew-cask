@@ -2,7 +2,7 @@ cask "comet" do
   arch arm: "arm64", intel: "x64"
   update_arch = on_arch_conditional arm: "arm64", intel: "x86_64"
 
-  version "158.0.8127.280"
+  version "158.0.8127.331"
   sha256 :no_check
 
   url "https://www.perplexity.ai/rest/browser/download?channel=stable&platform=mac_#{arch}"
