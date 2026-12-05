@@ -1,6 +1,6 @@
 cask "firezone" do
-  version "1.5.24"
-  sha256 "7e9ac7c3c757e057aebc66ea506235d11da9d77a31bff170f012c2eea9c83dc3"
+  version "1.5.25"
+  sha256 "51541ad71caf005da81db48145449556ed231aa6097be8bdd8496eb6074b1328"
 
   url "https://github.com/firezone/firezone/releases/download/apple-client-#{version}/firezone-macos-client-#{version}.dmg"
   name "Firezone"
