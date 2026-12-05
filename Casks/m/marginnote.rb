@@ -1,6 +1,6 @@
 cask "marginnote" do
-  version "5.0.3"
-  sha256 "72bd7b7c96d095b43a16c23f5dd038e22bca2af79ed9077ddf11ae94de92b632"
+  version "5.0.4"
+  sha256 "582ce0ca83d46e9ba814cd0548052ccc0e75110b45fea4a64f196cc425c35222"
 
   url "https://dist.marginnote.cn/MarginNote#{version}.dmg"
   name "MarginNote"
