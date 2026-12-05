@@ -1,6 +1,6 @@
 cask "webcatalog" do
-  version "82.7.0"
-  sha256 "9c9b4bfa209ec66ab3622b20c9a044595a03ee9cf0c1eea7839bec9b4b573c84"
+  version "83.2.0"
+  sha256 "a8fcf20ac56b2b429a47c9628a883ea4f8212904174c34ba0ebdce332affb5bf"
 
   url "https://cdn-2.webcatalog.io/webcatalog/WebCatalog-#{version}-universal.dmg"
   name "WebCatalog"
