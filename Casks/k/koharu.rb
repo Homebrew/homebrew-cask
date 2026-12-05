@@ -1,8 +1,8 @@
 cask "koharu" do
-  version "0.112.0"
-  sha256 "a198d66742741b1efc0bd7758b181f116f6524064d82f7d32e44cc0c57870371"
+  version "0.116.2"
+  sha256 "372992d4b8176d988c4b8cf4a7189ce59627bf758f474c845813ba707a4940e1"
 
-  url "https://github.com/mayocream/koharu/releases/download/#{version}/koharu_#{version}_aarch64.dmg"
+  url "https://github.com/koharu-rs/koharu/releases/download/#{version}/Koharu_#{version}_aarch64.dmg"
   name "Koharu"
   desc "ML-powered manga translator"
   homepage "https://koharu.rs/"
@@ -15,7 +15,7 @@ cask "koharu" do
   depends_on arch: :arm64
   depends_on :macos
 
-  app "koharu.app"
+  app "Koharu.app"
 
   uninstall quit: "Koharu"
 
