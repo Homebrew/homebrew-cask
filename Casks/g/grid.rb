@@ -1,6 +1,6 @@
 cask "grid" do
-  version "1.4"
-  sha256 "46f415795003460d5da018aaaeb72317d3c6b654ebdde33c1556e6e8659f0cdc"
+  version "2.0"
+  sha256 "2ab676c9577184c12051dc999e05fb9829743412c6b42f5755463f8045aa8532"
 
   url "https://macgrid.app/download/Grid-#{version}.dmg"
   name "Grid"
@@ -12,7 +12,7 @@ cask "grid" do
     strategy :sparkle, &:short_version
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Grid.app"
 
