@@ -1,9 +1,9 @@
 cask "distill-web-monitor" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.3.3-beta"
-  sha256 arm:   "402150ddee2d6448302582f55517d72a2ba4b58e087a63057e5c9db31bc8d90a",
-         intel: "981f8751d91a0e7defaa1353cb26c11130f599437a09f14d675f658cdf50601c"
+  version "4.3.4-beta"
+  sha256 arm:   "d8d685a6310b5b587ed34a9d1c46f34e8ffb90b566b4f5f9944da1f02f52dc3e",
+         intel: "2c56b3217454a16d3853f2c23c84a28c48f7b86f6be68259d341bb139d7f25a3"
 
   url "https://dev-distill-releases.s3.us-east-2.amazonaws.com/web-monitor/beta/#{version.sub("-beta", "")}/Distill%20Web%20Monitor-darwin-#{arch}-#{version}.zip"
   name "Distill Web Monitor"
