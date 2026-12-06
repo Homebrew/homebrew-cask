@@ -2,10 +2,10 @@ cask "biscuit" do
   arch arm: "-arm64"
   url_end = on_system_conditional macos: "#{arch}.dmg", linux: ".AppImage"
 
-  version "2.2.12"
-  sha256 arm:          "d6764005c644afea607e51cd28893e9c34d7ce0a76e20e9045296e5d7cb9e993",
-         intel:        "b49dacee9a71378b37941eec367969c7cf42f37e44cc45de9a94e3e4c109030c",
-         x86_64_linux: "c0541e2845f1c844d34da4bf23de96322090300f73a02ff6be762b292f16f5db"
+  version "2.2.13"
+  sha256 arm:          "d2294c2ba607aab1389d9e6df8d8495f25f6b4f7065c0dd5117ad5511a305d83",
+         intel:        "2563d7b81871517ad041f62651b957c86f02d6acc7b68912eeadea928b5409cb",
+         x86_64_linux: "e4c7d556016ed577216ade14cdf78b6ac3ec3655c1ad4173aee59eb04ffda9d4"
 
   on_macos do
     depends_on macos: :ventura
