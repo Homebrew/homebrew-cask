@@ -1,6 +1,6 @@
 cask "meta" do
-  version "2.6.7"
-  sha256 "1a7871dfb7c6933a36c609dc742879c24df153bc0ff4d5c9b14cdd9614eeca4c"
+  version "2.7"
+  sha256 "e62e63bae026decf7d6dbf68b820bf0f1ecf17989572158af742de807577874e"
 
   url "https://www.nightbirdsevolve.com/meta/updates/bin/Meta%20#{version}.zip"
   name "Meta"
