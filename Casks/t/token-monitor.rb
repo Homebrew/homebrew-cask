@@ -1,9 +1,9 @@
 cask "token-monitor" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.106.0"
-  sha256 arm:   "e695e5e9db473c05e52f815ab1aa5260fbb77514109a7aee335eb32509404b76",
-         intel: "af63be57abe0da12492e40f71696bdc07c022d1a4e21da8baa935e7301633ec5"
+  version "0.107.0"
+  sha256 arm:   "7b840c5be3ff488c5617a42d6632a69f96d583035016f17a71fe9b6a949a6cd8",
+         intel: "2bf7c0a3eab1fb3bdd117f252e36854ae04e5d403e5f4586f70dd9a86896d030"
 
   url "https://github.com/Javis603/token-monitor/releases/download/v#{version}/Token-Monitor-#{version}-#{arch}.dmg"
   name "Token Monitor"
