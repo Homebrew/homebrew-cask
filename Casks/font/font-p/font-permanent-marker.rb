@@ -4,7 +4,6 @@ cask "font-permanent-marker" do
 
   url "https://github.com/google/fonts/raw/main/apache/permanentmarker/PermanentMarker-Regular.ttf"
   name "Permanent Marker"
-  desc "Brush script typeface by Font Diner"
   homepage "https://fonts.google.com/specimen/Permanent+Marker"
 
   font "PermanentMarker-Regular.ttf"
