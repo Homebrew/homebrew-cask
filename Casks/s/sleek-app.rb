@@ -1,9 +1,9 @@
 cask "sleek-app" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.2.0"
-  sha256 arm:   "b279533d309fb07f5920f22f343e0036ed37bceed0fc8eda436dee01123c459c",
-         intel: "2bc3f9d90d5a3fc25d094409b7f5bcfe92ae00612e838d6aedce9a2399f4f2c4"
+  version "2.3.0"
+  sha256 arm:   "78d54cf1692336f160d7c14d625931e836e0a2e69f2fea2a6f0ca30771b4b88c",
+         intel: "73f8e7304d5b76384fccc24c76deab5ba972fbfdca934a968429b3d7ea7b123f"
 
   url "https://github.com/ransome1/sleek/releases/download/v#{version}/sleek-#{version}-mac-#{arch}.dmg"
   name "sleek"
