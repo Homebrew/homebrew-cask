@@ -33,6 +33,7 @@ cask "chatterfly" do
 
   zap trash: [
     "~/Library/Application Support/Chatterfly",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.tencent.chatterflypreference.sfl*",
     "~/Library/Application Support/com.tencent.ChatterflyPreference",
     "~/Library/Application Support/com.tencent.ChatterflyTaskManager",
     "~/Library/Application Support/com.tencent.inputmethod.chatterfly",
@@ -50,7 +51,9 @@ cask "chatterfly" do
     "~/Library/Preferences/com.tencent.ChatterflyPreference.plist",
     "~/Library/Preferences/com.tencent.ChatterflyTaskManager.plist",
     "~/Library/Preferences/com.tencent.inputmethod.chatterfly.plist",
+    "~/Library/Preferences/com.tencent.inputmethod.yuanbao.settings.plist",
     "~/Library/Saved Application State/com.tencent.inputmethod.chatterfly.savedState",
+    "~/Library/WebKit/com.tencent.ChatterflyPreference",
   ]
 
   caveats do
