@@ -1,9 +1,9 @@
 cask "proclaim" do
   arch arm: "-arm"
 
-  version "4.23.0.0137"
-  sha256 arm:   "63605b94f8b2be53aed92316c560a19b65ed81cc124e646c254187331dad72b0",
-         intel: "11db848daf7e72c468975d19d727d69c0947defb3d03a41f46054c3040c420de"
+  version "4.23.0.0138"
+  sha256 arm:   "99a527cce751cdc13fd4f0ce8e73cbdb019a86c444a917416cdbb8f40db9f2a2",
+         intel: "6b02cc1657c1d927ad3c388a53f7ca3a31b58353809f8e7a02a1c7c2ca54ecd3"
 
   url "https://downloads.logoscdn.com/Proclaim/Installer/#{version}/Proclaim#{arch}.dmg"
   name "Proclaim"
