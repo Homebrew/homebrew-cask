@@ -6,7 +6,6 @@ cask "font-ancizar-serif" do
       branch:    "main",
       only_path: "ofl/ancizarserif"
   name "Ancizar Serif"
-  desc "Venetian serif typeface for Latin and Greek"
   homepage "https://fonts.google.com/specimen/Ancizar+Serif"
 
   font "AncizarSerif-Italic[wght].ttf"
