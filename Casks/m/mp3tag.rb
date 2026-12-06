@@ -1,6 +1,6 @@
 cask "mp3tag" do
-  version "1.15.1"
-  sha256 "dc22d98112190623482ade341529caa26f5169420f4b6a5ec5311701cdb79ee2"
+  version "1.15.2"
+  sha256 "66ca460f83f91f215a8291482e52f89cc367bdf93bdda8cc633109dbf673f74f"
 
   url "https://updates.mp3tag.app/Mp3tag-#{version}.zip"
   name "Mp3tag"
