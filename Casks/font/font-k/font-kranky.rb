@@ -4,7 +4,6 @@ cask "font-kranky" do
 
   url "https://github.com/google/fonts/raw/main/apache/kranky/Kranky-Regular.ttf"
   name "Kranky"
-  desc "Distressed display typeface by Sideshow"
   homepage "https://fonts.google.com/specimen/Kranky"
 
   font "Kranky-Regular.ttf"
