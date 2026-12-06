@@ -21,6 +21,8 @@ cask "finbar" do
 
   zap trash: [
     "~/Library/Application Support/com.roeybiran.Finbar",
+    "~/Library/Caches/com.roeybiran.Finbar",
+    "~/Library/HTTPStorages/com.roeybiran.Finbar",
     "~/Library/Preferences/com.roeybiran.Finbar.plist",
   ]
 end
