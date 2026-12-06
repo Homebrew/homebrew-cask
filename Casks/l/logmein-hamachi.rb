@@ -1,27 +1,19 @@
 cask "logmein-hamachi" do
-  on_sonoma :or_older do
-    version "23000048"
-    sha256 "f7ef83b188c134194d61f0d8e4d1e6112f8300eb2b3cf19d4cdfdb045d8fa484"
+  version "2.3.0.88,23000088"
+  sha256 "892f50b3ecceb770eb9961e9b3e47ec4ddcd7f327854a03ed367673833c2cb82"
 
-    livecheck do
-      url :homepage
-      regex(%r{macVersionHighSierra\s*=\s*["'][^"']*?/osx[._-]v?(\d+(?:\.\d+)*)/LogMeInHamachi\.zip}i)
-    end
-  end
-  on_sequoia :or_newer do
-    version "23000049"
-    sha256 "f479ebba6f4a166fe26d78ba47de64fd27f8008d407de2b66cd61e6c64d633e5"
-
-    livecheck do
-      url :homepage
-      regex(%r{macVersionSequoia\s*=\s*["'][^"']*?/osx[._-]v?(\d+(?:\.\d+)*)/LogMeInHamachi\.zip}i)
-    end
-  end
-
-  url "https://vpn.net/installers/osx_#{version}/LogMeInHamachi.zip"
+  url "https://update-cdn.logmein.com/Hamachi/osx_#{version.csv.second}/LogMeInHamachi-#{version.csv.first}.dmg"
   name "LogMeIn Hamachi"
   desc "Hosted VPN service that lets you securely extend LAN-like networks"
   homepage "https://vpn.net/"
+
+  livecheck do
+    url "https://secure.logmein.com/versioncheck_hamachi.asp?os=osx&majorosver=15"
+    regex(%r{/osx[._-](\d+)/LogMeInHamachi[._-]v?(\d+(?:\.\d+)+)\.dmg}i)
+    strategy :page_match do |page, regex|
+      page.scan(regex).map { |match| "#{match[1]},#{match[0]}" }
+    end
+  end
 
   depends_on :macos
 
