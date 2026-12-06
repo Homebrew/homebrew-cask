@@ -26,6 +26,7 @@ cask "grid" do
     "~/Library/Application Support/Grid",
     "~/Library/Caches/app.macgrid.Grid",
     "~/Library/Containers/app.macgrid.GridLaunchAtLogin",
+    "~/Library/HTTPStorages/app.macgrid.Grid*",
     "~/Library/Preferences/app.macgrid.Grid.plist",
   ]
 end
