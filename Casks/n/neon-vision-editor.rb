@@ -1,6 +1,6 @@
 cask "neon-vision-editor" do
-  version "2.3.1"
-  sha256 "a34d6c35b4025ffabb25d53a1d37ada4dfc6c106311b9a750b14251123d1fdad"
+  version "2.3.2"
+  sha256 "bc9ebcd5b076a4daf2a9e54fca0904d792affada73ad80aed8aaee4b8e608f3e"
 
   url "https://github.com/h3pdesign/Neon-Vision-Editor/releases/download/v#{version}/Neon.Vision.Editor.app.zip"
   name "Neon Vision Editor"
