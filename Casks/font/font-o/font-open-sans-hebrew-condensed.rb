@@ -6,7 +6,6 @@ cask "font-open-sans-hebrew-condensed" do
       branch:    "main",
       only_path: "apache/opensanshebrewcondensed"
   name "Open Sans Hebrew Condensed"
-  desc "Condensed humanist sans serif for Hebrew and Latin"
   homepage "https://fonts.google.com/earlyaccess"
 
   font "OpenSansHebrewCondensed-Bold.ttf"
