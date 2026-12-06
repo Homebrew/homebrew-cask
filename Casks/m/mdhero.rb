@@ -2,10 +2,10 @@ cask "mdhero" do
   arch arm: "aarch64", intel: "amd64"
   os macos: "dmg", linux: "AppImage"
 
-  version "0.2.11"
-  sha256 arm:          "63cd2e13c3069ff25173e6283bd5ed26392fcea2293f15184c41a43f647eb1af",
-         arm64_linux:  "8d975ceb7f2bc295b0f15a81cf1247117a5eacdf4c7f7f4f669876c268d43288",
-         x86_64_linux: "50a2ab81688ce9beb4f84c826122b4cd79f4ebbeee4bac5b036b900392942f21"
+  version "0.2.12"
+  sha256 arm:          "7478767ea4f0e4a62e90e4005fba1ef8debdbc23edb6f9af9081bd55f9e539d5",
+         arm64_linux:  "4d31e5461fafc910deb2eb893a99397b406b7313f3f8bfc20e659bbf41904de6",
+         x86_64_linux: "b4140c145bbf11818f20f4dc3702e510409701890ca85e794d3b9a2e4cee78ff"
 
   on_macos do
     depends_on arch: :arm64
