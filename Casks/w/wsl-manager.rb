@@ -1,6 +1,6 @@
 cask "wsl-manager" do
-  version "2.7.0"
-  sha256 "9d6cb42bc28898807a7d9ba6327e79bf054c925a1bd0457d11a24e8a88ccaa55"
+  version "2.8.0"
+  sha256 "1c0968f773ec3bf1966da6493d83c43b40ff6504cbef21f00228ac2b592e3dc7"
 
   url "https://github.com/bostrot/wsl2-distro-manager/releases/download/v#{version}/wsl2-distro-manager-v#{version}-macos.dmg"
   name "WSL Manager"
