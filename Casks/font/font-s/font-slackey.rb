@@ -4,7 +4,6 @@ cask "font-slackey" do
 
   url "https://github.com/google/fonts/raw/main/apache/slackey/Slackey-Regular.ttf"
   name "Slackey"
-  desc "Display typeface by Sideshow"
   homepage "https://fonts.google.com/specimen/Slackey"
 
   font "Slackey-Regular.ttf"
