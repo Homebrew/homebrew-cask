@@ -1,6 +1,6 @@
 cask "vmlx" do
-  version "1.6.90"
-  sha256 "ac44a0d45ed72f25e612a71a981b73e0ac91e73f04d48f028fb1449230fad514"
+  version "1.6.91"
+  sha256 "0038ce1899cd3b3373024c71278b1f895845d7c05a0eeff84c27338c73765940"
 
   url "https://github.com/jjang-ai/mlxstudio/releases/download/v#{version}/vMLX-#{version}-sequoia-arm64.dmg"
   name "vMLX"
