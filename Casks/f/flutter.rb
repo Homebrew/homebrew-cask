@@ -3,10 +3,10 @@ cask "flutter" do
   os macos: "macos", linux: "linux"
   archive_format = on_system_conditional macos: "zip", linux: "tar.xz"
 
-  version "3.50.1"
-  sha256 arm:          "872883d49965e0cc1d8e477d2d87f2f45930d13f94b34889e53783586f04c715",
-         intel:        "5c3d3bbabc8edd58eb98605047c59c31a82895cfe7d119318d0f62cdbd5d47ed",
-         x86_64_linux: "4ad17fc8462fbcef2ba19ff4a78c0a16b7147fde1add8578e267ea62cdb92678"
+  version "3.50.2"
+  sha256 arm:          "b68ccf5b6632f71ab0c8c7071e9e5017880933a311c164a51c7d03719f7d9578",
+         intel:        "8f88d13c530affd56b358f0ca81468e44c58c9ce74bfc5c1e691766a994227cb",
+         x86_64_linux: "7a625ddf6a3370342e36e9a8b81092150f02455457ba81a17286e1ad0fd71462"
 
   on_macos do
     suite "flutter", target: "#{HOMEBREW_PREFIX}/share/flutter"
