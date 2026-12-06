@@ -9,12 +9,9 @@ cask "realtek-rtl815x-ethernet" do
 
   livecheck do
     url :homepage
-    regex(%r{MAC\s*OS[^<]*\(Apple ARM\)</td>\s*<td>\s*v?(\d+(?:\.\d+)+)}i)
+    regex(%r{MAC\s*OS[^<]*\(Apple ARM\)[^<]*</td>\s*<td>\s*v?(\d+(?:\.\d+)+)}i)
   end
 
-  # Download page advertises Apple ARM. Both executables are universal,
-  # but Intel compatibility is not confirmed.
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   pkg "RTL815xEthernetInstaller_v#{version.no_dots}.pkg"
