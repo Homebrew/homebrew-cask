@@ -1,9 +1,9 @@
 cask "luxury-yacht" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.12.0"
-  sha256 arm:   "001df54abc1638e7e83895e0e4791481071d7d2bda89a28f0187a0d38eec3604",
-         intel: "5a56837b4a2b62d3c0c2528ce57a893911d71320b94299d3efaefbccbea94b6d"
+  version "2.12.1"
+  sha256 arm:   "452b3824e6c15ff8269eb6994f91a133c9b4a1c1ba5df8e97a8beaf234d49e42",
+         intel: "39ecc47f0f792da5e606a15a3f8b3f938212ac86b60da24960f907bf80d3dea7"
 
   url "https://github.com/luxury-yacht/app/releases/download/v#{version}/luxury-yacht-v#{version}-macos-#{arch}.dmg"
   name "Luxury Yacht"
