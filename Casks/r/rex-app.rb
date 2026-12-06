@@ -23,15 +23,15 @@ cask "rex-app" do
   binary "#{appdir}/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS/rex"
   generate_completions_from_executable "#{HOMEBREW_PREFIX}/bin/rex", "completion"
 
-  uninstall launchctl: "com.superlogical.rex.server.*",
-            quit:      "com.superlogical.rex"
+  uninstall quit: "com.superlogical.rex"
 
-  zap trash: [
-    "~/.config/rex",
-    "~/Library/Application Support/com.superlogical.rex",
-    "~/Library/Application Support/rex",
-    "~/Library/Caches/com.superlogical.rex",
-    "~/Library/HTTPStorages/com.superlogical.rex",
-    "~/Library/Preferences/com.superlogical.rex.plist",
-  ]
+  zap launchctl: "com.superlogical.rex.server.*",
+      trash:     [
+        "~/.config/rex",
+        "~/Library/Application Support/com.superlogical.rex",
+        "~/Library/Application Support/rex",
+        "~/Library/Caches/com.superlogical.rex",
+        "~/Library/HTTPStorages/com.superlogical.rex",
+        "~/Library/Preferences/com.superlogical.rex.plist",
+      ]
 end
