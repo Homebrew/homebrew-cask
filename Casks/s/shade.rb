@@ -2,9 +2,9 @@ cask "shade" do
   arch arm: "-arm64"
   livecheck_arch = on_arch_conditional arm: "arm64", intel: "x64"
 
-  version "2.3.27"
-  sha256 arm:   "262b5dd225791d1b84cb742d89f29e9a5bb18d0a231c781aadf77d1ec6e2e0d5",
-         intel: "0515c4ebdefc89ba2e92bb41f66d095d077628046042ae065d46d76968628d3b"
+  version "2.3.29"
+  sha256 arm:   "04fb6ea080a86d237afc4563bc1a706e9246635b54f47885b8699391719fecb3",
+         intel: "78639813bd3c1e3f130aefe122c6eb79c1100ff3b07780617ba3b85f61f71c38"
 
   url "https://storage.googleapis.com/v2-public.shade.inc/releases/stable/mac/Shade-#{version}#{arch}.pkg"
   name "Shade"
