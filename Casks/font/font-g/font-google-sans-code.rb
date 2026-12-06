@@ -6,7 +6,6 @@ cask "font-google-sans-code" do
       branch:    "main",
       only_path: "ofl/googlesanscode"
   name "Google Sans Code"
-  desc "Monospaced typeface designed for writing and reading code"
   homepage "https://fonts.google.com/specimen/Google+Sans+Code"
 
   font "GoogleSansCode-Italic[wght].ttf"
