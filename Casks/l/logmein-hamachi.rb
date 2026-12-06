@@ -1,27 +1,18 @@
 cask "logmein-hamachi" do
-  on_sonoma :or_older do
-    version "23000048"
-    sha256 "f7ef83b188c134194d61f0d8e4d1e6112f8300eb2b3cf19d4cdfdb045d8fa484"
+  version "2.3.0.82"
+  sha256 :no_check
 
-    livecheck do
-      url :homepage
-      regex(%r{macVersionHighSierra\s*=\s*["'][^"']*?/osx[._-]v?(\d+(?:\.\d+)*)/LogMeInHamachi\.zip}i)
-    end
-  end
-  on_sequoia :or_newer do
-    version "23000049"
-    sha256 "f479ebba6f4a166fe26d78ba47de64fd27f8008d407de2b66cd61e6c64d633e5"
-
-    livecheck do
-      url :homepage
-      regex(%r{macVersionSequoia\s*=\s*["'][^"']*?/osx[._-]v?(\d+(?:\.\d+)*)/LogMeInHamachi\.zip}i)
-    end
-  end
-
-  url "https://vpn.net/installers/osx_#{version}/LogMeInHamachi.zip"
+  url "https://secure.logmein.com/LogMeInHamachi.zip"
   name "LogMeIn Hamachi"
   desc "Hosted VPN service that lets you securely extend LAN-like networks"
   homepage "https://vpn.net/"
+
+  livecheck do
+    url :url
+    strategy :extract_plist do |items|
+      items["com.logmein.hamachiinstaller"]&.version
+    end
+  end
 
   depends_on :macos
 
