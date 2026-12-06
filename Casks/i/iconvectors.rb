@@ -1,6 +1,6 @@
 cask "iconvectors" do
-  version "2.30"
-  sha256 "8f7be8fac634fcd95e0cdfcce114c111f2ccd807d2f78fd48d97b13e537946e3"
+  version "2.30.1"
+  sha256 "512e9fa2b5a3bc252f10800b3796a0cea800d8e9760699a96e92c242b5f7e2be"
 
   url "https://www.axialis.com/downloads/Axialis-IconVectors-#{version.dots_to_hyphens}.dmg"
   name "Axialis IconVectors"
@@ -9,10 +9,11 @@ cask "iconvectors" do
 
   livecheck do
     url "https://www.axialis.com/iconvectors/updates/macos/appcast.xml"
-    strategy :sparkle, &:short_version
+    strategy :sparkle, &:version
   end
 
   auto_updates true
+  depends_on :macos
 
   pkg "Install Axialis IconVectors.pkg"
 
