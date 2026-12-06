@@ -2,10 +2,10 @@ cask "openrct2" do
   # NOTE: "2" is not a version number, but an intrinsic part of the product name
   os macos: "macos-universal.zip", linux: "linux-x86_64.AppImage"
 
-  version "0.5.7"
-  sha256 arm:          "fd71e17c8ee5e8bd5887e2b1e269d7bdd0c7cee056997cdc6b55813ed395fed3",
-         intel:        "fd71e17c8ee5e8bd5887e2b1e269d7bdd0c7cee056997cdc6b55813ed395fed3",
-         x86_64_linux: "d02ecb52d946d1e5f00db53a164fadbd41bbb8636f6f5cdddb44d954a3bcdb64"
+  version "0.5.8"
+  sha256 arm:          "c453d708c6c6c5306a0e5ad48bb87846de36c37643037cd0a4c41e96273d6401",
+         intel:        "c453d708c6c6c5306a0e5ad48bb87846de36c37643037cd0a4c41e96273d6401",
+         x86_64_linux: "a9ce1c440fd80e13465148dab659fea23153542afade29780b7394c19381e2ef"
 
   on_macos do
     disable! date: "2026-09-01", because: :fails_gatekeeper_check
