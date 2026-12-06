@@ -2,13 +2,13 @@ cask "finbar" do
   version "1.22"
   sha256 "d5cad0638817288b363158d174b3158f6d6e64b94640fc0af08cb2bf2a687cbf"
 
-  url "https://roeybiran.com/apps/finbar/Finbar%20#{version}.dmg"
+  url "https://www.finbarapp.com/Finbar%20#{version}.dmg"
   name "Finbar"
   desc "Menu bar searching utility"
-  homepage "https://roeybiran.com/apps/finbar/"
+  homepage "https://www.finbarapp.com/"
 
   livecheck do
-    url "https://roeybiran.com/apps/finbar/appcast.xml"
+    url "https://www.finbarapp.com/appcast.xml"
     strategy :sparkle, &:short_version
   end
 
