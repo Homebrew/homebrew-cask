@@ -1,9 +1,9 @@
 cask "universal-media-server" do
   arch arm: "arm", intel: "x86_64"
 
-  version "15.9.0"
-  sha256 arm:   "6dea92550757479bc71642690ce3674fdf382f805f98496f7135df791b0fa6c9",
-         intel: "10f467173e60dfd4ba79ab4f1c2ab16c4d196a04e8c43b66b38e7811aa98ac56"
+  version "15.10.0"
+  sha256 arm:   "2e4ec66cff2fe49fa608a0b6b3bc8b4683ac4fb5ea247b657c599cea8fb73839",
+         intel: "4d730b05d74edb03b7aacf1db7987d21f506406ec3ba0d5ecd90a59409b88a07"
 
   url "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/#{version}/UMS-macOS-#{version}-#{arch}.dmg"
   name "Universal Media Server"
