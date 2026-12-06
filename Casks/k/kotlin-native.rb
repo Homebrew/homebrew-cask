@@ -1,9 +1,8 @@
 cask "kotlin-native" do
-  arch arm: "aarch64", intel: "x86_64"
+  arch arm: "aarch64"
 
-  version "2.4.21"
-  sha256 arm:   "bf4edb526d91e17d0862102f69250525d788e79011f86c2c64362749adf260ae",
-         intel: "741799f163ad240f7fe54fae5334490c5a8a8fca9b9e9d39495db497b4f1763c"
+  version "2.5.0"
+  sha256 arm: "70c5e9fd067b3f687ab9f176842b353972cbd675945cf2ed4a1f298c21112d19"
 
   url "https://github.com/JetBrains/kotlin/releases/download/v#{version}/kotlin-native-prebuilt-macos-#{arch}-#{version}.tar.gz"
   name "Kotlin Native"
