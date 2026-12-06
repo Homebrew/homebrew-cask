@@ -2,17 +2,21 @@ cask "responsively" do
   arch arm: "-arm64"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.18.0"
-  sha256 arm:          "870ef97ae7b23758411841f0c35058ddd36ba2dce51b1f8a48063664dc12d92b",
-         intel:        "580a2f680bf438456901d5664ddea08bc3291c3ce0ded67ce64234444c1c9f6b",
-         arm64_linux:  "6084fce99110c9942d574f7064585ee96f4233d6115cc829be8dcc89a53a4849",
-         x86_64_linux: "1711a5b7d0267bade9c04a7eeb1d962ce9515484dbfd054a86bff7e262823ba7"
+  version "2.0.0"
+  sha256 arm:          "1c8b3d6a423effbb2a2eb0e2a342da5bad9f309632df40c46e557c76933fab1e",
+         intel:        "a8391bebede07f79f33529e3830ca847b5b6affcb6f15511ec889ce17a85601b",
+         arm64_linux:  "3fdb6bd2cb0065ac330ad651bb97fd11e81b46c40386f3650aeedcf1f94c4210",
+         x86_64_linux: "69a99499a3892f795c90ee1fb9e660f3d7c9c0381177c7cb612cf7e7ff6d156f"
 
   on_macos do
+    depends_on macos: :ventura
+
     app "ResponsivelyApp.app"
 
     zap trash: [
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/app.responsively.sfl*",
       "~/Library/Application Support/ResponsivelyApp",
+      "~/Library/Logs/ResponsivelyApp",
       "~/Library/Preferences/app.responsively.plist",
     ]
   end
