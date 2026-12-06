@@ -3,10 +3,10 @@ cask "neovide-app" do
   filename = on_system_conditional macos: "Neovide-#{arch}-apple-darwin.dmg",
                                    linux: "neovide.AppImage"
 
-  version "0.17.6"
-  sha256 arm:          "b751fc05c4a6953e37dfd2c20da35bd14b966686665afd7366bcf143c346b768",
-         intel:        "5fb4a3eb239eba69f09939ce01dfbd4bbbae02d89382df47cf86e94d5ff3cc96",
-         x86_64_linux: "8e6efbe243a356cbcc3e92353895aacf081502e8399497de68a5e7cb3124adb0"
+  version "0.17.7"
+  sha256 arm:          "58c48de2d87d2ee396ee119d11b14e29259d9395cd609128613ce3fc2191be84",
+         intel:        "10a2b79461e3f28fa8deffbfa11c9eb5a001c7843921f516156eb6364945f0a4",
+         x86_64_linux: "a880059e974c0d87c43efb50ef250f9b51d6802067d3a614ad29af89370a7b07"
 
   on_macos do
     depends_on macos: :monterey
