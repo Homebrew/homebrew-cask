@@ -1,6 +1,6 @@
 cask "wblock" do
-  version "3.2.3"
-  sha256 "d60bc0c7471de2eace8dacea54313606e73ebdf08aacd4b1dd614404b9416d24"
+  version "4.0.0"
+  sha256 "40d40cf79de86f38649c8f96e04cd9dd7e6f0344a4b86a25cee870da127302a7"
 
   url "https://github.com/0xCUB3/wBlock/releases/download/#{version}/wBlock-#{version}.dmg"
   name "wBlock"
