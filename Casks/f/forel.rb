@@ -1,6 +1,6 @@
 cask "forel" do
-  version "1.2.1"
-  sha256 "ceed5d8596e47a85cd7d6fb3f0d03324d6d70b55a1ba8e9805440fc360f7481b"
+  version "1.2.2"
+  sha256 "005dbf9a4c08eee19f0d55cecf144d82e80f7a6e3bedd218a1be3aee7a13ef58"
 
   url "https://github.com/lab421/forel/releases/download/v#{version}/Forel-v#{version}.dmg"
   name "Forel"
@@ -11,6 +11,8 @@ cask "forel" do
   depends_on macos: :sonoma
 
   app "Forel.app"
+
+  uninstall quit: "com.lab421.forel"
 
   zap trash: [
     "~/Library/Application Support/com.lab421.forel",
