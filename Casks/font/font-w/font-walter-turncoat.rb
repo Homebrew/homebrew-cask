@@ -4,7 +4,6 @@ cask "font-walter-turncoat" do
 
   url "https://github.com/google/fonts/raw/main/apache/walterturncoat/WalterTurncoat-Regular.ttf"
   name "Walter Turncoat"
-  desc "Informal script typeface by Sideshow"
   homepage "https://fonts.google.com/specimen/Walter+Turncoat"
 
   font "WalterTurncoat-Regular.ttf"
