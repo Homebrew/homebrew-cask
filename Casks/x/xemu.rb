@@ -1,6 +1,6 @@
 cask "xemu" do
-  version "0.8.139"
-  sha256 "9817aaa5e187a698416271a6ddc083a40d7ff5e09c3231cff32a692638c7427d"
+  version "0.8.140"
+  sha256 "7453f0af9c4d1e9dabefe2fbb2b6c25ef79b4f26231d322ab9a8335e26901985"
 
   url "https://github.com/xemu-project/xemu/releases/download/v#{version}/xemu-#{version}-macos-universal.zip"
   name "Xemu"
