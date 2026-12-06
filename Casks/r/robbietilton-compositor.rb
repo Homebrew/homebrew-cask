@@ -1,6 +1,6 @@
 cask "robbietilton-compositor" do
-  version "1.9"
-  sha256 "cd08b386f84b7c67a641c068a0c68704abdc94b4e2759660774c39970c7a7242"
+  version "1.9.1"
+  sha256 "9f40c08a04ccdcc164ce64494b9e74fc7913b7a63fe88f6db592d155fcea6e41"
 
   url "https://github.com/robbietilton/Compositor/releases/download/v#{version}/Compositor.dmg"
   name "Compositor"
