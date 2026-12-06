@@ -1,6 +1,6 @@
 cask "annotate" do
-  version "1.8.0"
-  sha256 "0c04c0f66a3c03cdff386ebc19f8c1009836352cc2ffab9e06b7b93965b054b3"
+  version "1.9.0"
+  sha256 "656758cd048738a047d68e8c3ac95d9623f14231564b1146f079dc7a963238d7"
 
   url "https://github.com/epilande/Annotate/releases/download/v#{version}/Annotate-#{version}.dmg"
   name "Annotate"
