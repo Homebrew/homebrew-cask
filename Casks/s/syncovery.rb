@@ -1,9 +1,9 @@
 cask "syncovery" do
   arch arm: "-Apple", intel: "-Intel"
 
-  version "12.11.2"
-  sha256 arm:   "7ce5b09ed91a67ccf18270f9b9938f1fb67e24ea5415f1f0748d12da0f7df349",
-         intel: "102e7ecb2b7bab17c5d2db1310f5b141c1535548990da87d675ca2ec7f730ff3"
+  version "12.11.5"
+  sha256 arm:   "2e80511842dcd7df974f8d7eb914ea48f6cbc841c35cc451e6149e59c80b3bb8",
+         intel: "6b228c5fb4fe0164e1a40e0f93e4623f99e8c30d9a7103acf8ab2eb69c2aa18c"
 
   url "https://www.syncovery.com/release/SyncoveryMac#{version}#{arch}.dmg"
   name "Syncovery"
