@@ -21,10 +21,12 @@ cask "vorssaint" do
   uninstall quit: "com.vorssaint.utils"
 
   zap trash: [
+    "~/Library/Application Scripts/com.vorssaint.utils.finder-new-file",
     "~/Library/Application Support/com.vorssaint.utils",
     "~/Library/Caches/com.vorssaint.utils",
+    "~/Library/Containers/com.vorssaint.utils.finder-new-file",
     "~/Library/HTTPStorages/com.vorssaint.utils",
-    "~/Library/Preferences/com.vorssaint.utils.plist",
+    "~/Library/Preferences/com.vorssaint.utils*.plist",
     "~/Library/Saved Application State/com.vorssaint.utils.savedState",
   ]
 end
