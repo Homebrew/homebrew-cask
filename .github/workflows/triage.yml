@@ -1,0 +1,67 @@
+name: Triage tasks
+
+on: pull_request_target
+
+concurrency:
+  group: "triage-${{ github.event.number }}"
+  cancel-in-progress: true
+
+jobs:
+  triage:
+    runs-on: ubuntu-slim
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Check commit format
+        uses: Homebrew/actions/check-commit-format@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+
+      - name: Label pull request
+        uses: Homebrew/actions/label-pull-requests@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        if: always()
+        with:
+          def: |
+            - label: cask deprecated
+              path: Casks/.+
+              content: \n  deprecate!.*\n
+
+            - label: cask disabled
+              path: Casks/.+
+              content: \n  disable!.*\n
+
+            - label: unsigned
+              path: Casks/.+
+              content: \n  (deprecate|disable)!.*:fails_gatekeeper_check\n
+
+            - label: new cask
+              status: added
+              path: Casks/.+
+              allow_any_match: true
+
+            - label: marked for removal/rejection
+              status: removed
+              path: Casks/.+
+
+            - label: documentation
+              path: (.*\.md|\.github/ISSUE_TEMPLATE/.*\.yml)
+
+            - label: bump-cask-pr
+              pr_body_content: Created with `brew bump-cask-pr`
+
+            - label: missing description
+              path: Casks/.+
+              missing_content:
+                - \n  desc .+\n
+                - cask "font-
+
+            - label: extract_plist livecheck
+              path: Casks/.+
+              content: strategy :extract_plist
+
+            - label: missing zap
+              path: Casks/.+
+              missing_content: zap .+\n
+
+            - label: linux cask
+              path: Casks/.+
+              content: ((x86_64|arm64|on)_linux|depends_on :linux)
