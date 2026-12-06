@@ -1,6 +1,6 @@
 cask "onexrayse" do
-  version "26.11.7"
-  sha256 "3768528acc9dd588b97cee72c0d88524e273d9601c9daf637eeb403b5b29c0ff"
+  version "26.12.1"
+  sha256 "cb5aa6329b34aad819c7d4388984c1d427b77d86f116d65b688f834d64fca70a"
 
   url "https://github.com/YuanDevTeam/OneXray/releases/download/v#{version}/OneXray-macos-universal.zip"
   name "OneXray"
