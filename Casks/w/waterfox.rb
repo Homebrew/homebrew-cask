@@ -1,6 +1,6 @@
 cask "waterfox" do
-  version "6.7.9"
-  sha256 "c694f05892344947bd913ecc659ca2144292aff5f5db019dc6e3ebf0add76952"
+  version "6.7.10"
+  sha256 "82c5cedbbd8903eb8575567468bc3b946a5383bef42b8d2384d39e609a9ba649"
 
   url "https://cdn1.waterfox.net/waterfox/releases/#{version}/Darwin_x86_64-aarch64/Waterfox%20#{version}.dmg"
   name "Waterfox"
