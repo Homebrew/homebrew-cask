@@ -1,6 +1,6 @@
 cask "tungsten-edge" do
-  version "0.19.0"
-  sha256 "cc2a5fe7d02ead9456c38fc0c2343dbc873afe641ae8b528e5b83bfa8ce7e686"
+  version "0.19.1"
+  sha256 "59ce40668ed5ce2cd218035308c1acff4637b93dc6fa7ff73822b1e50ffbe0de"
 
   url "https://tungstenedge.app/download/Tungsten-Edge-#{version}.zip"
   name "Tungsten Edge"
