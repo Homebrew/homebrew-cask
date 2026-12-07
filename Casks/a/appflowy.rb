@@ -1,10 +1,10 @@
 cask "appflowy" do
   os macos: "macos-universal.zip", linux: "linux-x86_64.AppImage"
 
-  version "0.15.1"
-  sha256 arm:          "d9015b846ea3e3c1ee9ed438b02675352c69fddefb87375021408b2d39047dce",
-         intel:        "d9015b846ea3e3c1ee9ed438b02675352c69fddefb87375021408b2d39047dce",
-         x86_64_linux: "915277d45cd05046e6d6f074d37050af12a9708e88b3b7aa9d350ec48136ca1b"
+  version "0.15.2"
+  sha256 arm:          "50422f7be0a2062ac19cab423a48e1db6ee90117bd4679955e3212ca69e0c617",
+         intel:        "50422f7be0a2062ac19cab423a48e1db6ee90117bd4679955e3212ca69e0c617",
+         x86_64_linux: "0036180d6ac865d352287bbe9b2f106bbc8c3739fa1d7fda15b8a196c7ca9201"
 
   on_macos do
     depends_on macos: :monterey
