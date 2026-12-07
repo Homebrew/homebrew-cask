@@ -20,6 +20,7 @@ cask "little-snitch@nightly" do
     "little-snitch",
     "little-snitch@4",
     "little-snitch@5",
+    "little-snitch@6",
   ]
   depends_on macos: :sonoma
 
