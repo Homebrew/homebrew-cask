@@ -1,6 +1,6 @@
 cask "anydrag" do
-  version "26.11.129"
-  sha256 "aa5ac0a0c2750ecaf62d64045186e201d0c959904f976418856abe13e4d7c002"
+  version "26.12.130"
+  sha256 "f667ad2a078c6439188bc9290752f8af50a2c0208f461644a0aa769202494d25"
 
   url "https://github.com/XueshiQiao/AnyDrag/releases/download/v#{version}/AnyDrag.dmg"
   name "AnyDrag"
