@@ -10,10 +10,7 @@ cask "motion" do
   desc "To-do list and project management app"
   homepage "https://www.usemotion.com/"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
+  deprecate! date: "2026-12-07", because: :discontinued
 
   auto_updates true
   depends_on :macos
