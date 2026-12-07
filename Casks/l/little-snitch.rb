@@ -1,6 +1,6 @@
 cask "little-snitch" do
-  version "6.5"
-  sha256 "a83763bbf416676231bcd9c414b16a36c31cc85c14aa0de43cabaf1ef97fa8ba"
+  version "7.0"
+  sha256 "dc71a9f8f8e1c2d1b5ab52c043a4d7b163f1c042381eae5676886e1c37ce5fcd"
 
   url "https://www.obdev.at/downloads/littlesnitch/LittleSnitch-#{version}.dmg"
   name "Little Snitch"
@@ -8,16 +8,8 @@ cask "little-snitch" do
   homepage "https://www.obdev.at/products/littlesnitch/index.html"
 
   livecheck do
-    url "https://sw-update.obdev.at/update-feeds/littlesnitch#{version.major}.plist"
-    regex(/LittleSnitch[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
-    strategy :xml do |xml, regex|
-      xml.get_elements("//key[text()='DownloadURL']").map do |item|
-        match = item.next_element&.text&.match(regex)
-        next if match.blank?
-
-        match[1]
-      end
-    end
+    url "https://www.obdev.at/products/littlesnitch/download.html"
+    regex(/href=.*?LittleSnitch[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
   end
 
   auto_updates true
@@ -26,7 +18,7 @@ cask "little-snitch" do
     "little-snitch@5",
     "little-snitch@nightly",
   ]
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Little Snitch.app"
 
