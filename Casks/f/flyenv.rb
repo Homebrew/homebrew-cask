@@ -2,8 +2,8 @@ cask "flyenv" do
   arch arm: "-arm64"
 
   version "4.21.1"
-  sha256 arm:   "81102dde9796798d691f8d179b3d55eeacbba9eb9ad35663b5af6d61993781a1",
-         intel: "f4f1a3b8e8d279ed75c692eb56e9e102ba7d8ba38f8a89f8efee7d6e9930c8e8"
+  sha256 arm:   "2b5c1dee6bc3b3ce08044a4e55c58a8baf86634b8a263a2031dc111ff487f57b",
+         intel: "6b9feac4f6a3231e48325c1fd1e3e92a737908b2d5b0f7160c8fdacb683ec2f6"
 
   url "https://github.com/xpf0000/FlyEnv/releases/download/v#{version}/FlyEnv-#{version}#{arch}-mac.zip"
   name "FlyEnv"
