@@ -1,5 +1,5 @@
 cask "adobe-creative-cloud-cleaner-tool" do
-  version "4.3.0.1437"
+  version "4.3.0.1473"
   sha256 :no_check
 
   url "https://swupmf.adobe.com/webfeed/CleanerTool/mac/AdobeCreativeCloudCleanerTool.dmg"
