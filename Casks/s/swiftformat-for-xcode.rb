@@ -1,6 +1,6 @@
 cask "swiftformat-for-xcode" do
-  version "0.64.7"
-  sha256 "448ceafb4f3fffcc180bb93fef7e447b2b559c63141388090caa71350ba95e31"
+  version "0.64.8"
+  sha256 "df5ab56054847a904a59f1fabebd9e2d2fb540b21552a4054431387de1f8743d"
 
   url "https://github.com/nicklockwood/SwiftFormat/releases/download/#{version}/SwiftFormat.for.Xcode.app.zip"
   name "SwiftFormat for Xcode"
