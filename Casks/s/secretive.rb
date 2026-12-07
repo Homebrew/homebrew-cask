@@ -22,8 +22,8 @@ cask "secretive" do
     end
   end
   on_sequoia :or_newer do
-    version "4.0.1"
-    sha256 "bfc49ccbb05342ec194cf0d970b8ff3e25268fa8037236c182c21e510266a13f"
+    version "4.1.0"
+    sha256 "7e96bcb63eb9ecf5edb395e650604f007266d2ddb4bb5f05650cc3590c4c9952"
 
     livecheck do
       url :url
