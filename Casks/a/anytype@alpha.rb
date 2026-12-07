@@ -1,9 +1,9 @@
 cask "anytype@alpha" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.57.12-alpha"
-  sha256 arm:   "88ec279da3bdefaf4cbf4670266363ba201a9edec1568f1afca519de7e709eae",
-         intel: "54141ca9647ccda95465b19e303f1f93b622db8c24cf0fbd7acc9fa19b418344"
+  version "0.57.13-beta"
+  sha256 arm:   "51069b9d746d8c533444c7970cacb38b25a7080f9f90f3080bb94f72d05d7c75",
+         intel: "9b647cb78b8a7ee4c75bdff3953aae40402b38311461796c6a1f7876c576e071"
 
   url "https://anytype-release.fra1.cdn.digitaloceanspaces.com/Anytype-#{version}-mac-#{arch}.dmg"
   name "Anytype"
