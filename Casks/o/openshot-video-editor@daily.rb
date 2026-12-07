@@ -1,6 +1,6 @@
 cask "openshot-video-editor@daily" do
-  version "4.3.0,19905-1ab130a6-e047a0e8,release-candidate"
-  sha256 "ac7d9d151cdbb5667122e52fc40d97592ce599c23ebdac40edcf4e6e791b1029"
+  version "4.3.0,19930-1ab130a6-e047a0e8,release-candidate"
+  sha256 "4a0ee86587571bc510f47c843b9ce196f34718f0301270616e495222b1af6318"
 
   channel = version.csv.third || "daily"
   url "https://github.com/OpenShot/openshot-qt/releases/download/daily/OpenShot-v#{version.csv.first}-#{channel}-#{version.csv.second}-x86_64.dmg"
