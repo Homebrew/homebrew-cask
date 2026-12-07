@@ -7,10 +7,7 @@ cask "rockxy" do
   desc "HTTP proxy"
   homepage "https://rockxy.io/"
 
-  livecheck do
-    url "https://raw.githubusercontent.com/RockxyApp/Rockxy/main/appcast.xml"
-    strategy :sparkle
-  end
+  disable! date: "2026-12-07", because: :no_longer_available
 
   auto_updates true
   depends_on macos: :sonoma
