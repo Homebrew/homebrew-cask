@@ -9,7 +9,7 @@ cask "realtek-rtl815x-ethernet" do
 
   livecheck do
     url :homepage
-    regex(%r{MAC\s*OS[^<]*\(Apple ARM\)</td>\s*<td>\s*v?(\d+(?:\.\d+)+)}i)
+    regex(%r{MAC\s*OS[^<]*\(Apple ARM\)[^<]*</td>\s*<td>\s*v?(\d+(?:\.\d+)+)}i)
   end
 
   # Download page advertises Apple ARM. Both executables are universal,
