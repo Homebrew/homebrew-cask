@@ -1,18 +1,15 @@
 cask "ray" do
-  arch arm: "arm64", intel: "x64"
+  version "4.0.2"
+  sha256 "282097095f760592747aaefccd8785d0f058ce06eeb828f2969101cc099934f7"
 
-  version "3.3.0"
-  sha256 arm:   "2713727a0ca61a306251e0cb660478928978897e721702b57e16d3e55f09bbfd",
-         intel: "2d012da32df84b254a160c8245ddbc10d1fa2387075b99580c8ab81671cd3e8d"
-
-  url "https://ray-app.s3.eu-west-1.amazonaws.com/ray-app-updates-v#{version.major}/stable/ray-#{version}-latest-darwin-#{arch}.dmg"
+  url "https://ray-app.s3.eu-west-1.amazonaws.com/ray-app-updates-v#{version.major}/mac/stable/ray-#{version}-stable-mac-universal.dmg"
   name "Ray"
   desc "Debug with Ray to fix problems faster"
   homepage "https://myray.app/"
 
   livecheck do
-    url "https://spatie.be/products/ray/v#{version.major}/download/macos-#{arch}/latest"
-    regex(/ray[._-]v?(\d+(?:\.\d+)+).+#{arch}\.dmg/i)
+    url "https://spatie.be/products/ray/v#{version.major}/download/macos/latest"
+    regex(/ray[._-]v?(\d+(?:\.\d+)+)[._-]stable[._-]mac[._-]universal\.dmg/i)
     strategy :header_match
   end
 
