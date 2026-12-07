@@ -20,5 +20,8 @@ cask "casement-home" do
 
   app "Casement Home.app"
 
-  zap trash: ""
+  zap trash: [
+    "~/Library/Application Support/Casement",
+    "~/Library/Preferences/win.casement.home.plist",
+  ]
 end
