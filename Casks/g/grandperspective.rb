@@ -14,7 +14,7 @@ cask "grandperspective" do
   uninstall quit: "net.sourceforge.grandperspectiv"
 
   zap trash: [
-    "~/Library/Application Scripts/net.courceforge.grandperspectiv",
+    "~/Library/Application Scripts/net.*.grandperspectiv",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.sourceforge.grandperspectiv.sfl*",
     "~/Library/Containers/net.sourceforge.grandperspectiv",
     "~/Library/Preferences/net.sourceforge.grandperspectiv.plist",
