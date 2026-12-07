@@ -1,6 +1,6 @@
 cask "cursorsense" do
-  version "2.5.1"
-  sha256 "9a62a93ddadfa7331276bad4f261c92d839aa069bedac8f59ad3769b36282d8d"
+  version "2.5.2"
+  sha256 "0afa7f2dbc9d2875033834c0878eb63ebc9036201e56499accb0bc700546df40"
 
   url "https://plentycom.jp/ctrl/files_cs/CursorSense#{version}.dmg"
   name "CursorSense"
