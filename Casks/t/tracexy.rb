@@ -7,10 +7,7 @@ cask "tracexy" do
   desc "Inspect network sessions, protocols, processes, and packet evidence"
   homepage "https://rockxy.io/tracexy"
 
-  livecheck do
-    url "https://raw.githubusercontent.com/RockxyApp/Tracexy/main/appcast.xml"
-    strategy :sparkle
-  end
+  disable! date: "2026-12-07", because: :no_longer_available
 
   auto_updates true
   depends_on macos: :sonoma
