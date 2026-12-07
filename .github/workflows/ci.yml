@@ -37,98 +37,17 @@ permissions:
   contents: read
 
 jobs:
-  tap_syntax:
-    name: tap_syntax${{ case(matrix.stable, ' (stable)', '') }}
-    runs-on: macos-26
-    strategy:
-      fail-fast: false
-      matrix:
-        stable: [false, true]
-    steps:
-      - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
-        with:
-          cask: true
-          stable: ${{ matrix.stable }}
-
-      - name: Cache style cache
-        if: ${{ !matrix.stable }}
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/Library/Caches/Homebrew/style
-          key: macos-style-cache-main-${{ github.sha }}
-          restore-keys: macos-style-cache-main-
-
-      - run: brew test-bot --only-tap-syntax ${STABLE:+"--stable"}
-        env:
-          HOMEBREW_SORBET_RECURSIVE: 1
-          STABLE: ${{ case(matrix.stable, '1', '') }}
-
-  packages_detect:
-    if: github.event_name == 'pull_request'
-    runs-on: macos-latest
+  # Any job on the default branch can save a cache under any key, and restoring one runs whatever it holds.
+  # So jobs only get a key if the newest scheduled `git-cache.yml` run has exactly one cache, saved while it ran.
+  # Otherwise they restore nothing and `setup-homebrew` clones the tap in full.
+  # Nothing is checked out here, so a pull request's tree can't change the key.
+  git_cache:
+    runs-on: ubuntu-slim
     outputs:
-      testing_casks: ${{ steps.packages-detect.outputs.testing_casks }}
-      added_casks: ${{ steps.packages-detect.outputs.added_casks }}
-    steps:
-      - name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
-        with:
-          cask: true
-
-      - run: brew test-bot --only-packages-detect
-        id: packages-detect
-
-  setup_runners:
-    needs: packages_detect
-    if: >-
-      !cancelled() && (github.event_name == 'workflow_dispatch' ||
-      (needs.packages_detect.result == 'success' && needs.packages_detect.outputs.testing_casks != ''))
-    outputs:
-      runners: ${{ steps.determine-runners.outputs.runners }}
-      runners_present: ${{ steps.determine-runners.outputs.runners_present }}
-      git-cache-key: ${{ steps.git-cache.outputs.key }}
-    runs-on: macos-latest
+      key: ${{ steps.git-cache.outputs.key }}
     permissions:
       actions: read # to check which run saved the Git cache
-      contents: read
     steps:
-      # Not `setup-homebrew`: runner selection only needs the cask files at the tested revision.
-      - name: Update Homebrew
-        run: |
-          repository="$(brew --repository)"
-          git -C "${repository}" config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
-          git -C "${repository}" fetch --force --tags origin
-          git -C "${repository}" remote set-head origin --auto
-          git -C "${repository}" checkout --force -B main origin/HEAD
-
-      - name: Check out Pull Request
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
-      - name: Tap the checkout
-        run: |
-          tap="$(brew --repository)/Library/Taps/homebrew/homebrew-cask"
-          mkdir -p "$(dirname "${tap}")"
-          rm -rf "${tap}"
-          ln -s "${GITHUB_WORKSPACE}" "${tap}"
-
-      - name: Determine runners for casks
-        id: determine-runners
-        env:
-          TESTING_CASKS: ${{ inputs.casks || needs.packages_detect.outputs.testing_casks }}
-          ADDED_CASKS: ${{ needs.packages_detect.outputs.added_casks }}
-          PULL_REQUEST_URL: ${{ github.event.pull_request.url }}
-          SKIP_INSTALL: ${{ inputs.skip_install && '1' || '' }}
-          NEW_CASK: ${{ inputs.new_cask && '1' || '' }}
-        run: |
-          brew determine-test-runners --cask "$TESTING_CASKS" "$ADDED_CASKS" \
-            ${PULL_REQUEST_URL:+--url="$PULL_REQUEST_URL"} ${SKIP_INSTALL:+"--skip-install"} ${NEW_CASK:+"--new"}
-
-      # Any job on the default branch can save a cache under any key, and restoring one runs whatever it holds.
-      # So `test` only gets a key if the newest scheduled `git-cache.yml` run has exactly one cache, saved while it ran.
-      # Otherwise `test` restores nothing and `setup-homebrew` clones the tap in full.
       - name: Find Git cache
         id: git-cache
         env:
@@ -167,16 +86,158 @@ jobs:
               ) | $saved[0].key
             ' <<<"${caches}"
           )" || key=""
-          if [[ "${key}" =~ ^git-snapshot-[0-9]+-[0-9a-f]{32}$ ]]
+          if [[ ! "${key}" =~ ^git-snapshot-[0-9]+-[0-9a-f]{32}$ ]]
           then
-            echo "key=${key}" >>"${GITHUB_OUTPUT}"
-          else
             echo "::warning::Run ${run_id} does not have exactly one Git cache saved while it ran, so not restoring one."
+            exit 0
           fi
+
+          # A restore searches the run's own ref first, where an earlier run of a pull request could have saved one.
+          if [[ "${GITHUB_REF}" != "refs/heads/${DEFAULT_BRANCH}" ]]
+          then
+            shadows="$(
+              gh api --method GET "repos/${GITHUB_REPOSITORY}/actions/caches" \
+                --raw-field key=git-snapshot- --raw-field ref="${GITHUB_REF}" --raw-field per_page=1 \
+                --jq '.total_count'
+            )" || shadows=""
+            if [[ "${shadows}" != "0" ]]
+            then
+              echo "::warning::This run's ref has a Git cache of its own, or could not be checked, so not restoring one."
+              exit 0
+            fi
+          fi
+
+          echo "key=${key}" >>"${GITHUB_OUTPUT}"
+
+  tap_syntax:
+    name: tap_syntax${{ case(matrix.stable, ' (stable)', '') }}
+    needs: git_cache
+    # Must run even if `git_cache` fails.
+    if: ${{ !cancelled() }}
+    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        stable: [false, true]
+    steps:
+      # Seeded as in `test`.
+      - name: Restore Git cache
+        id: git-cache
+        if: needs.git_cache.outputs.key
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .git
+          key: ${{ needs.git_cache.outputs.key }}
+
+      - name: Seed tap from Git cache
+        if: steps.git-cache.outputs.cache-matched-key
+        run: |
+          tap="$(brew --repository "${GITHUB_REPOSITORY}")"
+          mkdir -p "${tap}"
+          mv .git "${tap}/.git"
+          git -C "${tap}" config fetch.prune true
+          git -C "${tap}" checkout --force --quiet
+
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        with:
+          cask: true
+          stable: ${{ matrix.stable }}
+
+      - name: Cache style cache
+        if: ${{ !matrix.stable }}
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/Library/Caches/Homebrew/style
+          key: macos-style-cache-main-${{ github.sha }}
+          restore-keys: macos-style-cache-main-
+
+      - run: brew test-bot --only-tap-syntax ${STABLE:+"--stable"}
+        env:
+          HOMEBREW_SORBET_RECURSIVE: 1
+          STABLE: ${{ case(matrix.stable, '1', '') }}
+
+  packages_detect:
+    needs: git_cache
+    # Must run even if `git_cache` fails: skipped, `test` would skip too and `conclusion` would pass.
+    if: >-
+      !cancelled() && github.event_name == 'pull_request'
+    runs-on: macos-latest
+    outputs:
+      testing_casks: ${{ steps.packages-detect.outputs.testing_casks }}
+      added_casks: ${{ steps.packages-detect.outputs.added_casks }}
+    steps:
+      - name: Restore Git cache
+        id: git-cache
+        if: needs.git_cache.outputs.key
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .git
+          key: ${{ needs.git_cache.outputs.key }}
+
+      - name: Seed tap from Git cache
+        if: steps.git-cache.outputs.cache-matched-key
+        run: |
+          tap="$(brew --repository "${GITHUB_REPOSITORY}")"
+          mkdir -p "${tap}"
+          mv .git "${tap}/.git"
+          git -C "${tap}" config fetch.prune true
+          git -C "${tap}" checkout --force --quiet
+
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        with:
+          cask: true
+
+      - run: brew test-bot --only-packages-detect
+        id: packages-detect
+
+  setup_runners:
+    needs: packages_detect
+    if: >-
+      !cancelled() && (github.event_name == 'workflow_dispatch' ||
+      (needs.packages_detect.result == 'success' && needs.packages_detect.outputs.testing_casks != ''))
+    outputs:
+      runners: ${{ steps.determine-runners.outputs.runners }}
+      runners_present: ${{ steps.determine-runners.outputs.runners_present }}
+    runs-on: macos-latest
+    steps:
+      # Not `setup-homebrew`: runner selection only needs the cask files at the tested revision.
+      - name: Update Homebrew
+        run: |
+          repository="$(brew --repository)"
+          git -C "${repository}" config remote.origin.fetch "+refs/heads/*:refs/remotes/origin/*"
+          git -C "${repository}" fetch --force --tags origin
+          git -C "${repository}" remote set-head origin --auto
+          git -C "${repository}" checkout --force -B main origin/HEAD
+
+      - name: Check out Pull Request
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Tap the checkout
+        run: |
+          tap="$(brew --repository)/Library/Taps/homebrew/homebrew-cask"
+          mkdir -p "$(dirname "${tap}")"
+          rm -rf "${tap}"
+          ln -s "${GITHUB_WORKSPACE}" "${tap}"
+
+      - name: Determine runners for casks
+        id: determine-runners
+        env:
+          TESTING_CASKS: ${{ inputs.casks || needs.packages_detect.outputs.testing_casks }}
+          ADDED_CASKS: ${{ needs.packages_detect.outputs.added_casks }}
+          PULL_REQUEST_URL: ${{ github.event.pull_request.url }}
+          SKIP_INSTALL: ${{ inputs.skip_install && '1' || '' }}
+          NEW_CASK: ${{ inputs.new_cask && '1' || '' }}
+        run: |
+          brew determine-test-runners --cask "$TESTING_CASKS" "$ADDED_CASKS" \
+            ${PULL_REQUEST_URL:+--url="$PULL_REQUEST_URL"} ${SKIP_INSTALL:+"--skip-install"} ${NEW_CASK:+"--new"}
 
   test:
     name: ${{ matrix.name }}
-    needs: setup_runners
+    needs: [git_cache, setup_runners]
     if: >-
       !cancelled() && needs.setup_runners.result == 'success' &&
       fromJson(needs.setup_runners.outputs.runners_present)
@@ -192,7 +253,7 @@ jobs:
       # On failure the restore is skipped and `setup-homebrew` clones the tap, as before.
       - name: Prepare container for Git cache
         id: prepare-container
-        if: matrix.container && needs.setup_runners.outputs.git-cache-key
+        if: matrix.container && needs.git_cache.outputs.key
         continue-on-error: true
         run: |
           user="$(whoami)"
@@ -201,17 +262,17 @@ jobs:
           sudo apt-get install --yes --quiet=2 --no-install-recommends zstd
 
       # A full clone saved daily by `git-cache.yml`. `setup-homebrew` keeps an existing tap and only fetches newer commits.
-      # No `restore-keys`: only the exact key that `setup_runners` checked may be restored.
+      # No `restore-keys`: only the exact key that `git_cache` checked may be restored.
       # Without the ACLs the restore can't write its outputs and would fail the job, so it needs the preparation.
       - name: Restore Git cache
         id: git-cache
         if: >
-          needs.setup_runners.outputs.git-cache-key &&
+          needs.git_cache.outputs.key &&
           (!matrix.container || steps.prepare-container.outcome == 'success')
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .git
-          key: ${{ needs.setup_runners.outputs.git-cache-key }}
+          key: ${{ needs.git_cache.outputs.key }}
 
       - name: Seed tap from Git cache
         if: steps.git-cache.outputs.cache-matched-key

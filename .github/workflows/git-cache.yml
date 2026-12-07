@@ -1,7 +1,7 @@
 name: Git cache
 
 on:
-  # Scheduled runs only. Every pull request's CI restores this cache and trusts its contents,
+  # Scheduled runs only. Every CI run restores this cache and trusts its contents,
   # so no push, pull request or manual run may save it.
   schedule:
     # Once a day, off the hour because GitHub delays or drops scheduled runs at the top of the hour.
