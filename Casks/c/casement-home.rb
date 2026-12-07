@@ -4,7 +4,7 @@ cask "casement-home" do
 
   url "https://download.casement.win/CasementHome-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Casement Home"
-  desc "Remote desktop server for Casement iOS/Android client"
+  desc "Remote desktop server for Casement clients"
   homepage "https://casement.win/"
 
   livecheck do
