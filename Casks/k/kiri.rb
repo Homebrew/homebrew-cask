@@ -1,9 +1,9 @@
 cask "kiri" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.0"
-  sha256 arm:   "efa89acd6fa0223b417a23d36e86eaa3f03c32f5ec348b15ab9a0ac703ef1282",
-         intel: "3e5edd4b944a5de487cdecf3c3900e5c072e4744a58cb121817aeb9b6953e03d"
+  version "0.3.1"
+  sha256 arm:   "6e0b0908fcb4b3601c174d0f90b9a5d634fe8ca10cd41f544c80bccd3d013846",
+         intel: "ce7d8ff494323f8bdc15beba72dc2d3aa66448627cc2b832b2d7346f7b2d06d4"
 
   url "https://github.com/libracoder/kiri/releases/download/v#{version}/Kiri-#{version}-#{arch}.dmg"
   name "Kiri"
