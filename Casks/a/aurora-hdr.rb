@@ -8,7 +8,8 @@ cask "aurora-hdr" do
   homepage "https://skylum.com/aurorahdr"
 
   livecheck do
-    url "https://aurorahdrmac.skylum.com"
+    url "https://aurorahdrmac.skylum.com",
+        user_agent: :browser
     strategy :sparkle
   end
 
