@@ -23,6 +23,8 @@ cask "amphora" do
   zap trash: [
     "~/Library/Application Support/Amphora",
     "~/Library/Caches/Amphora",
+    "~/Library/Caches/app.amphora.Amphora",
+    "~/Library/HTTPStorages/app.amphora.Amphora",
     "~/Library/Preferences/app.amphora.Amphora.plist",
     "~/Library/Saved Application State/app.amphora.Amphora.savedState",
   ]
