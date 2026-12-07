@@ -30,8 +30,4 @@ cask "utterly" do
             ]
 
   zap trash: "~/Library/Preferences/app.utterly.Utterly.App.plist"
-
-  caveats do
-    requires_rosetta
-  end
 end
