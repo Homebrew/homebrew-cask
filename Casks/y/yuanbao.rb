@@ -1,6 +1,6 @@
 cask "yuanbao" do
-  version "2.95.1.611,15829874b6b55d9e3c28ff004950c709"
-  sha256 "19765d22d093f38d248b8f2ab0613aff095216075cc2ab5bfd10cf8dda57bec6"
+  version "2.96.0.604,51d9ac5d9ce57067ce614583b2f22eaa"
+  sha256 "a06dc17a6da1137089cd31cd3a533b3a58815b4cd0f3b40118e6fb86122854dd"
 
   url "https://cdn-hybrid-prod.hunyuan.tencent.com/Desktop/official/#{version.csv.second}/yuanbao_#{version.csv.first}_universal.dmg"
   name "Yuanbao"
