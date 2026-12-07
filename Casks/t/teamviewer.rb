@@ -21,12 +21,23 @@ cask "teamviewer" do
 
     pkg "TeamViewer.pkg"
   end
-  on_ventura :or_newer do
+  on_ventura do
     version "15.82.6"
     sha256 "9acd5a6cefe859e81f85001b1b90279e02495f3829ced8df1a3b9d37f3d5bcf1"
 
     livecheck do
       url "https://download.teamviewer.com/download/update/macupdates.xml?id=0&lang=en&version=#{version}&os=macos&osversion=13.7&type=1&channel=1"
+      strategy :sparkle
+    end
+
+    pkg "TeamViewer.pkg"
+  end
+  on_sonoma :or_newer do
+    version "15.84.7"
+    sha256 "b6b1472e019f32968a3bcb8694b7cee324655bcf84a6d9fde0150a2e0b73bf8b"
+
+    livecheck do
+      url "https://download.teamviewer.com/download/update/macupdates.xml?id=0&lang=en&version=#{version}&os=macos&osversion=14.7&type=1&channel=1"
       strategy :sparkle
     end
 
