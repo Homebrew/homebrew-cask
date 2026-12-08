@@ -2,9 +2,9 @@ cask "dropbox" do
   arch arm: ".arm64"
   livecheck_query = on_arch_conditional arm: "&arch=arm64"
 
-  version "281.4.5455"
-  sha256 arm:   "b7e6bbf26578f0cd16273252e6df54746a45b28c51df3dc5bca9094d5cb6f750",
-         intel: "511fe47a317963d41868bb5af8cf1778785e5876d6b89cfc96d43eff1e81a34d"
+  version "282.4.9012"
+  sha256 arm:   "7451c8b0fdac728c7c6a4399003abdc061c5560dd0d9d2a127ca102fd45631d0",
+         intel: "7e55c1f1dc099c4bb43e24ca32d0529f642605439f7e1fbfe0c96f1cbfa2a932"
 
   url "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20#{version}#{arch}.dmg"
   name "Dropbox"
