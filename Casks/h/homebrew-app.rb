@@ -1,6 +1,6 @@
 cask "homebrew-app" do
-  version "0.6.0"
-  sha256 "07892b0cc2023182111fe0d993f0e9b2daf4c1ced9c8f49283dec2617b51da92"
+  version "0.7.0"
+  sha256 "ec69d617632697feb490b01ac5ca5961fdee7b44b84c771a669ad49d9b79dd10"
 
   url "https://github.com/Homebrew/BrewUI/releases/download/v#{version}/Homebrew-#{version}.zip"
   name "Homebrew"
