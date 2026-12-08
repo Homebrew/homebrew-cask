@@ -1,10 +1,10 @@
 cask "openshot-video-editor" do
   os macos: "dmg", linux: "AppImage"
 
-  version "4.1.1"
-  sha256 arm:          "ba2a8e333b743f7b4e5195fe66961b1708cd1b94bc1c0f9d6485343f2ab1d471",
-         intel:        "ba2a8e333b743f7b4e5195fe66961b1708cd1b94bc1c0f9d6485343f2ab1d471",
-         x86_64_linux: "662d0c3cec67ddc90df6a8b0c723c0aac0d3bddf0c3c467eff562e818bb8c72f"
+  version "4.3.0"
+  sha256 arm:          "8d250eec15ce39630e3e01734ebc221604437ce8752bd54af5affeb47f42ba67",
+         intel:        "8d250eec15ce39630e3e01734ebc221604437ce8752bd54af5affeb47f42ba67",
+         x86_64_linux: "2d06badd0cfe969864f6d0597f70ddf4a8d0825d856158f951d17e2b81ca5d70"
 
   on_macos do
     app "OpenShot Video Editor.app"
