@@ -1,5 +1,5 @@
 cask "boom-3d" do
-  version "2.3.2"
+  version "3.0.0"
   sha256 :no_check
 
   url "https://dfvk972795zr9.cloudfront.net/Boom3Dmac/webstore/Boom3D.dmg"
@@ -14,7 +14,7 @@ cask "boom-3d" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Boom 3D.app"
 
