@@ -1,6 +1,6 @@
 cask "ua-connect" do
-  version "1.11.1,3924"
-  sha256 "04798fd3386dd02e6419aaa5c5936bfb7002e33a01f320810e766612afd335c0"
+  version "1.11.2,3961"
+  sha256 "2e0b1721efbaac421c308610abd5bdf9056ccadf788e7912a85afc35094dd7a0"
 
   url "https://builds.uaudio.com/apps/UA_Connect/UA_Connect_#{version.csv.first.dots_to_underscores}_#{version.csv.second}_Mac.dmg"
   name "UA Connect"
