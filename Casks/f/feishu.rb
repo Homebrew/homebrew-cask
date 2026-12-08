@@ -3,12 +3,12 @@ cask "feishu" do
   livecheck_arch = on_arch_conditional arm: "_m1"
 
   on_arm do
-    version "8.9.13,cdd3e70d"
-    sha256 "45bd1848d8b311603163f122d0472e4e81d3b615b07468f8ccacdee7b3eb35a8"
+    version "8.10.10,3fd8c7d1"
+    sha256 "b44a58423d007d30dc6f39cb6b7794e6abbae6c206fa163728beb470b611092b"
   end
   on_intel do
-    version "8.9.13,99baa201"
-    sha256 "8b4356b061ef80a67f771fbf43859b0b91bb574d0aa9b13976603c068314c796"
+    version "8.10.10,17f9d8ea"
+    sha256 "5f825b4f1302e66dea944784c30a59545db78ecb1dea3a63ceff7c767902d10f"
   end
 
   url "https://sf3-cn.feishucdn.com/obj/ee-appcenter/#{version.csv.second}/Feishu-darwin_#{arch}-#{version.csv.first}-signed.dmg"
