@@ -1,9 +1,9 @@
 cask "block-goose" do
   arch intel: "_intel_mac"
 
-  version "1.61.1"
-  sha256 arm:   "88ba2cc4e3919df63f223a1db1131d6d2774f3bf53e70355ad282a2a744d147e",
-         intel: "0046b4920ffd0f354d2e667206a35eab3b9325de5d1b930bdc3322eed80ba094"
+  version "1.62.0"
+  sha256 arm:   "87b0a0aabe909d7b33ccb1bd692b2823ae446771b440046d5d5e90c71ed5f157",
+         intel: "af0b8019399bee69a6cca2598525d9e6743e090ec7b6a879506aafbd6b6f224e"
 
   url "https://github.com/block/goose/releases/download/v#{version}/Goose#{arch}.zip"
   name "Goose"
