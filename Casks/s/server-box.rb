@@ -1,9 +1,9 @@
 cask "server-box" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.0.2028"
-  sha256 arm:   "dcfe760704e11e3dfb08021a907948f77ebf1a9fc49693d6341d9bd6ff6f773e",
-         intel: "3623da658611b6be3a664ee01459fb5e3ef53ef09b92cdd21dd85be6a5896fb5"
+  version "1.0.2072"
+  sha256 arm:   "504d0382686e4eecbf3f807e9b57fd096ba4aff486045f8a1852799018a1cd86",
+         intel: "91eef01c040f66d401e39098504c3ec2c36891ed56c281913e21c02194f79563"
 
   url "https://github.com/lollipopkit/flutter_server_box/releases/download/v#{version}/ServerBox-#{version}-#{arch}.dmg"
   name "ServerBox"
