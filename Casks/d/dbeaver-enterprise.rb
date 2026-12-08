@@ -1,9 +1,9 @@
 cask "dbeaver-enterprise" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "26.2.0"
-  sha256 arm:   "5d84f78aa23e90ce7c7ad4f7d235b5e950e0b090f67ed8dca7164e865959da97",
-         intel: "7d9aef0f7140c030c6c74a08150cdf638f08532699b827e30fe67eec9f1d0d45"
+  version "26.3.0"
+  sha256 arm:   "6ace6fd874900e35af05706d27bea0079d748f711967d95708b28ec9952fe5f2",
+         intel: "3a79e01bfcadd47c98a2657f79a866b355c431724e09c11c90ae975c16655042"
 
   url "https://downloads.dbeaver.net/enterprise/#{version}/dbeaver-ee-#{version}-macos-#{arch}.dmg"
   name "DBeaver Enterprise Edition"
