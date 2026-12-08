@@ -25,7 +25,7 @@ cask "runtimeviewer" do
     "~/Library/Application Support/RuntimeViewer",
     "~/Library/Caches/com.JH.RuntimeViewer",
     "~/Library/HTTPStorages/com.JH.RuntimeViewer",
-    "~/Library/Preferences/com.JH.RuntimeViewer.plist",
+    "~/Library/Preferences/com.JH.RuntimeViewer*.plist",
     "~/Library/Saved Application State/com.JH.RuntimeViewerCatalystHelper~iosmac.savedState",
   ]
 end
