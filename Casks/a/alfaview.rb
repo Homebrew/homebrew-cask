@@ -1,6 +1,6 @@
 cask "alfaview" do
-  version "9.30.5"
-  sha256 "f7d0487fe7242e103ee0773da559a4c44cc37384baeb2bcde21eeb2e0c8a5627"
+  version "9.31.3"
+  sha256 "5288b2d6f08cd76ad4468a0f0e58f5121fdcef41f6ce5ed114f5066911a0ae3c"
 
   url "https://assets.alfaview.com/stable/mac/alfaview-mac-production-#{version}.pkg"
   name "Alfaview"
