@@ -1,6 +1,6 @@
 cask "genesys-cloud" do
-  version "2.57.67,222"
-  sha256 "c78ed77ee3511509dba9bf50ac9f33e8e401922f79fe815e4f6782f8e80f6592"
+  version "2.58.68,223"
+  sha256 "7e0d15f157f7382a8e7e0db3e5382fe0a6328f7a461e3c9df11ef78b91ebf1a3"
 
   url "https://app.mypurecloud.com/directory-mac/build-assets/#{version.csv.first}-#{version.csv.second}/genesys-cloud-mac-#{version.csv.first}.dmg"
   name "Genesys Cloud for macOS"
