@@ -15,6 +15,7 @@ cask "programmabletooltip" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "ProgrammableTooltip.app"
