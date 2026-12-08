@@ -2,10 +2,10 @@ cask "t3-code-cli" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "0.1.14"
-  sha256 arm:          "3c81a83ff430ab595097d573b78adeb4b2106b981bba0ea1f8d138af7c7260ab",
-         arm64_linux:  "33044030a98677fd09fc47eb2ad01eea166c53416be25fe46269c97fe27c82af",
-         x86_64_linux: "fa7dac81fc43fe23a0fca9aff1dfbbd3aee1c34de8081a5c3055246153ced0d2"
+  version "0.1.15"
+  sha256 arm:          "df287940e8c75b23f766bc77110351e1d4569ab9e9e62773cc4e3adbe1009d64",
+         arm64_linux:  "e7dc5bb8d5fd0059fbca314810fd12e5e42b65f4222514059e6cd1b8c4670015",
+         x86_64_linux: "ea80913cdfb6c823614cac110dc86b32dc7a9fb3369cedacea029ef08414e7a4"
 
   on_macos do
     depends_on arch: :arm64
