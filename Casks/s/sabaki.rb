@@ -15,6 +15,7 @@ cask "sabaki" do
     app "Sabaki.app"
 
     zap trash: [
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/de.yichuanshen.sabaki.sfl*",
       "~/Library/Application Support/Sabaki",
       "~/Library/Preferences/de.yichuanshen.sabaki.plist",
       "~/Library/Saved Application State/de.yichuanshen.sabaki.savedState",
