@@ -1,6 +1,6 @@
 cask "netbird-app" do
-  version "0.84.1"
-  sha256 "160eca45455cd60a7cb78503b1110ef3a55910326aa8999cb69552760b1bebd3"
+  version "0.85.0"
+  sha256 "811e1384a1c2b52db8f3b037caa0ee80ff469bee7371233a90f4f626b3a2ab6e"
 
   url "https://github.com/netbirdio/netbird/releases/download/v#{version}/netbird_#{version}_darwin.pkg"
   name "NetBird"
