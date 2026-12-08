@@ -15,8 +15,6 @@ cask "little-snitch@nightly" do
     end
   end
 
-  disable! date: "2026-12-07", because: "a nightly build is not currently available for version 7"
-
   auto_updates true
   conflicts_with cask: [
     "little-snitch",
