@@ -8,9 +8,22 @@ cask "mindroom" do
   homepage "https://github.com/mindroom-ai/mindroom"
 
   # Upstream typically creates 10-20 releases per day, so this throttles
-  # versions to roughly one update per day.
+  # versions to roughly one update per day. Not every release provides a DMG,
+  # so we check recent releases for the file instead of only the tags.
   livecheck do
     url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases do |json, regex|
+      json.map do |release|
+        next if release["draft"] || release["prerelease"]
+        next unless release["assets"]&.any? { |asset| asset["name"] == "MindRoom.dmg" }
+
+        match = release["tag_name"]&.match(regex)
+        next if match.blank?
+
+        match[1]
+      end
+    end
     throttle 10
   end
 
