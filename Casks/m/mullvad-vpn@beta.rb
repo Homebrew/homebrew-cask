@@ -1,6 +1,6 @@
 cask "mullvad-vpn@beta" do
-  version "2026.6"
-  sha256 "c8c7dffed9d7f95d348dde3583d3264df683b22b7f3331d436a52a90807d93e6"
+  version "2026.7-beta1"
+  sha256 "bcf10e7612457e6a39e725df108d5cf882368766592263381cc04900cc7ab21c"
 
   url "https://cdn.mullvad.net/app/desktop/releases/#{version}/MullvadVPN-#{version}.pkg"
   name "Mullvad VPN"
@@ -15,7 +15,7 @@ cask "mullvad-vpn@beta" do
   end
 
   conflicts_with cask: "mullvad-vpn"
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   pkg "MullvadVPN-#{version}.pkg"
 
