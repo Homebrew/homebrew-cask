@@ -1,6 +1,6 @@
 cask "hyperkey" do
-  version "1.56"
-  sha256 "5be4f3abb629688795aa87ac6490c1a693b140847bbf36d38362fac97dfb7f1e"
+  version "1.58"
+  sha256 "b90d7fa8b7f3aeab44ae4b57f26e501dda5e64b7ec12a3abc23bf7cfb92c538e"
 
   url "https://hyperkey.app/downloads/Hyperkey#{version}.dmg"
   name "Hyperkey"
@@ -13,7 +13,7 @@ cask "hyperkey" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Hyperkey.app"
 
