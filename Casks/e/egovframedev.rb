@@ -1,9 +1,9 @@
 cask "egovframedev" do
   arch arm: "AArch64", intel: "x86_64"
 
-  version "5.0.2"
-  sha256 arm:   "17aa276ec0775afc5169c9dbfab56bbdd94d4f74940a371c1b46608d59e57c32",
-         intel: "cbe4400bacd588b622b798409dc3f4e92bbb67f5365db1b335372864a0788b23"
+  version "5.0.3"
+  sha256 arm:   "1f75b0e9a0e2e502658e53e25843eb031b039dc4af6b3ab82a3f862912b2aa37",
+         intel: "51f49145c3143abd8a8f81e6769dfb1d5bfec0807d99c6650742bb64d177ebed"
 
   url "https://maven.egovframe.go.kr/publist/HDD1/public/egovframework_v#{version.major_minor}/2_DevelopmentEnvironment/eGovFrame-Dev/#{version}/eGovFrameDev-#{version}-macOS-#{arch}.dmg",
       user_agent: :browser
@@ -21,7 +21,10 @@ cask "egovframedev" do
 
   app "eGovFrameDev-#{version}-macOS-#{arch}.app"
 
+  uninstall quit: "epp.package.jee"
+
   zap trash: [
+    "~/Library/Preferences/epp.package.jee.plist",
     "~/Library/Preferences/org.eclipse.platform.ide.plist",
     "~/Library/Saved Application State/org.eclipse.platform.ide.savedState",
   ]
