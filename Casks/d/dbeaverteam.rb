@@ -1,9 +1,9 @@
 cask "dbeaverteam" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "26.2.0"
-  sha256 arm:   "84a29cae302cf698ba3da92fa584a7636adf356110d1606ab49757d499d6e92b",
-         intel: "1f7f43217443533de1eb73a2f834ed94526f1e130dfa1b419720ad0d9d774dfe"
+  version "26.3.0"
+  sha256 arm:   "726768f07e7a088be03f2272215166064aba341abdd2bc70bc6ded453b0f37aa",
+         intel: "0fb1cf8077a167d207462739a4164ec19177b3b5875682c4b48729fd8690be6b"
 
   url "https://downloads.dbeaver.net/team/#{version}/dbeaver-te-#{version}-macos-#{arch}.dmg"
   name "DBeaver Team Edition"
