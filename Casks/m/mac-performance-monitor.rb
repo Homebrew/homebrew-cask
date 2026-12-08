@@ -1,6 +1,6 @@
 cask "mac-performance-monitor" do
-  version "2.8.1.316"
-  sha256 "a335f63837406d71819b6269b0eaf0fc4d6f2bdbf078c4fa832f5384ada1e1e5"
+  version "2.9.0.317"
+  sha256 "87ebf45747f93391d26ec9e53b20656cb9871c0fc947abd4136a5f14b5c3a169"
 
   url "https://github.com/Zesty0wl/mac-performance-monitor/releases/download/v#{version}/MacPerformanceMonitor.pkg"
   name "Mac Performance Monitor"
