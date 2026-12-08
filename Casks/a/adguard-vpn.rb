@@ -1,6 +1,6 @@
 cask "adguard-vpn" do
-  version "2.10.2.1164"
-  sha256 "16779891de48820f9a52a54ca21a341c7c31c9ffcf42de67bb54ce880d2046cd"
+  version "2.11.0.1174"
+  sha256 "0c88c7301a8a311c044b60e19b6cd1dbbd2a1c5a8c04b957d5574528cfea91d4"
 
   url "https://static.adguard-vpn.com/mac/release/AdGuardVPN-#{version}.dmg"
   name "AdGuard VPN"
@@ -20,7 +20,7 @@ cask "adguard-vpn" do
 
   auto_updates true
   conflicts_with cask: "adguard-vpn@nightly"
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   pkg "AdGuard VPN.pkg"
 
