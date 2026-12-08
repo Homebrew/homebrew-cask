@@ -1,6 +1,6 @@
 cask "gridtracker2" do
-  version "2.261117.7"
-  sha256 "39646617dab5684baf558042792243008c023c47cd357fc498b930f2e4e31205"
+  version "2.261130.0"
+  sha256 "8eeabb21c5ff9989762acd4c965c0d503a318f294d39428fddd694fc9074c46d"
 
   url "https://download2.gridtracker.org/GridTracker2-#{version}-universal-mac.zip"
   name "GridTracker2"
