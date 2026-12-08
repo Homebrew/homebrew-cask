@@ -1,6 +1,6 @@
 cask "font-nordwand-mono" do
-  version "1.6.0"
-  sha256 "0ffbee5520ac436cba7cd7971c3d2d83ab6f52f3d61ae0da1fc0293c5428ae2b"
+  version "2.0.0"
+  sha256 "e30484bfdebb34e284fba0fb5b77c03df8e0b5240141c7b2c61f9dbdfa62c035"
 
   url "https://github.com/tywr/Nordwand-Mono/releases/download/#{version}/NordwandMono-TTF.zip"
   name "Nordwand Mono"
