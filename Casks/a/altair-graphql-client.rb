@@ -15,9 +15,13 @@ cask "altair-graphql-client" do
     app "Altair GraphQL Client.app"
 
     zap trash: [
+      "~/Library/Application Support/Altair GraphQL Client",
       "~/Library/Application Support/altair",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.xkoji.altair.sfl*",
+      "~/Library/Logs/Altair GraphQL Client",
       "~/Library/Preferences/com.electron.altair.helper.plist",
       "~/Library/Preferences/com.electron.altair.plist",
+      "~/Library/Preferences/com.xkoji.altair.plist",
       "~/Library/Saved Application State/com.electron.altair.savedState",
     ]
   end
