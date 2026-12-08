@@ -1,37 +1,37 @@
 cask "shadowsocksx-ng" do
-  version "1.10.3"
-  sha256 "a0bc48af636c796471b1156eae0b6ca7340fe51deffec384c409dac785f04c60"
+  version "2.0.0-rc.1,4"
+  sha256 "af44a1e51c47974bc93171385e64bb73d607f7bf3e4925fa36d60a584d1134d5"
 
-  url "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v#{version}/ShadowsocksX-NG.dmg"
-  name "ShadowsocksX-NG"
+  url "https://github.com/shadowsocks/ShadowsocksX-NG/releases/download/v#{version.csv.first}/ShadowsocksX-NG#{version.major}-#{version.csv.first}-#{version.csv.second}-arm64.dmg"
+  name "ShadowsocksX-NG#{version.major}"
   desc "Tunneling proxy"
   homepage "https://github.com/shadowsocks/ShadowsocksX-NG/"
 
-  disable! date: "2026-09-01", because: :fails_gatekeeper_check
+  livecheck do
+    url :url
+    regex(/^ShadowsocksX-NG\d+[._-]v?(\d+(?:\.\d+)+(?:[._-](?:alpha|beta|rc)[._-]?\d+)?)[._-](\d+)[._-]arm64\.dmg$/i)
+    strategy :github_latest do |json, regex|
+      json["assets"]&.filter_map do |asset|
+        match = asset["name"]&.match(regex)
+        match&.captures&.join(",")
+      end
+    end
+  end
 
   conflicts_with cask: "shadowsocksx"
-  depends_on :macos
+  depends_on arch: :arm64
+  depends_on macos: :sequoia
 
-  app "ShadowsocksX-NG.app"
+  app "ShadowsocksX-NG#{version.major}.app"
 
   uninstall launchctl: [
-              "com.qiuyuzhou.shadowsocksX-NG.http",
-              "com.qiuyuzhou.shadowsocksX-NG.kcptun",
-              "com.qiuyuzhou.ShadowsocksX-NG.LaunchHelper",
-              "com.qiuyuzhou.shadowsocksX-NG.local",
+              "com.qiuyuzhou.ShadowsocksX-NG#{version.major}.agent",
+              "com.qiuyuzhou.ShadowsocksX-NG#{version.major}.systemproxy",
             ],
-            quit:      "com.qiuyuzhou.ShadowsocksX-NG",
-            script:    {
-              executable: "#{appdir}/ShadowsocksX-NG.app/Contents/Resources/proxy_conf_helper",
-              args:       ["--mode", "off"],
-              sudo:       true,
-            },
-            delete:    "/Library/Application Support/ShadowsocksX-NG"
+            quit:      "com.qiuyuzhou.ShadowsocksX-NG#{version.major}"
 
   zap trash: [
-    "~/.ShadowsocksX-NG",
-    "~/Library/Application Support/ShadowsocksX-NG",
-    "~/Library/Caches/com.qiuyuzhou.ShadowsocksX-NG",
-    "~/Library/Preferences/com.qiuyuzhou.ShadowsocksX-NG.plist",
+    "~/Library/Application Support/ShadowsocksX-NG*",
+    "~/Library/Preferences/com.qiuyuzhou.ShadowsocksX-NG*.plist",
   ]
 end
