@@ -4,11 +4,11 @@ cask "keyguard" do
   os linux: "linux-"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "3.12.0,20261204"
-  sha256 arm:          "a60aa191281d1309b480f37d91bf34e2e5bf60f20aae76d827e21b836a180fb9",
-         intel:        "49d404ff30f0ed32615d193aebfda9237ea0c3009c3a7ce46f3f724bb63c91a7",
-         arm64_linux:  "f97ad6df4a50e94d70eeb4e8a5f3f41b08bb03e730c78f68abe93c532b7e8a39",
-         x86_64_linux: "19b4014b818cb9857ff57f77451ab478bc79176402d3b5f36eba5496fadd68aa"
+  version "3.13.0,20261208"
+  sha256 arm:          "97443d2ca197f2fe99d9e074697a88f8ee6416e3c3065e49dab01f926676981e",
+         intel:        "58b72a185607d1a5ff9d03fd008bc444cc0f4e641a9d2b83a430417f8922f856",
+         arm64_linux:  "232eca6c89e536e8b1a3649f2a035274d2b456a6541842c691d16beba8e6ff8b",
+         x86_64_linux: "9f38421dc1b641ed3f8471ddaf58cf175790c7a57ffded04a7d3d38979427150"
 
   on_macos do
     app "Keyguard.app"
