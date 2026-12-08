@@ -1,10 +1,10 @@
 cask "kkterm" do
   os macos: "macos-universal.dmg", linux: "linux-x86_64.AppImage"
 
-  version "3000.0.29"
-  sha256 arm:          "6d06295be809be61779049604077b9be691492aba49976f3e6c5815a0815e12e",
-         intel:        "6d06295be809be61779049604077b9be691492aba49976f3e6c5815a0815e12e",
-         x86_64_linux: "6f2769543bc7fd1764ea02ea0f2a38b375cb9d7df329fd6b903f2dec168acba8"
+  version "3000.0.31"
+  sha256 arm:          "8fe97fbfdc14e0aee2851c67a59269fb2e021ff092d4ae940d91eabdbc52ba5b",
+         intel:        "8fe97fbfdc14e0aee2851c67a59269fb2e021ff092d4ae940d91eabdbc52ba5b",
+         x86_64_linux: "e69f71ebd3b5ef006a9ca5e353b11b3a5237b24fd89906603acf78e58bd1bb33"
 
   on_macos do
     app "KKTerm.app"
