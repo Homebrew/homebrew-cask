@@ -1,6 +1,6 @@
 cask "coin-wallet" do
-  version "6.33.0"
-  sha256 "6a0116f84504f073a3e981b9e5ce025603913f768a26ba7e91da81aee2e3e17b"
+  version "6.34.0"
+  sha256 "b11c4417ee27bd9d3dcefc31697b96e2f847091ebe441468d8680e9b64f19c1f"
 
   url "https://github.com/CoinSpace/CoinSpace/releases/download/v#{version}/Coin.Wallet.dmg"
   name "Coin Wallet"
