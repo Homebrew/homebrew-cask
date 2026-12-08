@@ -3,11 +3,11 @@ cask "postbird" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.9.2"
-  sha256 arm:          "d9ff6a3ea3a4002f7e3b77363aee365e75ca8b27a4128e868ef4fa571574bbc7",
-         intel:        "eb1e70b36aa19ce5b55452ea1a89e24d6795b570ca35d975c7ab88ef28d034d3",
-         arm64_linux:  "3482cca5fbd5659bdf38abd58e8c1072da1d83c5ac2aa09fc221a986f0739ad9",
-         x86_64_linux: "7f9db5b8076c7b91563ae134c0e6bcea8c53672801c52db3b95640cc68e510c7"
+  version "0.9.3"
+  sha256 arm:          "fc44cbc9a4715bfdc34e0105dd7a0e57398a6c3490c3ac3d6f8f79a888a74b52",
+         intel:        "d302134434416c89bd0d17c4c8c654edc874e7dd5c783cb830c0d2f60954a5f1",
+         arm64_linux:  "a07fd3c1893064ad3da2dd741714ab16cd2b565db04f75a9051e28941f9753f6",
+         x86_64_linux: "11f7560bc6170b9bca3aee984c104897ac7c041c2ef4ddf0dc5dd06f1f818f48"
 
   on_macos do
     depends_on macos: :sonoma
