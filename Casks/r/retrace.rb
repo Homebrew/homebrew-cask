@@ -1,6 +1,6 @@
 cask "retrace" do
-  version "0.9.5"
-  sha256 "153e921f23b4b1084b202a297b94d8d8ea432e19eff20c4191324fd2d63c3c47"
+  version "0.9.6"
+  sha256 "d0b9d1f65a99d44117ad3fb98ee013343084ec4361ba97af8ddad054bd24fc7e"
 
   url "https://cdn.retrace.to/Retrace-v#{version}.dmg"
   name "Retrace"
