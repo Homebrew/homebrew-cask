@@ -1,9 +1,9 @@
 cask "meru" do
   arch arm: "-arm64"
 
-  version "3.65.0"
-  sha256 arm:   "d0dbd2cae993017259ff39e5096997b61a86269adcef6a41cdf0e3cac6c08de7",
-         intel: "dc584518a2e49745e54d2450977c1722b6d7ade678eda274ee217c5db1105d88"
+  version "3.65.1"
+  sha256 arm:   "b24c4134b98d75218282e11477710656f53e9d507047cf1a98dbc31933bc8f6d",
+         intel: "601842b80004fecdefd58f8a23e76fd874f3cfa4636ccde88def79db2d9fc353"
 
   url "https://github.com/zoidsh/meru/releases/download/v#{version}/Meru-#{version}#{arch}.dmg"
   name "Meru"
