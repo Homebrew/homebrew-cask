@@ -1,6 +1,6 @@
 cask "cleanupbuddy" do
-  version "2.0,26"
-  sha256 "cf9bbae06386bfa2f67ad42e03a2546e43c89a37adebf2599b2efa9566a6c3ef"
+  version "2.1,32"
+  sha256 "3f8dae844bad6f7694667886fc5d1ef9909947a1ac2fdf7bfb9269bd40917b4c"
 
   url "https://sparkle.cleanupbuddy.app/CleanupBuddy_v#{version.csv.first}-#{version.csv.second}.dmg"
   name "CleanupBuddy"
