@@ -1,9 +1,9 @@
 cask "gams" do
   arch arm: "_arm64"
 
-  version "54.7.0"
-  sha256 arm:   "53febb8fe7eeb0d721fbc5d05842e85a42e16fc307fcc859a9ea326d10749a47",
-         intel: "53cd9119677acf9f7f3a7cab486e31f206d2f24e906688185aad190769023ac6"
+  version "55.1.0"
+  sha256 arm:   "8d04c3d2111baf748fc81a8317e5030dfca74c156b27658b60321e4275538da4",
+         intel: "28d2772301b578e4d188657b73b662337f5037039a0e2c4e479215e5105aaa5e"
 
   url "https://d37drm4t2jghv5.cloudfront.net/distributions/#{version}/macosx#{arch}/GAMS#{version}.pkg"
   name "GAMS"
