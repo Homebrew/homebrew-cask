@@ -19,7 +19,11 @@ cask "aurora-hdr" do
   app "Aurora HDR.app"
 
   zap trash: [
+    "~/Library/Application Scripts/DPA6233TPQ.com.macphun.aurorahdr2019",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.macphun.aurorahdr2019.sfl*",
     "~/Library/Caches/com.macphun.auroraHDR2019",
+    "~/Library/Group Containers/DPA6233TPQ.com.macphun.aurorahdr2019",
+    "~/Library/HTTPStorages/com.macphun.aurorahdr2019",
     "~/Library/Preferences/com.macphun.auroraHDR2019.plist",
   ]
 
