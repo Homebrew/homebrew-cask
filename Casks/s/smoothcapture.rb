@@ -1,6 +1,6 @@
 cask "smoothcapture" do
-  version "1.4.3"
-  sha256 "ffafeb5f117856a65ca902057634d402fbd3d3a6a845e838025e4f9e3f437856"
+  version "1.4.4"
+  sha256 "eb1e909a063e375e842151112b5ba37bbacec6b54819bb5014972c1920747b55"
 
   url "https://download.smoothcapture.app/SmoothCapture-#{version}.dmg"
   name "Smooth Capture"
