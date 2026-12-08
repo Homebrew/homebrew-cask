@@ -1,6 +1,6 @@
 cask "font-jetendard" do
-  version "0.1.0"
-  sha256 "399ab416895c01ddc1d43db509d7aa7cede4ad209f597ae8639c6d0194c2b133"
+  version "0.1.1"
+  sha256 "0267cfb760225841d5b8e150ffb874ccfe39a2f0eb10973e02761a4b9c99c853"
 
   url "https://github.com/kuskhan/jetendard/releases/download/v#{version}/Jetendard-TTF.zip"
   name "Jetendard"
