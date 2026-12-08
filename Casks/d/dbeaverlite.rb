@@ -1,9 +1,9 @@
 cask "dbeaverlite" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "26.2.0"
-  sha256 arm:   "4dd92df1f5670bd2c6d10278a080f7cd91beded5179a69ab82ba9de94d3b9459",
-         intel: "a299a98c8f25c9b1c943b003a88c64a6c94a0c67e713280f65191f22f72eb892"
+  version "26.3.0"
+  sha256 arm:   "85081813d358fd545347cda9968065ccf08cfa59dae9861fe6b7527cd0c1e8bd",
+         intel: "3098a3e09734853f96bbb1d976ae1850aeb7798c81d3a3df619952993693835c"
 
   url "https://downloads.dbeaver.net/lite/#{version}/dbeaver-le-#{version}-macos-#{arch}.dmg"
   name "DBeaver Lite Edition"
