@@ -1,6 +1,6 @@
 cask "miaoyan" do
-  version "4.13.0"
-  sha256 "ec0b29ee48e49b3f22e6e17e7db8320b251eb869fb5648fa0b06dd449ba9cbb5"
+  version "4.14.0"
+  sha256 "b86515a4018209b3475517271cfacfac356aaa4bfee8862fd8aa2b8fc7255410"
 
   url "https://github.com/tw93/MiaoYan/releases/download/V#{version}/MiaoYan_V#{version}.zip"
   name "MiaoYan"
