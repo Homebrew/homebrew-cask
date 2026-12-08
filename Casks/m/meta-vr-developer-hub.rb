@@ -1,6 +1,6 @@
 cask "meta-vr-developer-hub" do
-  version "6.6.0,16711ddde7b0cf840af1e69ed05ebac5"
-  sha256 "c900979255d0ebc325190f690fe5feba254f82e6ae1586dd47cdeb644855deb0"
+  version "6.6.1,68d67b1934628ef414d21ae43056456a"
+  sha256 "b561179fb2919304c5466786b3b4f3d18bd09283343b48bc2b11042427f367d3"
 
   url "https://www.oculus.com/x2asset/electron-apps/odh/#{version.csv.second}/Meta%20Quest%20Developer%20Hub-#{version.csv.first}.zip"
   name "Meta VR Developer Hub"
