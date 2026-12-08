@@ -1,6 +1,6 @@
 cask "riverscript" do
-  version "1.4.4"
-  sha256 "d656c2ec60ead8dfc1efc4f6af8063dfec49576f7aba619d44613fdf843f897d"
+  version "1.4.5"
+  sha256 "94c76596cd070680e67dd4f3f03b768401ca0a4221030a1e3a391d3bfac67378"
 
   url "https://downloads.riverscript.com/releases/v#{version}/riverscript_#{version}_universal.dmg"
   name "RiverScript"
