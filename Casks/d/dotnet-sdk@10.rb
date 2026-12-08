@@ -2,9 +2,9 @@ cask "dotnet-sdk@10" do
   # Differs from the `dotnet` formula by including additional closed-source components
   arch arm: "arm64", intel: "x64"
 
-  version "10.0.404"
-  sha256 arm:   "2e0637ae0448bd8e3615cf31e0ad2a6dcb3fa0d3a78873f98fb1d25b39e858d6",
-         intel: "7265f4960b6ff57c8f9df6061eac3fab0518d27b87562d946d50005efe0407bb"
+  version "10.0.405"
+  sha256 arm:   "b63f7e45dfc9109c616b21d066876e0811ce07ee3af93a11ebcb918a7ea842f7",
+         intel: "f6dc25d34410e52c08c19f13054852ec9a52746f5c1e90e0969161e71b8e9c3b"
 
   url "https://builds.dotnet.microsoft.com/dotnet/Sdk/#{version}/dotnet-sdk-#{version}-osx-#{arch}.pkg"
   name ".NET SDK"
