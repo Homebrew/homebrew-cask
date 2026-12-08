@@ -1,9 +1,9 @@
 cask "luxury-yacht" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.12.1"
-  sha256 arm:   "452b3824e6c15ff8269eb6994f91a133c9b4a1c1ba5df8e97a8beaf234d49e42",
-         intel: "39ecc47f0f792da5e606a15a3f8b3f938212ac86b60da24960f907bf80d3dea7"
+  version "2.13.0"
+  sha256 arm:   "97c3efca36e1fc67f1c4260c830ce9bd284541d3381f4208d416c3455881dc9a",
+         intel: "d2aa4e1d3d834b03520dc0d06e236b75ed9c9cad189416e261e1cd2e24d99719"
 
   url "https://github.com/luxury-yacht/app/releases/download/v#{version}/luxury-yacht-v#{version}-macos-#{arch}.dmg"
   name "Luxury Yacht"
@@ -15,7 +15,7 @@ cask "luxury-yacht" do
     strategy :github_latest
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Luxury Yacht.app"
 
