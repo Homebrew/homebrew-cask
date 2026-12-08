@@ -1,9 +1,9 @@
 cask "dbvr" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "26.2.0"
-  sha256 arm:   "4d26cf7e12d8b552c5f091eefd8ea36e131efcf435b9cc74e7d600dddf274df8",
-         intel: "c2799fea12e7e451932bd909dc47fb67f6948ab757e355ebb56ff828491884d2"
+  version "26.3.0"
+  sha256 arm:   "e3797c454d86970500d4b9da77eac799fa60121275449bc48d8de75eb24d86f5",
+         intel: "bb20e8672b0237943d5d838ace7bb3aa733c5cccaf07912c60e6123042c1141c"
 
   url "https://downloads.dbeaver.net/dbvr/pro/#{version}/dbvr-pro-#{version}-macos-#{arch}.dmg"
   name "dbvr"
