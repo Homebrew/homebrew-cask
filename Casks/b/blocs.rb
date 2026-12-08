@@ -1,6 +1,6 @@
 cask "blocs" do
-  version "7.0.1"
-  sha256 "60c60f257da49e5ef0e147ba9b69e8d9acb3fba3586d102c1503cab59ba6d53c"
+  version "7.0.2"
+  sha256 "a5c74a1d0c725e6192a1332a5f7cf063e6085cba7bba30227968ee1a538909c2"
 
   url "https://blocsapp.com/download/archives/blocs-#{version.major}/Blocs-#{version}.zip"
   name "Blocs"
