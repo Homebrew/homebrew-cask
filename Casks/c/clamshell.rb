@@ -1,6 +1,6 @@
 cask "clamshell" do
-  version "2.1.2,252"
-  sha256 "f1174a45c6e946a5fe347fe9b3742714ba61a3a86fbaffdc2134e7c92a6e07a9"
+  version "2.2.0,253"
+  sha256 "45f14df4c31a986b3eb3a56bc78fd244ff82b06d8fdb3ef493dfa04e673232dc"
 
   url "https://clamshell.dev/Clamshell-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Clamshell"
