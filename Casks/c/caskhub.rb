@@ -1,6 +1,6 @@
 cask "caskhub" do
-  version "0.10.1"
-  sha256 "afd5ffa5ed4b7071c1469ea612ec9239fb2def28ceae59be4d8e7b900c80a8df"
+  version "0.10.2"
+  sha256 "40f062cd8bffec9102f4d74ca3bc8a56491149577bc21357839f0fa3bf978798"
 
   url "https://github.com/alielsokary/CaskHub/releases/download/#{version}/CaskHub-#{version}.zip"
   name "CaskHub"
