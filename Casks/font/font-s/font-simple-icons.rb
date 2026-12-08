@@ -1,6 +1,6 @@
 cask "font-simple-icons" do
-  version "16.39.0"
-  sha256 "6370b3d61d73f01da31b9425d41a1e56b5b8ac95017dcb6de1ef5398d0406b30"
+  version "16.40.0"
+  sha256 "fda0a0eabd099180a984cd18ce35242be189023b14e38ce814e7c2ea95e7f51d"
 
   url "https://github.com/simple-icons/simple-icons-font/releases/download/#{version}/simple-icons-font-#{version}.zip"
   name "Simple Icons"
