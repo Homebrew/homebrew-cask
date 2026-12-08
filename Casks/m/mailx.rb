@@ -7,7 +7,7 @@ cask "mailx" do
 
   url "https://github.com/GuqierMcl/MailX/releases/download/v#{version}/MailX_#{version}_macos-#{arch}.dmg"
   name "MailX"
-  desc "Local-first email client"
+  desc "Email client"
   homepage "https://mailxapp.com/"
 
   livecheck do
