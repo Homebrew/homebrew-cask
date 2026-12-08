@@ -1,6 +1,6 @@
 cask "seadrive" do
-  version "3.0.27"
-  sha256 "07c0ba50b08bc7fabf5ce1e2b1a54b673ff64972f2bc054bcf912b1531ee9f87"
+  version "3.0.28"
+  sha256 "d54c3f4ecadf74ae7ce69aace0fd86c5702db8b00d771357e78f3b25f6339cb5"
 
   url "https://sos-ch-dk-2.exo.io/seafile-downloads/seadrive-#{version}.pkg"
   name "Seadrive"
