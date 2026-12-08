@@ -1,6 +1,6 @@
 cask "mangodisk" do
-  version "2.1.2"
-  sha256 "7e80fcc53e1ac7e9300690c9bf12522442ebca508afb2a3837939a11be688c88"
+  version "3.0.0"
+  sha256 "073624faf1dd5b70f9e1627358c3ca4ca999d8bae616cc6cbda4debc773ada17"
 
   url "https://github.com/harry0703/MangoDisk/releases/download/v#{version}/MangoDisk-#{version}-macos.dmg"
   name "MangoDisk"
