@@ -2,9 +2,9 @@ cask "flexoptix" do
   arch arm: "arm64", intel: "x64"
   arch_suffix = on_arch_conditional arm: "-arm64"
 
-  version "5.71.0-latest"
-  sha256 arm:   "bbeca029f0588cb60f41052f12f7a80b4f43d07b113aeab592e0f05c0b667252",
-         intel: "6ce1ab0b3fb216e68b0ebdd024f1083294763a925536f3a33f415c9a2eff7e01"
+  version "5.72.0-latest"
+  sha256 arm:   "41962b9739cf5c4d305da486f5a116cc93300875d0e0fd19da732608d42520b8",
+         intel: "b02c210d75bfccddfe3b3cd64733136645215d1e8ed77a2d4956c2cd3ac788fc"
 
   url "https://flexbox.reconfigure.me/download/electron/mac/#{arch}/FLEXOPTIX%20App-#{version}#{arch_suffix}.dmg"
   name "FLEXOPTIX App"
