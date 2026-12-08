@@ -1,9 +1,9 @@
 cask "pycharm" do
   arch arm: "-aarch64"
 
-  version "2026.3.0.2,263.7307.351"
-  sha256 arm:   "0c7f310214c1c96293c155306209db80341f68cce3cfe638128aa0488783e7d0",
-         intel: "dc8de1d0a8228f7cf018243f85f0971c83b473cb186305eb198c1106e15d6888"
+  version "2026.3.1,263.8311.194"
+  sha256 arm:   "529743d6577e3a5b687f16c1251c17c955796283c1240c60a01b6cbbb4a75925",
+         intel: "0603eb3c360830b81b9e801206799b3da25cbb0f95fadd1b75835252b76c8a1a"
 
   url "https://download.jetbrains.com/python/pycharm-professional-#{version.csv.first}#{arch}.dmg"
   name "PyCharm"
