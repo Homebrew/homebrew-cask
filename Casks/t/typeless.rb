@@ -2,9 +2,9 @@ cask "typeless" do
   arch arm: "arm64", intel: "x64"
   livecheck_arch = on_arch_conditional arm: "arm64", intel: "latest"
 
-  version "2.14.0"
-  sha256 arm:   "80cf4a7eb27790d852231c0fa062a5b257811235e26bee6c9440ac919481aa55",
-         intel: "aa1326d04e7252ffca37abbc0f5326af92c2e61f1d526fa3c995a10bfb0be5da"
+  version "2.15.0"
+  sha256 arm:   "7ee0623aac58ec9f714f57dffb5b54a307327709660fd716ef3825c8f6aab2bd",
+         intel: "de469b30ddccc98f519427587faebc0cea31f63437e25ec5d21f929b742ca78e"
 
   url "https://typeless-static.com/desktop-release/Typeless-#{version}-#{arch}.dmg"
   name "Typeless"
