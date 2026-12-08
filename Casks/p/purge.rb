@@ -1,6 +1,6 @@
 cask "purge" do
-  version "1.20.0"
-  sha256 "23327fc16b4db923f2bfd80b541b117e503141468c017ed20ff633bc26eaffac"
+  version "1.21.1"
+  sha256 "1a5b240afbb325e7966a3db8676778497f1c8b5d82397b323d6810b08d42bf1b"
 
   url "https://github.com/jithin-sabu/purge-app/releases/download/v#{version}/Purgev#{version}.dmg"
   name "Purge"
