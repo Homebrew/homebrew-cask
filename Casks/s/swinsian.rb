@@ -1,6 +1,6 @@
 cask "swinsian" do
-  version "3.0.8"
-  sha256 "05739cc1eeeae2a5a7eb6dd0eaaad7cba484c051e5c2a28f157a78f3f7670ad7"
+  version "3.1.0"
+  sha256 "833ff479f7d9c65382b42508f65393aa0219b198622c41a50c4d600246d68706"
 
   url "https://www.swinsian.com/sparkle/Swinsian_#{version}.zip"
   name "Swinsian"
