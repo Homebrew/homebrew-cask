@@ -11,9 +11,9 @@ cask "stremio@beta" do
     end
   end
   on_tahoe :or_newer do
-    version "5.1.31"
-    sha256 arm:   "7f8e6231c5db46fd040f9468dfeda16d0a788c93ef4c26301a78b77c7450a8b9",
-           intel: "150e399ffa4a8ebb772bc43723104471eafe9660337411aafcc8cf3d355d6420"
+    version "5.1.32"
+    sha256 arm:   "308fbad83f6be748b8753099bb5f601e8dc08c3ee1af69a90d95dde182a61512",
+           intel: "8a35ea6cd241cbe840f3fe0fe213da20733c87f3497299126cc7cd1bba3d5900"
 
     livecheck do
       url "https://www.stremio.com/updater/check?product=stremio-shell-macos&arch=#{arch}"
