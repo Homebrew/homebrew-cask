@@ -1,9 +1,9 @@
 cask "work-louder-input" do
   arch arm: "-arm64"
 
-  version "1.1.0"
-  sha256 arm:   "9041736606191ebd8111f1c34ecf0b39ce272e42636c70c8a19252093fa811f7",
-         intel: "702f7d4637e8a0e29d7bd4e466843fd28c45dfdb145fbd071924d04bcce80adb"
+  version "1.2.0"
+  sha256 arm:   "983b9fed2f727074c09bc93a8251f3117349812e13b4608b7e4e330e22e771f7",
+         intel: "620a569b922eda1e641d8bf1c9c9631d9f59c7a36fa5eb15a30b3f2b050e00db"
 
   url "https://github.com/worklouder/input-releases/releases/download/v#{version}/input-#{version}#{arch}.dmg"
   name "Input"
