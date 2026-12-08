@@ -1,9 +1,9 @@
 cask "voiden" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.4.1"
-  sha256 arm:   "2c3aa2f217f16a50f8c94262e296631c19f3ffb699a027d5dd399b3b054d4c59",
-         intel: "1ef38d681662b8b873bc867d5246803e45eca3dbd5cd731e243aa1b4bc2e13b0"
+  version "2.5.0"
+  sha256 arm:   "8abc2741b1aac6d1e316196bc9574a03a974dea0d66b8ee8dcf0a3e456be9406",
+         intel: "895c9c49654783ac0c908a980eeb07239a632176434dc81f4a06521436136955"
 
   url "https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/#{arch}/Voiden-darwin-#{arch}-#{version}.zip"
   name "Voiden"
