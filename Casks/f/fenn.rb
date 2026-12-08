@@ -1,6 +1,6 @@
 cask "fenn" do
   version "1.3.9"
-  sha256 "e8f1d105ec09376f79ae0e7020dc7b3a4278bb8b5389dada30f4e6c13706c2b1"
+  sha256 "8e4dc724c377675bf4baf13cd317b5073f641c125e810a9aefd8282413fe493c"
 
   url "https://releases.usefenn.com/Fenn-#{version}-arm64.dmg"
   name "Fenn"
