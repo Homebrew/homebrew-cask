@@ -1,9 +1,9 @@
 cask "splice" do
   arch arm: "aarch64", intel: "amd64"
 
-  version "5.4.15"
-  sha256 arm:   "5db0176f7d0c10167c88143c023081e3e337ef06e5204edeb6f6b65190549e03",
-         intel: "0748f28de51b1f930d1506c20fd949eeeb683f2d749fcc2649326f85df78f327"
+  version "5.5.0"
+  sha256 arm:   "fcf1fb0a2ca06560a4fb5c9b7f7bbef2da9804e3f113b50ffcfab996f141e1e4",
+         intel: "ef03ac432dc32408f40665398d27a13d5fc1385eb9ba8a9c679f90c7fb706063"
 
   url "https://desktop.splice.com/conveyor/stable/splice-#{version}-mac-#{arch}.zip"
   name "Splice"
@@ -16,7 +16,7 @@ cask "splice" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Splice.app"
 
