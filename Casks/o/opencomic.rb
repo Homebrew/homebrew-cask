@@ -1,9 +1,9 @@
 cask "opencomic" do
   arch arm: "-arm64"
 
-  version "2.0.0"
-  sha256 arm:   "be0f4a04f075d206e37a071a6695aeec9552f29c04a3c8da2c632d77b9457e83",
-         intel: "d50773af401a335637064edc0cac8a634174393b764a561aa83b8fdab837c7a8"
+  version "2.0.1"
+  sha256 arm:   "10b66565e2ada64a9faa0d20c9eb96137fc85810fe22b4b3d01b590904b09cb8",
+         intel: "98ed122113d7fa6593871e9e73f29a04f997bb5a9316c4beb4bd35b509470959"
 
   url "https://github.com/ollm/OpenComic/releases/download/v#{version}/OpenComic-#{version}#{arch}.dmg"
   name "OpenComic"
