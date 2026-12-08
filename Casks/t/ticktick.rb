@@ -1,6 +1,6 @@
 cask "ticktick" do
-  version "8.2.60,927"
-  sha256 "84cd179906e12d89f4586c9bf06e5032f165b7832fd02e16f87e41c272ef8651"
+  version "8.2.70,929"
+  sha256 "b7f2328f3755b6a19feab249fff1d26da0bf97306850ea1c524e98004ed7ecde"
 
   url "https://download.ticktick.app/download/mac/TickTick_#{version.csv.first}_#{version.csv.second}.dmg"
   name "TickTick"
