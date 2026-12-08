@@ -1,9 +1,9 @@
 cask "wordpresscom" do
   arch arm: "arm64", intel: "x64"
 
-  version "8.2.6"
-  sha256 arm:   "d973671babafca35e7bdf02567e3fe9bf3f99d5534f72eff6ba5d6730f36a32e",
-         intel: "481f2f112d0857b5340684382fa5ef1119a1af3689cae21d5c4a14297d16a6e2"
+  version "8.2.7"
+  sha256 arm:   "d6835755be1ac98847aa51370013076b23bf58b0d953e92cbe9808465d4bc39d",
+         intel: "51d6c45bc87728b8531729bf7a01ec6a7be731c187d4e4eeeb97f8d0ddfaedad"
 
   url "https://github.com/Automattic/wp-desktop/releases/download/v#{version}/wordpress.com-macOS-dmg-#{version}-#{arch}.dmg"
   name "WordPress.com"
