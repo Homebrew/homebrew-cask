@@ -1,6 +1,6 @@
 cask "progressive-downloader" do
-  version "10.1"
-  sha256 "f55c16477718a3cdd9cd5074434362fed69d66347b30e4bdcf7854514d5193f7"
+  version "10.2"
+  sha256 "94578c64b7458864a380b96acb941944ebfc9bad91fefe82b13c916e34008025"
 
   url "https://www.macpsd.net/update/#{version}/PSD.dmg"
   name "Progressive Downloader"
