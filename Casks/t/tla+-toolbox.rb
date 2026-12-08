@@ -1,6 +1,6 @@
 cask "tla+-toolbox" do
-  version "1.7.4"
-  sha256 "258677703e28a65d2d85c75388756a51198041a2555923e52ad5d6925f5c5bd7"
+  version "1.8.0"
+  sha256 "9835220d7f07159eacb75488487954454c897d2d47062169c0039ce67ff2114e"
 
   url "https://github.com/tlaplus/tlaplus/releases/download/v#{version}/TLAToolbox-#{version}-macosx.cocoa.x86_64.zip"
   name "TLA+ Toolbox"
