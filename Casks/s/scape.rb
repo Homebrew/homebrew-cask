@@ -1,7 +1,7 @@
 cask "scape" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.61.1333"
+  version "0.61.1427"
   sha256 :no_check
 
   url "https://api.v2.scape.app/desktop/download?arch=#{arch}&platform=darwin"
