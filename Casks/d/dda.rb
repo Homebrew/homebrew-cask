@@ -2,11 +2,11 @@ cask "dda" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-gnu"
 
-  version "0.40.1"
-  sha256 arm:          "7591d3c674ad854120a5c0c4a1163ed7d2dad9179c09610625d96248345cbc58",
-         intel:        "f3e79b406dcef36be9441f5e88749093f2c68b91af2d37aaf5f0b47b430c651b",
-         arm64_linux:  "3e90097365cb8ce6290e2c90dbfe3ee45875a3818508004cd4c6ce2a10100835",
-         x86_64_linux: "7cc98cfcf88cc915cf154dcb96bd02c2f191a06b51f3793629eedfb738b7784b"
+  version "0.41.0"
+  sha256 arm:          "3f96d17e0a2f7e83d8080799ff778a86820b6b7decf96fdd441c69a6d952cc05",
+         intel:        "0babfd9fe1888b924ae97cd804b2dc3620766f9f47ebffe5ee252160f6fad8a3",
+         arm64_linux:  "c9ec105181c01ced6b6005f02dfb4478f2968cf4f8a935f971bcb84074836795",
+         x86_64_linux: "5b586756b393e0c34f3582efb5a5062fd38b9439a5f781f5a873b247473f047d"
 
   url "https://github.com/DataDog/datadog-agent-dev/releases/download/v#{version}/dda-#{arch}-#{os}.tar.gz"
   name "dda"
