@@ -1,9 +1,9 @@
 cask "tinymediamanager" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "5.3.5"
-  sha256 arm:   "a5187f06abf3d455f0f425ecfdaef9f5338950ecbac56150df438dbef03087cb",
-         intel: "bdd52fcacb5eadbf33ca550533d5cdb17c99bce7d87ad3a141e890a6af1cf7c5"
+  version "5.3.6"
+  sha256 arm:   "e90372d44733a4291baea2fe3f53be1da61a5bcdff5cf4798d01b793949488a4",
+         intel: "d009dd72f6cd0baced0ec4afcc858e2798e2d22b6c922a2963111ea1f202e840"
 
   url "https://release.tinymediamanager.org/v#{version.major}/dist/tinyMediaManager-#{version}-macos-#{arch}.dmg"
   name "tinyMediaManager"
