@@ -23,6 +23,7 @@ cask "cloudroom" do
   zap trash: [
     "~/.cloudroom",
     "~/Library/Application Support/Cloudroom",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/dev.cloudroom.gui.sfl*",
     "~/Library/Caches/@cloudroomdesktop-updater",
     "~/Library/Caches/dev.cloudroom.gui",
     "~/Library/Caches/dev.cloudroom.gui.ShipIt",

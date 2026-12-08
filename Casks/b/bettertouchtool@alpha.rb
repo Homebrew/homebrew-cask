@@ -42,5 +42,6 @@ cask "bettertouchtool@alpha" do
     "~/Library/Containers/com.hegenberg.BetterTouchTool.BTTFinderContextMenu",
     "~/Library/HTTPStorages/com.hegenberg.BetterTouchTool",
     "~/Library/Preferences/com.hegenberg.BetterTouchTool.plist",
+    "~/Library/WebKit/com.hegenberg.BetterTouchTool",
   ]
 end
