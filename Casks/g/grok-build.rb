@@ -2,25 +2,26 @@ cask "grok-build" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "1.0.104"
-  sha256 arm:          "c7e41cfa17ff46bc7098e52cb5f820fb29bac48e8e99b5aba245da1edc7a4a1b",
-         intel:        "0296742c7293efc6565553421188e4045fed919481dfdbc229307416fc1ce641",
-         arm64_linux:  "001c0e0e1cafe59eebc10fee070037efe3df2b96484e50e502671c7f5a88391d",
-         x86_64_linux: "04d1d6192c3e9f0f3ae1b646444309d79e6fa9ec02bbcc7ba57f384b8d0406b1"
+  version "2.0.15"
+  sha256 arm:          "07f9aa0b4048c2887888f5419b808bd7cc81bb67237720f32080ca6ed56ef410",
+         intel:        "c5e3571b598aa5d4c42b97beb158471f98884c2eb361dc7afc831cc2921e15ea",
+         arm64_linux:  "97ab22d444ff3a30ec7ac54dd51b52eb6af8bc86679122c4d670be498efd8eb7",
+         x86_64_linux: "20ffe0ce67642d8e24092ec0e63d7ae0c3108c8aaf804f929066a63f583cf7cf"
 
-  url "https://x.ai/cli/grok-#{version}-#{os}-#{arch}"
+  url "https://x.ai/cli/unified/agent-host-#{version}-#{os}-#{arch}"
   name "Grok Build"
   desc "Extensible coding agent for the terminal"
-  homepage "https://x.ai/build", browsed: "2026-08-13"
+  homepage "https://grok.com/product/build"
 
   livecheck do
-    url "https://x.ai/cli/stable"
+    url "https://x.ai/cli/unified/latest"
     regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
-  binary "grok-#{version}-#{os}-#{arch}", target: "grok"
-  binary "grok-#{version}-#{os}-#{arch}", target: "agent"
-  generate_completions_from_executable "grok-#{version}-#{os}-#{arch}", "completions", base_name: "grok"
+  binary "agent-host-#{version}-#{os}-#{arch}", target: "grok"
+  binary "agent-host-#{version}-#{os}-#{arch}", target: "agent"
+  binary "agent-host-#{version}-#{os}-#{arch}", target: "agent-host"
+  generate_completions_from_executable "agent-host-#{version}-#{os}-#{arch}", "completions", base_name: "grok"
 
   zap rmdir: "~/.grok"
 end
