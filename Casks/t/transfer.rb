@@ -1,6 +1,6 @@
 cask "transfer" do
-  version "2.5"
-  sha256 "d7f913d72bf7d0fe4f0e2855fc53ca9ccc4aa2bd6133d6cd42eafc5b9ebbbe0e"
+  version "2.5.1"
+  sha256 "42853921d26c90419d2f34fefe7a20e9932e59baf3a2775bdfdecd334dc10471"
 
   url "https://www.intuitibits.com/downloads/Transfer_#{version}.dmg"
   name "Transfer"
