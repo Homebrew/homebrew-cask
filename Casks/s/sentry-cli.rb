@@ -2,11 +2,11 @@ cask "sentry-cli" do
   arch arm: on_system_conditional(macos: "arm64", linux: "aarch64"), intel: "x86_64"
   os macos: "Darwin", linux: "Linux"
 
-  version "3.8.3"
-  sha256 arm:          "fa84d80d8b5cd7f03ded6a144224ff62da39b1149e5c65fe594adabb6a7eaeef",
-         intel:        "46b89becaacf4f23975d77c752b4d34820a6e902a072fcffb8093cd192dd61ba",
-         arm64_linux:  "6ee731f3234e7c0fc2b427201cb98ef3042159752adb8c7de3c669e4eef2076f",
-         x86_64_linux: "121b4e2464352b77a4c6883b0763a04f829c2ac721d10636b005b1f00aeedf4a"
+  version "3.8.4"
+  sha256 arm:          "fb14923cff95ee5192459e56169b1278bcea575817702b549d3f9c34c25e09f4",
+         intel:        "11689b71943f38ea669d53b539a6ce863eff21605e52243deca164893c04ed75",
+         arm64_linux:  "9a0f5ac9a5366e7d96ba96c5bcc9af77d5680f54ebda6cf97cf130947de4e10b",
+         x86_64_linux: "a5adb21837465fad4ac0b12648d2f8b82456cd55f2a80c293f6a342ee8b51374"
 
   url "https://github.com/getsentry/sentry-cli/releases/download/#{version}/sentry-cli-#{os}-#{arch}"
   name "Sentry CLI"
