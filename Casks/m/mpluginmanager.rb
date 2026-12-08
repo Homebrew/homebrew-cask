@@ -1,6 +1,6 @@
 cask "mpluginmanager" do
-  version "03.04"
-  sha256 "1294ef4bbb3e4d6a7f77a21940592086d4698843827f0506da83fd547e0341c5"
+  version "03.05"
+  sha256 "42a39350732d5f2736e873843c627b87298d2704a42b302ba505022ce809aac1"
 
   url "https://meldaproduction.b-cdn.net/download/mpluginmanager/MPluginManager_#{version.dots_to_underscores}_setupmac.zip"
   name "MPluginManager"
