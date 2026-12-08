@@ -1,6 +1,6 @@
 cask "rsyncui" do
-  version "3.5.0"
-  sha256 "423c278da39c3e71ac8539f175ee009fd8d10946112b00f78f60e9922b81a846"
+  version "3.6.0"
+  sha256 "89feade62f9ce5ec50eba07d081f4c09092b66e07876cb29d6dab3d12da87f00"
 
   url "https://github.com/rsyncOSX/RsyncUI/releases/download/v#{version}/RsyncUI.#{version}.dmg"
   name "RsyncUI"
