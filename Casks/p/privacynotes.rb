@@ -1,6 +1,6 @@
 cask "privacynotes" do
-  version "0.921.8"
-  sha256 "73cf067fa53eed9e9061481f12adda76f4fbbd3f9f2cd360b780b2b296952a7f"
+  version "0.974.1"
+  sha256 "f84e984ba60b85933f7b95d5ce13b1648edf1351a3dd5afcd3cc2e44945e2bee"
 
   url "https://releases.privacynotes.app/#{version}/PrivacyNotes_#{version}_universal.dmg"
   name "PrivacyNotes"
