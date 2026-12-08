@@ -16,6 +16,7 @@ cask "little-snitch@4" do
   conflicts_with cask: [
     "little-snitch",
     "little-snitch@5",
+    "little-snitch@6",
     "little-snitch@nightly",
   ]
   depends_on :macos

@@ -28,11 +28,14 @@ cask "little-snitch@5" do
   conflicts_with cask: [
     "little-snitch",
     "little-snitch@4",
+    "little-snitch@6",
     "little-snitch@nightly",
   ]
   depends_on :macos
 
   app "Little Snitch.app"
+
+  uninstall quit: "at.obdev.littlesnitch"
 
   zap trash: [
         "/Library/Application Support/Objective Development/Little Snitch",

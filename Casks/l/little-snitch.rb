@@ -1,6 +1,6 @@
 cask "little-snitch" do
-  version "6.5"
-  sha256 "a83763bbf416676231bcd9c414b16a36c31cc85c14aa0de43cabaf1ef97fa8ba"
+  version "7.0"
+  sha256 "dc71a9f8f8e1c2d1b5ab52c043a4d7b163f1c042381eae5676886e1c37ce5fcd"
 
   url "https://www.obdev.at/downloads/littlesnitch/LittleSnitch-#{version}.dmg"
   name "Little Snitch"
@@ -24,9 +24,10 @@ cask "little-snitch" do
   conflicts_with cask: [
     "little-snitch@4",
     "little-snitch@5",
+    "little-snitch@6",
     "little-snitch@nightly",
   ]
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Little Snitch.app"
 
