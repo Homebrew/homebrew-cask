@@ -3,11 +3,11 @@ cask "aigcpanel" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.8.0"
-  sha256 arm:          "409f5313a6547da69bdc1c04878aa8ac2022e272edab0ae524785e187ac45a6d",
-         intel:        "c8f6490313df75c0c68a44c059f52497a885e6e7f040b59346678bd7ac1dcc5c",
-         arm64_linux:  "a5d7e0224cf71ebdc235f9ad44f9fcd68dbaffcb56b6cf4f23fea73b998c779a",
-         x86_64_linux: "1e2ff65adef57ccdedc1c38ec33163bbd43fd93ffa2e205e13b1397eb743615f"
+  version "2.9.0"
+  sha256 arm:          "064ade47e276b39b2377deb86de946aa09195a694c954c520067b3a05adc730e",
+         intel:        "9919ded2418d70de8c978227af6d92ef96bef63c187dc6849205419bc0165822",
+         arm64_linux:  "68d5a724980c805c0170d239b570f43de0211ac77cb9f5e2ec59762aba30bff5",
+         x86_64_linux: "512d30874cd52022dc98e06216b9a891fdd0a42ff1c0445f7483a776784ac319"
 
   release_version = version.csv.second || version.csv.first
   on_macos do
