@@ -2,9 +2,9 @@ cask "gologin" do
   arch arm: "-arm64"
   livecheck_arch = on_arch_conditional arm: "-arm"
 
-  version "4.48.20"
-  sha256 arm:   "6c5827fa996f9c0276ccef2979574238780bff9b6c3f941b055eb9d94e00547c",
-         intel: "2568f6d1c2f5f8132a7887a647aa85e28298f67734c0e7598d9f0eb245eff08b"
+  version "4.48.30"
+  sha256 arm:   "426df7b7b00e3bc4863aa24da006fbfca367510f2fdd649e8ef8449bf61f3608",
+         intel: "c8cf2d13a11eb388323277a6aa7481c36a6e4c1b5edfad4293187ecdc1f0682d"
 
   url "https://releases#{livecheck_arch}.gologin.com/Gologin-#{version}#{arch}.dmg"
   name "Gologin"
