@@ -2,8 +2,8 @@ cask "monarch" do
   arch arm: "aarch64", intel: "x64"
 
   on_arm do
-    version "0.9.70"
-    sha256 "2a5148b9073c6342d330f582dc002ac7a75383075e1b2cd42d5b557165c21808"
+    version "0.9.71"
+    sha256 "968c023e3fa5436ec2553be7b09449411c3750fd5fefedbaed05097e34f57c8e"
 
     url "https://storage.googleapis.com/monarchlauncher/v08/#{arch}/monarch-#{version}.dmg"
 
