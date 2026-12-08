@@ -1,9 +1,9 @@
 cask "010-editor" do
   arch arm: "ARM64", intel: "64"
 
-  version "17.0.2"
-  sha256 arm:   "116e188dfd6308907220e1812efe3527569a40235a03708069b7f708fbd106cb",
-         intel: "1869bf4743a6bd2b3d0c3d76a9f98322947ffe7ada40dcbc8bb365f43285d0f4"
+  version "17.0.3"
+  sha256 arm:   "2e245da9818d523b74055cf954cbd291e7c54fcd3a504d476f85cbf80f163a7a",
+         intel: "844a7b5f6b3a6938857cd5dc7b4c6bffb220b1a95cb467a3d9b85be8e74ff4a9"
 
   url "https://download.sweetscape.com/010EditorMac#{arch}Installer#{version}.dmg"
   name "010 Editor"
