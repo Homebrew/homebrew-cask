@@ -2,9 +2,9 @@ cask "antigravity-ide" do
   arch arm: "arm", intel: "x64"
   livecheck_arch = on_arch_conditional arm: "-arm64"
 
-  version "2.9.0,4671306730438656"
-  sha256 arm:   "0ebb9f7976d2c62aa950f20032fbc9dec241f325d6fe3a9a8614e1c787bbe12d",
-         intel: "3a8db7e2c1f1c951604d14c965d6eb8194dccd3a3f0a116ab03df64f90356de5"
+  version "2.10.0,5643617398816768"
+  sha256 arm:   "567d707eab46ac554effe2aaa316a62294d41c185afec6ea342dc00ad87cd832",
+         intel: "f971d3a950f9ef0c647b7afbca2c56c4ce3b07b0c01cfdd377535e1d93f84882"
 
   url "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/#{version.csv.first}-#{version.csv.second}/darwin-#{arch}/Antigravity%20IDE.dmg"
   name "Google Antigravity IDE"
