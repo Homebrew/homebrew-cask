@@ -1,6 +1,6 @@
 cask "cycling74-max" do
-  version "9.2.1,261103"
-  sha256 "f9eb35423d09b9fbc565408f14e7721871296035389c4e3c67a96e0a4ee4a49b"
+  version "9.2.2,261208"
+  sha256 "654b4c924e849321b242e921aa987b73becbdb7f549ba107b5c616d8ac22138d"
 
   url "https://downloads.cdn.cycling74.com/max#{version.csv.first.major}/Max#{version.csv.first.no_dots}_#{version.csv.second}.dmg"
   name "Cycling ‘74 Max"
