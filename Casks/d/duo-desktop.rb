@@ -1,6 +1,6 @@
 cask "duo-desktop" do
-  version "7.23.0.0"
-  sha256 "d6846ab27bc8f95db97430d9205cf56ce816ef90a7768291c5040eff2b06ccb0"
+  version "7.24.0.0"
+  sha256 "c40aa70ee1df5254a0f92e7319602f9ab62b8b87c208be409422637fe4d9f1fa"
 
   url "https://dl.duosecurity.com/DuoDesktop-#{version}.pkg"
   name "Duo Desktop"
