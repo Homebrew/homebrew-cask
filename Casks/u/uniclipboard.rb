@@ -1,21 +1,27 @@
 cask "uniclipboard" do
-  arch arm: "aarch64", intel: "x64"
+  arch arm: "arm64", intel: "amd64"
 
-  version "1.6.2"
-  sha256 arm:   "96f3e0ace95548fa3a87ffa9e2fb61f136dd90452a8c1881bcff06a4b539a7b0",
-         intel: "f47afbdb3db4bdfe47127164dd12d2052a792d9b2703f35b69b22a28312f6e79"
+  version "2.3.0,10"
+  sha256 arm:   "b8092528e5066746174e8d6a267c29b02ab7c02726cf576a0e6b0fab81b3c21c",
+         intel: "5c7d0721d1e8b06daa1e6792c5e33ac9db87901c2013a8c82f6d5e31f29c171e"
 
-  url "https://github.com/UniClipboard/UniClipboard/releases/download/v#{version}/UniClipboard_#{version}_#{arch}.dmg"
+  url "https://github.com/UniClipboard/UniClipboard/releases/download/desktop%2Fv#{version.csv.first}-build.#{version.csv.second}/uniclipboard-#{version.csv.first}-build.#{version.csv.second}-darwin-#{arch}.dmg"
   name "UniClipboard"
   desc "Cross-device clipboard syncing tool"
   homepage "https://www.uniclipboard.app/"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://release.uniclipboard.app/v1/desktop/stable.json"
+    strategy :json do |json|
+      version = json.dig("identity", "version")
+      build = json.dig("identity", "buildNumber")
+      next if version.blank? || build.blank?
+
+      "#{version},#{build}"
+    end
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "UniClipboard.app"
 
