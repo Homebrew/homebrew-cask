@@ -16,7 +16,7 @@ cask "amethyst-nostr" do
   zap trash: [
     "~/.amethyst",
     "~/Library/Application Support/Amethyst",
-    "~/Library/Caches/AmethystDesktop",
+    "~/Library/Caches/Amethyst*",
     "~/Library/Preferences/com.vitorpamplona.amethyst.plist",
   ]
 end
