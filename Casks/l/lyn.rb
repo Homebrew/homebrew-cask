@@ -1,6 +1,6 @@
 cask "lyn" do
-  version "2.4.10"
-  sha256 "188036e178af08100bbc95d0d9d958479ec6191acde29403152146a7ef98d20b"
+  version "2.4.11"
+  sha256 "b43088a4ed02b033d02dcc4aec9c8f0774302a2bc84c99e4db574ba54b7a8e68"
 
   url "https://www.lynapp.com/downloads/Lyn-#{version}.dmg"
   name "Lyn"
@@ -15,6 +15,8 @@ cask "lyn" do
   depends_on :macos
 
   app "Lyn.app"
+
+  uninstall quit: "com.lynapp.lyn"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.lynapp.lyn.sfl*",
