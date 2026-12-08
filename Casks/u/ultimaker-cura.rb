@@ -1,9 +1,9 @@
 cask "ultimaker-cura" do
   arch arm: "ARM64", intel: "X64"
 
-  version "5.14.0"
-  sha256 arm:   "b517488218c134ef36a7845540dd0778205ffedb24f83f0ee41f67423ffcbf21",
-         intel: "83164f8295453933e240f876f91e96f92357a5dba4018060c010fe5fe7f6071d"
+  version "5.14.1"
+  sha256 arm:   "9c0e722f2ee3d77ceca984b39f341cc62c7284ea3ffd8836776ffdd6f034f3c5",
+         intel: "dc9c0dbde7a7d84f59a0fa042d34503e2cbf858933fcd2d0fdbdacc39afe6aa3"
 
   release_version = version.csv.second || version.csv.first
   url "https://github.com/Ultimaker/Cura/releases/download/#{release_version}/UltiMaker-Cura-#{version.csv.first}-macos-#{arch}.dmg"
