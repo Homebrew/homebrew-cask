@@ -7,15 +7,14 @@ cask "smcfancontrol@beta" do
   desc "Sets a minimum speed for built-in fans"
   homepage "https://github.com/hholtmann/smcFanControl"
 
-  livecheck do
-    url :url
-    regex(/^v?(\d+(?:\.\d+)+)[^ß]?/i)
-  end
+  deprecate! date: "2026-12-07", because: :unmaintained
 
   conflicts_with cask: "smcfancontrol"
   depends_on :macos
 
   app "smcFanControl.app"
+
+  uninstall quit: "com.eidac.smcFanControl2"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.eidac.smcfancontrol#{version.major}.sfl*",

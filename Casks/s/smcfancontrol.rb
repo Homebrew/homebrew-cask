@@ -7,10 +7,7 @@ cask "smcfancontrol" do
   desc "Sets a minimum speed for built-in fans"
   homepage "https://github.com/hholtmann/smcFanControl"
 
-  livecheck do
-    url :url
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
-  end
+  deprecate! date: "2026-12-07", because: :unmaintained
 
   conflicts_with cask: "smcfancontrol@beta"
   depends_on :macos
