@@ -1,6 +1,6 @@
 cask "mullvad-browser" do
-  version "16.0.3"
-  sha256 "28d7053a27eead62a8e551d2dbf460745508571c561f6226d00c867ef1e6c9b4"
+  version "16.0.4"
+  sha256 "1134f4f0ee5054a92355414014d07f662d45cca9c3e676a9219ea219dd038a08"
 
   url "https://cdn.mullvad.net/browser/#{version}/mullvad-browser-macos-#{version}.dmg"
   name "Mullvad Browser"
