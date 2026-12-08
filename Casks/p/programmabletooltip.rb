@@ -7,7 +7,7 @@ cask "programmabletooltip" do
 
   url "https://github.com/tanin47/programmable-tooltip/releases/download/v#{version}/ProgrammableTooltip-#{version}-#{arch}.dmg"
   name "Programmable Tooltip"
-  desc "Select text in any app, press a shortcut, and get instant actions for it"
+  desc "Tooltip with user-defined actions for text selected in any app"
   homepage "https://programmabletooltip.com/"
 
   livecheck do
