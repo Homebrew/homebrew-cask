@@ -1,6 +1,6 @@
 cask "topnotch" do
-  version "1.3.2"
-  sha256 "bedf07c46884e7c6bf43482fd48061beaf2f032a1e8bb23b422d55b85963e3d7"
+  version "1.4"
+  sha256 "593333b790adf01f45fd514d9a699ba5bac68766748be1722abe758159553dcf"
 
   url "https://updates.topnotch.app/TopNotch-#{version}.dmg"
   name "TopNotch"
@@ -13,9 +13,12 @@ cask "topnotch" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "TopNotch.app"
+
+  uninstall quit:   "pl.maketheweb.TopNotch",
+            signal: ["TERM", "pl.maketheweb.TopNotch"]
 
   zap trash: [
     "~/Library/Application Scripts/pl.maketheweb.TopNotch-LaunchAtLoginHelper",
