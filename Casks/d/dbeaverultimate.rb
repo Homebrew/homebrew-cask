@@ -1,9 +1,9 @@
 cask "dbeaverultimate" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "26.2.0"
-  sha256 arm:   "93c8611b343385525a47463942929d7489d6cdbdc9c0452293e3ed3247fd7759",
-         intel: "00a749f07d61ec2d3957f03dcbb8fff149ba5cc8fbd74843c3a2ff82e52430b2"
+  version "26.3.0"
+  sha256 arm:   "63ab35a1923ea06904aa6fb37e3426a64607ad062359b7ec48d0fe965a617197",
+         intel: "a77ce3bc8acc92994ea93c67562ddc247d610543834c59f67e56b4b30a4a3ce2"
 
   url "https://downloads.dbeaver.net/ultimate/#{version}/dbeaver-ue-#{version}-macos-#{arch}.dmg"
   name "DBeaver Ultimate Edition"
