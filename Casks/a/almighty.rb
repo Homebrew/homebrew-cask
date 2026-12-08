@@ -1,5 +1,5 @@
 cask "almighty" do
-  version "2.14.2"
+  version "2.14.4"
   sha256 :no_check
 
   url "https://almighty-app.s3.amazonaws.com/Almighty.zip"
