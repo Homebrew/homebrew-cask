@@ -1,6 +1,6 @@
 cask "gitup-app" do
-  version "1.5.0"
-  sha256 "5e1d915ed533334e1691f9c01eb3cb9d2e5f459fb7aa2631b71120ff59ad585b"
+  version "1.6.0"
+  sha256 "1cec2949a1944d97cfc6aef6b5b5996f2fd3d0ffda556da1b6c8989f629bff22"
 
   url "https://github.com/git-up/GitUp/releases/download/v#{version}/GitUp.zip"
   name "GitUp"
