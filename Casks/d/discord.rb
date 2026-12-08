@@ -10,8 +10,8 @@ cask "discord" do
     end
   end
   on_monterey :or_newer do
-    version "0.0.425"
-    sha256 "771f23f0f5e9c79560e61c991b75f313c05ecf3f7c923518acf0d4c0775f3e6e"
+    version "0.0.426"
+    sha256 "0a35144e88882bf11af124679beb7a681d8b7b161880dad9613728e13509853f"
 
     url "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/#{version}/Discord.dmg"
 
