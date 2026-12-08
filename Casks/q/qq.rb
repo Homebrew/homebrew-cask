@@ -1,7 +1,18 @@
 cask "qq" do
+  # `version` is `QQ_<version>.dmg`, the CDN channel and the release build from
+  # `macOS.downloadUrl` in
+  # https://im.qq.com/proxy/domain/cdn-go.cn/qq-web/im.qq.com_new/latest/rainbow/pcConfig.json,
+  # which `livecheck` below reads as well.
   version "7.0.5_261202_01,9.9.38,618e80d9"
   sha256 "d2ed08f2488d3f0c8841b71a0fb07a8e9e2de5d5644e94c9b880916c18e36b65"
 
+  # The download page (`assets/index.js` on `qq-web.cdn-go.cn/im.qq.com`) POSTs
+  # `{"url": "<this url>"}` to the tRPC signing endpoint with an `x-oidb` header
+  # naming command `0x9b8e`, and gets back
+  # `{"retcode":0,"data":{"url":"<signed url>"}}`. `sign` is computed server-side
+  # and `t` expires ten minutes later, so the `url` stays unsigned and the
+  # strategy asks for a signature right before downloading. Verified with
+  # `brew fetch --cask qq` (sha256 matches) and `brew livecheck --cask qq`.
   url "https://qqdl.gtimg.cn/qqfile/QQNTV2/#{version.csv.second}/release/#{version.csv.third}/QQ_#{version.csv.first}.dmg",
       using:     :url_sign,
       sign_url:  "https://im.qq.com/http2rpc/gotrpc/noauth/trpc.qqntv2.urlsign.UrlSign/GetSign",
