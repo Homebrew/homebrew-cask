@@ -1,9 +1,9 @@
 cask "smartgit" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "26.2.027"
-  sha256 arm:   "bd8fdab40dbe5c9de264c5bd1e325ebd6dd8cef2b329039b0aed339830cc33a5",
-         intel: "79c5700aad0f7c1d60364d7f93651d3901dde8c5ad5404e7be48cbdf90f27897"
+  version "26.2.029"
+  sha256 arm:   "3f4220024a18623bdfa00d006a7fe9f25e721ce7ae3ae8093b44c00d7feecaf7",
+         intel: "36849444f4d552cfb9f7ec713ceb10c010333e3d2267ec2a4521af4b2553ef19"
 
   url "https://download.smartgit.dev/smartgit/smartgit-#{version.dots_to_underscores}-macos-#{arch}.dmg"
   name "SmartGit"
@@ -18,7 +18,7 @@ cask "smartgit" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "SmartGit.app"
   binary "#{appdir}/SmartGit.app/Contents/MacOS/SmartGit"
