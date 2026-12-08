@@ -1,6 +1,6 @@
 cask "stashcat" do
-  version "6.59.0"
-  sha256 "6338c132d34fe3238e4ffb0664fe186d6bc5aaa20df53040d58943889da7938f"
+  version "6.60.1"
+  sha256 "abb06df3602255338729c1ea29464c7aac397e99f4b426f736b70cd8e2fdb92c"
 
   url "https://stashcat.s3-de-central.profitbricks.com/releases/darwin/stashcat-#{version}-darwin.zip"
   name "Stashcat"
