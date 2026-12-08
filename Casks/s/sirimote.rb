@@ -1,5 +1,5 @@
 cask "sirimote" do
-  version "1.4.6"
+  version "1.4.7"
   sha256 :no_check
 
   url "https://eternalstorms.at/sirimote/SiriMote.zip"
@@ -13,7 +13,7 @@ cask "sirimote" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "SiriMote.app"
 
