@@ -1,6 +1,6 @@
 cask "mactools" do
-  version "2.2.0"
-  sha256 "31a00b85f889ab30e01992dbc91545ccb76f8998c5067a0b8907dffb9c83e84a"
+  version "2.2.5"
+  sha256 "ab71d211c0ab335b9029bfdf652c56adec744be90721847ac9ba2c27374f902c"
 
   url "https://github.com/ggbond268/MacTools/releases/download/v#{version}/MacTools.dmg"
   name "MacTools"
