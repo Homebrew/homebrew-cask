@@ -1,6 +1,6 @@
 cask "zo" do
-  version "1.5.16"
-  sha256 "00994ec54ae48d99a802f874a3440bf50fd24b04602d0f8050dd22f88286b57c"
+  version "1.5.17"
+  sha256 "037da8125681187d4394f5493c8d18048dd3a4dc8dc028931020c21aafe7d177"
 
   url "https://github.com/zocomputer/Zo/releases/download/v#{version}/Zo-#{version}-universal-mac.zip"
   name "Zo"
