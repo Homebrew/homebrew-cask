@@ -1,6 +1,6 @@
 cask "jettison" do
-  version "1.9.7"
-  sha256 "5786bb0a0eed2b979bf1186c084d5bdcaa1416ebfe1e55d68b7544cc16411e7a"
+  version "1.9.8"
+  sha256 "4b5ec3454d4aed68771c2870cfdc6df848837087b5f861d823bebb5d3d53d83b"
 
   url "https://stclairsoft.com/download/Jettison-#{version}.dmg"
   name "Jettison"
