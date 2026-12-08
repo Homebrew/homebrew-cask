@@ -1,9 +1,9 @@
 cask "webstorm" do
   arch arm: "-aarch64"
 
-  version "2026.3.0.1,263.7307.348"
-  sha256 arm:   "eb2dd5712388dae74602d3c5725b4cb8d7f10187d010fc3e10f4b844255d316c",
-         intel: "f1e9383d79d66dddd5e64e154c85b9fed87ad3b370b18aafd90be2e6a53a34f4"
+  version "2026.3.1,263.8311.213"
+  sha256 arm:   "94343ebd17e301099b3d3e8f6705eb2e482da955629055194c509d12177a817a",
+         intel: "6ef32f8b1c353006b69796340e283d04bea3e842163c742974e9e3a32f9bee26"
 
   url "https://download.jetbrains.com/webstorm/WebStorm-#{version.csv.first}#{arch}.dmg"
   name "WebStorm"
