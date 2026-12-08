@@ -17,7 +17,8 @@ on:
 
 concurrency:
   group: autobump-${{ case(!!inputs.casks, github.run_id, 'scheduled') }}
-  cancel-in-progress: true
+  # Bumps are published only when the whole run finishes, so queue rather than cancel.
+  cancel-in-progress: false
 
 permissions:
   contents: read
