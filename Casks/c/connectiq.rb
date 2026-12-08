@@ -1,6 +1,6 @@
 cask "connectiq" do
-  version "9.3.0,2026-10-20,95888f262"
-  sha256 "0c8f943499fb80244bc0bb80881aced65016d6ce3b6e33e3bc24ca97545fa999"
+  version "9.3.1,2026-12-07,7ab200325"
+  sha256 "dd6c5a110b696c92c4bba0645fa227cf0c6810839c7d563d4f4dedc8c64d726a"
 
   url "https://developer.garmin.com/downloads/connect-iq/sdks/connectiq-sdk-mac-#{version.tr(",", "-")}.dmg"
   name "Garmin Connect IQ SDK"
