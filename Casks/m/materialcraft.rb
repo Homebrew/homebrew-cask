@@ -4,11 +4,11 @@ cask "materialcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.4.1"
-  sha256 arm:          "4ece1977ac21f034b10ac3e751c97349bf2b85e8432464d7714a2e0bd03543ec",
-         intel:        "4ece1977ac21f034b10ac3e751c97349bf2b85e8432464d7714a2e0bd03543ec",
-         arm64_linux:  "a81760b82ba118665a59013fb49549c4b9851478337520c0ee6efef84292f994",
-         x86_64_linux: "d51fbe4034a8220474507222f64d801e26649c8133b3e7b458f3e9758c08b6a1"
+  version "0.5.0"
+  sha256 arm:          "a471ee23105a7d18f8a1805f9beb72c74793fbb1ed4e6a2b8f9d506893f25191",
+         intel:        "a471ee23105a7d18f8a1805f9beb72c74793fbb1ed4e6a2b8f9d506893f25191",
+         arm64_linux:  "4ca3d08eb9c098ac35db6df8a3471bdd1fa7fa949990b2513878690aebc1b45a",
+         x86_64_linux: "1cc3939966d9bcbd780838d539ceaca740cc74a67fa2b465869cb50f89a4d1c0"
 
   on_macos do
     app "MaterialCraft.app"
