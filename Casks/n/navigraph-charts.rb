@@ -1,6 +1,6 @@
 cask "navigraph-charts" do
-  version "8.45.0"
-  sha256 "039b4b9095827bac79af9d0ee8ecf1e7dbe22a2466c4237a5158ab34218f06ef"
+  version "8.46.1"
+  sha256 "940c1fab84f99a891cb59dd3126deb0ab77b7677f5c4a1e8e7e45a2bfb3a4a7c"
 
   url "https://download.navigraph.com/software/charts/mac/Navigraph%20Charts%20#{version}.dmg"
   name "Navigraph Charts"
