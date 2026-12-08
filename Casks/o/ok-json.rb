@@ -1,5 +1,5 @@
 cask "ok-json" do
-  version "3.1.2"
+  version "3.1.4"
   sha256 :no_check
 
   url "https://okjson.app/download/okjson-latest.dmg"
