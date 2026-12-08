@@ -1,6 +1,6 @@
 cask "amazon-workspaces" do
-  version "5.33.0.6168"
-  sha256 "1c9c4d241b5a5c19d4ef3ec755e067abc8d5a5105b2c12b8643830281ca2264c"
+  version "5.33.1.6190"
+  sha256 "a3071432652e50be3b210403f331dbfd33df160f4415f471ae50eba4049e0fcd"
 
   build_number = version.split(".").last
   url "https://d2td7dqidlhjx7.cloudfront.net/prod/global/osx/WorkSpaces_AllProducts_#{build_number}.zip"
