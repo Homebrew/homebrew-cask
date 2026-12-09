@@ -1,6 +1,6 @@
 cask "lm-studio-bionic" do
-  version "1.2.5,3"
-  sha256 "6d3eea8fb762b22d92b4076705ef17865e9e6b74f49eace15513b03f4bf13a49"
+  version "1.2.6,2"
+  sha256 "63038b87b4baf1f1dc3020623f97f707254905ba64267c1f1ec8aa1477373d4f"
 
   url "https://bionic-installers.lmstudio.ai/darwin/arm64/#{version.tr(",", "-")}/Bionic-#{version.tr(",", "-")}-arm64.dmg"
   name "LM Studio Bionic"
