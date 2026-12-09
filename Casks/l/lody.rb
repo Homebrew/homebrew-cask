@@ -2,10 +2,10 @@ cask "lody" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.119.0"
-  sha256 arm:          "1e0ca21cf11bcea1d8d371d49abb64a2a32ea796376d801d99d6df0420d0a25e",
-         intel:        "0bd24cbd4d3d41fd9426d8a53b82e349eab2410c7685afb52d96927eeb79cb95",
-         x86_64_linux: "3c900c293bbebb6124557c41ad6efb02465368b5dc4411d43a707ad95997699c"
+  version "0.120.0"
+  sha256 arm:          "013c01564c3a2c700bf9bc03f245cfbe71206c2d56d80f9ee08a7e0137df1821",
+         intel:        "121e1bbda4e6ea69a9fb2060a53329a2ca1000e99ecfc60a70e773d11e9a78b6",
+         x86_64_linux: "d0424a96d5b55b0fc8e3f183b06e706a82e39e90b0c7cee7bb68eaaa01ea147f"
 
   on_macos do
     depends_on macos: :ventura
