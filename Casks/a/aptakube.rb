@@ -1,6 +1,6 @@
 cask "aptakube" do
-  version "1.23.1"
-  sha256 "9dc6f2977b09d7188d488a8118c93b242bdb6d1b094c568438d916dd04122a27"
+  version "1.23.2"
+  sha256 "74717752146aad39609141be610e28d6ce0f6e67f3d189c73c0c162f0aeb1155"
 
   url "https://releases.aptakube.com/Aptakube_#{version}_universal.dmg"
   name "Aptakube"
