@@ -1,4 +1,4 @@
-cask "balenaetcher" do
+cask "etcher" do
   arch arm: "arm64", intel: "x64"
 
   version "2.1.12"
