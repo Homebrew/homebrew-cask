@@ -1,6 +1,6 @@
 cask "readdle-spark" do
-  version "3.33.2.141870"
-  sha256 "66282a8c4c4ccbde70373f1240eed43a2b230ca27a8d83239a7e37e0735b6fb4"
+  version "3.33.3.141967"
+  sha256 "c2a131fbf4d4a4172fab1e9078955a22917ff514f2655d990184a155f1311c88"
 
   url "https://downloads.sparkmailapp.com/Spark#{version.major}/mac/dist/#{version}/Spark.zip"
   name "Spark"
