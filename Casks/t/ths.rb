@@ -1,6 +1,6 @@
 cask "ths" do
-  version "5.4.0"
-  sha256 "1d01a5bba64a2e2be66c55b1395dae030645b96d0cda8fdbd3038de3b1e18253"
+  version "5.5.0"
+  sha256 "8050ed554773718235be5926f946b48933503ff5c60f7c774cf04c37084a8782"
 
   url "https://sp.thsi.cn/staticS3/mobileweb-upload-static-server.file/app_6/downloadcenter/ThsMac#{version}.dmg"
   name "Straight Flush"
