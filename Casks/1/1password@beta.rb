@@ -1,9 +1,9 @@
 cask "1password@beta" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "8.12.48-24.BETA"
-  sha256 arm:   "33b1767a2844fa224a3dc26fc608e5f89c3c96a6f137ee8b8b268f98fb17f425",
-         intel: "fea8e9afb6f2fbc084f3deef47164ea3a69a57bc0fb4a73ae8d2e1762cf4f77f"
+  version "8.12.50-18.BETA"
+  sha256 arm:   "06e077b9e2c04669a6ad3fbe56ef6bb3d58b439d381e76efcedfe98f2f789247",
+         intel: "3f26773d3c298de40a4ce470fb689245c0d673e855c59dfc0ec0ac31ad176276"
 
   url "https://downloads.1password.com/mac/1Password-#{version}-#{arch}.zip"
   name "1Password"
