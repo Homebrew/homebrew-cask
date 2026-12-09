@@ -1,6 +1,6 @@
 cask "flowdown" do
-  version "5.3.1"
-  sha256 "49dcbd430ba24017972ae452deabe8d7c75e18a260c9d2aa027e2190e58eb5ae"
+  version "5.4.0"
+  sha256 "2ab75b6e712c093c771467abca7405f52501bdb98d0d3db7f1a838433b8db7ef"
 
   url "https://github.com/Lakr233/FlowDown/releases/download/#{version}/FlowDown-#{version}.zip"
   name "FlowDown"
