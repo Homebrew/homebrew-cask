@@ -7,7 +7,7 @@ cask "caffeine" do
   desc "Utility that prevents the system from going to sleep"
   homepage "https://github.com/domzilla/Caffeine"
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Caffeine.app"
 
