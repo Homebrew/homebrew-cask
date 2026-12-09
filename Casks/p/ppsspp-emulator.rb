@@ -1,6 +1,6 @@
 cask "ppsspp-emulator" do
-  version "1.20.4"
-  sha256 "bad86fc544a2c2fc5795d6a5832a8925d6db43e5789fe507f742305aaa357e17"
+  version "2.0"
+  sha256 "480a0d02acbf41cee200bc7ec8db0c51a8013625140adfc406c5ec9a08ebe286"
 
   url "https://www.ppsspp.org/files/#{version.dots_to_underscores}/PPSSPP_macOS.dmg"
   name "PPSSPP"
@@ -15,7 +15,7 @@ cask "ppsspp-emulator" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "PPSSPPSDL.app"
 
