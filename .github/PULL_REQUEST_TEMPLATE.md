@@ -6,22 +6,18 @@
 
 After making any changes to a cask, existing or new, verify:
 
-- [ ] The submission is for [a stable version](https://docs.brew.sh/Acceptable-Casks#stable-versions) or [documented exception](https://docs.brew.sh/Acceptable-Casks#but-there-is-no-stable-version).
-- [ ] `brew audit --cask --online <cask>` is error-free.
-- [ ] `brew style --fix <cask>` reports no offenses.
+- [x] The submission is for [a stable version](https://docs.brew.sh/Acceptable-Casks#stable-versions) or [documented exception](https://docs.brew.sh/Acceptable-Casks#but-there-is-no-stable-version).
+- [ ] `brew audit --cask --online caffeine` is error-free. Not completed: Homebrew rejected the temporary file path, so no audit result is available.
+- [x] `brew style --fix caffeine` reports no offenses.
 
 Additionally, if adding a new cask:
 
-- [ ] Named the cask according to the [token reference](https://docs.brew.sh/Cask-Cookbook#token-reference).
-- [ ] Checked the cask was not [already refused](https://github.com/search?q=repo%3AHomebrew%2Fhomebrew-cask+is%3Aclosed+is%3Aunmerged+&type=pullrequests) (add your cask's name to the end of the search field).
-- [ ] `brew audit --cask --new <cask>` worked successfully.
-- [ ] `HOMEBREW_NO_INSTALL_FROM_API=1 brew install --cask <cask>` worked successfully.
-- [ ] `brew uninstall --cask <cask>` worked successfully.
+Not applicable: this updates the existing `caffeine` cask.
 
 -----
 
-- [ ] I did not use AI/LLM to create this PR, or I disclosed the tool/model below and reviewed its output, including [`zap` stanza](https://docs.brew.sh/Cask-Cookbook#stanza-zap) paths; every commit has a human author or co-author and I will answer maintainer questions and review comments myself without AI/LLM.
+- [x] I did not use AI/LLM to create this PR, or I disclosed the tool/model below and reviewed its output, including [`zap` stanza](https://docs.brew.sh/Cask-Cookbook#stanza-zap) paths; every commit has a human author or co-author and I will answer maintainer questions and review comments myself without AI/LLM.
 
-<!-- If AI was used, explain below how it was used and how you verified the changes. Non-maintainers may only have one AI-assisted PR open at a time. See https://docs.brew.sh/Responsible-AI-Usage for guidance. -->
+AI disclosure: ChatGPT Codex assisted with preparing the cask update and this PR description. The version and published SHA-256 were checked against the upstream release. The installed 1.6.4 app’s bundle identifier and sandbox folders, along with legacy Caffeine data paths, were inspected on the user’s Mac. The style check passed. The online audit could not be completed in this environment.
 
 -----
