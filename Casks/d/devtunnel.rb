@@ -2,11 +2,11 @@ cask "devtunnel" do
   arch arm: "arm64", intel: "x64"
   os macos: "osx", linux: "linux"
 
-  version "1.0.2115+e16833f284"
-  sha256 arm:          "7cac9a23cbb5e7c17b33d38b9921c8b0c108337533980bdb24d56c0c6e4b54fe",
-         intel:        "39e5cbfbb5b21a94f14bfa1500d7e531dc90ae047bfe96146c4e05ab5ae4a18c",
-         arm64_linux:  "b537f270a55d57f23b7621cec0b09806aa9ada119713b33e9255284179b76bde",
-         x86_64_linux: "723d6aebdc226064aef321258fb17c8a2770c9cc2bd05004c0fb83e72b302c3f"
+  version "1.0.2214+1f0bfebb14"
+  sha256 arm:          "0de64bba4c7b420e6f3d6873da8d786c60c20f3879f62265243f9739fa05eb53",
+         intel:        "86395c6bf6a9a0fb67e188fae423c924cd52588e928a8923a5a0b506d2e96edf",
+         arm64_linux:  "dee0ac5e3867906d0e995f1f316b565f7052ad251983ed27f5d31a08a5270f5e",
+         x86_64_linux: "cd6e57213281b8fa41962e827e0068e0292601a3bf622250a774fc5956904b0a"
 
   url "https://tunnelsassetsprod.blob.core.windows.net/cli/#{version}/#{os}-#{arch}-devtunnel"
   name "Microsoft Dev Tunnels"
