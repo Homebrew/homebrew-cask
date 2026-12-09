@@ -2,9 +2,9 @@ cask "dotnet-sdk@preview" do
   # Differs from the `dotnet` formula by including additional closed-source components
   arch arm: "arm64", intel: "x64"
 
-  version "11.0.100"
-  sha256 arm:   "96b96a7d7ec00b2397d575ffa7acfe685d7261fe2a2719d80131e5f8003deaf9",
-         intel: "7e8c004395d7e7944aeaf22527ddfad37692e801a694d94dda3932bf321be488"
+  version "11.0.101"
+  sha256 arm:   "62fb0bbd124526b0cf0310ca91cf0a6654ad7bc35e21a7a94060e28a12b56ca7",
+         intel: "a4a4e5e95ddeb73ceaa1d72d344e8fa869879c1aff1f010afeacce7afb9015c8"
 
   url "https://builds.dotnet.microsoft.com/dotnet/Sdk/#{version}/dotnet-sdk-#{version}-osx-#{arch}.pkg"
   name ".NET SDK"
