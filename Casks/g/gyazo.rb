@@ -1,6 +1,6 @@
 cask "gyazo" do
-  version "11.3.0"
-  sha256 "cbca800af9d40f838d4c2b40676c63a754bcd2703d39fc12e91b3746115413e4"
+  version "11.4.0"
+  sha256 "dd5d66f47ce51d8ed572d26aa38eb3263283507679d5b3a12ed93af56fc4ff47"
 
   url "https://files.gyazo.com/setup/Gyazo-#{version}.pkg"
   name "Nota Gyazo GIF"
