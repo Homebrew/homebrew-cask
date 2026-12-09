@@ -1,6 +1,6 @@
 cask "wailbrew" do
-  version "0.15.3"
-  sha256 "f4a29a8e2b4963ed0f780caa0134a5429310e0dffc20150e6d2076d6e006751e"
+  version "0.15.4"
+  sha256 "96dc20baa71f38564d6b2959a5240327b872c72aaabb64c7bc0a17ae5a93135c"
 
   url "https://github.com/wickenico/WailBrew/releases/download/v#{version}/wailbrew-v#{version}.zip"
   name "WailBrew"
