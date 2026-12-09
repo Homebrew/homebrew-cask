@@ -23,6 +23,7 @@ cask "ditto" do
   ]
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.squirrels.ditto.sfl*",
     "~/Library/Application Support/Logs/Ditto.log*",
     "~/Library/Caches/com.squirrels.Ditto",
     "~/Library/HTTPStorages/com.squirrels.Ditto",
