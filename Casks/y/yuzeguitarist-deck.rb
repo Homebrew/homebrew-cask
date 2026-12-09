@@ -4,18 +4,14 @@ cask "yuzeguitarist-deck" do
 
   url "https://github.com/yuzeguitarist/Deck/releases/download/v#{version}/Deck.dmg"
   name "Deck"
-  desc "Privacy-first clipboard manager"
+  desc "Clipboard manager"
   homepage "https://deckclip.app/"
-
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
 
   auto_updates true
   depends_on macos: :sonoma
 
   app "Deck.app"
+  binary "#{appdir}/Deck.app/Contents/Resources/deckclip"
 
   zap trash: [
     "~/Library/Application Scripts/com.yuzeguitar.Deck",
