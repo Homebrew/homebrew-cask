@@ -1,6 +1,6 @@
 cask "timemator" do
-  version "3.4.0"
-  sha256 "b4c098122d549acac3a5690a3f6c03e88e056e1f41b3116e668b87b88c95b453"
+  version "3.5.0"
+  sha256 "e5a1b2a13134cb788399eca10303ab30e92dac3bb84ef6477a4bb6ae32b66ce5"
 
   url "https://timemator.s3.amazonaws.com/releases/Timemator_#{version}.dmg"
   name "Timemator"
@@ -16,6 +16,9 @@ cask "timemator" do
   depends_on macos: :monterey
 
   app "Timemator.app"
+
+  uninstall quit:   "com.catforce.timemator.macos",
+            signal: ["TERM", "com.catforce.timemator.macos"]
 
   zap trash: [
     "~/Library/Application Scripts/com.catforce.timemator.macos.TimematorWidgets",
