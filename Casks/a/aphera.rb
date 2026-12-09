@@ -1,6 +1,6 @@
 cask "aphera" do
-  version "1.10.0"
-  sha256 "9108d538fc8a68814dd3c3536d597efee3535d1b4c1ee7c7019b6a4e1bb9ebc3"
+  version "1.11.0"
+  sha256 "648636b4e525a906da89bd48ad832c88883c82fd3af66806c1ccd2de064bb1b8"
 
   url "https://releases.aphera.app/Aphera.#{version}.dmg"
   name "Aphera"
