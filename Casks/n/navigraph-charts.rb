@@ -18,6 +18,7 @@ cask "navigraph-charts" do
   app "Navigraph Charts.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.navigraph.charts.desktop.sfl*",
     "~/Library/Application Support/Navigraph Charts",
     "~/Library/Caches/com.navigraph.charts.desktop",
     "~/Library/Caches/com.navigraph.charts.desktop.ShipIt",
