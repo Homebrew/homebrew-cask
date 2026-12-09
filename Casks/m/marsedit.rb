@@ -1,6 +1,6 @@
 cask "marsedit" do
-  version "5.4.7"
-  sha256 "8e193431d05cb0486d91adbcacc2ecec27f5fc07573bbe1039ffb4dede941450"
+  version "5.4.8"
+  sha256 "09199df13770af0e0d205fd9798985fa40046c93a366fb712f8b11edf78817e0"
 
   url "https://redsweater.com/marsedit/MarsEdit#{version}.zip"
   name "MarsEdit"
