@@ -1,6 +1,6 @@
 cask "deutschlandgpt" do
-  version "0.16.14"
-  sha256 "5da08e8c39e347d41ddcaac1d63e4cbb53f4441e10e74b338efffd4ca1b173e2"
+  version "0.17.0"
+  sha256 "44e480b9e593814d8edb0be49fec25e3a6001303de1f2e9438cec4f66ddd8fde"
 
   url "https://dgpt-assets-prod.nbg1.your-objectstorage.com/releases/desktop/macos/deutschlandgpt-desktop-macos-v#{version}.dmg"
   name "DeutschlandGPT"
