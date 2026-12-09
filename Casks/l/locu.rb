@@ -1,9 +1,9 @@
 cask "locu" do
   arch arm: "-arm64"
 
-  version "0.34.0"
-  sha256 arm:   "0881b518268c3f16e5009ec54cb5998ea3dd82fac0b8e9fcc36de13b36437adc",
-         intel: "5cda21a2ecda7de72f691ecc7970eb5637306cc3b9f8fb8cc1d336dcd96b3d3a"
+  version "0.35.0"
+  sha256 arm:   "f641f781d75323ebb7fb6858ff616fc3c6442ffa65a12d87f1a01b53fa10f9de",
+         intel: "f32b3684ccf264e3e6eadffc962ecd7bfcbd91ab8a748277c15bc5de43528eee"
 
   url "https://locu.sfo2.digitaloceanspaces.com/Locu-#{version}#{arch}-mac.zip"
   name "Locu"
