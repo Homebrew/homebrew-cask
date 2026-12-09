@@ -14,8 +14,10 @@ cask "texshop" do
 
   auto_updates true
   depends_on macos: :sonoma
-  
+
   app "TeXShop.app"
+
+  uninstall quit: "TeXShop"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/texshop.sfl*",
