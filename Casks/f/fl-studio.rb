@@ -1,6 +1,6 @@
 cask "fl-studio" do
-  version "26.2.1.5722"
-  sha256 "7df212a6cf5a47f408d2fa4ddccba5677caf987551a6f958738da1f7182395c0"
+  version "26.2.1.5725"
+  sha256 "1fc9af4fb8e8fea0ca634d56ac0f69dfbcfd2addaf1dea5f2ec24bfb93f70764"
 
   url "https://install.image-line.com/flstudio/flstudio_mac_#{version}.dmg"
   name "FL Studio"
