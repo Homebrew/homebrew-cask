@@ -1,9 +1,9 @@
 cask "ungoogled-chromium" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "157.0.8103.78-1.1"
-  sha256 arm:   "bdfe0ee51e47b7ff49c94778c6d9adb08a626dfbd6089570bbbb455410f1a41a",
-         intel: "8a7306ac6218f8b0f3c38b570922115b9545749ae4c0b2c29bbd1ebb5c00459f"
+  version "158.0.8127.88-1.1"
+  sha256 arm:   "c8c208fb19c3deeb5d04249e269fd636990af18bd5bc12ae3d3afa375dc191e7",
+         intel: "49b601c75ac2869c48a2cb0591fdc03f7589b21fb9fcdcbad2b7f24b3b850e70"
 
   url "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/#{version}/ungoogled-chromium_#{version}_#{arch}-macos.dmg"
   name "Ungoogled Chromium"
