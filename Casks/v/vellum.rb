@@ -1,6 +1,6 @@
 cask "vellum" do
-  version "4.2.2,42200"
-  sha256 "c48545a2992c6078fb5b59ac32d3c8c7702086c9f858fc2adf653adaa530b238"
+  version "4.2.3,42300"
+  sha256 "f9c51c111f4933ff08fed8e72480753ae81a66eeec36d3c6f23a3fcb0ea3b85d"
 
   url "https://180g.s3.amazonaws.com/downloads/Vellum-#{version.csv.second}.zip"
   name "Vellum"
