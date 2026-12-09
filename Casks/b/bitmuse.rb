@@ -1,6 +1,6 @@
 cask "bitmuse" do
-  version "1.6.13"
-  sha256 "3a70aa3d9bde95357273464c6c8337cac165a768dae0481503e08629e57b57b5"
+  version "1.6.14"
+  sha256 "f9070a6e350deb7c7d143893e99e9b290c8c754c05d30651815cb2486f1d3be5"
 
   url "https://updates.bitmuse.app/BitMuse-#{version}.dmg"
   name "BitMuse"
