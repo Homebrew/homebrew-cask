@@ -1,9 +1,9 @@
 cask "eclipse-cpp" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
-  sha256 arm:   "0c8dc7fdcdf9b49adb136a91088432aaa20e12fe267da2111c14fbce80ea467f",
-         intel: "6c221fa477ecaaf1d371202593cd64b8f78cecc113f26cb560f1863c960247a2"
+  version "4.42,2026-12"
+  sha256 arm:   "a54580b0a36298f0131c04a46b77ff92b9f44f9caf9de2917c12c6463eb01579",
+         intel: "42f18b30a4dc2972f68d0125e95e76fc6ec97547ee28d3bbec6f58e8671b46b6"
 
   url "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/#{version.csv.second}/R/eclipse-cpp-#{version.csv.second}-R-macosx-cocoa-#{arch}.dmg&r=1"
   name "Eclipse IDE for C/C++ Developers"
