@@ -1,6 +1,6 @@
 cask "jamie" do
-  version "5.8.0"
-  sha256 "e4acf288ff14e3f3766c005e43f84064620f2dbdcac4b24e1badab3539989c72"
+  version "5.8.2"
+  sha256 "3d766bf74e3c49af45b551eb12b808049d63f93725acd0b0b8d21b25aecd2f88"
 
   url "https://github.com/meetjamie/releases/releases/download/app-v#{version}/Jamie_#{version}_universal.app.tar.gz"
   name "Jamie"
