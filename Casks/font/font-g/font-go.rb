@@ -1,6 +1,6 @@
 cask "font-go" do
-  version "0.48.0"
-  sha256 "23d30f8c929ad063d897273b4094418a3d6a059f15192ea06ccd8b860b01dedc"
+  version "0.49.0"
+  sha256 "3ddeae13e806904cab5db3695110a634a2245b7b76c5db862f775a2da9c16d6f"
 
   url "https://github.com/golang/image/archive/refs/tags/v#{version}.tar.gz"
   name "Go"
