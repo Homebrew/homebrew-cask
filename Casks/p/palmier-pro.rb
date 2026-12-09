@@ -1,6 +1,6 @@
 cask "palmier-pro" do
-  version "1.0.1"
-  sha256 "24ab40e57092873f211dc103319f5dfee5c33307aed9f05d9ec101c052755d44"
+  version "1.0.2"
+  sha256 "b2bf977efb5bd5a8b600722ffe17f32099c4d6a722f2cbd73bdaf59103340f6d"
 
   url "https://github.com/palmier-io/palmier-pro/releases/download/v#{version}/PalmierPro.dmg"
   name "Palmier Pro"
