@@ -1,6 +1,6 @@
 cask "maxon" do
-  version "2027.1.0"
-  sha256 "65efe925b56c06704cb0dcb29500d2335cefc6dbd3cbc63992b2227f9aee3f07"
+  version "2027.1.1"
+  sha256 "d2269bb8160412155a7c979f467336c0730f97379d7fd04bdc865f79118c895a"
 
   url "https://mx-app-blob-prod.maxon.net/mx-package-production/installer/macos/maxon/maxonapp/releases/#{version}/Maxon_App_#{version}_Mac.zip"
   name "Maxon App"
