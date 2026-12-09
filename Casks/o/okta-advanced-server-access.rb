@@ -1,6 +1,6 @@
 cask "okta-advanced-server-access" do
-  version "1.118.0"
-  sha256 "972aee24b16a2d53d59d724280a480f39a064a12d7796554492876c7b30516b1"
+  version "1.118.1"
+  sha256 "46d87a1442d31f9d104d2b2e4c23e3b2f36a5ad4aa18e02c1a6f39b00cfaefec"
 
   url "https://dist.scaleft.com/repos/macos/stable/all/macos-client/v#{version}/ScaleFT-#{version}.pkg"
   name "Okta Advanced Server Access"
