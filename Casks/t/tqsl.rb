@@ -1,6 +1,6 @@
 cask "tqsl" do
-  version "2.8.7"
-  sha256 "8d6cb111330e2f623632a2464fe40a517272b2ab4f78cb6c085ae135bab13b10"
+  version "2.8.8"
+  sha256 "a6d019bb492c5f95276b282d8d6a1a881b7bb78aed430bb08987988851c4d801"
 
   url "https://www.arrl.org/tqsl/tqsl-#{version}.pkg"
   name "Trusted QSL"
