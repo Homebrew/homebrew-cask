@@ -1,6 +1,6 @@
 cask "nextpad++" do
-  version "1.1.3"
-  sha256 "b291b289f1dc8f625c449151332bd0d088f6f966fbe5144904b14dd8c056e701"
+  version "1.1.4"
+  sha256 "ed20c004934326fa821c8e764198959198504051417e8be1ef22e6d0055e6acf"
 
   url "https://github.com/nextpad-plus-plus/nextpad-plus-plus-macos/releases/download/v#{version}/Nextpad++v#{version}.dmg"
   name "Nextpad++"
