@@ -1,5 +1,5 @@
 cask "plus42-binary" do
-  version "1.5.5"
+  version "1.5.5a"
   sha256 :no_check
 
   url "https://thomasokken.com/plus42/download/Plus42Mac.zip"
@@ -12,7 +12,7 @@ cask "plus42-binary" do
     regex(/:\s*release\s*(\d+(?:\.\d+)+[a-z]?)\s*(?:$|\([^\n)]*MacOS)/i)
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Plus42 Binary.app"
 
