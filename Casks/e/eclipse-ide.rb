@@ -1,9 +1,9 @@
 cask "eclipse-ide" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
-  sha256 arm:   "940fa9fe7feee5d3cbb3aff3904944d81a5fadbefc48d069881f7e5073e5ebd1",
-         intel: "f23deb3cf27c1d636c2fc656c7addc4458c695be7d0dea5ab0c9c08369457f06"
+  version "4.42,2026-12"
+  sha256 arm:   "0b1d22be634606b57fa92841abff09ef5ad260b443d2664ba0ef6b6f55ff42f2",
+         intel: "aab8a03878b3e40e2d51c4b1281224fb0843ab1adea7b2bfc7ef6a18d8e7c0f0"
 
   url "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/#{version.csv.second}/R/eclipse-committers-#{version.csv.second}-R-macosx-cocoa-#{arch}.dmg&r=1"
   name "Eclipse IDE for Eclipse Committers"
