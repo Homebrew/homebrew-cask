@@ -1,9 +1,9 @@
 cask "wavebox" do
   arch arm: "arm64"
 
-  version "158.3.43.2"
-  sha256 arm:   "cbd0c1965f0e8d6f434f0a66906774e9f65653974e0668d87329b1092a32961b",
-         intel: "f753df381235b7f8501189a5e3433338a5266e620ea33a0b46f5b9e7676dc1a5"
+  version "159.3.49.2"
+  sha256 arm:   "d91a72aae59b50f427c958744a157a538750cdd87d3631799d8c7ac583020b6f",
+         intel: "4451389c36edbc0f0ef8f88ba7e6646302478276e68b5f780bc71d1dca2008bf"
 
   url "https://download.wavebox.app/stable/mac#{arch}/Wavebox_#{version}.zip"
   name "Wavebox"
