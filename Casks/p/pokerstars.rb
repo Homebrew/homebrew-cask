@@ -1,5 +1,5 @@
 cask "pokerstars" do
-  version "83.579"
+  version "83.819"
   sha256 :no_check
 
   url "https://download.pokerstars.net/PokerStars.net.app.zip"
@@ -12,7 +12,7 @@ cask "pokerstars" do
     strategy :extract_plist
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
   container nested: "PokerStars/PokerStars.dmg"
 
   app "PokerStars.app"
