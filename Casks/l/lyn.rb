@@ -19,9 +19,11 @@ cask "lyn" do
   uninstall quit: "com.lynapp.lyn"
 
   zap trash: [
+    "~/Library/Application Scripts/99X63HRUK9.com.lynapp.lyn",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.lynapp.lyn.sfl*",
     "~/Library/Application Support/Lyn",
     "~/Library/Caches/com.lynapp.lyn",
+    "~/Library/Group Containers/99X63HRUK9.com.lynapp.lyn",
     "~/Library/HTTPStorages/com.lynapp.lyn",
     "~/Library/Preferences/com.lynapp.lyn.plist",
     "~/Library/Saved Application State/com.lynapp.lyn.savedState",
