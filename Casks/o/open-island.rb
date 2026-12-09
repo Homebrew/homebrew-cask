@@ -1,6 +1,6 @@
 cask "open-island" do
-  version "1.3.3"
-  sha256 "e2661ed4b15930322b85fab788f8c07836f960b6beced9efe2065c8052f07e90"
+  version "1.4.0"
+  sha256 "5eda41d7952a337f2d09e264d873c26c0caebf0c0ea5b3a9dccb75bb5b357081"
 
   url "https://github.com/Octane0411/open-vibe-island/releases/download/v#{version}/Open.Island.dmg"
   name "Open Island"
