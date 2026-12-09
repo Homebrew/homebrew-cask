@@ -1,6 +1,6 @@
 cask "send-anywhere" do
-  version "24.6.2,1796173552"
-  sha256 "8ac22ae55184b3e3d9b1a68f7248ed96669023d150cc6a76590908c60fc91a8f"
+  version "24.6.3,1796779833"
+  sha256 "14c13b80ecb7d2ddb4db6e6b490a96437d1b57dc45ef276b17bd76a6875888b4"
 
   url "https://update.send-anywhere.com/osx_downloads/SendAnywhere_#{version.csv.second}.dmg"
   name "Send Anywhere"
