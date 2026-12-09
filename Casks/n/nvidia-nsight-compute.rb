@@ -1,9 +1,9 @@
 cask "nvidia-nsight-compute" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2026.4.0.10"
-  sha256 arm:   "4d5282e699722c6f56cb229df9227f65b752345532b149a287df2ce1c8f6c3ff",
-         intel: "cb14135eedd8d8d9ecf93e3fb73439a334615eae320cd52c984a978009fd072f"
+  version "2026.4.1.3"
+  sha256 arm:   "95a78b88331e56a044b6a3db42624a427cc558dac6ac2b0afa75e982f30b64d3",
+         intel: "d71938a79dd3b99846ed7c5a06e42d3a45fff1e830aa218d74c7b30cb1fc7deb"
 
   url "https://developer.nvidia.com/downloads/assets/tools/secure/nsight-compute/#{version.major_minor_patch.dots_to_underscores}/nsight_compute-mac-#{arch}-#{version}.dmg"
   name "NVIDIA Nsight Compute"
