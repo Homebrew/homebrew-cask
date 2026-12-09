@@ -1,20 +1,21 @@
 cask "electrum-ltc" do
-  version "4.2.2.1"
-  sha256 "dc71b45bc9cb965578cb819e5c68b027ed80002e5f86195b85259a009fe24373"
+  version "4.8.3"
+  sha256 "d0a4ef9939c071eea58c11036ac0bb9ba75a522fbca1056419a2c097f047a435"
 
-  url "https://electrum-ltc.org/download/electrum-ltc-#{version}.dmg"
+  url "https://github.com/litecoin-foundation/electrum-ltc/releases/download/#{version}/electrum-#{version}.dmg",
+      verified: "github.com/litecoin-foundation/electrum-ltc/"
   name "Electrum-LTC"
   desc "Litecoin wallet"
   homepage "https://electrum-ltc.org/"
 
   livecheck do
-    url :homepage
-    regex(%r{href=.*?/electrum[._-]ltc[._-]v?(\d+(?:\.\d+)+)\.dmg}i)
+    url :url
+    strategy :github_latest
   end
 
   depends_on :macos
 
-  app "Electrum-LTC.app"
+  app "Electrum.app", target: "Electrum-LTC.app"
 
   zap trash: "~/.electrum-ltc"
 
