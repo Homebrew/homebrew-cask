@@ -1,6 +1,6 @@
 cask "copilot-money" do
-  version "7.0.1,343-51876885"
-  sha256 "5187688568647495e6fdb3f9643dd6909b7cad0dba08605e58c3aef7501b836f"
+  version "7.0.2,344-3778ea55"
+  sha256 "3778ea5576d353e4ff195f74fb5329609d42e5edd72c4e68387dc8d2b76abed3"
 
   url "https://storage.googleapis.com/copilot-mac-releases/images/Copilot-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Copilot"
