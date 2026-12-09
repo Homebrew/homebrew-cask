@@ -1,10 +1,10 @@
 cask "clash-mi" do
   url_end = on_system_conditional macos: "macos_universal.dmg", linux: "linux_amd64.AppImage"
 
-  version "1.0.33.1905"
-  sha256 arm:          "ce582b557fc954e51e4c9e8612f0075b0fb13dcd250c5c63cc30fef2ca3525f7",
-         intel:        "ce582b557fc954e51e4c9e8612f0075b0fb13dcd250c5c63cc30fef2ca3525f7",
-         x86_64_linux: "8ad05a3216afe9c127c6201e6af0ddd46384c2008f4b683fd40adc1ae5a252e3"
+  version "1.0.34.2003"
+  sha256 arm:          "1930497f0d5cffcd1cf87396f94e14adeeb658fe652d97ef76f5bcba2c540224",
+         intel:        "1930497f0d5cffcd1cf87396f94e14adeeb658fe652d97ef76f5bcba2c540224",
+         x86_64_linux: "34ef0168972e96e04cfc1085bb32926df211707f086696c009184903aa1fa62c"
 
   on_macos do
     depends_on macos: :monterey
