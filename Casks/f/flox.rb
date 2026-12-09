@@ -1,19 +1,28 @@
 cask "flox" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.21.0"
-  sha256 arm:   "3004840f2ae030f685d2295252bc42ecd073c32a05d9d2e5b9bfbb340f0cdb2d",
-         intel: "885ef6e3680c640cf9f962d729398d468d6a764251aae04dd9dbba18228d539a"
+  on_arm do
+    version "1.21.0"
+    sha256 "3004840f2ae030f685d2295252bc42ecd073c32a05d9d2e5b9bfbb340f0cdb2d"
+
+    livecheck do
+      url "https://downloads.flox.dev/by-env/stable/LATEST_VERSION"
+      regex(/^v?(\d+(?:\.\d+)+)$/i)
+    end
+  end
+  on_intel do
+    version "1.21.0"
+    sha256 "885ef6e3680c640cf9f962d729398d468d6a764251aae04dd9dbba18228d539a"
+
+    livecheck do
+      skip "Legacy version"
+    end
+  end
 
   url "https://downloads.flox.dev/by-env/stable/osx/flox-#{version}.#{arch}-darwin.pkg"
   name "flox"
   desc "Manages environments across the software lifecycle"
   homepage "https://flox.dev/"
-
-  livecheck do
-    url "https://downloads.flox.dev/by-env/stable/LATEST_VERSION"
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
-  end
 
   depends_on :macos
 
