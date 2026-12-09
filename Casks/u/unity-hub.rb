@@ -2,11 +2,11 @@ cask "unity-hub" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "mac", linux: "linux"
 
-  version "4.0.2"
-  sha256 arm:          "60d4379bf01e62e1c65886c4edc9d554254bd9a0b85c5523e937651b557ea622",
-         intel:        "3ca2b1d4744decf7bff034778783a1a7e398eeecd3345f2505fe87c5ac308ae0",
-         arm64_linux:  "a3cf275ce0e2d2eae626963e3f9f9d1dfbe6dce52dfab38aa9e9e367bef81ea9",
-         x86_64_linux: "43cef3c9473af7cfba6787fee0c6fb22d8674b3fcbd45cf9ad2631aecbc344c7"
+  version "4.0.3"
+  sha256 arm:          "3b14576660cc4ce6c3bdaf36666026353f63ec30b75f971a819af8a0bcf80fec",
+         intel:        "3b44a0f31403e7d608b267b5cd5b16efed970a08a89cf99ae185a110df381efe",
+         arm64_linux:  "6080bfb4ee9d91e93471989d9cc6ee0c73b218bc0177fbaff2d2b11411bfe241",
+         x86_64_linux: "7359538d1cb9ff4902e4c8cde4521da415f1fa90a08e4c414011e4ae8f087d69"
 
   on_macos do
     url "https://public-cdn.cloud.unity3d.com/hub/prod/#{version}/UnityHubSetup-#{version}-#{arch}.dmg"
