@@ -1,6 +1,6 @@
 cask "raiderio" do
-  version "6.0.6"
-  sha256 "37aa048379524e7bd4ce235a7d89a610b10836cc204471441fb055fdefc25378"
+  version "6.1.1"
+  sha256 "869077f0d36177ba42edecc588ca191ccac9b0b3dfcc68da7abc0ef26839d046"
 
   url "https://github.com/RaiderIO/raiderio-client-builds/releases/download/v#{version}/RaiderIO_Client.dmg"
   name "Raider.io Client"
