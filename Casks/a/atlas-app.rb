@@ -1,9 +1,9 @@
 cask "atlas-app" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.5.3"
-  sha256 arm:   "5c69007cff0cd57827257f6eaa434ea3c4d76ab947a7e7452ea87f3d60dcc6d9",
-         intel: "e781e0f4be565d9ebd7b7f0a0fa3135f1127273eab7ee741f4611a9dd1921b50"
+  version "0.6.0"
+  sha256 arm:   "0434718bc2a65d5e6865aa0ebf5bb32aee0763c8297eca95c32fb4227cf47893",
+         intel: "0df6ed17ca9b7a02c7d64a62ffa783edc1c3acdb634ec48def34e4e598d50c8c"
 
   url "https://github.com/pacifio/atlas/releases/download/alpha-#{version}/Atlas_#{version}_#{arch}.dmg"
   name "Atlas"
