@@ -1,6 +1,6 @@
 cask "liquibase-community" do
-  version "5.0.4"
-  sha256 "bb08638d70dddd6af8cca6e033148576f8214b5996831b1f8864eb3528f4cfce"
+  version "5.0.5"
+  sha256 "215cb40d13d7da1c03241efdb7fbb931d04eddbeeb4c02c538175cfe19607a60"
 
   url "https://package.liquibase.com/downloads/oss/homebrew/liquibase-#{version}.tar.gz"
   name "Liquibase Community"
