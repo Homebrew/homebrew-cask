@@ -1,9 +1,9 @@
 cask "piclist" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.6.1"
-  sha256 arm:   "81bbcd1e3e332c255b57957308743860b7b233f429a4bebd97dbaa29af48c63b",
-         intel: "91485fd9c97ce0da1ef212f7f744aa7aa2726339b32b30f17ed4fece636eadd6"
+  version "3.7.0"
+  sha256 arm:   "8f55bf1a5df1d039e495dadae691cb0e10c3e90983e692da2858bd07eec101d8",
+         intel: "4845e0af4e10f9e9879158f7a54c19a8b7c5c0fbf8cb5295de80ce0b09ce2ce1"
 
   url "https://github.com/Kuingsmile/PicList/releases/download/v#{version}/PicList-#{version}-#{arch}.dmg"
   name "PicList"
@@ -16,7 +16,7 @@ cask "piclist" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "PicList.app"
 
