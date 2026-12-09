@@ -59,8 +59,7 @@ cask "minecraft-server" do
   eula_file = config_dir.join("eula.txt")
 
   postflight_steps do
-    run "minecraft-server.wrapper.sh", base: :staged_path
-    inreplace "{{HOMEBREW_PREFIX}}/etc/minecraft-server/eula.txt", "eula=false", "eula=TRUE", audit_result: false
+    write_file "{{HOMEBREW_PREFIX}}/etc/minecraft-server/eula.txt", "eula=TRUE\n"
   end
 
   uninstall delete: eula_file
