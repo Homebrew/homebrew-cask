@@ -1,6 +1,6 @@
 cask "qfinder-pro" do
-  version "7.14.1,0727"
-  sha256 "ecfa32bcd3e32d0a88353abb883ab6088ae01c5eace8f7ac81ab740c0d44f436"
+  version "7.14.2,1106"
+  sha256 "e7b7cae93ce4a4e1d5745bbc3b8f4f425795fac71cfb78f428d488242957ef48"
 
   url "https://download.qnap.com/Storage/Utility/QNAPQfinderProMac-#{version.csv.first}.#{version.csv.second}.dmg"
   name "Qnap Qfinder Pro"
