@@ -1,6 +1,6 @@
 cask "flowdown" do
   version "5.4.0"
-  sha256 "2ab75b6e712c093c771467abca7405f52501bdb98d0d3db7f1a838433b8db7ef"
+  sha256 :no_check # required as upstream package is updated in-place
 
   url "https://github.com/Lakr233/FlowDown/releases/download/#{version}/FlowDown-#{version}.zip"
   name "FlowDown"
