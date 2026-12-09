@@ -1,5 +1,5 @@
 cask "expandrive" do
-  version "2026.12.01.923"
+  version "2026.12.08.931"
   sha256 :no_check
 
   url "https://www.expandrive.com/api/download/expandrive?platform=macos"
