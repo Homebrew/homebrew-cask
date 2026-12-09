@@ -27,7 +27,8 @@ cask "boom-3d" do
   zap trash: [
     "~/Library/Application Support/Boom3D",
     "~/Library/Application Support/com.globaldelight.Boom3D",
-    "~/Library/Preferences/com.globaldelight.Boom3D.plist",
-    "~/Library/Preferences/com.globaldelight.Boom3DHelper.plist",
+    "~/Library/Caches/com.globaldelight.Boom3D",
+    "~/Library/HTTPStorages/com.globaldelight.Boom3D",
+    "~/Library/Preferences/com.globaldelight.Boom3D*.plist",
   ]
 end
