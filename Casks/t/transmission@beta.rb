@@ -1,6 +1,6 @@
 cask "transmission@beta" do
-  version "4.1.4"
-  sha256 "495c5d21d515c8deb859b0db6692fd5606644a1613c2cac87c1d3e7672755a59"
+  version "4.1.5"
+  sha256 "84c012b4660c33a1b511f7e8cfce45192e7131f399ff4744de348ad922e50782"
 
   url "https://github.com/transmission/transmission/releases/download/#{version}/Transmission-#{version}.dmg"
   name "Transmission"
