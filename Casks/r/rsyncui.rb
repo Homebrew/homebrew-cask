@@ -19,7 +19,10 @@ cask "rsyncui" do
   app "RsyncUI.app"
 
   zap trash: [
+    "~/Library/Application Scripts/no.blogspot.RsyncUI.WidgetEstimate",
     "~/Library/Caches/no.blogspot.RsyncUI",
+    "~/Library/Containers/no.blogspot.RsyncUI.WidgetEstimate",
+    "~/Library/HTTPStorages/no.blogspot.RsyncUI",
     "~/Library/Preferences/no.blogspot.RsyncUI.plist",
     "~/Library/Saved Application State/no.blogspot.RsyncUI.savedState",
   ]
