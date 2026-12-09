@@ -21,6 +21,7 @@ cask "monologue" do
 
   zap trash: [
     "~/Library/Application Support/com.zeitalabs.jottleai",
+    "~/Library/Application Support/MonologueTelemetry",
     "~/Library/Caches/com.zeitalabs.jottleai",
     "~/Library/Caches/SentryCrash/Monologue",
     "~/Library/Containers/com.zeitalabs.jottleai",
