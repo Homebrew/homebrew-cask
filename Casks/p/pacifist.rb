@@ -1,6 +1,6 @@
 cask "pacifist" do
-  version "4.1.5"
-  sha256 "ffba2574ba69f01faf45880b922001d96df48291018a3a3bd6e0b17dcf74a410"
+  version "4.1.6"
+  sha256 "4d929772eb822b2e994e0876d6a0a0aa0067088f3cfadc595021dd79ddec1304"
 
   url "https://www.charlessoft.com/pacifist_download/Pacifist_#{version}.dmg"
   name "Pacifist"
