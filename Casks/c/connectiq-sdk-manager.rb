@@ -1,5 +1,5 @@
 cask "connectiq-sdk-manager" do
-  version "1.0.16"
+  version "1.0.17"
   sha256 :no_check
 
   url "https://developer.garmin.com/downloads/connect-iq/sdk-manager/connectiq-sdk-manager.dmg"
@@ -17,6 +17,8 @@ cask "connectiq-sdk-manager" do
   depends_on :macos
 
   app "SdkManager.app"
+
+  uninstall quit: "com.garmin.connectiq.sdkmanager"
 
   zap trash: "~/Library/Preferences/com.garmin.connectiq.sdkmanager.plist"
 end
