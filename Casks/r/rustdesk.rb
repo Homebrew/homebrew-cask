@@ -2,11 +2,11 @@ cask "rustdesk" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "dmg", linux: "AppImage"
 
-  version "1.5.4"
-  sha256 arm:          "efac60042299af7e924c2fb0f1139cfee94bce05bd5e073a2e7cbc423af598ab",
-         intel:        "cfeeefec7576a4a2c2ab1d438edbb83060121c5c35db462de021a938873a0a00",
-         arm64_linux:  "b0d3247f31367258f729702a3ab097abc09d1646fd91fb32fcef94bd4acef646",
-         x86_64_linux: "447d3f32cd62a0af1c06cc221dea578e44475ae18915cb1a1899ea3cc956e984"
+  version "1.5.5"
+  sha256 arm:          "9ba7e31579d205f8e45aa2701f476f0bd42800f816a98167adec51202c98eb0a",
+         intel:        "394f9951c073bc5c6e26a99fe91da84f97287fb4ba933f626bd1afeb90a0120c",
+         arm64_linux:  "41f31ea10069d0dc86a8bf12014d59525508ff4af98706ccf24785c37e0a6555",
+         x86_64_linux: "9ba9e4f84956ddbe72199876d2b14380eadef4c604a0e6d203367c0a91a46df3"
 
   on_macos do
     depends_on macos: :monterey
