@@ -1,6 +1,6 @@
 cask "teleport-suite" do
-  version "19.0.2"
-  sha256 "70650b9c9abda30c4980b5cc1ccc8b3ecdee03770df5832a30b5f8d0a1ed7cb2"
+  version "19.0.3"
+  sha256 "2dc9724ffca5172d33b4067cc7f090c67d82d35134c854c5046a9ba65cad8f46"
 
   url "https://cdn.teleport.dev/teleport-#{version}.pkg"
   name "Teleport"
