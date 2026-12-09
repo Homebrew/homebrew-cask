@@ -1,6 +1,6 @@
 cask "manus" do
-  version "2.1.11"
-  sha256 "a88369ead8447415dd1940cf2e0c1e8ef3a3ed88e7b1e5df908212a88ca998cb"
+  version "2.1.12"
+  sha256 "c9a1368f27506c747e3a49d0a2ba9c2b9377175da6391890a19cd6aad4c53a0c"
 
   url "https://download.manus.im/Manus-Setup-#{version}.dmg"
   name "Manus"
