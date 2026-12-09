@@ -1,9 +1,9 @@
 cask "eclipse-modeling" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
-  sha256 arm:   "fe452427b98071e90a2fe6a4e4b60c52f3b32754bbde515c9dd7debaeda69796",
-         intel: "f27d635d492829a69c917960e38dadb5918d467cb71f82650cc41188487fc108"
+  version "4.42,2026-12"
+  sha256 arm:   "5b9033219efdf4cdcba346fd212ffc57e165363038ed76dc455291518509948d",
+         intel: "12ba80a8e720cd9ee444458d58ab587dac19b65982255a8d1f6c08783bc0cf29"
 
   url "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/#{version.csv.second}/R/eclipse-modeling-#{version.csv.second}-R-macosx-cocoa-#{arch}.dmg&mirror_id=1"
   name "Eclipse Modeling Tools"
