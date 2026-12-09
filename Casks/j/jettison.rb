@@ -22,6 +22,7 @@ cask "jettison" do
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.stclairsoft.jettison.sfl*",
     "~/Library/Application Support/Jettison",
     "~/Library/Caches/com.stclairsoft.Jettison",
+    "~/Library/HTTPStorages/com.stclairsoft.Jettison",
     "~/Library/Preferences/com.stclairsoft.Jettison.AppStore.plist",
     "~/Library/Preferences/com.stclairsoft.Jettison.plist",
   ]
