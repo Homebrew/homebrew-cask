@@ -1,6 +1,6 @@
 cask "telegram" do
-  version "13.4.0,283679"
-  sha256 "44d28f33e1130f18dbf7d6b95c7b8d1eb698ddbe3f09db09b60496d37b902a3d"
+  version "13.5.0,283714"
+  sha256 "aba069d2d7041a8f9be6d3eaca1bb6760874d09c36f0901083efcde844fb1943"
 
   url "https://osx.telegram.org/updates/Telegram-#{version.csv.first}.#{version.csv.second}.app.zip"
   name "Telegram for macOS"
