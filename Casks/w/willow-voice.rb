@@ -1,6 +1,6 @@
 cask "willow-voice" do
-  version "2.6.19"
-  sha256 "f9316d6005793fddd94e943f9e141dfd395161fc9089722caeec1fb457c4d3d6"
+  version "2.6.21"
+  sha256 "01d90c30d75a54555781813f38c7b0f1e9377d1af47b4feeb11f5eab6bfd8850"
 
   url "https://github.com/LiuLawrence45/stt-sparkle-update/releases/download/v#{version}/Willow.Installer.dmg"
   name "Willow Voice"
