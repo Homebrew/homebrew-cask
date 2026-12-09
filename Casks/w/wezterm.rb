@@ -38,4 +38,9 @@ cask "wezterm" do
     "~/Library/Application Support/wezterm",
     "~/Library/Saved Application State/com.github.wez.wezterm.savedState",
   ]
+
+  caveats <<~EOS
+    To enable shell integration, add this to your ~/.zshrc or ~/.bashrc:
+      source #{HOMEBREW_PREFIX}/etc/profile.d/wezterm.sh
+  EOS
 end

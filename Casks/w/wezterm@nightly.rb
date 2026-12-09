@@ -29,4 +29,9 @@ cask "wezterm@nightly" do
   fish_completion "#{appdir}/WezTerm.app/Contents/Resources/shell-completion/fish", target: "wezterm.fish"
 
   zap trash: "~/Library/Saved Application State/com.github.wez.wezterm.savedState"
+
+  caveats <<~EOS
+    To enable shell integration, add this to your ~/.zshrc or ~/.bashrc:
+      source #{HOMEBREW_PREFIX}/etc/profile.d/wezterm.sh
+  EOS
 end
