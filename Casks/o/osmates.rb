@@ -4,7 +4,7 @@ cask "osmates" do
 
   url "https://github.com/osmates/osmates/releases/download/v#{version}-beta.1/OSMates-#{version}.dmg"
   name "OSMates"
-  desc "Linux, Windows and macOS virtual machines that AI agents can drive"
+  desc "Virtual machine manager that AI agents can control"
   homepage "https://osmates.com/"
 
   livecheck do
