@@ -35,6 +35,7 @@ cask "stremio@beta" do
   app "Stremio.app"
 
   zap trash: [
+    "~/Library/Application Support/CrashReporter/Stremio_*.plist",
     "~/Library/Application Support/Smart Code ltd",
     "~/Library/Application Support/stremio-server",
     "~/Library/Caches/com.stremio.stremio-shell-macos",
