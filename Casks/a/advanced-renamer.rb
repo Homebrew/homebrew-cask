@@ -1,9 +1,9 @@
 cask "advanced-renamer" do
   arch arm: "arm", intel: "intel"
 
-  version "4.29"
-  sha256 arm:   "1172fe40a4601e9e52eeb4b60689aa3b039fd029abc8e1deaf255ee040625be1",
-         intel: "3aca7d44ec3b83487e36cb36382751325936cb14a41c037f8d24aeca7ebc2752"
+  version "4.30"
+  sha256 arm:   "9206d176272cb72d48a5201a279dde98e6dfbd301d4746c0c5ec3f363cfb91a5",
+         intel: "3638f4e1233d391b241a8d9e494399be86f02111c2576d768700e00b43bd4bd8"
 
   url "https://www.advancedrenamer.com/down/macos/#{arch}/AdvancedRenamer_#{version.dots_to_underscores}.dmg"
   name "Advanced Renamer"
