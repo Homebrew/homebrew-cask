@@ -1,9 +1,9 @@
 cask "rustrover" do
   arch arm: "-aarch64"
 
-  version "2026.3.1.1,263.7307.349"
-  sha256 arm:   "be0dd18264f271e94f7f2c8d5ca262fb6f87c70db53eb4082852cb503fd2cea3",
-         intel: "7a4c7916bd9db7de79c572f1b03b73539a45ac694bb7332085c6616be3074196"
+  version "2026.3.2,263.8311.220"
+  sha256 arm:   "00004e44eb6e18888c75a05698a1c91bf4b67505687aaa9475634b05d6228b1c",
+         intel: "cefac5046ddbc66c62640d7c65bd870966a12d89df74d0427ffb54dd45451235"
 
   url "https://download.jetbrains.com/rustrover/RustRover-#{version.csv.first}#{arch}.dmg"
   name "RustRover"
