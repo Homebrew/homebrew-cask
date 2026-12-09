@@ -17,5 +17,8 @@ cask "sirimote" do
 
   app "SiriMote.app"
 
-  zap trash: "~/Library/Preferences/at.EternalStorms.SiriMote-nonappstore.plist"
+  zap trash: [
+    "~/Library/HTTPStorages/at.EternalStorms.SiriMote-nonappstore",
+    "~/Library/Preferences/at.EternalStorms.SiriMote-nonappstore.plist",
+  ]
 end
