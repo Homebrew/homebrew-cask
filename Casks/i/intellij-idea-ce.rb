@@ -13,6 +13,7 @@ cask "intellij-idea-ce" do
 
   # https://blog.jetbrains.com/idea/2025/12/intellij-idea-unified-release/
   deprecate! date: "2025-12-08", because: :discontinued, replacement_cask: "intellij-idea"
+  disable! date: "2026-12-09", because: :discontinued, replacement_cask: "intellij-idea"
 
   auto_updates true
   depends_on :macos
