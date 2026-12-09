@@ -1,9 +1,9 @@
 cask "rowboat" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.9"
-  sha256 arm:   "ef6a49abfcdc2b63105628a55d0e0df3d626fcfe60d9b299352e1890ae9e5afd",
-         intel: "f3af8497056cfcade39038472b9fbab7ed377b81bf33b159adbed81836c3c5e5"
+  version "1.1.4"
+  sha256 arm:   "cbc9350a51aa90698258a6288c4f3f011fb6d4ad86f2f885a62ad1e6e6316ba6",
+         intel: "f8acd2822d315bd627afbf43124aa21efd40cb4fc9fdd6e4e71492a33ec3ce0c"
 
   url "https://github.com/rowboatlabs/rowboat/releases/download/v#{version}/Rowboat-darwin-#{arch}-#{version}.zip"
   name "Rowboat"
