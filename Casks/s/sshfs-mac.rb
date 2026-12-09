@@ -1,6 +1,6 @@
 cask "sshfs-mac" do
-  version "3.7.5"
-  sha256 "611713612179cf7ccd2995051165da7d19e0ca199ae70d9680c3d3551f456d46"
+  version "3.7.7"
+  sha256 "d261be0a7450eb19c144f6da6f7046a17e83bf94844e6f89f0a708cca0917720"
 
   url "https://github.com/libfuse/sshfs/releases/download/sshfs-#{version}/sshfs-#{version}.pkg"
   name "SSHFS"
@@ -27,7 +27,7 @@ cask "sshfs-mac" do
   end
 
   depends_on cask: "macfuse"
-  depends_on :macos
+  depends_on macos: :monterey
 
   pkg "sshfs-#{version}.pkg"
 
