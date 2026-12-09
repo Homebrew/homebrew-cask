@@ -2,9 +2,9 @@ cask "wordpress-studio" do
   arch arm: "arm64", intel: "x64"
   folder_arch = on_arch_conditional arm: "silicon", intel: "intel"
 
-  version "2.5.0,27624"
-  sha256 arm:   "c47dc4bd7b82c2dcb9d427ca04485deb6e3ca54090a142c25b7f871335fbfa14",
-         intel: "43620ae87601efd33b68370cca3913d31ddb4e12d11bf3f7b4450b1006abc0b0"
+  version "2.6.0,28482"
+  sha256 arm:   "ac5a761e0467a436daa2dcc6cb93d1c30908903270efb8448820eff5e23507c1",
+         intel: "e2a967f985eed5d698f02e257cb16640eeaac4a2929f4723c524ea9a543a11e1"
 
   url "https://appscdn.wordpress.com/downloads/wordpress-com-studio/mac-#{folder_arch}/v#{version.csv.first}/#{version.csv.second}/update/studio-#{arch}-v#{version.csv.first}.zip"
   name "WordPress Studio"
