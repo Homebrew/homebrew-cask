@@ -1,9 +1,9 @@
 cask "bootstrap-studio" do
   arch arm: "arm64", intel: "x64"
 
-  version "9.0.2"
-  sha256 arm:   "370475a66fc0548ae143ba54f68b68914bcd5cc08f7903860b9bee2c7ec90c20",
-         intel: "a51ad8fc10a40b681b3cf6a7379a4aae59f6bffb5439e670132623b1bbc2ce32"
+  version "9.0.3"
+  sha256 arm:   "8ff8844035b5c561fcbc9f9a78ea44111fa6770dd6ba993fa8b7a3ea07400f77",
+         intel: "1ded16129143ad9c1c0c86a1bf0402a1e6003dee4e401c1a2dca7daa4207d5b5"
 
   url "https://releases.bootstrapstudio.io/#{version}/Bootstrap%20Studio%20(#{arch}).dmg"
   name "Bootstrap Studio"
