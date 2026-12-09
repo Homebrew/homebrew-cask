@@ -1,6 +1,6 @@
 cask "the-battle-for-wesnoth" do
-  version "1.18.7"
-  sha256 "258f797ad4ae1f82b4479706875a372857c17130e221689c56647234513eca5f"
+  version "1.18.8"
+  sha256 "aba4db430e18ed9bad7e98e645c620766be0757fbf03eb48d8205eb73471ee15"
 
   url "https://downloads.sourceforge.net/wesnoth/Wesnoth_#{version}.dmg"
   name "The Battle for Wesnoth"
