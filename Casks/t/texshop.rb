@@ -2,8 +2,7 @@ cask "texshop" do
   version "6.00"
   sha256 "896a5b80b7a409151d498bd343266992e5fc31f3f2f8e97707d6bbbd8a9162e5"
 
-  url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version}/TeXShop-#{version}.zip",
-      verified: "github.com/TeXShopProject/TeXShop/"
+  url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version}/TeXShop-#{version}.zip"
   name "TeXShop"
   desc "LaTeX and TeX editor and previewer"
   homepage "https://texshop.app/"
@@ -14,8 +13,8 @@ cask "texshop" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
-
+  depends_on macos: :sonoma
+  
   app "TeXShop.app"
 
   zap trash: [
