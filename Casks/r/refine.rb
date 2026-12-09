@@ -25,6 +25,7 @@ cask "refine" do
     "~/Library/Caches/com.runjuu.refine",
     "~/Library/Group Containers/468WY4C4MA.com.runjuu.refine",
     "~/Library/HTTPStorages/com.runjuu.refine",
+    "~/Library/Preferences/ByHost/com.runjuu.refine.*.plist",
     "~/Library/Preferences/com.runjuu.refine.plist",
     "~/Library/WebKit/com.runjuu.refine",
   ]
