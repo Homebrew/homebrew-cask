@@ -1,9 +1,9 @@
 cask "argo-books" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.25"
-  sha256 arm:   "ae1e0734479e6f9d1913633001a34cd8cac58ebccd9b0e35688b96fec6cc2fdb",
-         intel: "af2f45a7263333dd534987851278085b5f81b52f9a14dc66b066cfda69d21b81"
+  version "2.0.26"
+  sha256 arm:   "34be59668f02c5cbba90484d36aa144031e1274b70ca533d0983cd95aae045b8",
+         intel: "439740c88baea841a196c2a876ca1a9db23eb8dbe7eabc17c90586e8e7b3df52"
 
   url "https://argorobots.com/resources/downloads/#{version}/ArgoBooks-#{version}-osx-#{arch}.zip"
   name "Argo Books"
