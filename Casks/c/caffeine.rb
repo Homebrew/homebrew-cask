@@ -19,5 +19,6 @@ cask "caffeine" do
     "~/Library/Caches/com.intelliscapesolutions.caffeine",
     "~/Library/HTTPStorages/com.intelliscapesolutions.caffeine.binarycookies",
     "~/Library/Preferences/com.intelliscapesolutions.caffeine.plist",
+    "~/Library/WebKit/com.intelliscapesolutions.caffeine",
   ]
 end
