@@ -1,9 +1,9 @@
 cask "springtoolsforeclipse" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "5.4.0,4.41.0"
-  sha256 arm:   "4be8795b7ef568d05b817691290b6433730ba88be0faf7d426bc1e51a7ef5c00",
-         intel: "d5e38267445cfd02d6f52aaa2239fd90be46450983a48b55bc19a8653b3afa5b"
+  version "5.5.0,4.42.0"
+  sha256 arm:   "785a645a42cdc4f225879efa8eece3c0a2f3b709e43fbdda0ca30c0895e3f9e9",
+         intel: "3b1a57aa592c744e42579612c63c8a92c993abaa4cd5213486b224b18403b12f"
 
   url "https://cdn.spring.io/spring-tools/release/dist/#{version.csv.first}.RELEASE/e#{version.csv.second.major_minor}/spring-tools-for-eclipse-#{version.csv.first}.RELEASE-e#{version.csv.second}-macosx.cocoa.#{arch}.dmg"
   name "Spring Tools for Eclipse"
