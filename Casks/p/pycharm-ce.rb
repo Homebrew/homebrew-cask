@@ -13,6 +13,7 @@ cask "pycharm-ce" do
 
   # https://blog.jetbrains.com/pycharm/2025/12/pycharm-2025-3-unified-ide-jupyter-notebooks-in-remote-development-uv-as-default-and-more/
   deprecate! date: "2025-12-08", because: :discontinued, replacement_cask: "pycharm"
+  disable! date: "2026-12-09", because: :discontinued, replacement_cask: "pycharm"
 
   auto_updates true
   depends_on :macos
