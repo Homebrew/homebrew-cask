@@ -24,7 +24,7 @@ cask "hancom-docs" do
     "~/Library/Application Scripts/com.hancom.office.hwp12.mac.general.HwpQLExt*",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.hancom.office.hwp12.mac.general.sfl*",
     "~/Library/Caches/com.hancom.office.hwp*.mac.general",
-    "~/Library/Containers/com.hancom.office.hwp12.mac.general.HwpQLExt*",
+    "~/Library/Containers/com.hancom.office.hwp*.mac.general.HwpQLExt*",
     "~/Library/HTTPStorages/com.hancom.office.hwp*.mac.general*",
     "~/Library/Preferences/com.hancom.office.hwp*.mac.general.plist",
     "~/Library/Saved Application State/com.hancom.office.hwp*.mac.general.savedState",
