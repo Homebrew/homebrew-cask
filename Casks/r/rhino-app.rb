@@ -1,6 +1,6 @@
 cask "rhino-app" do
-  version "8.37.26307.15002"
-  sha256 "1904a300170fa2581ee1f3c7253ad5758c040d68ef1471f7a4f033fb6f96e1e4"
+  version "8.38.26342.07002"
+  sha256 "e3134291dbd0aeae3af10f1dc60baa5a788208c9d5c81e261a270366eed04049"
 
   url "https://files.mcneel.com/rhino/#{version.major}/mac/releases/rhino_#{version}.dmg"
   name "Rhinoceros"
