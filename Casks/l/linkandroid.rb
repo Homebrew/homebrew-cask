@@ -1,9 +1,9 @@
 cask "linkandroid" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.6.0"
-  sha256 arm:   "d561e1897e9c61a625ad84d8f2bc2cbc810469af67ae525888f78bd48b66e850",
-         intel: "ceb419e8d2b5797a11d3c571f188f5dd4e15ee2bb39bc7c0365555a469ea78e6"
+  version "2.7.0"
+  sha256 arm:   "e0d891192e54ad78d6853fcb15097944c849b8aa0625f9c193409b650ea2760f",
+         intel: "f09ecd269559cc0827bb84dc0dacf6663b0b04828f480d9a2d7de1c19c55e24d"
 
   url "https://github.com/modstart-lib/linkandroid/releases/download/v#{version}/LinkAndroid-#{version}-mac-#{arch}.dmg"
   name "LinkAndroid"
