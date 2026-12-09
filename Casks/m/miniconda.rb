@@ -2,8 +2,8 @@ cask "miniconda" do
   arch arm: "arm64", intel: "x86_64"
 
   on_arm do
-    version "py314_26.9.4-1"
-    sha256 "205be72fe8a81c95e92504fa22d7e19a3411ec09939196100457ba77e66cd761"
+    version "py314_26.10.0-0"
+    sha256 "bd403df7ccd5215f103011e73ec96e7594be3bedd7e73282ae23086c58404730"
 
     livecheck do
       url "https://repo.anaconda.com/miniconda/"
