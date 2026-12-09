@@ -10,7 +10,7 @@ cask "macpilot" do
     end
   end
   on_ventura :or_newer do
-    version "18.1.2"
+    version "18.1.3"
     sha256 :no_check
 
     url "https://www.koingosw.com/products/macpilot/download/macpilot.dmg"
