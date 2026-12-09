@@ -2,9 +2,9 @@ cask "monero-wallet" do
   arch arm: "armv8", intel: "x64"
   livecheck_folder = on_arch_conditional arm: "arm8", intel: "64"
 
-  version "0.18.5.4"
-  sha256 arm:   "d28c951bf84c71ad4d0ffa2ae5a72406b7f4f9b3c06dd5bbf007a0386a0c648c",
-         intel: "7fe280c14a6f8791245c8fdc75941d54eeb2c11c864b9e2df98395ce399a8435"
+  version "0.18.5.5"
+  sha256 arm:   "a11f5ad23d4d68f2abd94eff9a00e637dd3c43d23a87c6f96389f9f126e38393",
+         intel: "066b0816cb3164cd9c2bc9b196872cafda17c036c890144f9abdb00e8b166e0c"
 
   url "https://downloads.getmonero.org/gui/monero-gui-mac-#{arch}-v#{version}.dmg"
   name "Monero Wallet"
