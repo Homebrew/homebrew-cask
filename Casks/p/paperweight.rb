@@ -4,7 +4,7 @@ cask "paperweight" do
 
   url "https://github.com/wslyvh/paperweight/releases/download/v#{version}/Paperweight-#{version}.dmg"
   name "Paperweight"
-  desc "Scans your inbox to map your digital footprint"
+  desc "Inbox scanner for finding personal data held by companies"
   homepage "https://www.paperweight.email/"
 
   livecheck do
