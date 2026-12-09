@@ -1,6 +1,6 @@
 cask "simple-comic" do
-  version "1.12.0"
-  sha256 "589351a3e5381351841fcda1cc29d85e0ee743c1a1f6142e8d1eba902c001619"
+  version "1.12.1"
+  sha256 "03f84117c77efd6cb2c18dd646e382a8255f86860aa0c53b882eae1db09f99e2"
 
   url "https://github.com/MaddTheSane/Simple-Comic/releases/download/App-Store-#{version}/Simple.Comic.#{version}.zip"
   name "Simple Comic"
