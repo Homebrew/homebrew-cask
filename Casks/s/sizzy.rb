@@ -1,7 +1,7 @@
 cask "sizzy" do
   arch arm: "arm64", intel: "x64"
 
-  version "78.0.1"
+  version "78.0.3"
   sha256 :no_check
 
   url "https://proxy.sizzy.co/updates/download/mac?arch=#{arch}"
