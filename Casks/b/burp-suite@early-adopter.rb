@@ -1,9 +1,9 @@
 cask "burp-suite@early-adopter" do
   arch arm: "MacOsArm64", intel: "MacOsx"
 
-  version "2026.11"
-  sha256 arm:   "b998c9c5fedf614f38343e99e33c7cae3604f4f3d61a2abaef1a8305104723b9",
-         intel: "d9fffeb155a936effa1b02d3db1165cbe3608106d41f876fab6d19b9039ad363"
+  version "2026.12"
+  sha256 arm:   "a758e421c90d4d0327cb0938fa23f533027397b6b1419b9dd06c386eaa75c9d5",
+         intel: "9e72a1758a2535ad8e8112c80bbef0069d63f206d9d09aec664502885f2cf4c3"
 
   url "https://portswigger-cdn.net/burp/releases/download?product=desktop&version=#{version}&type=#{arch}"
   name "Burp Suite Community Edition"
