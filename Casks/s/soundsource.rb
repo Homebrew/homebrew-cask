@@ -1,5 +1,5 @@
 cask "soundsource" do
-  version "6.2.0"
+  version "6.3.0"
   sha256 :no_check
 
   url "https://cdn.rogueamoeba.com/soundsource/download/SoundSource.zip"
