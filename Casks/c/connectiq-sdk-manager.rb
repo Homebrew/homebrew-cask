@@ -20,5 +20,9 @@ cask "connectiq-sdk-manager" do
 
   uninstall quit: "com.garmin.connectiq.sdkmanager"
 
-  zap trash: "~/Library/Preferences/com.garmin.connectiq.sdkmanager.plist"
+  zap trash: [
+    "~/Library/Caches/com.garmin.connectiq.sdkmanager",
+    "~/Library/Preferences/com.garmin.connectiq.sdkmanager.plist",
+    "~/Library/WebKit/com.garmin.connectiq.sdkmanager",
+  ]
 end
