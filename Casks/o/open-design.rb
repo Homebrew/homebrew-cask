@@ -1,9 +1,9 @@
 cask "open-design" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.27.3"
-  sha256 arm:   "a34cb5b90a07b6aa531489783a4a69911f20b0e25762ebee06e0c91cb1c942b5",
-         intel: "c6fe9db8e86a45985c9333ba9d39b5b07d0f9c7945ce7d3ba90939101d2c7cff"
+  version "0.27.4"
+  sha256 arm:   "72702d837c50fdcbaed4def4767b5497806e0f5236c7d2b4aa6f86c21ca4f4d8",
+         intel: "4c30cba0f61d1d4f9f3d8c440bfe97a85640ac416f541d9b543e7f056595f01d"
 
   url "https://github.com/nexu-io/open-design/releases/download/open-design-v#{version}/open-design-#{version}-mac-#{arch}.dmg"
   name "Open Design"
