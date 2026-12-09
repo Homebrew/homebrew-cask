@@ -1,9 +1,9 @@
 cask "capacities" do
   arch arm: "-arm64"
 
-  version "1.74.3"
-  sha256 arm:   "26a0e8cd722ca8936bb892406d62d180ef938395474743ef7d12eb5de93ee476",
-         intel: "813b52652b69e3c0456402e061635c317be8ed1e95f5ce7c9f5c2ae3578a5366"
+  version "1.74.9"
+  sha256 arm:   "5bf165d1b352247e821506d78b8618fed4c0b5c2249be88d955cecbfcd733be2",
+         intel: "62883a49c8bc5e66c910af8a0242d034e8314c0b3961eb0a03275339956726fa"
 
   url "https://2vks4.upcloudobjects.com/capacities-desktop-app/Capacities-#{version}#{arch}.dmg"
   name "Capacities"
