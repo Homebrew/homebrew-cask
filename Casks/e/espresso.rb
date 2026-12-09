@@ -1,6 +1,6 @@
 cask "espresso" do
-  version "27"
-  sha256 "1ef859f4d600a91919e007894d9f38e56b7ae6bc06be75b1c458f934734371a4"
+  version "27.1"
+  sha256 "0d2d0336f3bd863e78288a31957dc8cad9f7459c0b131ea6d380b253658b59ee"
 
   url "https://download.ixian.au/espresso/Espresso_#{version}.zip"
   name "Espresso"
