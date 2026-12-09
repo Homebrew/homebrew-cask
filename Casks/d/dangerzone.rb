@@ -1,9 +1,9 @@
 cask "dangerzone" do
   arch arm: "arm64", intel: "i686"
 
-  version "0.11.1"
-  sha256 arm:   "21159870dfb3b84558a74fcf1f3b28964495b641617eb2a598582f63f8f8f0d4",
-         intel: "d20c462a092398f14284d62803169c04bb626304f91623341ff39a782eab35e1"
+  version "0.11.2"
+  sha256 arm:   "acc8336c119f6437040979af6ac4efafc6dd9592c138c7cdb84e317d2df69f1a",
+         intel: "f74b45379d14a2289d23abd4508282f4a375295bab7b9466489fb4017bc3c454"
 
   url "https://github.com/freedomofpress/dangerzone/releases/download/v#{version}/Dangerzone-#{version}-#{arch}.dmg"
   name "Dangerzone"
