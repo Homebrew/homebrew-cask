@@ -1,6 +1,6 @@
 cask "rex-app@snapshot" do
-  version "1.0.1,2342"
-  sha256 "24b42582632ca70dd78fa5ed89c4874d11b553d0b1605dd58a0b876dec5baf10"
+  version "1.0.1,2344"
+  sha256 "718931b914c78b833859d96761d8402571d76f35065a103c4381b3aae3a76ec1"
 
   url "https://blob.superlogical.com/public/rex-app/snapshot/Rex-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Rex"
