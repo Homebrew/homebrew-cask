@@ -2,9 +2,9 @@ cask "remnote" do
   arch arm: "-arm64"
   livecheck_arch = on_arch_conditional arm: "_m1"
 
-  version "1.30.9"
-  sha256 arm:   "7a49d841877c86eccb51bbad37a9170f06068270ab735e2acef0b935f7389190",
-         intel: "45b9eebde4c990cf1d69bbb23a3c594c8ab5ad2bc1ddb342b649432dbf4fa557"
+  version "1.30.15"
+  sha256 arm:   "0fed20fad529844490e65931be25b800755d65409295b818afd124f6b5db8468",
+         intel: "cf07f8199992654d2c123a4120601e65888f18dff41cd3488410dd584f91f84f"
 
   url "https://download2.remnote.io/remnote-desktop2/RemNote-#{version}#{arch}-mac.zip"
   name "RemNote"
