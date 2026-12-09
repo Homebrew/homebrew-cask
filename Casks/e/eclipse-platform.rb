@@ -1,9 +1,9 @@
 cask "eclipse-platform" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,202608281142"
-  sha256 arm:   "5d293fc45363baf7c7d38c37a007f35a8c49b99f6c6396b98ab18b4464e59d7e",
-         intel: "702a6b2a16a84ac9f065a133623e1f626152007d2e6ffd8c11577d3960b2ce39"
+  version "4.42,202611252300"
+  sha256 arm:   "aac9a90cba4ddbd968cd83e36da69de5dbf378e30b87a4ad6503eaecfbfdd0e6",
+         intel: "e40a3af8e3abdf1c7b98edade038c0aa25b1a19a1f5721caf4ea0d95764abb40"
 
   url "https://www.eclipse.org/downloads/download.php?file=/eclipse/downloads/drops#{version.major}/R-#{version.csv.first}-#{version.csv.second}/eclipse-SDK-#{version.csv.first}-macosx-cocoa-#{arch}.dmg&mirror_id=1"
   name "Eclipse SDK"
