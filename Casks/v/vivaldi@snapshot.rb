@@ -1,6 +1,6 @@
 cask "vivaldi@snapshot" do
-  version "8.4.4250.3"
-  sha256 "d68bc05a700bb344710b01233ac3abc05ffd494b0ce71106eb78f4917381d6f7"
+  version "8.4.4254.33"
+  sha256 "3cfa08063c0cab064240b60c4a4845fbb7f767fddc6fe5bb3f4269be41bd5481"
 
   url "https://downloads.vivaldi.com/snapshot-auto/Vivaldi.#{version}.universal.tar.xz"
   name "Vivaldi Snapshot"
