@@ -1,9 +1,9 @@
 cask "dotnet-runtime" do
   arch arm: "arm64", intel: "x64"
 
-  version "10.0.15"
-  sha256 arm:   "9f7fb76b906bc06a9ed5a23f5dd27d00d396b79152f5d0ae6b682f58c98ad71e",
-         intel: "05c4bbb86af3816ccfeb3efe9a7e5d75ce6832769d37bf237df3c2d40134366f"
+  version "10.0.16"
+  sha256 arm:   "a21afb4cbd57a18f28ea75143f59db49638ca37b77bdb0e516cb302c9822b3d6",
+         intel: "0929d498c5c53ace71d14cabfa52eb78e326da5ed826e4e211bf9e68d759e756"
 
   url "https://builds.dotnet.microsoft.com/dotnet/Runtime/#{version}/dotnet-runtime-#{version}-osx-#{arch}.pkg"
   name ".Net Runtime"
