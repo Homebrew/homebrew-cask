@@ -24,9 +24,9 @@ cask "anki" do
     end
   end
   on_ventura :or_newer do
-    version "26.09.5"
-    sha256 arm:   "c3212260f790670c3e44ce13e596c79ef26c886797ed8f21d983985d8e1dbe48",
-           intel: "70c0cfba7c292ac9bc038c251c58c04def3edea0e0d4fe33239aa17d93c54988"
+    version "26.11"
+    sha256 arm:   "961b20790f26f1f82bd33fb8250071dd9ed4b718bbf110a45c7163a2996cdda0",
+           intel: "eea84c40d4c6067fcec29830d45f2c9524b2214e520c982994c5e1e79b08e553"
 
     url "https://github.com/ankitects/anki/releases/download/#{version}/anki-#{version}-mac-#{arch}.dmg"
 
