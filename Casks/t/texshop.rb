@@ -1,19 +1,20 @@
 cask "texshop" do
-  version "5.57"
-  sha256 "08aa26a5dfacfa67bacedbc73d57fe07b64dcfe49e9fab34a3be1dc5372d20d4"
+  version "6.00"
+  sha256 "896a5b80b7a409151d498bd343266992e5fc31f3f2f8e97707d6bbbd8a9162e5"
 
-  url "https://pages.uoregon.edu/koch/texshop/texshop-64/texshop#{version.no_dots}.zip"
+  url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version}/TeXShop-#{version}.zip",
+      verified: "github.com/TeXShopProject/TeXShop/"
   name "TeXShop"
   desc "LaTeX and TeX editor and previewer"
-  homepage "https://pages.uoregon.edu/koch/texshop/"
+  homepage "https://texshop.app/"
 
   livecheck do
-    url "https://pages.uoregon.edu/koch/texshop/texshop-64/texshopappcast.xml"
-    strategy :sparkle
+    url "https://texshop.app/appcast.xml"
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: ">= :sonoma"
 
   app "TeXShop.app"
 
