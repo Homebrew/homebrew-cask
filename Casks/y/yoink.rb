@@ -1,5 +1,5 @@
 cask "yoink" do
-  version "3.7.6"
+  version "3.7.7"
   sha256 :no_check
 
   url "https://downloads.eternalstorms.at/Yoink.zip"
@@ -13,7 +13,7 @@ cask "yoink" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Yoink.app"
 
