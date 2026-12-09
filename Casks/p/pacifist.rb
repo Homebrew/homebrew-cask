@@ -21,7 +21,10 @@ cask "pacifist" do
   uninstall quit: "com.charlessoft.pacifist"
 
   zap trash: [
+    "~/Library/Application Scripts/*com.charlessoft.pacifist*",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.charlessoft.pacifist.sfl*",
+    "~/Library/Containers/com.charlessoft.pacifist",
+    "~/Library/Group Containers/HRLUCP7QP4.com.charlessoft.pacifist.suite",
     "~/Library/Preferences/com.charlessoft.pacifist.plist",
     "~/Library/Saved Application State/com.charlessoft.pacifist.savedState",
   ]
