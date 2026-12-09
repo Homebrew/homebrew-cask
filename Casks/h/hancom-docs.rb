@@ -21,9 +21,11 @@ cask "hancom-docs" do
             pkgutil: "com.hancom.office.hwp#{version.major}.mac.general"
 
   zap trash: [
+    "~/Library/Application Scripts/com.hancom.office.hwp12.mac.general.HwpQLExt*",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.hancom.office.hwp12.mac.general.sfl*",
     "~/Library/Caches/com.hancom.office.hwp*.mac.general",
-    "~/Library/HTTPStorages/com.hancom.office.hwp*.mac.general",
-    "~/Library/HTTPStorages/com.hancom.office.hwp*.mac.general.binarycookies",
+    "~/Library/Containers/com.hancom.office.hwp12.mac.general.HwpQLExt*",
+    "~/Library/HTTPStorages/com.hancom.office.hwp*.mac.general*",
     "~/Library/Preferences/com.hancom.office.hwp*.mac.general.plist",
     "~/Library/Saved Application State/com.hancom.office.hwp*.mac.general.savedState",
     "~/Library/WebKit/com.hancom.office.hwp*.mac.general",
