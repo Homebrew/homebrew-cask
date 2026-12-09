@@ -1,6 +1,6 @@
 cask "adobe-acrobat-reader" do
-  version "26.003.22110"
-  sha256 "8dff728db4c8fa1e1c18617a7b5166f1367098243e4e7668c42f3c87f8832734"
+  version "26.003.22210"
+  sha256 "54cc3df604d716e369342237c2132d2f230d6dae675607bf52268c87af090bc3"
 
   url "https://ardownload2.adobe.com/pub/adobe/reader/mac/AcrobatDC/#{version.no_dots}/AcroRdrDC_#{version.no_dots}_MUI.dmg"
   name "Adobe Acrobat Reader"
