@@ -1,6 +1,6 @@
 cask "moment" do
-  version "2.0,161"
-  sha256 "59cdd5f790d556f837188ec097e0db296c2a7d7884929a6adcf93372e9329287"
+  version "2.0.1,162"
+  sha256 "9207980df7151828f6ff50336507dae72d98e18676191a503423948d065fe4ba"
 
   url "https://fireball.studio/api/release_manager/downloads/studio.fireball.moment/#{version.csv.second}.zip"
   name "Moment"
