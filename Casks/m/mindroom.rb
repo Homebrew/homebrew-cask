@@ -1,6 +1,6 @@
 cask "mindroom" do
-  version "2026.12.220"
-  sha256 "03a71362d00051d8d5610b602902e4df8ce6dcaac00973f1c817cf51cd305cc7"
+  version "2026.12.280"
+  sha256 "52fde74b24824c69f68fad8bb4166454ca314923c55b9297c12d69c73a7ebaee"
 
   url "https://github.com/mindroom-ai/mindroom/releases/download/v#{version}/MindRoom.dmg"
   name "MindRoom"
@@ -8,9 +8,22 @@ cask "mindroom" do
   homepage "https://github.com/mindroom-ai/mindroom"
 
   # Upstream typically creates 10-20 releases per day, so this throttles
-  # versions to roughly one update per day.
+  # versions to roughly one update per day. Not every release provides a DMG,
+  # so we check recent releases for the file instead of only the tags.
   livecheck do
     url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases do |json, regex|
+      json.map do |release|
+        next if release["draft"] || release["prerelease"]
+        next unless release["assets"]&.any? { |asset| asset["name"] == "MindRoom.dmg" }
+
+        match = release["tag_name"]&.match(regex)
+        next if match.blank?
+
+        match[1]
+      end
+    end
     throttle 10
   end
 
