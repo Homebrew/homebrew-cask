@@ -1,6 +1,6 @@
 cask "openin" do
-  version "4.5.2"
-  sha256 "f34bf80219d50d4d2293a710ddc2065b97942237aac9e160846ce994116a23ae"
+  version "4.5.3"
+  sha256 "4d2c2e3ed18ca256b4db505ee23496fe62275c689bf14e331bb7e6c45196ccc4"
 
   url "https://loshadki.app/openin4/releases/OpenIn-#{version}.app.zip"
   name "OpenIn"
