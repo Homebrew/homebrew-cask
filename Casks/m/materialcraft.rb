@@ -13,7 +13,10 @@ cask "materialcraft" do
   on_macos do
     app "MaterialCraft.app"
 
-    zap trash: "~/Library/Application Support/MaterialCraft"
+    zap trash: [
+      "~/Library/Application Support/MaterialCraft",
+      "~/Library/Caches/materialcraft",
+    ]
   end
   on_linux do
     app_image "materialcraft-#{version}-linux-#{arch}.AppImage", target: "MaterialCraft.AppImage"
