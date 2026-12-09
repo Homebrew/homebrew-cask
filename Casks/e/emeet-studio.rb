@@ -1,6 +1,6 @@
 cask "emeet-studio" do
-  version "2.0.7,20261127_160009"
-  sha256 "085624ceafbab5db9c5bca54826654089f181dac9ae110afcf83e9089899de14"
+  version "2.0.8,20261208_103702"
+  sha256 "2b52d8436640aa1bcf0d036b69815f76cde47373652ecfcc08af75d2d58784d8"
 
   url "https://emeetstudio.s3.us-west-2.amazonaws.com/emeet_studio#{version.major}/EMEET_STUDIO_V#{version.csv.first}_intl_mac_#{version.csv.second}.pkg"
   name "EMEET STUDIO"
