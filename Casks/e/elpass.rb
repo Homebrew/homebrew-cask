@@ -17,9 +17,12 @@ cask "elpass" do
   app "Elpass.app"
 
   zap trash: [
+    "~/Library/Application Scripts/YCKFLA6N72.app.elpass.macos.group",
     "~/Library/Application Support/app.elpass.macos",
     "~/Library/Caches/app.elpass.macos",
     "~/Library/Group Containers/YCKFLA6N72.app.elpass.macos.group",
+    "~/Library/HTTPStorages/app.elpass.macos",
+    "~/Library/Logs/app.elpass.macos",
     "~/Library/Preferences/app.elpass.macos.plist",
   ]
 end
