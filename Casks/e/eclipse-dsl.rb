@@ -1,9 +1,9 @@
 cask "eclipse-dsl" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "4.41,2026-09"
-  sha256 arm:   "18048a3bc5dd75246b343c9f7721bd580b990abe31f364db9072c1dbe5e3f17f",
-         intel: "39535922e2b920e5697b9a12a54590d266a5349c38e9b76507060d9409c1da32"
+  version "4.42,2026-12"
+  sha256 arm:   "a13e1161ec1a1e37ada6c3ea4b1f2da40b1fc8f1398a79291422e089a2a27ea9",
+         intel: "90d60bbd262e35d514fba2983e1aadc787887eace80f2feadf9f9af63d60845e"
 
   url "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/#{version.csv.second}/R/eclipse-dsl-#{version.csv.second}-R-macosx-cocoa-#{arch}.dmg&r=1"
   name "Eclipse IDE for Java and DSL Developers"
@@ -18,6 +18,8 @@ cask "eclipse-dsl" do
 
   # Renamed to avoid conflict with other Eclipse.
   app "Eclipse.app", target: "Eclipse DSL.app"
+
+  uninstall quit: "epp.package.dsl"
 
   zap trash: [
     "~/.eclipse",
