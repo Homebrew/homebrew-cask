@@ -1,5 +1,5 @@
 cask "google-chrome@beta" do
-  version "160.0.8195.7"
+  version "160.0.8195.19"
   sha256 :no_check
 
   url "https://dl.google.com/chrome/mac/universal/beta/googlechromebeta.dmg"
