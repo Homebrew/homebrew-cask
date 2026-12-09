@@ -1,6 +1,6 @@
 cask "grammarly-desktop" do
-  version "1.216.0.0"
-  sha256 "6e4cb58f481b521a54d1df43b1d99eb46db1fb959cb26effe337951c97578f3d"
+  version "1.217.0.0"
+  sha256 "63a1ae6cd4e76f9b64b7a2aca3983f6bddb9b9247268f6d3cb157a72c60c910f"
 
   url "https://download-mac.grammarly.com/versions/#{version}/Grammarly.dmg"
   name "Grammarly Desktop"
