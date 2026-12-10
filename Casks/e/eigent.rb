@@ -1,9 +1,9 @@
 cask "eigent" do
   arch arm: "-arm64"
 
-  version "1.0.9"
-  sha256 arm:   "118ac32bccc89612d1ae1e6740cead62bd906cfe6987006ce93f6ba69c54abeb",
-         intel: "ca799c8e453325e853c96e1cf6b5f6741db9bd62e1e5096cf83a6ff187a5ccfb"
+  version "1.0.10"
+  sha256 arm:   "daa722e8891530519f85bd434d690eb986cf165eeeb28b2c05f0057e0d80f00a",
+         intel: "31a836b376772991fca09cd774821e5258dd120dfdfa78d7119ff635a30701e8"
 
   url "https://github.com/eigent-ai/eigent/releases/download/v#{version}/Eigent-#{version}#{arch}.dmg"
   name "Eigent"
