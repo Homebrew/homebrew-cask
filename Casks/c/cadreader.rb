@@ -1,6 +1,6 @@
 cask "cadreader" do
-  version "5.2.4.16"
-  sha256 "90ca5ca8d3a41ee26d5e0337a09a543d023e80d3a4acf8d41377a7dcbadcbbb4"
+  version "5.2.5.17"
+  sha256 "394370eccea5b90c485a1e389ebdf1027248ce976aa1f76a5bd5d00a7432312f"
 
   url "https://yuntu-f.kuaicad.com/app/CADReaderMac_#{version}.dmg"
   name "CADReader"
