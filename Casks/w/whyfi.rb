@@ -1,6 +1,6 @@
 cask "whyfi" do
-  version "1.4.4,24"
-  sha256 "cc38a85663921864f18c0156f66c17cd5585450e011e86c6c5aa61e43679da2e"
+  version "1.4.5,25"
+  sha256 "557b71446a0fc913e645009a9f0f15eccafe491f492c9f97bc0eb1f6cf88a42a"
 
   url "https://cdn.amore.computer/releases/com.whyfi.app/#{version.csv.first}-#{version.csv.second}/WhyFi.dmg"
   name "WhyFi"
