@@ -1,6 +1,6 @@
 cask "cleanshot" do
-  version "5.0.4"
-  sha256 "6c185fa72f1b3c9c0523667c5092d123b1580b94d6f29b24421eb7286eceef77"
+  version "5.0.5"
+  sha256 "81f85cd85f4deccc1edf2f9172a85b31f9c62e69811887139cf84cbdb41544ad"
 
   url "https://updates.getcleanshot.com/v3/CleanShot-X-#{version}.dmg"
   name "CleanShot"
