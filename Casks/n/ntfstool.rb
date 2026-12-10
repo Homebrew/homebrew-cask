@@ -25,6 +25,7 @@ cask "ntfstool" do
               "com.ntfstool.pro.wake",
             ],
             quit:      "com.ntfstool.pro",
+            pkgutil:   "org.fuse-t.*",
             delete:    [
               "/Library/LaunchDaemons/com.ntfstool.pro.helper.plist",
               "/Library/PrivilegedHelperTools/com.ntfstool.pro.tools",
