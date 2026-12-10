@@ -1,6 +1,6 @@
 cask "mtmr" do
-  version "0.29"
-  sha256 "b1256a21412234a33f141bd09711a0b1653306ffe09e78f425caaa14c6aa3bd2"
+  version "0.29.1"
+  sha256 "99186cef98284fbb01ce44fa4ee34db83b9acca83d6318a3056e5a278512ab46"
 
   url "https://github.com/Toxblh/MTMR/releases/download/v#{version}/MTMR.#{version}.dmg"
   name "My TouchBar. My rules"
