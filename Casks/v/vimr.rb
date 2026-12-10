@@ -1,6 +1,6 @@
 cask "vimr" do
-  version "0.68.0,20261201.222947"
-  sha256 "8fd2892056148a306a34dc1d069a5e1f79959a107cee311f5ddc79be6b8d2570"
+  version "0.69.0,20261210.210219"
+  sha256 "60e8ef390e746db0575429f67f85d7228122c81750d43b2c4555b113e8b14fa0"
 
   url "https://github.com/qvacua/vimr/releases/download/v#{version.csv.first}-#{version.csv.second}/VimR-v#{version.csv.first}.tar.bz2"
   name "VimR"
