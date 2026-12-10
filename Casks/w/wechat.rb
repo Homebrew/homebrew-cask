@@ -1,6 +1,6 @@
 cask "wechat" do
-  version "4.2.1.96,270688"
-  sha256 "3410fa0befe066e5eac21967b68b6a4d0d3951d1ecbf752610b901861890ad47"
+  version "4.2.1.98,270690"
+  sha256 "fff298c92a460bb3cdc2a2695f04b1aeab7228167f51f47a3333c226252de92a"
 
   url "https://dldir1.qq.com/weixin/Universal/Mac/xWeChatMac_universal_#{version.csv.first}_#{version.csv.second}.dmg"
   name "WeChat for Mac"
