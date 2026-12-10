@@ -1,9 +1,9 @@
 cask "programmabletooltip" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.1.0"
-  sha256 arm:   "3856bae6e99344860a9f8e60a75e8bbe0cd8a0ac1a5a18d0debc655754265521",
-         intel: "2ff65fe0dd405d204c29e5094308f0af0f8e8e996ab70b54f7b695b143ade2b6"
+  version "5.0.0"
+  sha256 arm:   "42b0098816c12b431c0c0b1e28ff371be0b8e1c9ce92fb0227078acd2c462502",
+         intel: "6f34a68ebe161afad8b01cd64681f1da1f4dccd31ad1784cd302e28fca79dc31"
 
   url "https://github.com/tanin47/programmable-tooltip/releases/download/v#{version}/ProgrammableTooltip-#{version}-#{arch}.dmg"
   name "Programmable Tooltip"
