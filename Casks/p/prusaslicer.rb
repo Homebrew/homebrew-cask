@@ -1,6 +1,6 @@
 cask "prusaslicer" do
-  version "2.9.7"
-  sha256 "f735f9d527823d159d9ac1e8f84ce1b74ea571e705e70e723bee546d070db60b"
+  version "2.9.8"
+  sha256 "5197755e24f3f11d354b8920b95dbaed20049ad4cea70656d2a7f7e98171a2c3"
 
   url "https://github.com/prusa3d/PrusaSlicer/releases/download/version_#{version}/PrusaSlicer-#{version}.dmg"
   name "PrusaSlicer"
@@ -14,7 +14,7 @@ cask "prusaslicer" do
 
   depends_on :macos
 
-  app "Original Prusa Drivers/PrusaSlicer.app"
+  app "PrusaSlicer.app"
 
   uninstall quit: "com.prusa3d.slic3r/"
 
