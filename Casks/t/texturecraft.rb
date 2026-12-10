@@ -4,11 +4,11 @@ cask "texturecraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.7.2"
-  sha256 arm:          "a37d9944bf464b28beabdef7d7c6652d3214632b659df93df5d219d007da0813",
-         intel:        "a37d9944bf464b28beabdef7d7c6652d3214632b659df93df5d219d007da0813",
-         arm64_linux:  "e06e3eda94f15d8c76f3e15a55d9918b4557d2429dbe18d0659b6d502e034b21",
-         x86_64_linux: "3ec65e905c545461d1c84c677d5e6e75c373b1e6918e71c852e97ccdb8bf43e6"
+  version "0.7.3"
+  sha256 arm:          "587d4029c4db631112217483949a229b4d348e3707faacdfef1bcaf83cd05db9",
+         intel:        "587d4029c4db631112217483949a229b4d348e3707faacdfef1bcaf83cd05db9",
+         arm64_linux:  "fcbed302b662bee9a2967162b8d9aad084ae0ec57f7df52089ac769653315dee",
+         x86_64_linux: "c1fad7bc18d0af603abc44b1b932d47bd59fbf97ed04ae0b9c311f8b62e34a0c"
 
   on_macos do
     app "TextureCraft.app"
