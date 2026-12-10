@@ -21,6 +21,7 @@ cask "yogurt" do
   app "Yogurt.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/so.yogurt.app.sfl*",
     "~/Library/Application Support/Yogurt",
     "~/Library/Caches/so.yogurt.app",
     "~/Library/Caches/so.yogurt.app.ShipIt",
