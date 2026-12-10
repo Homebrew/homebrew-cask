@@ -1,6 +1,6 @@
 cask "macpacker" do
-  version "1.3.1"
-  sha256 "fddaec2994ad913394c6f2490d5c02cfd133f9b3af0602d4adc5250904f7efca"
+  version "1.4.0"
+  sha256 "3427070585a3aa1d63d42a06f6b4be2da134c30a30c974d379c7cabc039c7014"
 
   url "https://github.com/sarensw/MacPacker/releases/download/v#{version}/MacPacker_v#{version}.zip"
   name "MacPacker"
