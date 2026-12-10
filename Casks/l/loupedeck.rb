@@ -1,6 +1,6 @@
 cask "loupedeck" do
-  version "6.4.1.364"
-  sha256 "8d31e7b72e06b7cb03a5574793c35df04653b56212fdf02b9c2f6d23c61223a6"
+  version "6.5.0.429"
+  sha256 "d9004c552e04ac16932eb6c7f3c06960f146ecc8931aa184f3e109975f7cc269"
 
   url "https://support.loupedeck.com/hubfs/Knowledge%20Base/LD%20Software%20Downloads/#{version.major_minor_patch.chomp(".0")}/LoupedeckInstaller_#{version}.dmg"
   name "Loupdeck"
@@ -12,7 +12,7 @@ cask "loupedeck" do
     regex(/href=.*?LoupedeckInstaller(?:[._\s-]|%20)+v?(\d+(?:\.\d+)+)\.dmg/i)
   end
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
   # The bundled child pkg's postinstall runs `pkill -f Loupedeck`,
   # which would also kill the parent `installer` process because its
