@@ -4,12 +4,13 @@ cask "lm-studio" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.4.30,2"
-  sha256 arm:          "01469936fcd393196c1b8a83b2cf5b220b4f668c0e5ee8fc99f5a02cf37ce666",
+  sha256 arm:          "605a45463eec13c1229b2ec044f4a09f8a9f0b0d4fd250693207ceb9a7c2c3cd",
          arm64_linux:  "0daf9618a62535b55fd30111618b2b88a0f36544e57c98faf86a9ef20350e3c0",
          x86_64_linux: "308d74790d3b441e8a3029e96c6993f44309da3cc354b3f0e46ee9c10a2f4944"
 
   on_macos do
+    version "0.4.31,1"
+
     depends_on arch: :arm64
     depends_on macos: :monterey
 
@@ -32,6 +33,8 @@ cask "lm-studio" do
     ]
   end
   on_linux do
+    version "0.4.30,2"
+
     app_image "LM-Studio-#{version.tr(",", "-")}-#{arch}.AppImage", target: "LM Studio.AppImage"
 
     zap trash: [
