@@ -1,6 +1,6 @@
 cask "msgfiler" do
-  version "4.3.3.71,20261118,174205"
-  sha256 "b12390be65547af48fb8c91ffd6c38cb39e6afaf2886ad98f931ae0ba1e72d42"
+  version "4.3.4.74,20261209,091855"
+  sha256 "ce58c2d0bea1c24e8d1594bfbdc30389d58b871bfbf848d37dd6f207fb39e224"
 
   url "https://files.msgfiler.com/MsgFiler_#{version.csv.first}_#{version.csv.second}_#{version.csv.third}.dmg"
   name "MsgFiler"
