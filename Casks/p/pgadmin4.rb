@@ -1,9 +1,9 @@
 cask "pgadmin4" do
   arch arm: "arm64", intel: "x64"
 
-  version "9.19"
-  sha256 arm:   "8827d9444752497602f15cb01bd4014378510a2fdd118902686da3f36713b8ed",
-         intel: "a3ef8cce61a1d00a3de5ea00fa75507832ccfebbaa4f5f5685355de0347a51d8"
+  version "9.20"
+  sha256 arm:   "746d4a3b216769baf435b83b8bdc7986a22aa61a7c014aceecd8194f07aef1aa",
+         intel: "5ad1bbfa180b7217c679d13991fb0747504cc79d5439d4136f4c2bd20a78917e"
 
   url "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v#{version}/macos/pgadmin4-#{version}-#{arch}.dmg"
   name "pgAdmin4"
