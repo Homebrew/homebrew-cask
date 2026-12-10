@@ -1,9 +1,9 @@
 cask "numara" do
   arch arm: "arm64", intel: "x64"
 
-  version "8.2.0"
-  sha256 arm:   "812eb11a11907d360352ca468494d0a320079c2e794c35ba4b0918789a36aa3e",
-         intel: "857dc4abcb00f030371c7bad123f49e04418c08a8f80f5ce3fba651f096180c4"
+  version "8.2.1"
+  sha256 arm:   "faee51461075d857978252d61f4801121b7995b7ad555be0ff4d35f7e76b0393",
+         intel: "b6c4888773c9fd040ebe59abdcbe9e4d9ef87aaa078cbf806745e1f26d63effb"
 
   url "https://github.com/bornova/numara-calculator/releases/download/v#{version}/Numara-#{version}-#{arch}.dmg"
   name "Numara"
