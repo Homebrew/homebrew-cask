@@ -1,6 +1,6 @@
 cask "github-copilot-for-xcode" do
-  version "0.51.0"
-  sha256 "4bdf74338a366f166bbe85fa2e06616036de7bde41fa154becc95e6ec34adbf0"
+  version "0.52.0"
+  sha256 "df0210a4fede845f0ad8f53be610675eeb81155b3667f3e365a1c068f3122939"
 
   url "https://githubcopilotide.z13.web.core.windows.net/#{version}/GitHubCopilotForXcode.dmg"
   name "GitHub Copilot for Xcode"
