@@ -3,7 +3,7 @@ cask "runcat-neo" do
   sha256 "973e83da94d37772e44a43876cd1e1f3e7f86d14e3c2e479ad589d3ffdce4b89"
 
   url "https://github.com/runcat-dev/RunCatNeo/releases/download/#{version}/RunCatNeo_#{version}.dmg"
-  name "runcat-neo"
+  name "RunCat Neo"
   desc "Cute running cat animation on your menubar"
   homepage "https://runcat-dev.github.io/RunCatNeo/"
 
