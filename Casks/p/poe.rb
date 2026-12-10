@@ -1,9 +1,9 @@
 cask "poe" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.45"
-  sha256 arm:   "14260ec8e9c8d1c9a364b05c524724a93fa499488f2b59b4ac04ac73a5683bed",
-         intel: "0f4fc872b341ac9e6aacb7a3e616aa9e08ea9bbc4de0b8e65734e4a8dc266ad8"
+  version "1.1.46"
+  sha256 arm:   "e7501cee0e51dd4837b7469b48a21902ac8eafc8c18343d59a66069df39eca09",
+         intel: "0b42608834db2e33c2c0df2580b72d402052a4d4869d3a2ad9b97ca27b14fbab"
 
   url "https://desktop-app.poecdn.net/updates/darwin_#{arch}/#{version}.zip"
   name "Poe"
