@@ -21,6 +21,7 @@ cask "locu" do
   app "Locu.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/app.locu.sfl*",
     "~/Library/Application Support/Locu",
     "~/Library/Caches/app.locu",
     "~/Library/Caches/app.locu.ShipIt",
