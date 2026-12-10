@@ -1,11 +1,11 @@
 cask "esphome-device-builder" do
   os macos: "dmg", linux: "AppImage"
 
-  version "1.3.0"
-  sha256 arm:          "9e622b603a568d811aa85ef5eb33b4ee2cbc683f1a1cb23357e134579dc44b37",
-         intel:        "acffc8a69c078fb53b66906603d6c1aa623ecf9aa3657246d40a1f0fbf4456d3",
-         arm64_linux:  "08eb9f04a9bea5510d01baaf3f5437e8fdfce9a21f74c43f95f76a0f0441d8fe",
-         x86_64_linux: "835fe04e25d7bc73ae33f7408cd6cf92f3e74f996008d6d0a796583e2d0a7ff7"
+  version "1.4.0"
+  sha256 arm:          "ad72ec0eda7e771a2f0ef6ea2ee6cdbe8032d776cdca774fd51998c5951b1322",
+         intel:        "19bb8b7ef27f31e64c07c40de3ba3c074079d7ed8e9fa903b7f0265b7de1b950",
+         arm64_linux:  "0c6326c63dae0ce44c7211d20c95f706b5440b3f41f8d1ef0b3162f9342bb93e",
+         x86_64_linux: "2493c81adb1eeae70cdf0be97ad76df4e1a4448351a359da91daa59cd33861be"
 
   on_macos do
     arch arm: "aarch64", intel: "x64"
