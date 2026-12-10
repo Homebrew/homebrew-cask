@@ -1,6 +1,6 @@
 cask "preform" do
-  version "3.65.2,676_168766"
-  sha256 "0762efeb5c6523f9da7d3bde9b7e490aaa774c1372e4cd132206562f2b773ee0"
+  version "3.66.0,679_169939"
+  sha256 "1095c947741d2894eb23bdaea40fc1b2e326b87125e3bf90a4bf7b5be9ac45d0"
 
   url "https://downloads.formlabs.com/PreForm/Release/#{version.csv.first}/PreForm_mac_#{version.csv.first}_release_releaser_#{version.csv.second}.dmg"
   name "PreForm"
