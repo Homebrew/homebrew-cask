@@ -1,6 +1,6 @@
 cask "proxyman" do
-  version "26.6.1,260601"
-  sha256 "9c1f7b63f8cc7f1dc691fc8918f850c7d920ad6b75fe7b2801f0c41b5d8dc03c"
+  version "26.7.0,260700"
+  sha256 "d1b2aa2813db5f204787c37cf563b08ad86bfe670f6993f6659edf341a21154d"
 
   url "https://download.proxyman.com/#{version.csv.second}/Proxyman_#{version.csv.first}.dmg"
   name "Proxyman"
