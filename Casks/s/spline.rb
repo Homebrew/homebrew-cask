@@ -1,9 +1,9 @@
 cask "spline" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.20.52"
-  sha256 arm:   "69aa26fee3a4bb01a3884e7b4cd410e1010ee439b02a8fcf22e3519c2210afdb",
-         intel: "86e88ea50779cc510a5f46f96825718d56a471f144f17978e082b1e34aeee2e3"
+  version "0.20.53"
+  sha256 arm:   "938edfc0731e1d2dc1eb14ca167ed7df9cd7fad1c1f6e90d3acfcf1ab6773be9",
+         intel: "36f1abcad0a9c4a45b7f07550404877f112edbe50774ccbcf8fa631c931d5047"
 
   url "https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-#{version}-#{arch}.mac.zip"
   name "Spline"
