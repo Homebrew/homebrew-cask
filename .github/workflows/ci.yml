@@ -75,8 +75,12 @@ jobs:
           path: .git
           key: ${{ needs.git_cache.outputs.key }}
 
+      - name: Discard inexact Git cache
+        if: steps.git-cache.outputs.cache-matched-key && steps.git-cache.outputs.cache-hit != 'true'
+        run: rm -rf .git
+
       - name: Seed tap from Git cache
-        if: steps.git-cache.outputs.cache-matched-key
+        if: steps.git-cache.outputs.cache-hit == 'true'
         run: |
           tap="$(brew --repository "${GITHUB_REPOSITORY}")"
           mkdir -p "${tap}"
@@ -121,8 +125,12 @@ jobs:
           path: .git
           key: ${{ needs.git_cache.outputs.key }}
 
+      - name: Discard inexact Git cache
+        if: steps.git-cache.outputs.cache-matched-key && steps.git-cache.outputs.cache-hit != 'true'
+        run: rm -rf .git
+
       - name: Seed tap from Git cache
-        if: steps.git-cache.outputs.cache-matched-key
+        if: steps.git-cache.outputs.cache-hit == 'true'
         run: |
           tap="$(brew --repository "${GITHUB_REPOSITORY}")"
           mkdir -p "${tap}"
@@ -208,7 +216,8 @@ jobs:
           sudo apt-get install --yes --quiet=2 --no-install-recommends zstd
 
       # A full clone saved daily by `git-cache.yml`. `setup-homebrew` keeps an existing tap and only fetches newer commits.
-      # No `restore-keys`: only the exact key that `git_cache` checked may be restored.
+      # No `restore-keys`: only the exact key that `git_cache` checked may be restored. A restore also matches keys
+      # that only start with the one it's given, so anything but an exact hit is discarded, not seeded.
       # Without the ACLs the restore can't write its outputs and would fail the job, so it needs the preparation.
       - name: Restore Git cache
         id: git-cache
@@ -220,8 +229,12 @@ jobs:
           path: .git
           key: ${{ needs.git_cache.outputs.key }}
 
+      - name: Discard inexact Git cache
+        if: steps.git-cache.outputs.cache-matched-key && steps.git-cache.outputs.cache-hit != 'true'
+        run: rm -rf .git
+
       - name: Seed tap from Git cache
-        if: steps.git-cache.outputs.cache-matched-key
+        if: steps.git-cache.outputs.cache-hit == 'true'
         env:
           CONTAINER: ${{ matrix.container && 'true' || '' }}
         run: |
