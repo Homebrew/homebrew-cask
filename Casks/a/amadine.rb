@@ -1,5 +1,5 @@
 cask "amadine" do
-  version "1.8.5"
+  version "1.8.6"
   sha256 :no_check
 
   url "https://belightsoft.s3.amazonaws.com/Amadine.dmg"
