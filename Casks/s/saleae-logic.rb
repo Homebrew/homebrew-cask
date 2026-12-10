@@ -1,9 +1,9 @@
 cask "saleae-logic" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.4.50"
-  sha256 arm:   "0eb670770116f1cbf0a8321553811d0853e25e0ef55efa81a032e9c75220a75b",
-         intel: "887421beb7d4a46f06137280c04f5691f7f17ecf83cf87c9d6efc531ecbc86e6"
+  version "2.4.51"
+  sha256 arm:   "d20453b96567963a548440158106ce7ccf9e92c88edd7042b6bb9967dcf84c95",
+         intel: "c93a77490a4b7c15d94a094f9d0a4fc8a8f88a201faffcfb18df2c36fd09d528"
 
   url "https://downloads#{version.major}.saleae.com/logic#{version.major}/Logic-#{version}-macos-#{arch}.zip"
   name "Saleae Logic2"
