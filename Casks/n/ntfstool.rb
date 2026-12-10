@@ -1,33 +1,38 @@
 cask "ntfstool" do
-  version "4.7.2.18"
-  sha256 "6abd2376f516c26cdbfd4891f4536831ef6187c4eb8f4f3669ae80474bb3bfe7"
+  version "5.1.3.2"
+  sha256 "fd0504fab75fc6c353ca1f3b0284f3be25e79e1afd04be9f76e09761fb1314f9"
 
-  url "https://github.com/ntfstool/ntfstool/releases/download/#{version}/Ntfstool_#{version}_release.pkg"
-  name "NTFSTool"
+  url "https://store.ntfstool.com/NTFSToolPro_#{version}.dmg"
+  name "NTFSTool Pro"
   desc "Utility that provides NTFS read and write support"
   homepage "https://ntfstool.com/"
 
-  auto_updates true
-  depends_on :macos
+  livecheck do
+    url "https://ntfstool.com/auth.php?action=brew"
+    strategy :json do |json|
+      json["version"]
+    end
+  end
 
-  pkg "Ntfstool_#{version}_release.pkg"
+  auto_updates true
+  depends_on macos: :monterey
+
+  app "NTFSTool Pro.app"
 
   uninstall launchctl: [
-              "com.ntfsservice.helper",
-              "com.ntfstool.ntfsservice",
+              "com.ntfstool.pro.helper",
+              "com.ntfstool.pro.wake",
             ],
-            quit:      "com.ntfstool.aile",
-            pkgutil:   "com.ntfstool.aile",
+            quit:      "com.ntfstool.pro",
             delete:    [
-              "/Applications/Ntfstool.app",
-              "/Library/LaunchDaemons/com.ntfsservice.helper.plist",
-              "/Library/LaunchDaemons/com.ntfstool.ntfsservice.plist",
-              "/Library/PrivilegedHelperTools/com.apple.ntfs.system-helper",
+              "/Library/LaunchDaemons/com.ntfstool.pro.helper.plist",
+              "/Library/PrivilegedHelperTools/NTFSTool Pro Helper",
+              "/Library/PrivilegedHelperTools/NTFSTool Pro",
             ]
 
   zap trash: [
-    "/Library/Application Support/com.ntfsservice.helper",
-    "/Library/Application Support/ntfstool",
-    "~/.ntfstool",
+    "~/Library/Application Support/NTFSTool Pro",
+    "~/Library/Logs/NTFSTool Pro",
+    "~/Library/Preferences/com.ntfstool.pro.plist",
   ]
 end
