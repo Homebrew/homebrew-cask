@@ -1,6 +1,6 @@
 cask "witch" do
-  version "4.7.0"
-  sha256 "aad6812460df8c670999691e244b111bfad19c2544180093ecf2019ca45cb7fe"
+  version "4.7.1"
+  sha256 "5ff911215aca16d1ec47316cd1c0a3ff1c5c66de9a9c5095ee8421bac9f6d3c5"
 
   url "https://manytricks.com/download/_do_not_hotlink_/witch#{version.no_dots}.dmg"
   name "Witch"
