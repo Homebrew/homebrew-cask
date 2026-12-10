@@ -1,6 +1,6 @@
 cask "mia-for-gmail" do
-  version "2.8.2"
-  sha256 "0270ca4ff60614806096c8889591d384da11c165b3a30559439ff6d5a0199470"
+  version "3.0"
+  sha256 "613b8be4866f89f6bc08e5146c38c81c035c6fb9a6b0bfec80bfbc72637c2bc5"
 
   url "https://www.sovapps.com/application/notifier-pro-for-gmail/mia.#{version}.zip"
   name "Mia for Gmail"
@@ -13,7 +13,7 @@ cask "mia-for-gmail" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Mia for Gmail.app"
 
