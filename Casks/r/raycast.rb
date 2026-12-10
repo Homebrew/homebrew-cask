@@ -39,8 +39,8 @@ cask "raycast" do
       end
     end
     on_tahoe :or_newer do
-      version "2.15.1.0"
-      sha256 "4998c459b6a6cdf232f055e90ccf67e4a9d7108ded0aadaca6ef8033bd6f26da"
+      version "2.16.0.0"
+      sha256 "7ec3ae959574477d16aeea5a044de38d1b67338bebc4eadf25ae2da1a075fc66"
 
       url "https://x.raycast-releases.com/download?platform=macos&architecture=arm64&version=#{version}"
 
