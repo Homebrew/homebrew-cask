@@ -1,9 +1,9 @@
 cask "zoho-cliq" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.8.7"
-  sha256 arm:   "a19c59daa4f6b18b812aa198e9f31d79b9ca4e0788a3defd6c56642b46a009f7",
-         intel: "ef753ef2682dbbc41be567941271b6c785e1b905e1615d3345c0405bde01fee3"
+  version "1.8.8"
+  sha256 arm:   "23369efb64ea4518f025700858cab20173bba9a5f3d2f90a4f8f615143b55ee1",
+         intel: "a8f60a4b50e18a59dd575cedbce91ddb604dd848135cb9d181e266865523fee2"
 
   url "https://downloads.zohocdn.com/chat-desktop/mac/Cliq-#{arch}-#{version}.pkg"
   name "Zoho Cliq"
