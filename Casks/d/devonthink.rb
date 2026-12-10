@@ -46,6 +46,7 @@ cask "devonthink" do
     "~/Library/Containers/com.devon-technologies.*",
     "~/Library/Cookies/com.devon-technologies.think*.binarycookies",
     "~/Library/Group Containers/679S2QUWR8.think*",
+    "~/Library/HTTPStorages/com.devon-technologies.think",
     "~/Library/Metadata/com.devon-technologies.think*",
     "~/Library/Preferences/com.devon-technologies.think*",
     "~/Library/Saved Application State/com.devon-technologies.think*.savedState",
