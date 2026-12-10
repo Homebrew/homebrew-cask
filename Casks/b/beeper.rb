@@ -5,11 +5,11 @@ cask "beeper" do
                                    linux: on_arch_conditional(arm: "-arm64", intel: "-x86_64")
   url_end = on_system_conditional macos: "-mac.zip", linux: ".AppImage"
 
-  version "4.3.412"
-  sha256 arm:          "ed770e47b08e5c2524c9001dc910e5f97bf652647a1e2cf6e87d275d3638a815",
-         intel:        "5380607ab49a49fccdb03462f521e3bba4613e55451c2ec5a9cacd4eced80306",
-         arm64_linux:  "0cbfc9d864ca18a5ae54141889383e71feda7e992289bbd806a848f38b0ab394",
-         x86_64_linux: "a35f1e0ecab75ed181b410e547f582d16a09ee1eaf0cac0a6ba662985a3a6309"
+  version "4.3.418"
+  sha256 arm:          "81771210baec970f2235baa0eb6557ebf06077027731ba230ce9f925ac8572e0",
+         intel:        "43b522745c8ccbf1145b7d78abf62b8592d5dfed205bb439faaf9d091ad6659a",
+         arm64_linux:  "4431cb2a17bd5f339b99e8da748d34aab7114aed6aad9b7baad883a3931a907c",
+         x86_64_linux: "3828da53bb2bc3d9fc3243cfe7e266ce0e390dec2b6183e54f68c4e5c6c91236"
 
   on_macos do
     depends_on macos: :ventura
