@@ -1,6 +1,6 @@
 cask "menuwhere" do
-  version "2.3.0"
-  sha256 "26018be00b8d097e24c397c2f93996af47353dd1c8e54c7fcf28067fadd0dd3b"
+  version "2.3.1"
+  sha256 "12614dbd46dd2f085b60550a338a9039eb5f12f7a7804adb72de770d8fde5dcb"
 
   url "https://manytricks.com/download/_do_not_hotlink_/menuwhere#{version.no_dots}.dmg"
   name "Menuwhere"
