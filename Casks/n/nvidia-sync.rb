@@ -1,6 +1,6 @@
 cask "nvidia-sync" do
-  version "0.148.0-153"
-  sha256 "d145d249ecc39397adf3a42ec744de9f0c08d9ab8c2552298ad2638713bed1e4"
+  version "0.162.0-9"
+  sha256 "86d33cfcceb8d4d21559348035f81e85ec7e13359a202b111a32bdd6a9a0ca8d"
 
   url "https://workbench.download.nvidia.com/stable/nvidia-sync/#{version}/nvidia-sync.dmg"
   name "NVIDIA Sync"
@@ -14,7 +14,7 @@ cask "nvidia-sync" do
     end
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "NVIDIA Sync.app"
 
