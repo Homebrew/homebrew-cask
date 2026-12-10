@@ -1,14 +1,14 @@
 cask "ulaa" do
   arch arm: "arm64", intel: "x64"
 
-  sha256 arm:   "fa28233273b9fdc447758c904c409b447b620a07da3047e248286b36e86b6372",
-         intel: "d394198dd69c440302231bca7eb729d0a5752c91806738286b6646ee37bc09b4"
+  sha256 arm:   "170a6cd3c09d53461e9be2f6b4cde7f973148503d4c7382b71f65765d2ace18a",
+         intel: "a669820b6470857bb224fafacfbe9dcbcfb01dfbdfb574713cfcff5e66e16f5d"
 
   on_arm do
-    version "2.53.2"
+    version "2.54.0"
   end
   on_intel do
-    version "2.53.2"
+    version "2.54.0"
   end
 
   url "https://downloads.zohocdn.com/ulaa-browser/release/mac/stable/#{arch}/Ulaa-Browser-v#{version}-#{arch}.dmg"
