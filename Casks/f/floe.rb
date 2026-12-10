@@ -1,6 +1,6 @@
 cask "floe" do
-  version "0.6.1"
-  sha256 "3b188cedc30f57e1603ad60e660850d4ddef336ddf5577f7fc30cd1902e3c5a0"
+  version "0.7.0"
+  sha256 "350fa057ca8f1040ff36abbd1db58a9263704e381b3183640ecb4fb6339ed23d"
 
   url "https://github.com/thaw-app/floe-updates/releases/download/#{version}/Floe_#{version}.zip"
   name "Floe"
