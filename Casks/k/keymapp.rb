@@ -8,7 +8,7 @@ cask "keymapp" do
   homepage "https://www.zsa.io/flash"
 
   livecheck do
-    url "https://oryx.nyc3.cdn.digitaloceanspaces.com/keymapp/keymapp-macos.json"
+    url "https://cdn.crabnebula.app/update/zsa-technology-labs-inc/io-zsa-keymapp/darwin-aarch64/0.0.0"
     strategy :json do |json|
       json["version"]
     end
