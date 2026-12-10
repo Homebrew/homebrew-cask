@@ -1,6 +1,6 @@
 cask "butler" do
-  version "4.4.9"
-  sha256 "fe01992fa005bc4162f7b38d9d8521b713a48f4e43fc3ebf7e787f570803fab1"
+  version "4.4.10"
+  sha256 "baeaca4722975395082c81676e7fb8c44bc47e7ca8c4c666a325a390573dd6b5"
 
   url "https://manytricks.com/download/_do_not_hotlink_/butler#{version.no_dots}.dmg"
   name "Butler"
@@ -16,6 +16,9 @@ cask "butler" do
   depends_on :macos
 
   app "Butler.app"
+
+  uninstall quit:   "com.manytricks.Butler",
+            signal: ["TERM", "com.manytricks.Butler"]
 
   zap trash: [
     "~/Library/Application Support/Butler",
