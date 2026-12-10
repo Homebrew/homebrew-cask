@@ -1,5 +1,5 @@
 cask "zwift" do
-  version "1.2.0,167798"
+  version "1.3.0,170077"
   sha256 :no_check
 
   url "https://cdn.zwift.com/app/ZwiftOSX.dmg"
