@@ -1,5 +1,5 @@
 cask "publish-or-perish" do
-  version "8.20.5909.9834"
+  version "8.21.5927.9841"
   sha256 :no_check
 
   url "https://harzing.com/download/PoP#{version.major}Mac.pkg"
