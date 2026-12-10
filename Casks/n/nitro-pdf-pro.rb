@@ -1,6 +1,6 @@
 cask "nitro-pdf-pro" do
-  version "26.4"
-  sha256 "e5872a524a90d49bb520165aa1d54dffcada7a488d96699b94e701542752fe2e"
+  version "26.5"
+  sha256 "30163c747a5ae1305f3df2bb8ade1750bc19ff5ef6d67d4115ef9b84a059d2fb"
 
   url "https://downloads.gonitro.com/macos/Nitro%20PDF%20Pro_#{version}.dmg"
   name "Nitro PDF Pro"
