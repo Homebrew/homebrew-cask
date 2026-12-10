@@ -1,6 +1,6 @@
 cask "carbon-copy-cloner" do
-  version "7.2.2,8450"
-  sha256 "dfa40196a78198628aa78377f4e203e4b31526c9304564172be5aefc16a18c23"
+  version "7.2.3,8491"
+  sha256 "5faef598fb9166c70b3990287b5f7ee962f90868b53dcfe61c63079ef329303c"
 
   url "https://files.bombich.com/ccc-#{version.csv.first}.#{version.csv.second}.zip"
   name "Carbon Copy Cloner"
