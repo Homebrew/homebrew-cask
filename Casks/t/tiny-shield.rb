@@ -1,6 +1,6 @@
 cask "tiny-shield" do
-  version "1.22.0,12200"
-  sha256 "37cf08d890ea0930f8154d5d82ea64d1a55a9c91229b8ad4014d364fd599443b"
+  version "1.23.0,12300"
+  sha256 "f31a993f32672708d8eef0ff2dcc4f61cc06bf8186cead0d807850b5a1e31a45"
 
   url "https://download.proxyman.io/tinyshield/#{version.csv.second}/Tiny_Shield_#{version.csv.first}.dmg"
   name "Tiny Shield"
