@@ -1,6 +1,6 @@
 cask "onecast" do
-  version "3.5"
-  sha256 "9d4c655fb176d2a80c8efa0389881085b65b78b80b5a64042b91134a2e584ef9"
+  version "3.6"
+  sha256 "c6697c8c41df4bc7d83207403a50daaeaff2b0a277fa4f4bb6cdb4c7e6038645"
 
   url "https://onecast.me/updates/release/OneCast-#{version}.dmg"
   name "OneCast"
