@@ -1,5 +1,5 @@
 cask "ea" do
-  version "13.841.1.6356"
+  version "13.847.1.6361"
   sha256 :no_check
 
   url "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EA%20app.pkg"
