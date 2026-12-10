@@ -1,6 +1,6 @@
 cask "mesh" do
-  version "3.0.22"
-  sha256 "93d2a64d072525c6c56e3d14862f3df026fa1f114909500b39697d90e8134077"
+  version "3.0.23"
+  sha256 "31a91f1c4b2af518339d0dbd17cc7e7d68d2c4f49f955bd30e0355ede74557f8"
 
   url "https://assets.me.sh/mesh-desktop/mac/Mesh-#{version}-universal.dmg"
   name "Mesh"
@@ -13,7 +13,7 @@ cask "mesh" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Mesh.app"
 
