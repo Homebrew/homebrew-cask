@@ -1,6 +1,6 @@
 cask "gdevelop" do
-  version "5.6.288"
-  sha256 "86c68e3e91dcb70a881fde2db00d346d39da08cb2fd4a7a12553112cae24cdd6"
+  version "5.6.289"
+  sha256 "7e31f49c5e27f8b3aa578594ec80b32bc66b7a9eb4d7aeb2a55eb925feaba98b"
 
   url "https://github.com/4ian/GDevelop/releases/download/v#{version}/GDevelop-#{version.major}-#{version}-universal.dmg"
   name "GDevelop"
