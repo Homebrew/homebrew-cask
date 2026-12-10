@@ -1,6 +1,6 @@
 cask "vnc-server" do
-  version "7.19.1"
-  sha256 "251547261b610151f92e146feeb8a9f3c430baf1f25011ab8c7ca030e4fd8165"
+  version "7.20.0"
+  sha256 "0de70360e24ce45d398984892c8d2fc6ba983c6f3f9500f7a63aed23bdd229e0"
 
   url "https://downloads.realvnc.com/download/file/vnc.files/VNC-Server-#{version}-MacOSX-universal.pkg"
   name "Real VNC Server"
