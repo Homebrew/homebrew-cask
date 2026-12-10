@@ -4,11 +4,11 @@ cask "tldraw" do
   arch_end = on_system_conditional macos: "universal", linux: arch
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.26.0"
-  sha256 arm:          "ab7910aeb41c4ffe6db99da54cd5e28ae174df0caeddf9b6c2481e97f5e7161b",
-         intel:        "ab7910aeb41c4ffe6db99da54cd5e28ae174df0caeddf9b6c2481e97f5e7161b",
-         arm64_linux:  "6bdeec0255adde2a8255185101ee3b033902ffa591f4414772a15fb33eb17946",
-         x86_64_linux: "b1423eb9a62df8b0b16efd92aec4336be06e9c10842351e061b89b18bab43e79"
+  version "1.27.0"
+  sha256 arm:          "813e0a5c0de710552b8d4a18c20537f21257e22ef09db96fe6f3dcbfd8f210d1",
+         intel:        "813e0a5c0de710552b8d4a18c20537f21257e22ef09db96fe6f3dcbfd8f210d1",
+         arm64_linux:  "74ae27c12156349c94ee4f470a6c08770dd2c8e6ae41991f3bef9138506f6877",
+         x86_64_linux: "bfa18a1b2a5f4a343bb6592b02cedec39957abd7c2c4437d5eef191e690a9f76"
 
   on_macos do
     auto_updates true
