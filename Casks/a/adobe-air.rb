@@ -1,6 +1,6 @@
 cask "adobe-air" do
-  version "51.4.1.2"
-  sha256 "e8051b9051724406a1627de8593b16a135aa411413745aee6bd23379c88de261"
+  version "51.5.1.2"
+  sha256 "3cbf7a315db6aba3258a9cad20816b2b82a3c05519d57a01d5a5ca9f3f70ae36"
 
   url "https://airsdk.wxlift.com/assets/downloads/#{version}/AdobeAIR.dmg"
   name "Adobe AIR"
