@@ -1,6 +1,6 @@
 cask "trickster" do
-  version "4.1"
-  sha256 "cdd14ef86b1cfcb56453849698bf7225b781ef2260c7c502ef208b193b54daf2"
+  version "4.2"
+  sha256 "c973762fd071631ae2aefe60425f69868eea6394deee6c9ffcadf3ab3906e0ab"
 
   url "https://dl.apparentsoft.com/TricksterUpdates/Trickster_#{version}.zip"
   name "Trickster"
