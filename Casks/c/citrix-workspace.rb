@@ -1,6 +1,6 @@
 cask "citrix-workspace" do
-  version "26.09.0.17"
-  sha256 "c0c9d44f622226b019e6406f3df8012da351b17e86f2dc42b62039df17d0a3df"
+  version "26.11.0.27"
+  sha256 "6c3183955b8b8d2030fce4c61f3051239c026cfd68b170f7320552bd72397076"
 
   url "https://downloadplugins.citrix.com/ReceiverUpdates/Prod/Receiver/Mac/CitrixWorkspaceAppUniversal#{version}.pkg"
   name "Citrix Workspace"
@@ -27,6 +27,7 @@ cask "citrix-workspace" do
 
   uninstall launchctl: [
               "com.citrix.AuthManager_Mac",
+              "com.citrix.CitrixEpaAgent",
               "com.citrix.ctxusbd",
               "com.citrix.CtxWorkspaceHelperDaemon",
               "com.citrix.ctxworkspaceupdater",
@@ -62,6 +63,7 @@ cask "citrix-workspace" do
 
   zap trash: [
     "/Library/Logs/Citrix Workspace",
+    "~/Library/Application Scripts/com.citrix.receiver.nomas.QuickAccessExtension",
     "~/Library/Application Support/Citrix Receiver",
     "~/Library/Application Support/Citrix Workspace",
     "~/Library/Application Support/Citrix",
@@ -70,6 +72,7 @@ cask "citrix-workspace" do
     "~/Library/Application Support/com.citrix.receiver*",
     "~/Library/Application Support/com.citrix.ReceiverUpdater",
     "~/Library/Caches/com.citrix.receiver*",
+    "~/Library/Containers/com.citrix.receiver.nomas.QuickAccessExtension",
     "~/Library/HTTPStorages/com.citrix.CitrixReceiverLauncher",
     "~/Library/HTTPStorages/com.citrix.receiver*",
     "~/Library/Logs/Citrix Workspace",
