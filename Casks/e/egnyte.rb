@@ -1,6 +1,6 @@
 cask "egnyte" do
-  version "1.22.1,2415"
-  sha256 "f795accb56efb56ffdd201e1873bf4237a3ce869cb2351ff5eac7b406e6ac8aa"
+  version "1.23.1,2425"
+  sha256 "20eb3efbb8a11b53e5992c02074a9880a7ed7a7072a259c975926332fcc18d47"
 
   url "https://egnyte-cdn.egnyte.com/desktopapp/mac/en-us/#{version.csv.first}/Egnyte_#{version.csv.first}_#{version.csv.second}.dmg"
   name "Egnyte"
