@@ -24,14 +24,22 @@ cask "ntfstool" do
               "com.ntfstool.pro.wake",
             ],
             quit:      "com.ntfstool.pro",
+            pkgutil:   "org.fuse-t.*",
             delete:    [
               "/Library/LaunchDaemons/com.ntfstool.pro.helper.plist",
+              "/Library/PrivilegedHelperTools/com.ntfstool.pro.tools",
               "/Library/PrivilegedHelperTools/NTFSTool Pro Helper",
               "/Library/PrivilegedHelperTools/NTFSTool Pro",
             ]
 
   zap trash: [
+    "/Library/Application Support/NTFSTool Pro",
+    "/Library/Logs/NTFSTool Pro",
+    "~/Library/Application Scripts/com.ntfstool.pro.fskit",
+    "~/Library/Application Scripts/JHJET42HR6.com.ntfstool.pro",
     "~/Library/Application Support/NTFSTool Pro",
+    "~/Library/Containers/com.ntfstool.pro.fskit",
+    "~/Library/Group Containers/JHJET42HR6.com.ntfstool.pro",
     "~/Library/Logs/NTFSTool Pro",
     "~/Library/Preferences/com.ntfstool.pro.plist",
   ]
