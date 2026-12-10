@@ -1,6 +1,6 @@
 cask "recut" do
-  version "5.1.3,eyJfcmFpbHMiOnsiZGF0YSI6MzA1LCJwdXIiOiJibG9iX2lkIn19--cf5f265a4b29f01f88d138b7b3de9d5a8f8b5e59"
-  sha256 "31b5d457ae3daddd2548cc987cef3b7d27578cab93916e27b480cf560a89e30e"
+  version "5.1.4,eyJfcmFpbHMiOnsiZGF0YSI6MzE3LCJwdXIiOiJibG9iX2lkIn19--0bb71e38f716149a8207a72d7fd36fbb2d67eafe"
+  sha256 "a4698d8fcd811acca3589d7f3ff023883b013826fc7676578fda32efea9041a8"
 
   url "https://updates.getrecut.com/rails/active_storage/blobs/redirect/#{version.csv.second}/Recut_#{version.csv.first}_universal.dmg"
   name "Recut"
