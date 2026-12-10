@@ -1,6 +1,6 @@
 cask "syncthing-app" do
-  version "2.1.7-1"
-  sha256 "308e3d085a523bff123edeaa83d955aa066898f6efe57c5680761a9f557bc5f1"
+  version "2.2.0-1"
+  sha256 "a67d6e753a40476c6aa8a3a2c95102082ff11e393a889a303c885d19b17d80fc"
 
   url "https://github.com/syncthing/syncthing-macos/releases/download/v#{version}/Syncthing-#{version}.dmg"
   name "Syncthing"
