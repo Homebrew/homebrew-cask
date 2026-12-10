@@ -1,6 +1,6 @@
 cask "ableton-live-suite" do
-  version "12.4.16"
-  sha256 "402f4a782de9e15f4b89aeb6e0e0c43ef9c973fe9ebeb9e85aa9f5627cc7c0fb"
+  version "12.4.17"
+  sha256 "99cfe09516c1d06047bed4a190ce0648ef923de48db000e39cd4fe202e1a396b"
 
   url "https://cdn-downloads.ableton.com/channels/#{version}/ableton_live_suite_#{version}_universal.dmg"
   name "Ableton Live Suite"
