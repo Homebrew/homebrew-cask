@@ -1,10 +1,10 @@
 cask "bdash" do
   os macos: "-universal-mac.zip", linux: ".AppImage"
 
-  version "1.35.4"
-  sha256 arm:          "45db49d7029c8919ff150335823a60a2dca84699904029a5c6071a564109c614",
-         intel:        "45db49d7029c8919ff150335823a60a2dca84699904029a5c6071a564109c614",
-         x86_64_linux: "efb6f80bea765707d002e7bc1f97037cf3bb9f745b5645e06f81694157a51499"
+  version "1.36.0"
+  sha256 arm:          "e93e926dcbef09c50df8a99eb3b19b739ab003b8f6586836641e7ce6cd1a6f80",
+         intel:        "e93e926dcbef09c50df8a99eb3b19b739ab003b8f6586836641e7ce6cd1a6f80",
+         x86_64_linux: "c74729068f48a9a56abcc5c233f040cf1679d90e056be867dfacd1574eb23a7f"
 
   on_macos do
     depends_on macos: :monterey
