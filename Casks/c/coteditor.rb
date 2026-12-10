@@ -26,8 +26,8 @@ cask "coteditor" do
     end
   end
   on_tahoe :or_newer do
-    version "7.2.0"
-    sha256 "7df697c2108e55c1431b6f4563128e1fcb436ee56a7156df9c2846a573d42a27"
+    version "7.2.1"
+    sha256 "6665e670faaba5c246ce603240f65d50537b45b184154bd9c640bdedf13829ae"
 
     livecheck do
       url "https://coteditor.com/appcast.xml"
