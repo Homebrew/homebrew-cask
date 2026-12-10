@@ -1,6 +1,6 @@
 cask "font-geist-mono" do
-  version "1.9.2"
-  sha256 "15f066d58dcb99fb10014a49913009fdaf41e464cfb8851a44b44e593c95d3d8"
+  version "1.10.0"
+  sha256 "d1d0044f445342e257e83689207d38c0ebb027906b37f353d31ffb773af13232"
 
   url "https://github.com/vercel/geist-font/releases/download/v#{version}/geist-font-v#{version}.zip"
   name "Geist Mono"
