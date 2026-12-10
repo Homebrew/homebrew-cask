@@ -1,7 +1,7 @@
 cask "profit" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.0.63-stable"
+  version "1.0.0.66-stable"
   sha256 :no_check
 
   url "https://downloadserver-cdn.nelogica.com.br/content/mac/stable/#{arch}/profit.dmg",
@@ -18,7 +18,7 @@ cask "profit" do
     end
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Profit.app"
 
