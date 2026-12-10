@@ -1,6 +1,6 @@
 cask "ableton-live-intro" do
-  version "12.4.16"
-  sha256 "53c652ee3265d55224ceb5669e48828d9838f00ff3536b4c213765ec0835dc63"
+  version "12.4.17"
+  sha256 "885e02211ead31cf36dc2e28efe13232091c0e13879ce676a3f3507302370a4f"
 
   url "https://cdn-downloads.ableton.com/channels/#{version}/ableton_live_intro_#{version}_universal.dmg"
   name "Ableton Live Intro"
