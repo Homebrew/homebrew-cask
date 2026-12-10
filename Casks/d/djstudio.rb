@@ -2,9 +2,9 @@ cask "djstudio" do
   arch arm: "-arm64"
   livecheck_arch = on_arch_conditional arm: "-apple"
 
-  version "5.0.13"
-  sha256 arm:   "1659723dbd7995ad5489254c4dc97758957efbf5682c580a6d12b425d5e5c1c9",
-         intel: "47d7ce78f7e71a23b8fd25a7f8be85df55ad8c51d2eb4aee60eccddb6cd4f3c4"
+  version "5.0.14"
+  sha256 arm:   "fbbb2d2d5b9ce09fb5bb62314b372a449ff0d4dd84b07f98fe5d4f2a79257484",
+         intel: "e3c35550fd4449c44fd09baef354b1b2181b9700399b94430cd2d453189b7ebd"
 
   url "https://download.dj.studio/DJ.Studio-#{version}#{arch}.dmg"
   name "DJ.Studio"
