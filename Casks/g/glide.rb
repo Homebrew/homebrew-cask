@@ -1,9 +1,9 @@
 cask "glide" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.18"
-  sha256 arm:   "29bab59e387d15156b24f190b45410868477749c3b2e633ce30b691fd28fcec6",
-         intel: "c498f0b9ae40ea63fb1955342374de93ad884e94e53941064faba098aebc2981"
+  version "0.2.19"
+  sha256 arm:   "8b4e2c052bba12283f5b6be16be855a57a1591db467a98b428c12a076cceeda4",
+         intel: "5349174682c7ed2bdbc6a087075ccb93195c65b031dce7568fcc830d138a84f3"
 
   url "https://github.com/glide-wm/glide/releases/download/v#{version}/Glide_#{version}_#{arch}.dmg"
   name "Glide"
