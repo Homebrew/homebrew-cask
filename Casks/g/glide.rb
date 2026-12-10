@@ -26,6 +26,7 @@ cask "glide" do
 
   zap trash: [
         "~/.glide/layout.ron",
+        "~/Library/Logs/Glide",
         "~/Library/Saved Application State/org.glidewm.glide.savedState",
       ],
       rmdir: "~/.glide"
