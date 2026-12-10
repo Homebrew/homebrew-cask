@@ -1,9 +1,9 @@
 cask "qoder" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.6"
-  sha256 arm:   "64e2e89d21bbe9e727c3f8e38ae6387b5e80c0710b74c7b0f233abdf790cf12e",
-         intel: "306158d4fd681e5ce8f63b71be287e3b880cfe57df130ffa3061c1c4bb1a3a97"
+  version "0.6.8"
+  sha256 arm:   "30e04d5f98f5827d32c90380d0de74b291c5b963b5f22268353e2feee8cd142d",
+         intel: "4e60dccc5e85917c5d91078440bd452f402f1c0fe85ebcaa1e29bbd30242d71c"
 
   url "https://download.qoder.com/qoder-app/releases/#{version}/Qoder-mac-#{arch}.zip"
   name "Qoder"
