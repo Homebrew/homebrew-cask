@@ -1,6 +1,6 @@
 cask "moom" do
-  version "4.6.0"
-  sha256 "45217254124fce56c48c84687c9abf78507e84e2df4a860ad3801433357b87e9"
+  version "4.6.1"
+  sha256 "c380c5c3b1e27fe4a4211fa33f0ece2e79ec980ac5e0ec39009d4defa62224b9"
 
   url "https://manytricks.com/download/_do_not_hotlink_/moom#{version.no_dots}.dmg"
   name "Moom"
