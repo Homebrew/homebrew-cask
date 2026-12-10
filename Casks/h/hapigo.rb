@@ -1,6 +1,6 @@
 cask "hapigo" do
-  version "2.23.1"
-  sha256 "f351c119bc0c503f8632bfc60a6df409bf4871e1dfccf04d110949585de67ac3"
+  version "2.24.0"
+  sha256 "c8bc884d1c4e3b89e53ef36d9f086626d4fb3fa3bf28d5e68766d116dcefc1bf"
 
   url "https://dl.hapigo.com/HapiGo_#{version}.dmg"
   name "HapiGo"
@@ -8,7 +8,7 @@ cask "hapigo" do
   homepage "https://www.hapigo.com/"
 
   livecheck do
-    url "https://www.hapigo.com/update/cast.plist"
+    url "https://hapigo.com/update/cast.plist"
     strategy :xml do |xml|
       xml.get_elements("//key[text()='version']").map { |item| item.next_element&.text&.strip }
     end
