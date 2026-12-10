@@ -1,6 +1,6 @@
 cask "ableton-live-standard" do
-  version "12.4.16"
-  sha256 "4bf204cd4c1989e7ac987cc58534caf7d70f1f237367d7089ee015adfd8335c0"
+  version "12.4.17"
+  sha256 "a44e8169d425b856f5c0df63d2ace1e42a8181d93ca9122aeba2816f8106b2d2"
 
   url "https://cdn-downloads.ableton.com/channels/#{version}/ableton_live_standard_#{version}_universal.dmg"
   name "Ableton Live Standard"
