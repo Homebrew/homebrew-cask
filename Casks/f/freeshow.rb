@@ -1,9 +1,9 @@
 cask "freeshow" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.7"
-  sha256 arm:   "4bee5ba1a9b63d082159672b53dce82b1baf9b442ce4942e5da0b3f32a0a8ddf",
-         intel: "4378f418aa047900e9cf0ccca880ee7770408fe6893870b04ce09e4d1e9fa93f"
+  version "1.6.8"
+  sha256 arm:   "5851c6c6d7f24d15b869e6d3dffc4f7bc750a5b805c6f4818f866a1782955065",
+         intel: "542dbe3e152fc1922097cdc6daa17a357865ca9caa5ae7bd20207981b7ffa602"
 
   url "https://github.com/ChurchApps/FreeShow/releases/download/v#{version}/FreeShow-#{version}-#{arch}.zip"
   name "FreeShow"
@@ -17,7 +17,7 @@ cask "freeshow" do
 
   auto_updates true
   conflicts_with cask: "freeshow@beta"
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "FreeShow.app"
 
