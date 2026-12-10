@@ -20,11 +20,11 @@ cask "ntfstool" do
   app "NTFSTool Pro.app"
 
   uninstall launchctl: [
+              "com.ntfstool.pro.automount",
               "com.ntfstool.pro.helper",
               "com.ntfstool.pro.wake",
             ],
             quit:      "com.ntfstool.pro",
-            pkgutil:   "org.fuse-t.*",
             delete:    [
               "/Library/LaunchDaemons/com.ntfstool.pro.helper.plist",
               "/Library/PrivilegedHelperTools/com.ntfstool.pro.tools",
@@ -40,6 +40,7 @@ cask "ntfstool" do
     "~/Library/Application Support/NTFSTool Pro",
     "~/Library/Containers/com.ntfstool.pro.fskit",
     "~/Library/Group Containers/JHJET42HR6.com.ntfstool.pro",
+    "~/Library/LaunchAgents/com.ntfstool.pro.automount.plist",
     "~/Library/Logs/NTFSTool Pro",
     "~/Library/Preferences/com.ntfstool.pro.plist",
   ]
