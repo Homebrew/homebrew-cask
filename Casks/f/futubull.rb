@@ -1,6 +1,6 @@
 cask "futubull" do
-  version "16.42.27808"
-  sha256 "1288c48c1fbff556bea2df0c1943aed0081bb51535b470252f9c44895a4c34fc"
+  version "16.43.27908"
+  sha256 "5497b1db0b416fe821ebc6072288e1ae081dadad6fa9124402ef962d34e5656a"
 
   url "https://softwaredownload.futunn.com/FTNN_desktop_#{version}_Website.dmg",
       user_agent: :fake,
