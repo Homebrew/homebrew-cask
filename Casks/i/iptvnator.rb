@@ -3,11 +3,11 @@ cask "iptvnator" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.25.0"
-  sha256 arm:          "0afe23b22758b22db9f097932b4f3bc1c353dc6719bd5cb4a14cfface8602270",
-         intel:        "9b3a196b47932cc11f3f5b7f811c2e3ba185d71be36bc2555c0346ac3f18d6f0",
-         arm64_linux:  "39742faf735468ed6ab3af2c4f333a011ca3b4a3fcd375d4d1541c389da1bc60",
-         x86_64_linux: "3c13509484899412a2464c7c5cc099d27a797e0b1e9d4f20832be0c164d7c86c"
+  version "0.26.0"
+  sha256 arm:          "1f710667cc4c10245c4ac0a18da3aa0b811e195191460c3e851ccb5f54c94178",
+         intel:        "90ce180c3b647e647537cd806021844be9f51687b7ac402878d4535c0a62a9a7",
+         arm64_linux:  "5231d6fb34fe634595f1e98acfbd81a186fc941a20048f0fa017426700feb190",
+         x86_64_linux: "2f145afb9fcb85dabc79d1c679504e7032c6095d12c79ac8be492ea7ea59268d"
 
   on_macos do
     depends_on macos: :monterey
