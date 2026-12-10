@@ -1,6 +1,6 @@
 cask "markedit" do
-  version "1.37.1"
-  sha256 "49549d9c074cf3a85b3fd281e76df0dfe65d4b575596cb4379fbba27c920d0a3"
+  version "1.38.0"
+  sha256 "71719c97dcc4e8642721e74c84004918f76d4b1b318bb97638006cca47c81ada"
 
   url "https://github.com/MarkEdit-app/MarkEdit/releases/download/v#{version}/MarkEdit-#{version}.dmg"
   name "MarkEdit"
