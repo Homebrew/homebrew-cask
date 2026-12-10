@@ -4,11 +4,11 @@ cask "helium-browser" do
   file_sep = on_system_conditional macos: "_", linux: "-"
   url_end = on_system_conditional macos: "-macos.dmg", linux: ".AppImage"
 
-  version "0.22.7.1"
-  sha256 arm:          "a43cbb1cfd4e8a2702a90fcef36ea37159f8ed7e450a0f87723baee701d9f983",
-         intel:        "9503476748341b336fe96be89e02cbc9e3efc18cb3f54d2c47b1bdd2c3c16194",
-         arm64_linux:  "8b479caddf5b08d82c2307cc5ebf4309cd1c1d2051b88b811d6c3b9833f685f3",
-         x86_64_linux: "de3ef9c372c6e69dde40ced25bc786ff3d3f1e63038c4941178c070d8aac703f"
+  version "0.23.1.1"
+  sha256 arm:          "acc5985fa2d15dc6f9605aa994259c58f63f844dbee126b3fdbb1f459c847255",
+         intel:        "8972af9c40f079cc9616a9ec8f8900df05da0457436d3fd270ee032d71a803aa",
+         arm64_linux:  "d1b9987e355ebf7d6b4593907282feb50e04dd21096f9235911d338b5a7edf58",
+         x86_64_linux: "c278b105f170841402546022cd4c135d7cb17ec6df2e12bda2570771fc0cb0b6"
 
   on_macos do
     depends_on macos: :ventura
