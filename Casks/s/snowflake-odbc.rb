@@ -1,6 +1,6 @@
 cask "snowflake-odbc" do
-  version "4.4.0"
-  sha256 "78773a53495e733d14a6c98757fdcef7caea1fa8f5c752d1e6e34d48ab8f1659"
+  version "4.5.0"
+  sha256 "8ed98a0001480f5a191b3e2affc2ebed7bb09ef7486b8bd26af277f2f958cc63"
 
   url "https://sfc-repo.snowflakecomputing.com/odbc/macuniversal/#{version}/snowflake-odbc-#{version}.universal.dmg"
   name "Snowflake ODBC Driver"
