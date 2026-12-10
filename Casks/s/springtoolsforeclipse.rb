@@ -28,7 +28,7 @@ cask "springtoolsforeclipse" do
   app "SpringToolsForEclipse.app"
 
   zap trash: [
-    "~/Library/Preferences/org.springframework.boot.ide.branding.sts*.plist",
+    "~/Library/Preferences/org.springframework.boot.ide.branding*.plist",
     "~/Library/Saved Application State/org.springframework.boot.ide.branding.sts*.savedState",
   ]
 end
