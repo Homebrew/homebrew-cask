@@ -1,9 +1,9 @@
 cask "siyuan" do
   arch arm: "-arm64"
 
-  version "3.8.12"
-  sha256 arm:   "ad8f00c1df985d3079c6e8425c34b6eb3fff7a41f5c36fc900bc429586ea90af",
-         intel: "b7a41c47cf09c7cd1b47d26b2eaa4264e0308a75e1b55603932e847a7529f94a"
+  version "3.9.0"
+  sha256 arm:   "a3cb855432725b1cbec8a7fe74bb9c61b11fcffc62933f7f59a03154cea62817",
+         intel: "86170dfa4d8b7f6d211613a3a2995383d9eb02cdd63fd6fa0e83fffd5303a918"
 
   url "https://github.com/siyuan-note/siyuan/releases/download/v#{version}/siyuan-#{version}-mac#{arch}.dmg"
   name "SiYuan"
