@@ -20,5 +20,7 @@ cask "glaze-app" do
 
   app "Glaze.app"
 
+  uninstall quit: "Glaze"
+
   zap trash: "~/.glaze"
 end
