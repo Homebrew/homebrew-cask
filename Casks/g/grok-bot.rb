@@ -23,6 +23,8 @@ cask "grok-bot" do
 
   app "Grok Bot.app"
 
+  uninstall quit: "com.anysphere.sand"
+
   zap trash: [
     "~/Library/Application Support/com.anysphere.sand",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.anysphere.sand.sfl*",
