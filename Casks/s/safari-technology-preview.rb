@@ -1,7 +1,7 @@
 cask "safari-technology-preview" do
   on_tahoe :or_older do
-    version "257,142-68493-20261118-77438b3b-e8e1-4c91-9f96-001cd5a98069"
-    sha256 "db2f58535716f12cb1c05cd9c866ac4fc2c173ef194be407c0f7048a911f713f"
+    version "258,142-74386-20261210-5e2ee221-1ed1-4c83-ba20-1d5436b2f97a"
+    sha256 "008e70ef6a4f61c23dc8f95ee5438929e26ab2dbf56fa320c1945e630ed59e47"
 
     url "https://secure-appldnld.apple.com/STP/#{version.csv.second}/SafariTechnologyPreview.dmg"
 
@@ -22,8 +22,8 @@ cask "safari-technology-preview" do
   end
   # when adjusting the on_{os} scoping, also update the livecheck regex
   on_golden_gate :or_newer do
-    version "257,142-68495-20261118-aa18e73c-a899-4615-a28a-eca5706c3f84"
-    sha256 "e5397cc5f6d3c6357c08de6d7372ac6c74e9e0ac88d1569be7e97b3ef10344ab"
+    version "258,142-74378-20261210-311fa637-19c8-42ef-9677-1f56c925e889"
+    sha256 "7b01b3dec90dd18ca03869e428ceccebe0954964789b3cba3d37eb4fbead9bb0"
 
     url "https://secure-appldnld.apple.com/STP/#{version.csv.second}/SafariTechnologyPreview.dmg"
 
