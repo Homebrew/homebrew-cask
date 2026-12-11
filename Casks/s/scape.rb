@@ -20,11 +20,16 @@ cask "scape" do
 
   app "Scape.app"
 
+  uninstall launchctl: "com.todesktop.250714ze0s6yf.ShipIt"
+
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.todesktop.250714ze0s6yf.sfl*",
     "~/Library/Application Support/Scape",
+    "~/Library/Caches/com.todesktop.250714ze0s6yf*",
     "~/Library/Caches/scape-desktop-updater",
+    "~/Library/HTTPStorages/com.todesktop.250714ze0s6yf",
     "~/Library/Logs/Scape",
+    "~/Library/Preferences/ByHost/com.todesktop.250714ze0s6yf.ShipIt.*.plist",
     "~/Library/Preferences/com.todesktop.250714ze0s6yf.plist",
   ]
 end
