@@ -16,12 +16,14 @@ cask "codexbar" do
 
   zap trash: [
     "~/.codexbar",
+    "~/.config/codexbar",
     "~/Library/Application Scripts/*.com.steipete.codexbar",
     "~/Library/Application Scripts/com.steipete.codexbar",
     "~/Library/Application Scripts/com.steipete.codexbar.widget",
     "~/Library/Application Support/CodexBar",
     "~/Library/Application Support/com.steipete.codexbar",
     "~/Library/Application Support/CrashReporter/CodexBar_*.plist",
+    "~/Library/Caches/CloudKit/com.steipete.codexbar",
     "~/Library/Caches/CodexBar",
     "~/Library/Caches/com.steipete.codexbar",
     "~/Library/Containers/com.steipete.codexbar",
@@ -32,6 +34,7 @@ cask "codexbar" do
     "~/Library/HTTPStorages/com.steipete.codexbar",
     "~/Library/HTTPStorages/com.steipete.codexbar.binarycookies",
     "~/Library/Logs/DiagnosticReports/CodexBar-*.ips",
+    "~/Library/Preferences/codexbar.plist",
     "~/Library/Preferences/com.steipete.codexbar.plist",
     "~/Library/Saved Application State/com.steipete.codexbar.savedState",
     "~/Library/WebKit/codexbar",
