@@ -1,6 +1,6 @@
 cask "dbngin" do
-  version "27.2.0,105"
-  sha256 "bb23ff84a241578a99cfed54dbb7e6807cf364fc849287daa7727574eaeb9f63"
+  version "27.3.0,106"
+  sha256 "fd8c955b079bfc2c482e90dfb16f068a5e1322ea8c224d41d36cd6a31cf2027e"
 
   url "https://files.dbngin.com/macos/#{version.csv.second}/DBngin.dmg"
   name "DBngin"
