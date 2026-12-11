@@ -1,6 +1,6 @@
 cask "paper" do
-  version "5.6.5,71,f9947c843c7e65"
-  sha256 "f9947c843c7e65a6222c055b4df1b45f878499dfbf4c0ea02c9dc763b8696a18"
+  version "5.6.6,72,41c335f00e833e"
+  sha256 "41c335f00e833e5e6f608c55a8efcb3cc5e714d28b429cc4fc48507f27f6c201"
 
   url "https://updates.paperapp.net/app/pap.er_v#{version.csv.first}_#{version.csv.second}_#{version.csv.third}.dmg"
   name "pap.er"
