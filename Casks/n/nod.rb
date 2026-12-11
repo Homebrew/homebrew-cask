@@ -1,9 +1,9 @@
 cask "nod" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.10.13"
-  sha256 arm:   "5828a7daee6f960616842103e8543397600c064f4fa0b61ecdc5735446943940",
-         intel: "1aa249853d8a569569d7446d3030f516b105ede3c7510f87ea0248d29b8c8002"
+  version "0.10.14"
+  sha256 arm:   "efe399a2ef77a7e8911137c8d2884b4a7f917165d35f3221b42f301871f969e0",
+         intel: "88e2c3c7b9ff67f79e1f4847823d454c1afc3c6b61ff0ea6d8c279f755a147a5"
 
   url "https://github.com/n8n-io/nod/releases/download/nod-v#{version}/nod-#{arch}.dmg"
   name "Nod"
