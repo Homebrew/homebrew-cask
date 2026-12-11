@@ -1,11 +1,11 @@
 cask "warp" do
   os macos: "dmg", linux: on_arch_conditional(arm: "appimage_arm64", intel: "appimage")
 
-  version "0.2026.12.02.08.21.stable_02"
-  sha256 arm:          "b75b4518947d78c7c1eeb313809e43f3c5d5973a26d4c1e3873475f175eb8cb1",
-         intel:        "b75b4518947d78c7c1eeb313809e43f3c5d5973a26d4c1e3873475f175eb8cb1",
-         arm64_linux:  "f452f0fc412df0bbcd75340c7e0fe7bc33284d3dda694238a113476e9a6fc749",
-         x86_64_linux: "0c0b172c2016661e23e36d5b42574d396c75aad482e4252dda1e88783ed8587b"
+  version "0.2026.12.09.08.19.stable_01"
+  sha256 arm:          "727a732973121f3d23c1c766b73418e5290ac00672eb95201cfbf087799d0c94",
+         intel:        "727a732973121f3d23c1c766b73418e5290ac00672eb95201cfbf087799d0c94",
+         arm64_linux:  "e30ec4dc50252681111f63910edbee1e6b2f86d8e6ec597f921063e73893f314",
+         x86_64_linux: "b2eef9bcfb1609365d8516dbc7c53a4dbc09d5883e299811a83fb8b65c794771"
 
   on_macos do
     auto_updates true
