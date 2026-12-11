@@ -1,8 +1,8 @@
 cask "camo-studio" do
-  version "2.9.1,30073"
-  sha256 "d1f393f79b3cb897cb2cf534f80cec221b6f1ea01b3603cc1178133f2af34782"
+  version "2.9.2,30090"
+  sha256 "61bd08793b20093b50902aabcbc1070c8fd5c48bce33ce28c8156f8ce1981a69"
 
-  url "https://releases.reincubate.com/camo/camo-macos-#{version.csv.first}.#{version.csv.second}.zip"
+  url "https://releases.reincubate.com/camo/camo-macos-#{version.csv.second}.zip"
   name "Camo Studio"
   desc "Use your phone as a high-quality webcam with image tuning controls"
   homepage "https://reincubate.com/camo/"
