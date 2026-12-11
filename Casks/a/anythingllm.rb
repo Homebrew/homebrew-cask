@@ -1,7 +1,7 @@
 cask "anythingllm" do
   arch arm: "-Silicon"
 
-  version "1.20.0"
+  version "1.21.0"
   sha256 :no_check
 
   url "https://cdn.anythingllm.com/latest/AnythingLLMDesktop#{arch}.dmg",
@@ -15,7 +15,7 @@ cask "anythingllm" do
     regex(/(\d+(?:\.\d+)+)/i)
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "AnythingLLM.app"
 
