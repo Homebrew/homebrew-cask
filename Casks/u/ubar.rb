@@ -1,6 +1,6 @@
 cask "ubar" do
-  version "5.0.5"
-  sha256 "731366b80f9d33ea933f54b1964a4a7a39a6de95d0a6319ac129f003152d9e96"
+  version "5.0.6"
+  sha256 "05ac77e19ad48cd11b7d4d88f1222113a053a80a84b21b309d6588e70d249d82"
 
   url "https://data.brawersoftware.com/downloads/ubar/ubar#{version.no_dots}.zip"
   name "uBar"
