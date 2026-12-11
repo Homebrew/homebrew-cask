@@ -2,10 +2,10 @@ cask "openwhispr" do
   arch arm: "-arm64"
   url_end = on_system_conditional macos: ".dmg", linux: "-linux-x86_64.AppImage"
 
-  version "1.12.5"
-  sha256 arm:          "98986b631c3092b5fd5d22caa20647616046655c7cbae31daaf6086f9b078ff4",
-         intel:        "1b7a8b0da3ca766a7e41f52973913827324e25eedfd0b22dc2975d8154ea6014",
-         x86_64_linux: "fa0ea4c5f291fa1bfadd1d5c496a5698dfacb24a2ab4e489553d6d45af1a311b"
+  version "1.12.6"
+  sha256 arm:          "300e9d3fe5e3e7b79b3a1f3f7eae5494c9da133791a43971ee359afd33bceafe",
+         intel:        "0be39eef3406ca7b3f38868110461fe2a470ec621ee9a9f6fb36f4d02e197521",
+         x86_64_linux: "bd3cf9145aa7c2a5d40fd2808e77a3cd4e45e2b46a5836e40329665caf697db7"
 
   on_macos do
     depends_on macos: :monterey
