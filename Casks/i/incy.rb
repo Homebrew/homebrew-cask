@@ -1,7 +1,7 @@
 cask "incy" do
   arch arm: "arm64", intel: "intel"
 
-  version "3.9.9"
+  version "3.9.10"
   sha256 :no_check # required as upstream package is updated in-place
 
   url "https://github.com/INCY-DEV/incy-platforms/releases/download/desktop-v#{version}/incy-macos-#{arch}.dmg"
