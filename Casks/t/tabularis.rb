@@ -2,10 +2,10 @@ cask "tabularis" do
   arch arm: "aarch64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  version "0.35.0"
-  sha256 arm:          "99d9e7e33a8a8e447d211d8b7f85c3f8af8b7391e22904d3ce71f95241505296",
-         intel:        "25f75e2a816bd1e9daed6e6887670fc3c54782f822f2d57c6bd1d25cbdce95cf",
-         x86_64_linux: "ab3cd6d982f3a82fa8d931ab45cd9f603a541619a522e27fac25e7df70b0b853"
+  version "0.36.0"
+  sha256 arm:          "579766df2751a168c0da7e917014c13bde7fb45ac0967e404627a7c081c4e010",
+         intel:        "0e236d7d52a2d1b5fc1519a9b86b92a3fde9bbb642ca7fce6fcef3c71bfad5f3",
+         x86_64_linux: "5431d1bb621137f7fa5a8a97c04de78d143e58a7c6a64c60f00aa281cef89a22"
 
   on_macos do
     auto_updates true
