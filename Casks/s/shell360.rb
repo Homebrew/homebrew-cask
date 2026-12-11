@@ -1,9 +1,9 @@
 cask "shell360" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.9"
-  sha256 arm:   "53cfa534b3d25683e0afd5453f46c37affd68671b409d639143dce3ec99be8c5",
-         intel: "c5cf087d7ae57252d1b6f32fc0652dc1778ff94d07f9ad6d6cea1b66628033f7"
+  version "0.2.10"
+  sha256 arm:   "48ad5318d39de523c8b6f7478031572e996a5bd6472d665e971376aeda3318aa",
+         intel: "1aeba0be33fea8e3b5142a7a85c8f776a3efc84e3a7c98c94c28f07eee678e00"
 
   url "https://github.com/nashaofu/shell360/releases/download/v#{version}/Shell360_#{version}_#{arch}.dmg"
   name "Shell360"
