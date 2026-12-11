@@ -1,9 +1,9 @@
 cask "android-studio-preview@canary" do
   arch arm: "mac_arm", intel: "mac"
 
-  version "2026.3.1.5,stingray1-canary5"
-  sha256 arm:   "3efc1a6bdea5400a1448366ef5f6d056eb88c67e309961eb5aebd6a3c8ce65b3",
-         intel: "a5ae12ffb4cf57e95b5faa125e36bfa68eed7f0fb61ab989f0123542d6514076"
+  version "2026.3.1.6,stingray1-canary6"
+  sha256 arm:   "c9377fcdbd443c8743d49a37f965e9db7f1c9da70dac1e68d3c80a20d533878d",
+         intel: "e74a453d8c715ad9df2f4ba52a8d44a2e13d4b21f251ad1c18a933a0e47a86d4"
 
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://edgedl.me.gvt1.com/android/studio/install/#{version.csv.first}/android-studio#{version_suffix}-#{arch}.dmg"
