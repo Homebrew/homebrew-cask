@@ -1,9 +1,9 @@
 cask "fathom" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.15.1"
-  sha256 arm:   "3b291688dbe524197e0a5f9d81967a9bd541418ee605abb10bdea4440ed1751e",
-         intel: "ac16382a33948df202ad5a5d5c2dc25f02e0fcd11e8a1a30a5f3f2b108644bb5"
+  version "3.16.0"
+  sha256 arm:   "f9c3c7398b5a74849b999a57ecde3ab00b16c9ce5d0aed091ce85329ca6e7e7b",
+         intel: "53a03743cc96896648b82b75da44e2c13df0d2c37330d9e267d3a87b3f52d4fe"
 
   url "https://electron-update.fathom.video/download/file/Fathom-darwin-#{arch}-#{version}.dmg"
   name "Fathom"
