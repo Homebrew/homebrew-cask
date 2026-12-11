@@ -1,6 +1,6 @@
 cask "second-life-viewer" do
-  version "26.5.0.42122621216"
-  sha256 "92819a675c76758a18e802efd83e23d314bb8a11ddf9bfb3e6b13c23f7386546"
+  version "26.5.1.44796176794"
+  sha256 "0afff49381ec32ad66fbb1be3cd5dbe1839f3546a5bdbe4b813f2568303d393f"
 
   url "https://viewer-download.secondlife.com/Viewer_#{version.major}/Second_Life_#{version.dots_to_underscores}_universal.dmg"
   name "Linden Lab Second Life Viewer"
