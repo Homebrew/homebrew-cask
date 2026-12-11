@@ -1,6 +1,6 @@
 cask "xppen-pentablet" do
-  version "4.0.22,261123,2026,12"
-  sha256 "35be1c809a1e36483970e209798d1fae36787af0c22c5d7f02db0eb4e3f1bdc4"
+  version "4.0.23,261207,2026,12"
+  sha256 "e27c6ad4c9fe09d6de6ad59e53b668577f0e734cf1738c405a14f0186e89755f"
 
   url "https://download01.xp-pen.com/file/#{version.csv.third}/#{version.csv.fourth}/XPPenMac_#{version.csv.first}_#{version.csv.second}.zip"
   name "XPPen PenTablet"
