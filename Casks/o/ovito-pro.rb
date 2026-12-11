@@ -2,8 +2,8 @@ cask "ovito-pro" do
   arch arm: "arm64", intel: "intel"
 
   on_arm do
-    version "3.17.2"
-    sha256 "434241a8141cbd9c1f23bbdefa961f82f464e0032570dd66464e6e9d51920692"
+    version "3.18.0"
+    sha256 "f19ad83c21750620838e7d75aba185cf4d80daffdb921e3a9097481fb32add34"
   end
   on_intel do
     version "3.12.0"
