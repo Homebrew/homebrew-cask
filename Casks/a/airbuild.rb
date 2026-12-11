@@ -1,6 +1,6 @@
 cask "airbuild" do
-  version "1.8.3.5"
-  sha256 "afb2d93f3c298394354cae4707c769f911870386082a5aaa029368a190cad9e6"
+  version "1.8.4.4"
+  sha256 "3ca220eed102f59d8bf413f6158f699a711b8ba2aa2d2d0ca5962a3e656c50df"
 
   last_number = version.split(".").last
   url "https://release.air.build/macos/AirBuild-macOS-#{version.major_minor_patch}-#{last_number}.zip"
