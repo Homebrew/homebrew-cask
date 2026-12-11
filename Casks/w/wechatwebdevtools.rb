@@ -1,9 +1,9 @@
 cask "wechatwebdevtools" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.02.2609250"
-  sha256 arm:   "dbd3b22e422f6fc3c8be34178f16d068ee04a0026c5edea1b161040f22c58b37",
-         intel: "f86ef6236ad39fe192b8d075b7f27c3389d5ec41c5d4cc3a94d1d0141a6a2c68"
+  version "2.02.2612010"
+  sha256 arm:   "c7dd4ed617be7fdbf93e62c20a0ad885ed822e1b97291594202e36bcce6e1a81",
+         intel: "f608b93250e961ac1d63895a0927086dd612386e86278eb4d6b74bb75bec6d6e"
 
   url "https://dldir1.qq.com/WechatWebDev/release/be1ec64cf6184b0fa64091919793f068/wechat_devtools_#{version}_darwin_#{arch}.dmg"
   name "Wechat DevTools"
