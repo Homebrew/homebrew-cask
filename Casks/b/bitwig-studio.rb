@@ -9,7 +9,7 @@ cask "bitwig-studio" do
 
   livecheck do
     url "https://www.bitwig.com/download/"
-    regex(/Bitwig\s*Studio\s*v?(\d+(?:\.\d+)+)/i)
+    regex(%r{href=.*?Bitwig%20Studio/v?(\d+(?:\.\d+)+)/installer[._-]mac/}i)
   end
 
   depends_on :macos
