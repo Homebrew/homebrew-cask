@@ -1,6 +1,6 @@
 cask "clarc" do
-  version "2.1.0"
-  sha256 "8dfcc3bc04807ad421a79387bf75835b03a89b2e627f54fd3342f9212625ecab"
+  version "2.1.1"
+  sha256 "bd0ef891f87b80120024284a6c37fb076482615e364449647f4a7a65abec7533"
 
   url "https://github.com/ttnear/Clarc/releases/download/v#{version}/Clarc-#{version}.zip"
   name "Clarc"
