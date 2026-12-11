@@ -1,6 +1,6 @@
 cask "afterglow" do
-  version "1.1"
-  sha256 "4a2aa46aac35c2bf1c951e55ea700f2e5dd91f98cd764cdafa9a246e3b382771"
+  version "1.2"
+  sha256 "5a578ff4b1a5bd279c08654f6c667af2275ad4ecf3b27b8ce2af9f6ce79ec035"
 
   url "https://morphing.cloud/afterglow/Afterglow-v#{version}.dmg"
   name "Afterglow"
