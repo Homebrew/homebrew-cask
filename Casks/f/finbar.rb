@@ -1,6 +1,6 @@
 cask "finbar" do
-  version "1.22"
-  sha256 "d5cad0638817288b363158d174b3158f6d6e64b94640fc0af08cb2bf2a687cbf"
+  version "1.23"
+  sha256 "fd190a2bc66d1fb268ef0643e1a2661128c0923d0f7a2eee04723c90efe0296c"
 
   url "https://roeybiran.com/apps/finbar/Finbar%20#{version}.dmg"
   name "Finbar"
@@ -13,7 +13,7 @@ cask "finbar" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Finbar.app"
 
