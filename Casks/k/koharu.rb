@@ -1,6 +1,6 @@
 cask "koharu" do
-  version "0.117.3"
-  sha256 "e0e1cf5da4fcca6e7f95ab30bc41508dac652f1b2ee0f47ee64822bfc8699d49"
+  version "0.117.4"
+  sha256 "6f27e96b18e338e447fa58eb6a873ab4c5c071ed370cb97f3b505c0b72c1b61a"
 
   url "https://github.com/koharu-rs/koharu/releases/download/#{version}/Koharu_#{version}_aarch64.dmg"
   name "Koharu"
@@ -13,7 +13,7 @@ cask "koharu" do
   end
 
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :tahoe
 
   app "Koharu.app"
 
