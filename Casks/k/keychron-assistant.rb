@@ -1,6 +1,6 @@
 cask "keychron-assistant" do
-  version "1.1.6"
-  sha256 "19ff27030e2ab17810179931c9d848e039d066b629243b253d8f5ebf9d07040d"
+  version "1.1.7"
+  sha256 "95f515289762c3f86e934f8108b0a6ece0cab56f03d66b4f9c12ea59ac1bed46"
 
   url "https://launcher.keychron.com/static/assist/KeychronAssist-#{version}.dmg"
   name "Keychron Assistant"
