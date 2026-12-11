@@ -1,8 +1,8 @@
 cask "emacs-app" do
   arch arm: "arm64-11", intel: "x86_64-11"
 
-  version "31.1"
-  sha256 "f0383bcbf0104947d3a46266aae43e3dc9e38fd68eeb35f11ee6b9444277b8ec"
+  version "31.1-1"
+  sha256 "a6eae8148d804d5f594c1b7f6eec7c25c559cd5bd3dbf82c56a979dd65a0d472"
 
   url "https://emacsformacosx.com/emacs-builds/Emacs-#{version}-universal.dmg"
   name "Emacs"
