@@ -1,6 +1,6 @@
 cask "downie" do
-  version "4.13.8,5320"
-  sha256 "07a340f9b7027010cd4f6f629e242339d99cbf25cc50010b9c90a2b78b3bc545"
+  version "4.13.8,5321"
+  sha256 "d8a815d901d49289d903aba0de92fe70a77359fa1b2b1a1beb83579a80f44b5b"
 
   url "https://software.charliemonroe.net/trial/downie/v#{version.major}/Downie_#{version.major}_#{version.csv.second}.dmg"
   name "Downie"
