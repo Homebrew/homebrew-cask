@@ -1,7 +1,7 @@
 cask "scape" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.61.1427"
+  version "0.61.1520"
   sha256 :no_check
 
   url "https://api.v2.scape.app/desktop/download?arch=#{arch}&platform=darwin"
@@ -20,11 +20,16 @@ cask "scape" do
 
   app "Scape.app"
 
+  uninstall launchctl: "com.todesktop.250714ze0s6yf.ShipIt"
+
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.todesktop.250714ze0s6yf.sfl*",
     "~/Library/Application Support/Scape",
+    "~/Library/Caches/com.todesktop.250714ze0s6yf*",
     "~/Library/Caches/scape-desktop-updater",
+    "~/Library/HTTPStorages/com.todesktop.250714ze0s6yf",
     "~/Library/Logs/Scape",
+    "~/Library/Preferences/ByHost/com.todesktop.250714ze0s6yf.ShipIt.*.plist",
     "~/Library/Preferences/com.todesktop.250714ze0s6yf.plist",
   ]
 end
