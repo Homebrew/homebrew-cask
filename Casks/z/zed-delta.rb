@@ -4,10 +4,10 @@ cask "zed-delta" do
   url_end = on_system_conditional macos: "macos/aarch64/Delta.app.zip",
                                   linux: "delta-linux-#{arch}.tar.gz"
 
-  version "0.32.1"
-  sha256 arm:          "e8cde6ab9ed5fa6b2ddfd17bfd031c8058cd0fe81575fc3fb5a4e8eae467ad12",
-         arm64_linux:  "4c99b39c6f1e7fdb859a3bf24c3e7c362541eb3812bc8c0d12c5d50495aa8700",
-         x86_64_linux: "e3e85cbd217194c14458752668c23cb05ce8f171a32a671204bb00868ed096af"
+  version "0.32.2"
+  sha256 arm:          "d702b469c9bf5da5ece57b142789177547214fd3cad357947a4704bd63bde828",
+         arm64_linux:  "55c8c10c7a17d0ee09e7d3e20c714b6557f7ac6593e4ec927f2539dbb16dbf14",
+         x86_64_linux: "d15cb9e273b4e9280d9eff0ce7497c85a935f45ed16054bf183ce705ca4112f5"
 
   on_macos do
     depends_on arch: :arm64
