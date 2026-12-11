@@ -1,6 +1,6 @@
 cask "ipvanish-vpn" do
-  version "5.5.1,174850"
-  sha256 "cbeb0bccdd299d220f8136d0dd1370ab1e43cd3b6c7a3cb098b2326434298bad"
+  version "5.5.2,179057"
+  sha256 "fdf78146001177f5e39505ed721b135b375abf93d75f82344467f1a8f15bfdeb"
 
   url "https://www.ipvanish.com/software/osx/IPVanish_v#{version.csv.first}_#{version.csv.second}.zip"
   name "IPVanish"
@@ -23,7 +23,7 @@ cask "ipvanish-vpn" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "IPVanish VPN.app"
 
