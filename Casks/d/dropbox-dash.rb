@@ -1,6 +1,6 @@
 cask "dropbox-dash" do
-  version "3.189.17"
-  sha256 "4a959e40aa1144fe3e925cacae893bfcd27950adb5e996c106991cc1886d998d"
+  version "3.193.4"
+  sha256 "b24b11ce63dbe6a00cbf9ac4654a9e7ff0cfec5dec57c0a31151acf133d4f0af"
 
   url "https://edge.dropboxstatic.com/dbx-releng/products/dash-tesla/#{version}/mac.x86_64/Dropbox%20Dash-#{version}.dmg"
   name "Dropbox Dash"
