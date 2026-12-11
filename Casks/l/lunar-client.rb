@@ -1,10 +1,10 @@
 cask "lunar-client" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.8.6"
-  sha256 arm:          "a2b09ecee2ae2ce9432a121d188b775272bfcb7800124582678349c807b1a322",
-         intel:        "06d1f5925599cc6bc4ca2f89c28d07f6b20e5d17592c882b8b5393a40771cefb",
-         x86_64_linux: "b10fb2ad6ac967949b1e6ba7be91a15a5cf97e16c240c3210b5067057b80eaf5"
+  version "3.8.7"
+  sha256 arm:          "08beb9ab0459b366a55e7fc57af110ffc1010f01b3778b6b72b26538c6785919",
+         intel:        "350a828b8e3fa5a379c5a0c718d473c36fd521563c7364393d9d1d0c45cc2758",
+         x86_64_linux: "c61d92f9ee7c152896955fe0ae130f15fba43d41289ae153ccfb7eef9892d26a"
 
   on_macos do
     url "https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client%20v#{version}-ow-#{arch}.dmg"
