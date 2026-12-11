@@ -2,12 +2,12 @@ cask "ngrok" do
   arch arm: "arm64", intel: "amd64"
 
   on_arm do
-    version "3.39.13,msmi2kd3cjc,a"
-    sha256 "514967480546b968e87e9ec47efd513ce5012e11000957f9696a05c73b05b908"
+    version "3.39.14,joWxA3PXCEm,a"
+    sha256 "cf949625582e40a9b33bf18af396cfdeab1e95b1fc0246dbfe54447e01f97abf"
   end
   on_intel do
-    version "3.39.13,9bmfVHa69NJ,a"
-    sha256 "b0ec8786315fd41e4da490aa88cf7868f554ef7ea2873b435ce971d02961c1a9"
+    version "3.39.14,2HcQJ6GUpFJ,a"
+    sha256 "88ab7b4ca119c6a80cb691623b9b3c636906bf48a9096bf5d9c1ab34c083af45"
   end
 
   url "https://bin.ngrok.com/#{version.csv.third}/#{version.csv.second}/ngrok-v#{version.major}-#{version.csv.first}-darwin-#{arch}.zip"
