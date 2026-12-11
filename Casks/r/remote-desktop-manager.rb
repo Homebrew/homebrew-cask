@@ -1,6 +1,6 @@
 cask "remote-desktop-manager" do
-  version "2027.1.0.3"
-  sha256 "38dc329f7c265c302dd77aed35d55ebb4a134e3a4525ed7e3e0c64652427aab6"
+  version "2027.1.0.4"
+  sha256 "8de83a966556db118e47cdc48016203dca6ff76737c113f390425c3ef8b5a2a8"
 
   url "https://cdn.devolutions.net/download/Mac/Devolutions.RemoteDesktopManager.Mac.#{version}.dmg"
   name "Remote Desktop Manager"
