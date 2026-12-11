@@ -15,6 +15,7 @@ cask "logseq-og" do
     app "Logseq-OG.app"
 
     zap trash: [
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.logseq.logseq-og.sfl*",
       "~/Library/Caches/com.logseq.logseq-og*",
       "~/Library/HTTPStorages/com.logseq.logseq-og",
       "~/Library/Preferences/com.logseq.logseq-og.plist",
