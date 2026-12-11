@@ -20,10 +20,11 @@ cask "mia-for-gmail" do
   uninstall quit: "com.sovapps.gmailnotifier"
 
   zap trash: [
-    "~/Library/Application Scripts/com.sovapps.gmailnotifier",
-    "~/Library/Application Scripts/com.sovapps.launchAtLoginHelper",
+    "~/Library/Application Scripts/com.sovapps.*",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.sovapps.gmailnotifier.sfl*",
     "~/Library/Caches/com.sovapps.gmailnotifier",
     "~/Library/Containers/com.sovapps.launchAtLoginHelper",
+    "~/Library/HTTPStorages/com.sovapps.gmailnotifier",
     "~/Library/Preferences/com.sovapps.gmailnotifier.plist",
   ]
 end
