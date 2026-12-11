@@ -1,7 +1,7 @@
 cask "antconc" do
   on_arm do
-    version "4.4.2"
-    sha256 "f0d84bb2cd6f0d29438039c565e1a2c272312b951a573defa18f8eacf994f765"
+    version "4.4.3"
+    sha256 "cb3d359860f43d095dcfbb9ccce25ec4f6370d57c7972805584ededd42ddc85d"
 
     url "https://www.laurenceanthony.net/software/antconc/releases/AntConc#{version.no_dots}/macos/silicon/AntConc-#{version}-macos-apple-silicon.dmg"
 
