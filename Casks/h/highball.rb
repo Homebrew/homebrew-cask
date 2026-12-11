@@ -1,6 +1,6 @@
 cask "highball" do
-  version "0.10.29"
-  sha256 "54697279fa7c10402effeb97a6e87130ba35d79e4549b925578e31462db7d872"
+  version "0.10.31"
+  sha256 "2d3e1689d54f73743039df7afdfc7110983db9e23556e05709f409db84303247"
 
   url "https://github.com/gauthierpiarrette/highball/releases/download/v#{version}/Highball.dmg"
   name "Highball"
