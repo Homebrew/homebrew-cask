@@ -1,10 +1,10 @@
 cask "workflowy" do
   url_end = on_system_conditional macos: ".zip", linux: "-x86_64.AppImage"
 
-  version "4.3.2612011046"
-  sha256 arm:          "e62a57a454cdad1d5fac1466f4ce31bb29e7805800e1b503a4d252d87e932dc6",
-         intel:        "e62a57a454cdad1d5fac1466f4ce31bb29e7805800e1b503a4d252d87e932dc6",
-         x86_64_linux: "53fd6d2dd6f569923d0ec7fad7d24aa1b055e99fee986988f54da288ad13fc59"
+  version "4.3.2612110552"
+  sha256 arm:          "ea63c895a1bccf026a9e937d1eda9bc34097893663c57679c4865ead1818fe21",
+         intel:        "ea63c895a1bccf026a9e937d1eda9bc34097893663c57679c4865ead1818fe21",
+         x86_64_linux: "025fb91de61c8cd5580b192b11ff29648adcf1a78982d776800441a16ded9c5d"
 
   on_macos do
     depends_on macos: :monterey
