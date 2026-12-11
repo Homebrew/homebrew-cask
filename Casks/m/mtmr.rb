@@ -15,6 +15,7 @@ cask "mtmr" do
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/toxblh.mtmr.sfl*",
     "~/Library/Application Support/MTMR",
+    "~/Library/Caches/Toxblh.MTMR",
     "~/Library/HTTPStorages/Toxblh.MTMR",
     "~/Library/Preferences/Toxblh.MTMR.plist",
   ]
