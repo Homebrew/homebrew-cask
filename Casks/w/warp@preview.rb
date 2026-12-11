@@ -1,6 +1,6 @@
 cask "warp@preview" do
-  version "0.2026.12.02.08.21.preview_02"
-  sha256 "756c028a9475156810dacd2a706eab2ee853d6aa45af680af83ad2820d69ddad"
+  version "0.2026.12.09.08.19.preview_01"
+  sha256 "4e66e5d944954c27f8ed7ad043d457cdb32e4cc4a0c71d4125700bfc9b353fba"
 
   url "https://releases.warp.dev/preview/v#{version}/WarpPreview.dmg"
   name "Warp Preview"
