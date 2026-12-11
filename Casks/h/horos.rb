@@ -23,6 +23,8 @@ cask "horos" do
     regex(/href=.*?Horos[._-]?v?(\d+(?:\.\d+)+)[._-]?#{arch}\.dmg/i)
   end
 
+  disable! date: "2026-12-11", because: :no_longer_available
+
   depends_on :macos
 
   app "Horos.app"
