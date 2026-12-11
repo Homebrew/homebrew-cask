@@ -2,9 +2,9 @@ cask "screen-studio" do
   arch arm: "-arm64"
   livecheck_arch = on_arch_conditional arm: "arm64", intel: "x64"
 
-  version "4.2.1-5116"
-  sha256 arm:   "303994a55bd04a94679fd24d6ee5e832f385f53f0414f4a94ad3a661c39e9024",
-         intel: "74012bdbe15b78aaf014f30dc104c83ff3bc89ef7ad380ddf4eed5576a14c722"
+  version "4.2.1-5132"
+  sha256 arm:   "252a050e41a858fe1dab9a2d5f12832cb2489822bb4a5757dd6a1e19a429dfe2",
+         intel: "1abeafdbd33af1e9c810e10cab6a6d18773c9bc1e46dbce3de0c6b27dc4ee5f6"
 
   url "https://screenstudioassets.com/releases/#{version}/Screen%20Studio-#{version}#{arch}-mac.zip"
   name "Screen Studio"
