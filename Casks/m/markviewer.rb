@@ -1,6 +1,6 @@
 cask "markviewer" do
-  version "1.8.21"
-  sha256 "4eaec81f875778f4004f469dff53ea6436fd5f4275679175db9564c97c09e5d0"
+  version "1.8.22"
+  sha256 "b1b7096afcb2080b10537070f95581ccc250b82b95c0ae894d0d25e38992adb7"
 
   url "https://github.com/SeungbinBaik/markviewer-releases/releases/download/v#{version}/MarkViewer.dmg"
   name "MarkViewer"
