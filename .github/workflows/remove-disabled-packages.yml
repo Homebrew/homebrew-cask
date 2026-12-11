@@ -33,19 +33,19 @@ jobs:
     steps:
       - name: Set up Homebrew
         id: set-up-homebrew
-        uses: Homebrew/actions/setup-homebrew@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # 2026.12.07.1
         with:
           core: false
           cask: true
 
       - name: Configure Git user
         id: git-user-config
-        uses: Homebrew/actions/git-user-config@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        uses: Homebrew/actions/git-user-config@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # 2026.12.07.1
         with:
           username: BrewTestBot
 
       - name: Set up commit signing
-        uses: Homebrew/actions/setup-commit-signing@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        uses: Homebrew/actions/setup-commit-signing@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # 2026.12.07.1
         with:
           signing_key: ${{ secrets.BREWTESTBOT_SSH_SIGNING_KEY }}
 
@@ -55,13 +55,13 @@ jobs:
 
       - name: Remove disabled packages
         id: remove_disabled
-        uses: Homebrew/actions/remove-disabled-packages@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        uses: Homebrew/actions/remove-disabled-packages@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # 2026.12.07.1
         env:
           HOMEBREW_NO_INSTALL_FROM_API: 1
 
       - name: Push commits
         if: fromJson(steps.remove_disabled.outputs.packages-removed)
-        uses: Homebrew/actions/git-try-push@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        uses: Homebrew/actions/git-try-push@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # 2026.12.07.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           directory: ${{ steps.set-up-homebrew.outputs.repository-path }}
@@ -74,7 +74,7 @@ jobs:
         id: pr-create
         if: fromJson(steps.remove_disabled.outputs.packages-removed)
         # TODO: Pin a released Homebrew/actions commit and add its version tag.
-        uses: Homebrew/actions/get-or-create-pull-request@b4c226ae32acab42c7c2c0745ad224a1e9958022
+        uses: Homebrew/actions/get-or-create-pull-request@b5774e604ae5b43db5b6eb59a831cb604f1ce660
         with:
           token: ${{ secrets.HOMEBREW_GITHUB_PUBLIC_REPO_TOKEN }}
           base: ${{ github.event.repository.default_branch }}
@@ -92,7 +92,7 @@ jobs:
       issues: write # for Homebrew/actions/create-or-update-issue
     steps:
       - name: Report partially disabled casks
-        uses: Homebrew/actions/create-or-update-issue@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
+        uses: Homebrew/actions/create-or-update-issue@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # 2026.12.07.1
         with:
           # Keep the default `GITHUB_TOKEN`: issues it opens don't trigger `check-issues.yml`,
           # which would otherwise close this one for not following an issue template.
