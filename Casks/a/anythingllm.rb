@@ -15,7 +15,7 @@ cask "anythingllm" do
     regex(/(\d+(?:\.\d+)+)/i)
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "AnythingLLM.app"
 
