@@ -7,7 +7,7 @@ cask "bitwarden" do
          x86_64_linux: "169bd1fc8467ed5ca2a04784beca06b04d1e7b413dd36a21c56c84b6ebf51edc"
 
   on_macos do
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "Bitwarden.app"
 
