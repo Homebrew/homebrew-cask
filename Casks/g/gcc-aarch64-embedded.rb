@@ -6,10 +6,10 @@ cask "gcc-aarch64-embedded" do
   pkg_version = nil
   gcc_version = nil
   on_arm do
-    version "15.3.rel2"
-    pkg_version = "15.3.rel2"
-    gcc_version = "15.3.1"
-    sha256 "ec43ed907b0e75b00632a877dffd593bc1f9c6892a06eacd4d32c477882b63aa"
+    version "16.2.rel1"
+    pkg_version = "16.2.rel1"
+    gcc_version = "16.2.1"
+    sha256 "7604045b6c7113e5030feabab525ae8fba8b1b91c211f577a2cade8649b3d0f4"
 
     livecheck do
       url "https://gitlab.arm.com/tooling/gnu-toolchains-for-arm/-/raw/main/README.md"
