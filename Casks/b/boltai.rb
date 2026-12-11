@@ -1,6 +1,6 @@
 cask "boltai" do
-  version "3.1.2"
-  sha256 "0a079f8b01d417e179b0269b5af0a1f2eeb0768e6615d623dea8b79468b2b22f"
+  version "3.2.0"
+  sha256 "dba48c05ad991aa3be0a431d7b1d22f9a08d44001d1f67b8a2b492a24140b6e2"
 
   url "https://updates.boltai.com/dmg/BoltAI-#{version}.dmg"
   name "BoltAI 2"
