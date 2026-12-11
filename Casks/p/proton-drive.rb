@@ -1,6 +1,6 @@
 cask "proton-drive" do
-  version "3.1.1"
-  sha256 "d8e234fc08d6c39bc7482fe0717c7a611f7e57e013e00930ce80b810681a5005"
+  version "3.2.0"
+  sha256 "aa8b13c9b4085e90106017b55dd0195073961fc01b2ffe58b308820327a9818c"
 
   url "https://proton.me/download/drive/macos/#{version}/ProtonDrive-#{version}.dmg"
   name "Proton Drive"
