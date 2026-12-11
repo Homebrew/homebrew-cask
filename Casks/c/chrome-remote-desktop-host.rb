@@ -1,5 +1,5 @@
 cask "chrome-remote-desktop-host" do
-  version "157.0.8103.38"
+  version "159.0.8154.7"
   sha256 :no_check
 
   url "https://dl.google.com/chrome-remote-desktop/chromeremotedesktop.dmg"
