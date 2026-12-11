@@ -1,10 +1,10 @@
 cask "bitwarden" do
   url_end = on_system_conditional macos: "universal.dmg", linux: "x86_64.AppImage"
 
-  version "2026.11.0"
-  sha256 arm:          "c6d90fe5054874736fb0b59967340f3b911e60cfd502b82d9196c50568bf2bd3",
-         intel:        "c6d90fe5054874736fb0b59967340f3b911e60cfd502b82d9196c50568bf2bd3",
-         x86_64_linux: "0b885d6aed20cc2a3ea017d93e1a911f2ff9b42073e541009fd81cd6bb367c4b"
+  version "2026.11.1"
+  sha256 arm:          "102234b4408734c88aa42a2e9b7eb32f90ea02c3384b1a449a5c34872218b731",
+         intel:        "102234b4408734c88aa42a2e9b7eb32f90ea02c3384b1a449a5c34872218b731",
+         x86_64_linux: "169bd1fc8467ed5ca2a04784beca06b04d1e7b413dd36a21c56c84b6ebf51edc"
 
   on_macos do
     depends_on macos: :monterey
