@@ -1,9 +1,9 @@
 cask "wowup-cf" do
   arch arm: "-arm64"
 
-  version "2.25.5"
-  sha256 arm:   "b0a0a809c0e90440c87cbb45edc54d3ff5068d11ebae83dcccc849cc1aea3b30",
-         intel: "a67ec4d53499e1a276d5f041a863ab73bb2883a8ce2b1550a8f671602ba5b1f9"
+  version "2.26.0"
+  sha256 arm:   "58f5f130ac39b8f152c0fd9d5260a537f4554a74e2ae86377ce0fcff4bee1d3d",
+         intel: "2925ec2667464772d5c762901b5d328f479c107a3c898f4d77062dbdede308ee"
 
   url "https://github.com/WowUp/WowUp.CF/releases/download/v#{version}/WowUp-CF-#{version}#{arch}.dmg"
   name "WowUp-CF"
