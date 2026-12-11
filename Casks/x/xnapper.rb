@@ -1,6 +1,6 @@
 cask "xnapper" do
-  version "1.18.1,71"
-  sha256 "7ac30bb98f6f380db04def7e3039ab32a7bb04845c2fee073de56c58e1578a19"
+  version "1.18.2,73"
+  sha256 "7717aa0095d67615b2c92915de9916a9a89191f06bb02410b14d20380ec45437"
 
   url "https://xnapper.com/dmg/Xnapper-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Xnapper"
@@ -15,7 +15,7 @@ cask "xnapper" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Xnapper.app"
 
