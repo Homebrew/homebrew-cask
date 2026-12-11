@@ -1,9 +1,9 @@
 cask "yakit" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.4.9-1204"
-  sha256 arm:   "00156b320ef9e99774de649210acaf53a8a204de6aa14d762774a977cedc440c",
-         intel: "cff57dbc4a118603b4e0d332e150ad47df6619c0fb773acc0be989f293352e20"
+  version "1.4.9-1212"
+  sha256 arm:   "8beddc3c0aa98a93cb9afa7beab7e0a67aeb60d8e85f0cf383e52994b134e862",
+         intel: "cb23ebfcc4c74fafe10fdb96981ad25484d43774d543956ee487c5c81fba9433"
 
   url "https://github.com/yaklang/yakit/releases/download/v#{version}/Yakit-#{version}-darwin-#{arch}.dmg"
   name "Yakit"
