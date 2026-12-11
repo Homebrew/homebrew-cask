@@ -17,6 +17,7 @@ cask "amie" do
 
   zap trash: [
     "~/Library/Application Support/amie-desktop",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/so.amie.electron-app.sfl*",
     "~/Library/Caches/amie-desktop",
     "~/Library/Logs/amie-desktop",
     "~/Library/Preferences/so.amie.electron-app.plist",
