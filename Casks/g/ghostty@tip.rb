@@ -1,6 +1,6 @@
 cask "ghostty@tip" do
-  version "19128,e1435a3e1d80f13f0d6c9a17167d8df2e8d1510c"
-  sha256 "2599c6416b6a83c266d68b2db03e7bd4fe7efdc8e0843dc9d8a8236ce3947239"
+  version "19161,90c60853de95b1131cb560f443e429b22950bf1f"
+  sha256 "34597af439f17bab2db0e0160339999582e88a437cc4b4bf10e7a76f1037e8f1"
 
   url "https://tip.files.ghostty.org/#{version.csv.second}/Ghostty.dmg"
   name "Ghostty"
