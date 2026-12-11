@@ -1,9 +1,9 @@
 cask "nucleo" do
   arch arm: "-silicon"
 
-  version "4.2.1"
-  sha256 arm:   "cca86613584f78cdb3793e1eabfb52694c9f6f673dec14522ebd6cd02fa6b3db",
-         intel: "0d4bdeab86d2e9266d02a4eeff4296b2b2b2139b9889b7b6ffbf4a77280e7a1a"
+  version "4.3.0"
+  sha256 arm:   "f3e86c3f6eab869ada609e76d392e360e89916605f06c1f231036d0c1bc2c1f9",
+         intel: "b914d80df86a7bb26f8e1ba3d891e09c595469354a6006b783e8aef0402699ba"
 
   url "https://downloads.nucleoapp.com/mac#{arch}/Nucleo_#{version}.zip"
   name "Nucleo"
