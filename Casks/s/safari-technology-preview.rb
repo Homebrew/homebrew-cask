@@ -22,8 +22,8 @@ cask "safari-technology-preview" do
   end
   # when adjusting the on_{os} scoping, also update the livecheck regex
   on_golden_gate :or_newer do
-    version "257,142-68495-20261118-aa18e73c-a899-4615-a28a-eca5706c3f84"
-    sha256 "e5397cc5f6d3c6357c08de6d7372ac6c74e9e0ac88d1569be7e97b3ef10344ab"
+    version "258,142-74378-20261210-311fa637-19c8-42ef-9677-1f56c925e889"
+    sha256 "7b01b3dec90dd18ca03869e428ceccebe0954964789b3cba3d37eb4fbead9bb0"
 
     url "https://secure-appldnld.apple.com/STP/#{version.csv.second}/SafariTechnologyPreview.dmg"
 
