@@ -3,10 +3,10 @@ cask "openscreen" do
   os macos: "Mac-#{arch}", linux: "Linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "2.4.0"
-  sha256 arm:          "b4051852434dded2dcff2f358ad94978bd7149fffe2c5c19d1711c4a53ce1845",
-         intel:        "0c59124b5a2ec1808ab2ae628a0e5ad867f732362b3151fc1883f3351da4c592",
-         x86_64_linux: "7e07a389378b4d7ebac5a4270bc3ea1aa03d5af920401310df3ed96d2f794da5"
+  version "2.5.0"
+  sha256 arm:          "88babdfa844f8b2f6b7928ee6e972f0be76f3a2e4ab1429256411685a7795597",
+         intel:        "2cb793efa01ecf18b2fc09fdf23952475954c8beff37d5eee7167b87a990f969",
+         x86_64_linux: "4d1a082061efb52fefccb6e5d875001557bbd41be76e6f95d49b77ecf35810bf"
 
   on_macos do
     depends_on macos: :ventura
