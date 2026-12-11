@@ -1,9 +1,9 @@
 cask "clickhouse" do
   arch arm: "-aarch64"
 
-  version "26.11.16.15-stable"
-  sha256 arm:   "428c816d88953342747d496bf7fb5a503aeae15d19ec4c9b4b8204cf8ce16a06",
-         intel: "9fed65a67cb92148ebf6bba6c5bdc08d42af8dd4cf026ec9f63ab8bff7e70769"
+  version "26.11.17.11-stable"
+  sha256 arm:   "5d474dd9bce4c2c7aee000bc2c076cd3ad54497e6a446c689920353885d1edb1",
+         intel: "d6c7afd02afd51f3f464a1992a54344ed2d0c18cbfe729e3fc3455a7e346a298"
 
   url "https://github.com/ClickHouse/ClickHouse/releases/download/v#{version}/clickhouse-macos#{arch}.zip"
   name "ClickHouse"
