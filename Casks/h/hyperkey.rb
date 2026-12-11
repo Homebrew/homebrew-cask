@@ -1,6 +1,6 @@
 cask "hyperkey" do
-  version "1.58"
-  sha256 "b90d7fa8b7f3aeab44ae4b57f26e501dda5e64b7ec12a3abc23bf7cfb92c538e"
+  version "1.59"
+  sha256 "c528a090d079a8cbf8bd4deafa6085f3f67186c182f5a8b80b1880b7a7480a88"
 
   url "https://hyperkey.app/downloads/Hyperkey#{version}.dmg"
   name "Hyperkey"
