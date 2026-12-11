@@ -1,11 +1,11 @@
 cask "java@beta" do
   arch arm: "aarch64", intel: "x64"
 
-  sha256 arm:   "002d0cda814b9ecd0b6f1a3fb7f16e3cbebaeabde00cbc88e05c234b2f1524ac",
+  sha256 arm:   "059505e7128538a1e6f4c8ce4ec005ada91d9e83214c9aaa17fa5cad122200e2",
          intel: "9a4028a08994fa37f6cabfcf70683464b6f56b7b001601286192d90cf000b7fa"
 
   on_arm do
-    version "29,1"
+    version "29,2"
   end
   on_intel do
     version "27,22"
