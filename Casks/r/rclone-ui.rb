@@ -18,13 +18,13 @@ cask "rclone-ui" do
     uninstall quit: "com.rclone.ui"
 
     zap trash: [
-      "~/Library/Application Support/com.rclone.ui",
-      "~/Library/Caches/com.rclone.ui",
+      "~/Library/Application Support/*.rclone.ui",
+      "~/Library/Caches/*.rclone.ui",
       "~/Library/HTTPStorages/com.rclone.ui.binarycookies",
       "~/Library/Logs/com.rclone.ui",
       "~/Library/Preferences/com.rclone.ui.plist",
       "~/Library/Saved Application State/com.rclone.ui.savedState",
-      "~/Library/WebKit/com.rclone.ui",
+      "~/Library/WebKit/*.rclone.ui",
     ]
   end
   on_linux do
