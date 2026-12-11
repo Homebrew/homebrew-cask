@@ -32,5 +32,6 @@ cask "keychron-assistant" do
     "~/Library/Caches/com.keychron.assist",
     "~/Library/Logs/com.keychron.assist",
     "~/Library/Preferences/com.keychron.assist.plist",
+    "~/Library/WebKit/com.keychron.assist",
   ]
 end
