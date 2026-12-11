@@ -1,9 +1,9 @@
 cask "openchrom" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.6.44"
-  sha256 arm:   "e4dc4a2cc613f6727a720b7bdf1be27fef86087659abf1cb5b6ba5cf89d3fa0b",
-         intel: "dacd19ef3962455198f18635996f1e31f7187cfd36b6cfde768548ef88ba9353"
+  version "1.6.45"
+  sha256 arm:   "e8a1d4e37fbada7aa6956be5d425002dc26b2a86a096e23eaa675a8dfeaab5e0",
+         intel: "e0852e7cd24e59ce7a697701930603046f56e6eb070be7a7fd9ae65724d734b9"
 
   url "https://products.lablicate.com/openchrom/#{version}/OpenChrom_#{version}_#{arch}.dmg"
   name "OpenChrom"
