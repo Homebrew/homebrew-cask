@@ -1,5 +1,5 @@
 cask "tresorit" do
-  version "3.5.3621.4900"
+  version "3.5.3642.4920"
   sha256 :no_check
 
   url "https://installer.tresorit.com/Tresorit.dmg"
@@ -15,7 +15,7 @@ cask "tresorit" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Tresorit.app"
 
