@@ -1,6 +1,6 @@
 cask "channel-works" do
-  version "12.2.6"
-  sha256 "d22d0fb70649654175a1e32b0a3aefb9221f6929edfab06110c277e5865e4ebb"
+  version "13.0.0"
+  sha256 "211020eb28f9e9caa6180350d97d2969dea279f8d1b602122d2ea1c06006714e"
 
   url "https://github.com/channel-io/channel-works-macos/releases/download/v#{version}/Channel.Works-darwin-universal-#{version}.zip"
   name "Channel Works"
@@ -15,7 +15,7 @@ cask "channel-works" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Channel Works.app"
 
