@@ -19,6 +19,8 @@ cask "taskpaper" do
 
   zap trash: [
     "~/Library/Application Scripts/com.hogbaysoftware.TaskPaper#{version.major}.direct",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.hogbaysoftware.taskpaper##{version.major}.direct.sfl*",
+    "~/Library/Application Support/com.hogbaysoftware.TaskPaper#{version.major}.direct",
     "~/Library/Application Support/TaskPaper",
     "~/Library/Caches/com.hogbaysoftware.TaskPaper#{version.major}.direct",
     "~/Library/HTTPStorages/com.hogbaysoftware.TaskPaper#{version.major}*",
