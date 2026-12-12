@@ -2,11 +2,11 @@ cask "1password-cli@beta" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "2.45.0-beta.01"
-  sha256 arm:          "284b75aeb3c8b1ed8b826c9f48ec03e291aa01256eba5d2dcac22d359605e6d4",
-         intel:        "5a340177ffb668417a1eac8d24f83b2fee3ce9d585f48879d28f63283dc92424",
-         arm64_linux:  "8a41de047c22bb80d2fed43703f811dc9fa37683cf5679ea9e89a367b2895355",
-         x86_64_linux: "c0bbd60d83d937840427d95753ce85a20bb28de2fa782f59f46df0715ade22e5"
+  version "2.45.0-beta.02"
+  sha256 arm:          "a46c25137e79cdff505e5a5556bf19733a2519fe5d513f9b7a98b0d0a89ae8da",
+         intel:        "19c2748e1b88713db9730bdb275407db9282523480dab4c836755d93c531bd4d",
+         arm64_linux:  "696a31292bb9077e28b1a9717c47963088e886b718fe2b6e15e4c3050d5b75c5",
+         x86_64_linux: "4323df123dfbe074797349b64b5aadee74fd89b41560316f7f91b792d6a8b932"
 
   url "https://cache.agilebits.com/dist/1P/op2/pkg/v#{version}/op_#{os}_#{arch}_v#{version}.zip"
   name "1Password CLI"
