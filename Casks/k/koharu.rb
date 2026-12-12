@@ -20,7 +20,6 @@ cask "koharu" do
   uninstall quit: "Koharu"
 
   zap trash: [
-    "~/Library/Application Support/Koharu",
     "~/Library/Caches/Koharu",
     "~/Library/Logs/Koharu",
     "~/Library/WebKit/Koharu",
