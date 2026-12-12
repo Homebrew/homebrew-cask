@@ -32,6 +32,15 @@ cask "orbstack" do
     run "OrbStack.app/Contents/MacOS/bin/orbctl", args: ["_internal", "brew-postflight"], base: :appdir
   end
 
+  uninstall_postflight_steps do
+    remove ".docker/cli-plugins/{docker-buildx,docker-compose}",
+           base: :home, symlink_target_contains: "/OrbStack.app/Contents/MacOS/xbin/"
+    remove ".local/bin/{docker,docker-compose,docker-credential-osxkeychain,kubectl,orb,orbctl}",
+           base: :home, symlink_target_contains: "/.orbstack/bin/"
+    remove "/usr/local/bin/{docker,docker-compose,docker-credential-osxkeychain,kubectl,orb,orbctl}",
+           sudo: :if_needed, symlink_target_contains: "/OrbStack.app/Contents/MacOS/"
+  end
+
   uninstall quit:   "dev.kdrag0n.MacVirt",
             script: {
               executable: "#{appdir}/OrbStack.app/Contents/MacOS/bin/orbctl",
@@ -39,8 +48,11 @@ cask "orbstack" do
             }
 
   zap trash: [
+        "~/.docker/buildx/activity/orbstack",
+        "~/.docker/buildx/refs/orbstack/orbstack",
         "~/.orbstack",
         "~/Library/Application Scripts/*.dev.orbstack",
+        "~/Library/Application Support/CrashReporter/OrbStack Helper_*.plist",
         "~/Library/Caches/dev.kdrag0n.MacVirt",
         "~/Library/Caches/SentryCrash/OrbStack",
         "~/Library/Group Containers/*.dev.orbstack",
@@ -50,7 +62,10 @@ cask "orbstack" do
         "~/Library/Saved Application State/dev.kdrag0n.MacVirt.savedState",
         "~/Library/WebKit/dev.kdrag0n.MacVirt",
       ],
-      rmdir: "~/OrbStack"
+      rmdir: [
+        "~/.docker/buildx/refs/orbstack",
+        "~/OrbStack",
+      ]
 
   caveats <<~EOS
     Open the OrbStack app to finish setup.
