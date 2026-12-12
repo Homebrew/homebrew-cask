@@ -3,10 +3,10 @@ cask "recordly" do
   os linux: "linux-"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.4.0"
-  sha256 arm:          "520ee1d5570f2342e126306eda84b95e442c844b6f0e84c6e81c208445be8cc4",
-         intel:        "f478afef1c37adb8d4df9e0c0cdecde99df6f3131e34629ad3f5c3c8c226d1b5",
-         x86_64_linux: "37b16c416ee9970e0117a9839abe0b7e024f3f02db767f1a6122528b84704a41"
+  version "2.0.0"
+  sha256 arm:          "f677651004c7bf30830f9cd57aedf6d26cfb2ea46f46a661d7ed62fac4e58ea6",
+         intel:        "9221d0811865893190ee8ccb5adfd4abb4e1ac96a16fdfc965dd48a68aa28a26",
+         x86_64_linux: "9a172153078ebdabbf2beaa2cb7058978faf014d800dc17b108cb7e3e47b4d7f"
 
   on_macos do
     depends_on macos: :monterey
