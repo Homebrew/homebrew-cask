@@ -1,6 +1,6 @@
 cask "mmex" do
-  version "1.9.4"
-  sha256 "f5eb148c931025e1e49ee3e5f82c24d9157930b2bab0c237e0e37ac5fcd5c965"
+  version "1.9.5"
+  sha256 "cd4d2debc6341cd4daa3eda8bc54c63db03d51f0c2ce7112dacd3c3a898300f7"
 
   url "https://github.com/moneymanagerex/moneymanagerex/releases/download/v#{version}/mmex-#{version}-Darwin.dmg"
   name "Money Manager Ex"
