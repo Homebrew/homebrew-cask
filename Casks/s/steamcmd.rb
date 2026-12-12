@@ -22,6 +22,9 @@ cask "steamcmd" do
     # Running for the first time will create a Frameworks symlink in the parent
     # directory pointing to a MacOS directory, so move the files in a MacOS directory.
     move_contents ".", "MacOS"
+    # The first-run update installs a Breakpad.framework with a broken seal, which
+    # Gatekeeper rejects if the framework directories are still quarantined.
+    remove "MacOS/Frameworks", recursive: true
   end
 
   uninstall launchctl: "com.valvesoftware.steamclean"
