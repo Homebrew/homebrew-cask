@@ -1,9 +1,9 @@
 cask "mailx" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.0"
-  sha256 arm:   "02adff7eb7802a9d904fa3f08628831b80f5fe9d5d3aaae6c622b1a6cbb230b8",
-         intel: "c75b1d961821fbb654f074e14e35d4d5cf3b872b0c71147cb162aa20fed0c21f"
+  version "0.9.1"
+  sha256 arm:   "7dcbe5399735cd44766c9a46e4e97480c0d4791999aa7796cec142925f2528c0",
+         intel: "ce8315eff05432f8ddb520496b6e47989ce4e4011955ce0b643b8f261480cef3"
 
   url "https://github.com/GuqierMcl/MailX/releases/download/v#{version}/MailX_#{version}_macos-#{arch}.dmg"
   name "MailX"
