@@ -1,6 +1,6 @@
 cask "punkto" do
-  version "0.1.1"
-  sha256 "ae205be572aaf0d08f4650dbfeede4e10d6bee4802b623c94ddfb7281dd7f041"
+  version "0.1.2"
+  sha256 "6ca49bd3f2533db1869ce189d690ea1a1393338f82fe8a86613c6511b8791dc7"
 
   url "https://github.com/thaw-app/Thaw/releases/download/punkto-#{version}/Punkto.dmg"
   name "Punkto"
