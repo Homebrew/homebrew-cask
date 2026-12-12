@@ -8,6 +8,7 @@ cask "logitech-options" do
   homepage "https://support.logitech.com/software/options"
 
   deprecate! date: "2025-12-12", because: :discontinued, replacement_cask: "logi-options+"
+  disable! date: "2026-12-12", because: :discontinued, replacement_cask: "logi-options+"
 
   auto_updates true
   depends_on :macos
