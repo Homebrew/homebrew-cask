@@ -1,6 +1,6 @@
 cask "diri" do
-  version "0.12.0"
-  sha256 "a60aea3616dcabcf90cf12a984e94bddd5ca0bfaaf54a4d83dcd90bef7401d27"
+  version "2.0.1"
+  sha256 "8d4cba4d3b66d55ea168b696f401df1d16ecbb9a27f562137b28dfc83f70bbe3"
 
   url "https://github.com/cristicretu/diri/releases/download/v#{version}/diri-#{version}-universal.dmg"
   name "diri"
@@ -13,11 +13,14 @@ cask "diri" do
   end
 
   auto_updates true
-  depends_on macos: :sequoia
+  depends_on macos: :sonoma
 
   app "diri.app"
 
-  uninstall launchctl: "com.dirijor.diri.wake"
+  uninstall launchctl: [
+    "com.dirijor.diri.wake",
+    "dev.diri-odin.daemon.*",
+  ]
 
   # ~/Library/Application Support/Dirijor is intentionally not zapped: it is the
   # daemon's state (sessions, saved agent logins, notes the user wrote) and is
