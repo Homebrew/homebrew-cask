@@ -1,6 +1,6 @@
 cask "openusage" do
-  version "0.8.1"
-  sha256 "9fb5f13d720f073b8c9108872619bffe7aebb2b963374f670482fb36d4a104e7"
+  version "0.8.2"
+  sha256 "8992f3033bd542b5554898d9eae02b31e40bdc72c59cd093a885df2b41f1e3d6"
 
   url "https://github.com/robinebers/openusage/releases/download/v#{version}/OpenUsage-#{version}.dmg"
   name "OpenUsage"
