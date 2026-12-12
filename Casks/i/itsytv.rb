@@ -1,6 +1,6 @@
 cask "itsytv" do
-  version "1.10.0"
-  sha256 "fe47d778c2604d0cf766353763f72cb26beb098722420a114d02e7c546c927b8"
+  version "1.11.0"
+  sha256 "6a0a395015d396ea641eb0239a6aa4bb525d5bd1f772539a5f66ba4e5db6f00f"
 
   url "https://github.com/nickustinov/itsytv-macos/releases/download/v#{version}/Itsytv-#{version}.dmg"
   name "Itsytv"
