@@ -1,11 +1,11 @@
 cask "kate" do
   arch arm: "arm64", intel: "x86_64"
 
-  sha256 arm:   "180735855f2eab8526f67a69ff343164dbbaef1f118aa0a8e19037e1525fee24",
+  sha256 arm:   "bcd0434a9b54654b17443ebb578fe905447e78bfd89429cd85a0a8a1013a445f",
          intel: "1416cf32b5139a8ffc2af34122560342634ccf159e2b06d80a07ae40eeaf3dfa"
 
   on_arm do
-    version "26.12,13126"
+    version "26.12,13186"
   end
   on_intel do
     version "26.12,13126"
