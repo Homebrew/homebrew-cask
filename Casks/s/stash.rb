@@ -1,6 +1,6 @@
 cask "stash" do
-  version "5.1.0,620"
-  sha256 "99d2e13b62eedaef4ffb9b57eeb80a831911389289cd0fcf2f5033a9256ca4b3"
+  version "5.2.0,622"
+  sha256 "7e8bb45fef80e49a66812f1070c686eaa6346657797e1405b4e43ca20ba0a589"
 
   url "https://mac-release-static.stash.ws/Stash-build-#{version.csv.second}.zip"
   name "Stash"
