@@ -1,9 +1,15 @@
 cask "apache-couchdb" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.5.3"
-  sha256 arm:   "08b6cf427ca48ba0449ba60d9fb669d6be58d1eee416dc50598f88c2dfb37129",
+  sha256 arm:   "fcb9aae677c3754f48aa9b1cab0f5a8e7e5df9550a000d666c9c09a2d59f1efb",
          intel: "46120009291e6cee4bfdcf147297d9d18e1cba6d38d1f60b949d000637f477a4"
+
+  on_arm do
+    version "3.5.4-1"
+  end
+  on_intel do
+    version "3.5.3"
+  end
 
   url "https://couchdbneighbourhoodie.fra1.digitaloceanspaces.com/downloads/#{version}/mac/#{arch}/Apache-CouchDB.zip"
   name "Apache CouchDB"
