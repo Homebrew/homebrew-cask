@@ -1,6 +1,6 @@
 cask "karing" do
-  version "1.2.26.2934"
-  sha256 "eade8421f83695ce440709fb07a477995fa64ff0608e6180d6e4cca1bf7bc79e"
+  version "1.2.27.3013"
+  sha256 "e764a3d409e1499d56a993b3e3adc85db11b51c741fb128a81b37866843b0df2"
 
   url "https://github.com/KaringX/karing/releases/download/v#{version}/karing_#{version}_macos_universal.dmg"
   name "Karing"
