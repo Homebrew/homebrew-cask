@@ -1,6 +1,6 @@
 cask "calendr" do
-  version "1.26.2"
-  sha256 "c535ab6823f911e999f7e41ff149bfc1511229a88b58a58e49c654e76edee357"
+  version "1.26.4"
+  sha256 "0c7d6cebb907be6342af882bb962902720046652ac5ee72e9fc32252c44254eb"
 
   url "https://github.com/pakerwreah/Calendr/releases/download/v#{version}/Calendr.zip"
   name "Calendr"
