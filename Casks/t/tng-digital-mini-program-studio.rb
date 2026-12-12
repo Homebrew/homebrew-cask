@@ -19,6 +19,7 @@ cask "tng-digital-mini-program-studio" do
   app "MiniProgramStudio.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.ant.miniprogram.intl.poc.sfl*",
     "~/Library/Application Support/MiniProgramStudio",
     "~/Library/Preferences/com.ant.miniprogram.intl.poc.plist",
     "~/Library/Saved Application State/com.ant.miniprogram.intl.poc.savedState",
