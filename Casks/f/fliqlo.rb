@@ -10,8 +10,8 @@ cask "fliqlo" do
     screen_saver "Fliqlo.saver"
   end
   on_sonoma :or_newer do
-    version "2.6.13"
-    sha256 "017d74945aef40519b494f073599ec05f4fff8ed21a03f6b9f2a7192cd49c600"
+    version "2.6.14"
+    sha256 "7330157d646388d6c5fce5dae88d7445d9dfafbb1b1ab1f6087a0764704d5845"
 
     livecheck do
       url :homepage
