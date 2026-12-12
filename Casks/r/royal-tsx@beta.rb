@@ -1,6 +1,6 @@
 cask "royal-tsx@beta" do
-  version "26.0.22.0"
-  sha256 "85886d9fe6b27710441e8f5eb0c3a1ec8af3a0d49134447f1c4a37b2c739019a"
+  version "26.0.1000.0"
+  sha256 "095abf2f2397e1d7f0399e997fdb5f46fc9ee2eac9a0b41ac45dc837a51f4a52"
 
   url "https://royaltsx-v#{version.major}.royalapps.com/app/updates/downloads/royaltsx_#{version}.dmg"
   name "Royal TSX"
