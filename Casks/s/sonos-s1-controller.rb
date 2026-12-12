@@ -1,6 +1,6 @@
 cask "sonos-s1-controller" do
-  version "57.23-74170,DILU1Q33hC"
-  sha256 "3f3495441881b7767d1724aeabed595aa053cdf4780b156dbece56943f023377"
+  version "57.23-83121,40G2W5Dpkq"
+  sha256 "20244698b45bb8cd14d2cd5ade4aa322ec518e77c2da23abd256c3a2dd9f7f3e"
 
   url "https://update-software.sonos.com/software/#{version.csv.second}/Sonos_#{version.csv.first}.dmg"
   name "Sonos S1"
