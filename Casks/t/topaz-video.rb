@@ -1,6 +1,6 @@
 cask "topaz-video" do
-  version "1.7.2"
-  sha256 "65336a4bc15825e34aede45854083425cd8aad7b1fb36cabc8f39369c0a82f74"
+  version "1.8.0"
+  sha256 "d9917ae447498b50a166a825e71a37a1cbde5c48104658f804c0a1d780e047eb"
 
   url "https://downloads.topazlabs.com/deploy/TopazVideoStudio/#{version}/TopazVideo-#{version}.pkg"
   name "Topaz Video"
