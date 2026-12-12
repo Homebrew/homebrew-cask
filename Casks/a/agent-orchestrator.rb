@@ -1,9 +1,9 @@
 cask "agent-orchestrator" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.15.10"
-  sha256 arm:   "670f750d871847f7914fddd32c17261d2ddd6f213c9e541a3135f31228436c47",
-         intel: "1250047f49512ae71af8224f4d7ccd65c2bd2f260f546a1688dec0ee78ddbcda"
+  version "0.16.0"
+  sha256 arm:   "3abf949afda44423cc7ec3cbb4a0d94f9cd569a37955ad35984575f3f54ba603",
+         intel: "c4776cc8e2b8a9ea6384b4f681fc39b4acb0d2602ea70e7021dccf9c1ef807b3"
 
   url "https://github.com/OrchestratorInc/agent-orchestrator/releases/download/v#{version}/Agent.Orchestrator-darwin-#{arch}-#{version}.zip"
   name "Agent Orchestrator"
