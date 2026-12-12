@@ -21,7 +21,9 @@ cask "wpsoffice" do
   uninstall quit: "com.kingsoft.wpsoffice.mac.global"
 
   zap trash: [
+    "~/Library/Application Scripts/2G98R5QYU5.wpsoffice",
     "~/Library/Application Scripts/com.kingsoft.wpsoffice.mac.global",
     "~/Library/Containers/com.kingsoft.wpsoffice.mac.global",
+    "~/Library/Group Containers/2G98R5QYU5.wpsoffice",
   ]
 end
