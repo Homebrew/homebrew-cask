@@ -16,7 +16,6 @@ cask "codexbar" do
 
   zap trash: [
     "~/.codexbar",
-    "~/.config/codexbar",
     "~/Library/Application Scripts/*.com.steipete.codexbar",
     "~/Library/Application Scripts/com.steipete.codexbar",
     "~/Library/Application Scripts/com.steipete.codexbar.widget",
