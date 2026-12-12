@@ -9,23 +9,20 @@ cask "autofirma" do
   url "https://firmaelectronica.gob.es/content/dam/firmaelectronica/descargas-software/Autofirma_#{version.dots_to_underscores}_Mac_#{arch}.zip"
   name "AutoFirma"
   desc "Digital signature editor and validator"
-  homepage "https://firmaelectronica.gob.es/ciudadanos/descargas"
+  homepage "https://firmaelectronica.gob.es/en/descargas"
 
   livecheck do
-    url :homepage
-    regex(/Versión\s+v?(\d+(?:\.\d+)+)\s+para\s+MacOS\s+procesadores\s+#{arch}/i)
+    url "https://firmaelectronica.gob.es/en/descargas"
+    regex(/href=.*?Autofirma[._-]v?(\d+(?:[._]\d+)+)[._-]Mac[._-]#{arch}\.zip/i)
     strategy :page_match do |page, regex|
-      match = page.match(regex)
-      next if match.blank?
-
-      match[1]
+      page.scan(regex).map { |match| match[0].tr("_", ".") }
     end
   end
 
   depends_on :macos
 
   # See https://github.com/Homebrew/homebrew-cask/pull/116137#issuecomment-998220031
-  installer manual: "AutoFirma_#{version.dots_to_underscores}_#{pkg_arch}_signed.pkg"
+  installer manual: "Autofirma_#{version.dots_to_underscores}_#{pkg_arch}_signed.pkg"
 
   # remove 'Autofirma ROOT' and '127.0.0.1' certificates from keychain (these were installed by pkg)
   uninstall_postflight_steps do
