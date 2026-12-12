@@ -21,6 +21,7 @@ cask "lattice" do
   app "Lattice.app"
 
   zap trash: [
+        "~/Library/Application Support/app.leo1oel.lattice",
         "~/Library/Application Support/app.leo1oel.researchwriter",
         "~/Library/Caches/app.leo1oel.researchwriter",
         "~/Library/Logs/app.leo1oel.researchwriter",
