@@ -1,7 +1,7 @@
 cask "openplc-editor" do
   arch arm: "-ARM"
 
-  version "4.4.0"
+  version "4.4.1"
   sha256 :no_check # required as upstream package is updated in-place
 
   url "https://github.com/Autonomy-Logic/openplc-editor/releases/download/v#{version}/OpenPLC_Editor_#{version}#{arch}.dmg"
@@ -9,7 +9,7 @@ cask "openplc-editor" do
   desc "IDE for creating programs for the OpenPLC Runtime"
   homepage "https://github.com/Autonomy-Logic/openplc-editor"
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "OpenPLC Editor.app"
 
