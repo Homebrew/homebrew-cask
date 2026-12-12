@@ -1,14 +1,16 @@
 cask "godot" do
   arch arm: "arm64", intel: "x86_64"
-  os macos: "macos.universal", linux: "linux.#{arch}"
+  os macos: "macos.#{arch}", linux: "linux.#{arch}"
 
-  version "4.7.2"
-  sha256 arm:          "c58a24e31d720be9d62f60cb5627c4e695fb72f21b0cfe1bc9ccaa9a3b3ba63e",
-         intel:        "c58a24e31d720be9d62f60cb5627c4e695fb72f21b0cfe1bc9ccaa9a3b3ba63e",
-         arm64_linux:  "5dd0d86405cf7e8adf79fb6377b38ba682a2846cb378ffe5364f38c01ad29b9d",
-         x86_64_linux: "cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4"
+  version "4.8"
+  sha256 arm:          "dfeed8673bc0795672fd895cec7ec0b0a7fe11185b1bff75cfe9883af6f1868a",
+         intel:        "257f25b6b488a922db01ada7bb417284d77b8655cde27bb7f52a2835db39fdde",
+         arm64_linux:  "0d9b5588338eec74d190e0b48f2c5667a67dbfc6571be2ef1372a1363fdda8eb",
+         x86_64_linux: "df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893"
 
   on_macos do
+    depends_on macos: :ventura
+
     app "Godot.app"
     binary "#{appdir}/Godot.app/Contents/MacOS/Godot", target: "godot"
 
