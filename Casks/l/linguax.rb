@@ -1,6 +1,6 @@
 cask "linguax" do
-  version "2025.12,6100"
-  sha256 "e50abf3e201fbc8e475f19a5c4ad523ab86080f43840c2fa2a07a7dcd7fc22cc"
+  version "2025.12,6200"
+  sha256 "22d7bf30cb4dd6db54eba4e67dbf711707b11439aa23f6ec2c01487cdf6f9afb"
 
   url "https://st.deepzz.com/linguax/LinguaX#{version.csv.first}.#{version.csv.second}.zip"
   name "LinguaX"
