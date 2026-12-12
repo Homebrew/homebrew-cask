@@ -1,6 +1,6 @@
 cask "thaw" do
-  version "2.1.0"
-  sha256 "23fe850dd6b6e3f822af00a2da76c6d46135c2fa8a0deef8e8fa09d1efd3eec1"
+  version "3.0.0"
+  sha256 "31d4fba5c88406abbb807a01f69115b96b431f823920d0dd1ea6bd54f49f1cf4"
 
   url "https://github.com/thaw-app/Thaw/releases/download/#{version}/Thaw_#{version}.zip"
   name "Thaw"
@@ -9,7 +9,7 @@ cask "thaw" do
 
   auto_updates true
   conflicts_with cask: "thaw@beta"
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "Thaw.app"
 
