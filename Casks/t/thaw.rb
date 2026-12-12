@@ -21,6 +21,7 @@ cask "thaw" do
   zap trash: [
     "~/Library/Application Scripts/*.com.stonerl.Thaw",
     "~/Library/Application Scripts/com.stonerl.Thaw.ThawControls",
+    "~/Library/Application Support/com.stonerl.Thaw",
     "~/Library/Application Support/Thaw",
     "~/Library/Caches/com.stonerl.Thaw",
     "~/Library/Containers/com.stonerl.Thaw.ThawControls",
