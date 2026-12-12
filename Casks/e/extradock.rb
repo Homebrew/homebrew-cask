@@ -1,6 +1,6 @@
 cask "extradock" do
-  version "4.4.20"
-  sha256 "9880b5170c5163d71f4567ccfc4559daeb97b977c6047c7e9ea9b586735b68be"
+  version "4.4.24"
+  sha256 "ec9b8c3ab78605b4467b62f6ebc1a6b2b673a3638dc7eff55266f34288bd4580"
 
   url "https://github.com/AppitStudio/extra-dock-updates/releases/download/v#{version}/extraDock.dmg"
   name "ExtraDock"
@@ -15,7 +15,7 @@ cask "extradock" do
   auto_updates true
   depends_on macos: :monterey
 
-  app "ExtraDock.app"
+  app "extraDock.app"
 
   uninstall quit: "dignicy.extraDock"
 
