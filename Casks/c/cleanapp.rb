@@ -7,10 +7,7 @@ cask "cleanapp" do
   desc "Application uninstaller and system cleanup utility"
   homepage "https://www.syniumsoftware.com/cleanapp"
 
-  livecheck do
-    url "https://www.syniumsoftware.com/download/cleanapp.dmg"
-    strategy :header_match
-  end
+  disable! date: "2026-12-12", because: :discontinued
 
   depends_on :macos
 
