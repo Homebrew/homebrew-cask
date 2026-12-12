@@ -1,10 +1,10 @@
 cask "localsend" do
   os macos: ".dmg", linux: "-linux-x86-64.AppImage"
 
-  version "1.19.0"
-  sha256 arm:          "5645789cc976298b893267c025f0945d8673baed3bb302a201eb8b96991e43d4",
-         intel:        "5645789cc976298b893267c025f0945d8673baed3bb302a201eb8b96991e43d4",
-         x86_64_linux: "e72ce88383a32beec9701583c22e298037f7683f9590cea7b3a281f58c2ec2b3"
+  version "1.19.1"
+  sha256 arm:          "92e70bef9a521623de8e2575fe2f2092e72e72fa7c5482b8b4db3ce6a6649b8c",
+         intel:        "92e70bef9a521623de8e2575fe2f2092e72e72fa7c5482b8b4db3ce6a6649b8c",
+         x86_64_linux: "4759ffbe0e6bfe126ff27025b151a803333ed05afe97a9407b5457812a6800ff"
 
   on_macos do
     app "LocalSend.app"
