@@ -1,6 +1,6 @@
 cask "mailbird" do
-  version "4.38.2"
-  sha256 "05e4d48edad48b07523d9b54b9ab087fc017da2ad372599b542e40853da48992"
+  version "4.39.0"
+  sha256 "b5bbf8c4a506b18db5e248277a0dfe4701160d685748c095f97bccb6da5e45dd"
 
   url "https://download.getmailbird.com/installers/mailbird_next/macos/Mailbird-for-Mac-#{version}.dmg"
   name "Mailbird"
