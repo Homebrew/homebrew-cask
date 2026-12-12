@@ -1,15 +1,16 @@
 cask "godot-mono" do
   arch arm: "arm64", intel: "x86_64"
-  os macos: "macos.universal", linux: "linux_#{arch}"
+  os macos: "macos.#{arch}", linux: "linux_#{arch}"
 
-  version "4.7.2"
-  sha256 arm:          "8af3977b60d2c59802f7c8ff1914b3ca02a5e294f7381fc1104ee777e33cbbd8",
-         intel:        "8af3977b60d2c59802f7c8ff1914b3ca02a5e294f7381fc1104ee777e33cbbd8",
-         arm64_linux:  "0dc8ad63feacc6c19d7cb5c89ae828085b0ac3fa8039bc816a08a0537744e523",
-         x86_64_linux: "129f82db7bafd54ae14bb5bb284041c73860e8c7a009a3a026ca5e946cbff247"
+  version "4.8"
+  sha256 arm:          "71418f020fb7e90fdf87c8ff5c2dc9c260b650bde52fada4ba55d191cb9e6f22",
+         intel:        "f3f4ef15a630ca09ab8fb10d33aa962e157e7a0db3b4ee4ed3131322905ea635",
+         arm64_linux:  "6946f7e3d97385fac411b004b49c677f6b4ac3b8de569cb3f4cd597753dd277e",
+         x86_64_linux: "f470bda737ca82c46049b8a94886f56242652b3d65e3dae40606a34a53d60324"
 
   on_macos do
     depends_on cask: "dotnet-sdk"
+    depends_on macos: :ventura
 
     app "Godot_mono.app"
     command_wrapper "godot-mono",
