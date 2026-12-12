@@ -1,6 +1,6 @@
 cask "element@nightly" do
-  version "2026121101"
-  sha256 "d56dc87daeb5d3a8fc4095448f40fe01cdf7541d7b6f788ee29f2fc29a76dbc1"
+  version "2026121201"
+  sha256 "f071a5d702ee20beb8111faaa2e230c824b6ee4d43d7cd0e3c1670be21739da7"
 
   url "https://packages.element.io/nightly/update/macos/Element%20Nightly-#{version}-universal-mac.zip"
   name "Element Nightly"
