@@ -4,11 +4,11 @@ cask "notesnook" do
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
   livecheck_folder = on_system_conditional macos: "darwin", linux: "linux"
 
-  version "3.4.14"
-  sha256 arm:          "fe1223184ed5cef97386bd26c9e7ffea018257862ff82b53d72838aed3100dfd",
-         intel:        "173abfc8098bb84f8b9d4a8ced2a6246d674ceae9f263efa4272244179059822",
-         arm64_linux:  "fb6c0acfc88f6e691e6b488faa7b94322e1ef6cc26db4e049cba7e30885b70d2",
-         x86_64_linux: "ee67a8ee98778ac52626ce85c57c01f0c3f8ef5ed328f06206087d6f7f5f2128"
+  version "3.4.15"
+  sha256 arm:          "87c2bc86cdbe192618296fa31127550bfd09d29724a4764f93a0f738b9397535",
+         intel:        "5e93b75106fa3d0f5d1ab0ad0d793e61298c99788a4af6554e5b96f5756f27b7",
+         arm64_linux:  "49abd85999340d9770de87a5fa911e86966ed8e4aa42e075b5f143f2a3260d3e",
+         x86_64_linux: "168a7c01ee351e2652a933cca82a17b5df33c3b70ba80cc466984f29770202c7"
 
   on_macos do
     app "Notesnook.app"
