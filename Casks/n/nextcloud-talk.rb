@@ -1,6 +1,6 @@
 cask "nextcloud-talk" do
-  version "2.3.5"
-  sha256 "5fc9cda53ed7d3a94cc1d9efe4ee11505a81c776be1bb4e34062e70781613aa3"
+  version "2.3.6"
+  sha256 "bc5e95747c8e1b3df2cf5d5387ecfa520191b7383565e808e9a571e46bff00af"
 
   url "https://github.com/nextcloud-releases/talk-desktop/releases/download/v#{version}/Nextcloud.Talk-macos-universal.dmg"
   name "Nextcloud Talk Desktop"
