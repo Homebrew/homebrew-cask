@@ -21,7 +21,9 @@ cask "firestorm" do
   zap trash: [
     "~/Library/Application Support/Firestorm",
     "~/Library/Caches/Firestorm_x64",
+    "~/Library/Caches/org.firestormviewer.firestorm",
     "~/Library/Logs/DiagnosticReports/Firestorm*",
     "~/Library/Preferences/Firestorm.plist",
+    "~/Library/Preferences/org.firestormviewer.firestorm.plist",
   ]
 end
