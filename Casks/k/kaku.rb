@@ -1,6 +1,6 @@
 cask "kaku" do
-  version "0.32.0"
-  sha256 "2c418913c4891d932569f8c101214bca13f38086d737fbfeab4cbf28ff16e612"
+  version "0.33.0"
+  sha256 "92257c5c9465aab833b83b872dec438213baac4f4380a8a6cdf5ec8ac52acf34"
 
   url "https://github.com/tw93/Kaku/releases/download/V#{version}/Kaku.dmg"
   name "Kaku"
