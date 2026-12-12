@@ -1,5 +1,5 @@
 cask "xliff-editor" do
-  version "4.1"
+  version "4.2"
   sha256 :no_check
 
   url "https://sweetpproductions.com/products/xliffeditor/XliffEditor.dmg"
