@@ -1,9 +1,9 @@
 cask "greycard" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.14.0"
-  sha256 arm:   "e8a3229b15c8ebcd84d5c445ef1616f8dfef704d6ba4e1ca6b0920edba27c762",
-         intel: "cb005bd6352636d69e46f8f3c3d4f49c16ed1f21f91c1573e2b8981ab7b8bba1"
+  version "0.14.1"
+  sha256 arm:   "be30db3289ea588f53fee34cf954b981be2248ba081b21e7b6f4306fc0dbe6cc",
+         intel: "5d9ace784b4381b077e63e4ca346f7a381fde863eb60135195667ef7f6414c0e"
 
   url "https://github.com/jessolmstead/greycard/releases/download/v#{version}/greycard-#{version}-#{arch}-macos.dmg"
   name "greycard"
