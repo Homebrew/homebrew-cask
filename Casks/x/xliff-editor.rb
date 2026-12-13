@@ -18,6 +18,8 @@ cask "xliff-editor" do
   app "Xliff Editor.app"
 
   zap trash: [
+    "~/Library/Application Scripts/com.sweetpproductions.Xliff-Editor",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.sweetpproductions.xliff-editor.sfl*",
     "~/Library/Containers/com.sweetpproductions.Xliff-Editor",
     "~/Library/Group Containers/*.com.sweetpproductions.Xliff-Editor",
   ]
