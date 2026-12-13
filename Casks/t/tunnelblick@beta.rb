@@ -1,6 +1,6 @@
 cask "tunnelblick@beta" do
-  version "10.1beta05,6630"
-  sha256 "0636afb7afadf3a27b0a4a00d179e2a06cd1f326bdfa6b70b78c1c55a7321cae"
+  version "10.1beta06,6640"
+  sha256 "03ab60e29beee9fb9bccf34cf2aedec6c6551aca939988b4bee01913dd4a3ce2"
 
   url "https://tunnelblick.net/iprelease/Tunnelblick_#{version.csv.first}_build_#{version.csv.second}.dmg"
   name "Tunnelblick"
