@@ -37,6 +37,7 @@ cask "tunnelblick@beta" do
   zap trash: [
     "/Library/Application Support/Tunnelblick",
     "~/Library/Application Support/Tunnelblick",
+    "~/Library/Caches/com.apple.helpd/Generated/Tunnelblick Help*",
     "~/Library/Caches/com.apple.helpd/SDMHelpData/Other/English/HelpSDMIndexFile/net.tunnelblick.tunnelblick.help*",
     "~/Library/Caches/net.tunnelblick.tunnelblick",
     "~/Library/Preferences/net.tunnelblick.tunnelblick.plist",
