@@ -1,6 +1,6 @@
 cask "supacode" do
-  version "0.11.10"
-  sha256 "6689520863af125551069fafef9a01dd210f4c1157bf7410903a21e80a7631c1"
+  version "0.11.11"
+  sha256 "2c9269e85cd910ad32e7d2cf6faa2555c4cd123cff4f9cb5cbc97bd423af7deb"
 
   url "https://supacode.sh/download/v#{version}/supacode.dmg"
   name "supacode"
