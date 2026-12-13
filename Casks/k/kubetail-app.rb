@@ -1,6 +1,6 @@
 cask "kubetail-app" do
-  version "0.1.1"
-  sha256 "d3b7bd6491029b9fb8cff6afc74aa4358ec72fce8763e1e87f7a5e04d8e487d1"
+  version "0.1.2"
+  sha256 "d8e5dd92f85eb57f6b8a20ba3de74b0c898efff740d9cf5b403f892e93b8eb43"
 
   url "https://github.com/kubetail-org/kubetail/releases/download/desktop%2Fv#{version}/kubetail-desktop-#{version}-darwin-universal.dmg"
   name "Kubetail"
