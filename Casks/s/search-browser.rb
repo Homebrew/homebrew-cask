@@ -1,9 +1,9 @@
 cask "search-browser" do
   arch intel: "-Intel"
 
-  version "1.0.28"
-  sha256 arm:   "5613dc24b03fd66d01230b5bd33b785357a762990d4c779d5cd7bec9231549ac",
-         intel: "0a40c96618fc7031e2430834a83068cf9ea699387efa851772d72334a4f7dda6"
+  version "1.0.29"
+  sha256 arm:   "e99abd71d06d16a7e44c009f82f8c687fdca7e3e4984a1e56fc3100e82ced205",
+         intel: "b27cbc2df086050f910e38c759ff1ed1b6bbd4c3b0c08d84b9c31534ce487b81"
 
   url "https://github.com/driceroland/Search/releases/download/v#{version}/Search#{arch}.dmg"
   name "Search"
