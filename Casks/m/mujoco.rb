@@ -10,8 +10,10 @@ cask "mujoco" do
   depends_on :macos
 
   app "MuJoCo.app"
+  app "MuJoCoStudio.app"
 
   zap trash: [
+    "~/.mujoco.ini",
     "~/Library/Caches/org.mujoco.mujoco",
     "~/Library/Preferences/org.mujoco.mujoco.plist",
     "~/Library/Saved Application State/org.mujoco.mujoco.savedState",
