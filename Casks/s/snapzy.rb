@@ -17,6 +17,7 @@ cask "snapzy" do
   zap trash: [
     "~/.config/snapzy",
     "~/Library/Application Support/Snapzy",
+    "~/Library/Caches/com.trongduong.snapzy",
     "~/Library/HTTPStorages/com.trongduong.snapzy",
     "~/Library/Logs/Snapzy",
     "~/Library/Preferences/com.trongduong.snapzy.plist",
