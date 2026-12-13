@@ -18,6 +18,7 @@ cask "slideshower" do
 
   zap trash: [
     "~/Library/Application Scripts/trybulski.slideshower",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/trybulski.slideshower.sfl*",
     "~/Library/Containers/trybulski.slideshower",
   ]
 end
