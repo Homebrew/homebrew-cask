@@ -14,6 +14,7 @@ cask "another-redis-desktop-manager" do
 
     zap trash: [
       "~/Library/Application Support/another-redis-desktop-manager",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/me.qii404.another-redis-desktop-manager.sfl*",
       "~/Library/Preferences/me.qii404.another-redis-desktop-manager.plist",
     ]
   end
