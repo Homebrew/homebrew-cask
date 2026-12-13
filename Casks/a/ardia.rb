@@ -1,6 +1,6 @@
 cask "ardia" do
-  version "0.2.50"
-  sha256 "189fcfa9956186091c94a0517bfae9abdac018b7657085b0d8a19d5ce20c52fa"
+  version "0.2.51"
+  sha256 "85647d9d6487763348b51ca028f3a6f64622ceaf8ca4926d095e8474b8cf7790"
 
   url "https://github.com/ardia-browser/ardia/releases/download/v#{version}/Ardia-#{version}.dmg"
   name "Ardia"
