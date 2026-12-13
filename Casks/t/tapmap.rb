@@ -1,9 +1,9 @@
 cask "tapmap" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.16.0"
-  sha256 arm:   "851afa8361a4fd8960979ed22488bb8551ac416829e55572174cbadc2285adc8",
-         intel: "5b3206348077291449069bf89884d322e79741223c6ef22294f4a07a03b4b007"
+  version "1.16.1"
+  sha256 arm:   "45d9bc596da84d08ab1f0d8843996b6b47a1c3bdfebf61e1d6a3e64d160937d3",
+         intel: "e6ce7e62682612bc6e404dbe6ff6ba769dffc297893d1e165ff382daea6181fc"
 
   url "https://github.com/olalie/tapmap/releases/download/v#{version}/TapMap-#{version}-macos-#{arch}.dmg"
   name "TapMap"
