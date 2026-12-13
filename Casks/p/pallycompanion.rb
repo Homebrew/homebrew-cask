@@ -1,6 +1,6 @@
 cask "pallycompanion" do
-  version "0.1.72,374.1"
-  sha256 "fe298e1df40553c1abd31f52a628aa3a3f4ff24dd1b7e4a5e75dcbfba068c172"
+  version "0.1.73,376.1"
+  sha256 "37f0208006dd73240373d34fc4e86b7f52d048e5b60ce63e4e707d8da0ebf64f"
 
   url "https://downloads.pally.com/companion/Pally-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Pally Companion"
