@@ -1,9 +1,9 @@
 cask "athas" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.21.1"
-  sha256 arm:   "2cf489f2136241a6a1c7254d8207942dca0bd59d78285e78c88cd684169e102e",
-         intel: "7137f48eaed03bdd07a22cf75a46d86a4df4ab47ffa2a6010edbef5e9037ac4e"
+  version "0.21.2"
+  sha256 arm:   "951f5a0f4fd22210b91f5b75733456b14357008400614466c4ab4b06c4d96f4d",
+         intel: "369f7d567a41fa94c62bca26c97f6a6733b59552f00d0e6f4d44e8a136c8f05e"
 
   url "https://github.com/athasdev/athas/releases/download/v#{version}/Athas_#{version}_#{arch}.dmg"
   name "Athas"
