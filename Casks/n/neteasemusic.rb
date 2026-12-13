@@ -33,7 +33,7 @@ cask "neteasemusic" do
     "~/Library/Containers/com.netease.163music",
     "~/Library/Cookies/com.netease.163music.binarycookies",
     "~/Library/HTTPStorages/com.netease.163music",
-    "~/Library/Preferences/com.netease.163music.plist",
+    "~/Library/Preferences/com.netease.163music*.plist",
     "~/Library/Saved Application State/com.netease.163music.savedState",
     "~/Library/WebKit/com.netease.163music",
   ]

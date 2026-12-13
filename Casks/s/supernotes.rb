@@ -23,6 +23,7 @@ cask "supernotes" do
   app "Supernotes.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/app.supernotes.supernotesdesktop.sfl*",
     "~/Library/Application Support/Supernotes",
     "~/Library/Logs/Supernotes",
     "~/Library/Preferences/app.supernotes.SupernotesDesktop.plist",

@@ -18,10 +18,12 @@ cask "qspace-pro" do
   app "QSpace Pro.app"
 
   zap trash: [
-    "~/Library/Application Scripts/com.jinghaoshe.qspace.pro.StashShelfShareExtension",
+    "~/Library/Application Scripts/com.jinghaoshe.qspace.pro.*",
+    "~/Library/Application Scripts/group.com.jinghaoshe.qspace.pro.shared",
     "~/Library/Application Support/com.jinghaoshe.qspace.pro",
     "~/Library/Caches/com.jinghaoshe.qspace.pro",
-    "~/Library/Containers/com.jinghaoshe.qspace.pro.StashShelfShareExtension",
+    "~/Library/Containers/com.jinghaoshe.qspace.pro.*",
+    "~/Library/Group Containers/group.com.jinghaoshe.qspace.pro.shared",
     "~/Library/HTTPStorages/com.jinghaoshe.qspace.pro",
     "~/Library/HTTPStorages/com.jinghaoshe.qspace.pro.binarycookies",
     "~/Library/Preferences/com.jinghaoshe.qspace.pro.plist",

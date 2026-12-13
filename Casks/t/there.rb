@@ -19,8 +19,12 @@ cask "there" do
   uninstall signal: ["TERM", "pm.there.There"]
 
   zap trash: [
+    "~/Library/Application Scripts/group.pm.there.There",
+    "~/Library/Application Scripts/pm.there.There",
     "~/Library/Application Support/There",
     "~/Library/Caches/pm.there.There",
+    "~/Library/Containers/pm.there.There",
+    "~/Library/Group Containers/group.pm.there.There",
     "~/Library/Logs/There",
     "~/Library/Preferences/pm.there.There.plist",
   ]

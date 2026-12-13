@@ -33,6 +33,7 @@ cask "poe" do
     "~/Library/Caches/com.quora.poe.electron.ShipIt",
     "~/Library/HTTPStorages/com.quora.poe.electron",
     "~/Library/HTTPStorages/com.quora.poe.electron.binarycookies",
+    "~/Library/Logs/Poe",
     "~/Library/Preferences/com.quora.poe.electron.plist",
     "~/Library/Saved Application State/com.quora.poe.electron.savedState",
   ]

@@ -20,17 +20,14 @@ cask "default-folder-x" do
   uninstall quit: "com.stclairsoft.DefaultFolderX*"
 
   zap trash: [
-    "~/Library/Application Scripts/com.stclairsoft.DefaultFolderX#{version.major}.DrawerButtonExtension",
-    "~/Library/Application Scripts/com.stclairsoft.DefaultFolderX#{version.major}.MenuButtonExtension",
+    "~/Library/Application Scripts/com.stclairsoft.DefaultFolderX*.DrawerButtonExtension",
+    "~/Library/Application Scripts/com.stclairsoft.DefaultFolderX*.MenuButtonExtension",
     "~/Library/Application Support/.com.stclairsoft",
-    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.stclairsoft.defaultfolderx#{version.major}.sfl*",
-    "~/Library/Application Support/com.stclairsoft.DefaultFolderX#{version.major}",
-    "~/Library/Application Support/com.stclairsoft.DefaultFolderX#{version.major}",
-    "~/Library/Caches/com.stclairsoft.DefaultFolderX#{version.major}",
-    "~/Library/Caches/com.stclairsoft.DefaultFolderX#{version.major}",
-    "~/Library/Containers/com.stclairsoft.DefaultFolderX#{version.major}.DrawerButtonExtension",
-    "~/Library/Containers/com.stclairsoft.DefaultFolderX#{version.major}.MenuButtonExtension",
-    "~/Library/Preferences/com.stclairsoft.DefaultFolderX#{version.major}.plist",
-    "~/Library/Preferences/com.stclairsoft.DefaultFolderX#{version.major}.plist",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.stclairsoft.defaultfolderx*.sfl*",
+    "~/Library/Application Support/com.stclairsoft.DefaultFolderX*",
+    "~/Library/Caches/com.stclairsoft.DefaultFolderX*",
+    "~/Library/Containers/com.stclairsoft.DefaultFolderX*.DrawerButtonExtension",
+    "~/Library/Containers/com.stclairsoft.DefaultFolderX*.MenuButtonExtension",
+    "~/Library/Preferences/com.stclairsoft.DefaultFolderX*.plist",
   ]
 end
