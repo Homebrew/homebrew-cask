@@ -21,8 +21,10 @@ cask "canon-mg2500-driver" do
 
   depends_on :macos
 
-  pkg_version = version.csv.first.split(".").values_at(0, 1, 3, 2).join
-  pkg "PrinterDriver_MG2500 series_#{pkg_version}.pkg"
+  # The pkg is often inconsistently named comparatively to the url version
+  rename "PrinterDriver_MG2500 series*.pkg", "PrinterDriver_MG2500 series.pkg"
+
+  pkg "PrinterDriver_MG2500 series.pkg"
 
   uninstall pkgutil: "jp.co.canon.pkg.MG2500-*",
             delete:  "/Library/Printers/PPDs/Contents/Resources/CanonIJMG2500series.ppd.gz"
