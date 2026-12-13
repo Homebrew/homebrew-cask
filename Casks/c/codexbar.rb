@@ -1,6 +1,6 @@
 cask "codexbar" do
-  version "0.86.0"
-  sha256 "311b095abb53c95eecebf4ff2735bf92d81b0d34391022d223b8e112420e3e0b"
+  version "0.87.0"
+  sha256 "1f0bd109912e74261b6830da08da0f8f615fed7742a19a6ac89a4552c8153572"
 
   url "https://github.com/steipete/CodexBar/releases/download/v#{version}/CodexBar-macos-universal-#{version}.zip"
   name "CodexBar"
