@@ -1,6 +1,6 @@
 cask "canario" do
-  version "2026.11.22.44"
-  sha256 "39f0fcb87b330d37a895cc84ae1e65dbafda895abf86e7499e3fcd55eb6dc683"
+  version "2026.12.13.45"
+  sha256 "9ca94a39796c89285f9b0fc315630eef5b9abab3fc6ee45a7f36ec0a28eb1a34"
 
   url "https://github.com/canarioterm/releases/releases/download/v#{version}/Canario.dmg"
   name "Canario"
