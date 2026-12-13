@@ -5,11 +5,8 @@ cask "android-cli" do
   version "1.1.17205650"
   sha256 arm:          "700b00634cbf14b0c86772df34000cb4d4f3737adb155b50475b6a98f65651d5",
          intel:        "a50c0cb4398b5272eec60bee2986a8d432e3d6bdef4865f96b1580b39976ed45",
+         arm64_linux:  "5445dc858cd1f92ffb6c1dfed8e24c99f60784f8fb9fd94992b7b93681b9149b",
          x86_64_linux: "9f1f16d70fb7b760920750161a51d2b91f82af6493b04b8c06c6cad938d7bd3d"
-
-  on_linux do
-    depends_on arch: :x86_64
-  end
 
   url "https://dl.google.com/android/cli/#{version}/#{os}_#{arch}/android"
   name "Android CLI"
