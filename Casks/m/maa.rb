@@ -1,6 +1,6 @@
 cask "maa" do
-  version "6.23.3"
-  sha256 "bb4236495a0a9ac3de9590b629346b83c04d66a36f56743b8c972a089c21b688"
+  version "6.23.4"
+  sha256 "6b48e1ef54b4c831d02889f62d8da95d856a43bbe5db58c243a607021b9df57a"
 
   url "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v#{version}/MAA-v#{version}-macos-universal.dmg"
   name "MAA"
