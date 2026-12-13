@@ -1,6 +1,6 @@
 cask "jitsi-meet" do
-  version "2026.12.0"
-  sha256 "e60b2a0af35f6e41868ea5d6b84fbc85de6739f894c4d901f71a33a9bd244a25"
+  version "2026.12.1"
+  sha256 "d1d7de98e804d19e544b8ed895045f85bddabca3e6e3fc9fc242f64d701ab63a"
 
   url "https://github.com/jitsi/jitsi-meet-electron/releases/download/v#{version}/jitsi-meet.dmg"
   name "Jitsi Meet"
