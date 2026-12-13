@@ -1,9 +1,9 @@
 cask "supaterm" do
   arch arm: "arm64", intel: "x64"
 
-  version "26.10.17"
-  sha256 arm:   "b0142e509529779955ae9986471478e8ad8cdb6e82697c13ad8592275a3b48fe",
-         intel: "fe8d38609ef6a28c5a56bf522fd0ad116be781390e07744953338af08e17df7a"
+  version "26.10.18"
+  sha256 arm:   "cad8f1daa9db42fc5d6afab6a9c5265a9176adf329a7a154d990c18f54afd746",
+         intel: "2fbc02c3f3e5cb6792a1cac5d6d20b79fc79f3c68b548efca19c64238425f15c"
 
   url "https://github.com/supabitapp/supaterm/releases/download/v#{version}/supaterm-#{version}-#{arch}.dmg"
   name "Supaterm"
