@@ -33,5 +33,8 @@ cask "frescobaldi" do
 
   app "Frescobaldi.app"
 
-  zap trash: "~/Library/Preferences/org.frescobaldi.frescobaldi.plist"
+  zap trash: [
+    "~/Library/Application Support/frescobaldi",
+    "~/Library/Preferences/org.frescobaldi.frescobaldi.plist",
+  ]
 end
