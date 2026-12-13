@@ -7,7 +7,7 @@ cask "font-google-sans-thai-loopless" do
       only_path: "ofl/googlesansthailoopless"
   name "Google Sans Thai Loopless"
   desc "Sans serif typeface for Thai and Latin"
-  homepage ""
+  homepage "https://github.com/google/fonts/tree/main/ofl/googlesansthailoopless"
 
   font "GoogleSansThaiLoopless-Italic[opsz,wght].ttf"
   font "GoogleSansThaiLoopless[opsz,wght].ttf"
