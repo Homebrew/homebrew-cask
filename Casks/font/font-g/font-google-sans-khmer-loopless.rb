@@ -7,7 +7,7 @@ cask "font-google-sans-khmer-loopless" do
       only_path: "ofl/googlesanskhmerloopless"
   name "Google Sans Khmer Loopless"
   desc "Sans serif typeface for Khmer and Latin"
-  homepage ""
+  homepage "https://github.com/google/fonts/tree/main/ofl/googlesanskhmerloopless"
 
   font "GoogleSansKhmerLoopless-Italic[opsz,wght].ttf"
   font "GoogleSansKhmerLoopless[opsz,wght].ttf"
