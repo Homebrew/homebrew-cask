@@ -1,6 +1,6 @@
 cask "max-messages" do
-  version "1.2.1"
-  sha256 "9b7460da2fcaeb023a2369901b9f059806ab2aabbe12c4850012d2be21a1870a"
+  version "1.2.2"
+  sha256 "b4f7ff052f03651c1017260242148e0caed38e1e411338da9f26315227873011"
 
   url "https://mailarchiver.b-cdn.net/MAXMessages#{version}.dmg"
   name "MAX Messages"
