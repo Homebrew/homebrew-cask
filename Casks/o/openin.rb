@@ -21,6 +21,7 @@ cask "openin" do
   app "OpenIn.app"
 
   zap trash: [
+    "~/Library/Application Scripts/4QE86VV38D.app.loshadki.OpenIn",
     "~/Library/Application Scripts/app.loshadki.OpenIn.*",
     "~/Library/Application Scripts/app.loshadki.OpenInJSExecutor",
     "~/Library/Containers/app.loshadki.OpenIn.*",
