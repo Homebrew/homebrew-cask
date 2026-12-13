@@ -2,7 +2,7 @@ cask "loginputmac" do
   version "3.7.4,18181"
   sha256 "4ca4e2bf5360ff43d4602163e84fff34f7dcfa67f0334deb9807f3baebfe2d3e"
 
-  url "https://loginput-mac2.totest.top/LogInputMac#{version.csv.first.major}.app#{version.csv.second}.zip"
+  url "https://download.logcg.com/LogInputMac#{version.csv.first.major}.app#{version.csv.second}.zip"
   name "LoginputMac"
   desc "Chinese input method"
   homepage "https://im.logcg.com/loginputmac#{version.major}"
