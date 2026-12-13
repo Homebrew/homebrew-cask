@@ -27,6 +27,7 @@ cask "workbuddy-ai" do
   zap trash: [
     "~/.workbuddy-ai",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.workbuddy.workbuddy-ai.sfl*",
+    "~/Library/Application Support/com.workbuddy.workbuddy-ai",
     "~/Library/Application Support/WorkBuddy AI",
     "~/Library/Caches/com.workbuddy.workbuddy-ai",
     "~/Library/HTTPStorages/com.workbuddy.workbuddy-ai",
