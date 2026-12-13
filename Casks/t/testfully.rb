@@ -1,6 +1,6 @@
 cask "testfully" do
-  version "1.193.0,554"
-  sha256 "9088bfd429319f2508cba4a5af4681a26c01f634187156efcfe62e0c64a54a69"
+  version "1.194.0,562"
+  sha256 "526f898ee466d52180dc9f1e1faea217e7cc6409d81972e65d560e325c323bee"
 
   url "https://releases.testfully.io/desktop/build-#{version.csv.second}/Testfully.app.zip"
   name "Testfully"
