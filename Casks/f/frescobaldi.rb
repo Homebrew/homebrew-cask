@@ -1,9 +1,9 @@
 cask "frescobaldi" do
   arch intel: "-Intel"
 
-  version "4.0.7"
-  sha256 arm:   "fb872fae88b651f4e61cdad72c802d67f39735effbf34f5f0966ad6888b2b0eb",
-         intel: "955f2e023ccfe2654d3e8eee9391b01f038c112a678eca9787f01e4672444121"
+  version "4.0.8"
+  sha256 arm:   "d80de112e10c4e018732010d6cd818e338255c4b42d829bc56f7c48dca35f1cf",
+         intel: "222cee2a0a43096cc2097e95a24a10d328bbd6fa4840c294e9f2cc6ca5cd37d7"
 
   url "https://github.com/frescobaldi/frescobaldi/releases/download/v#{version}/Frescobaldi-#{version}#{arch}.dmg"
   name "Frescobaldi"
