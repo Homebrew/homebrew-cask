@@ -1,6 +1,6 @@
 cask "extradock" do
-  version "4.4.24"
-  sha256 "ec9b8c3ab78605b4467b62f6ebc1a6b2b673a3638dc7eff55266f34288bd4580"
+  version "4.4.26"
+  sha256 "92631b42a24890934c9e14f06542500a8b2ceb1b1cadce49ecdcdeec97099a3b"
 
   url "https://github.com/AppitStudio/extra-dock-updates/releases/download/v#{version}/extraDock.dmg"
   name "ExtraDock"
