@@ -1,6 +1,6 @@
 cask "there" do
-  version "2.0.0"
-  sha256 "5a9dd8eebbb385f6fa09309b559f4d0341231519f39527bea2315140f7301c7f"
+  version "2.1.0"
+  sha256 "eb44872d554ac89e45b9dc37aba425f9008298471ff2d5bef32e99495b80ee2c"
 
   url "https://github.com/dena-sohrabi/There/releases/download/v#{version}/There.zip"
   name "There"
