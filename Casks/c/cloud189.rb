@@ -27,6 +27,8 @@ cask "cloud189" do
 
   zap trash: [
     "~/Library/Application Support/com.21cn.cloud-dist",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/21cn.cloud.dist.sfl*",
+    "~/Library/Logs/天翼云盘",
     "~/Library/Preferences/21cn.cloud.dist.plist",
   ]
 
