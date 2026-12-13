@@ -1,8 +1,8 @@
 cask "precize" do
-  version "1.16,2025.06"
-  sha256 "e798832aa867e017a7be4d0dd53ed9c9785155820264c851e2ee552ab767e049"
+  version "2.0,2026.12"
+  sha256 "789ef4b57877a927858bcc2b09356127d8b6572d3f07a3c2225a906d9acf3504"
 
-  url "https://eclecticlight.co/wp-content/uploads/#{version.csv.second.major}/#{version.csv.second.minor}/precize#{version.csv.first.no_dots}.zip"
+  url "https://eclecticlight.co/wp-content/uploads/#{version.csv.second.major}/#{version.csv.second.minor}/precize#{version.major}.zip"
   name "Precize"
   desc "Detailed information for files, bundles and folders"
   homepage "https://eclecticlight.co/taccy-signet-precize-alifix-utiutility-alisma/"
@@ -23,9 +23,9 @@ cask "precize" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
-  app "precize#{version.csv.first.no_dots}/Precize.app"
+  app "precize#{version.major}/Precize.app"
 
   zap trash: [
     "~/Library/Caches/co.eclecticlight.Precize",
