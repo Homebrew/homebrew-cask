@@ -1,6 +1,6 @@
 cask "sozoro" do
-  version "1.226.0,403"
-  sha256 "5be2b2da37b88d03a74660a115a233e525be0201d9faa62013539b81174cc59f"
+  version "1.228.0,405"
+  sha256 "7e40aebcdca46ed5fddf2053ac696a148d62b6cb4aabd89bd1ce7a803a7b4732"
 
   url "https://github.com/K9i-0/sozoro/releases/download/macos/v#{version.csv.first}%2B#{version.csv.second}/Sozoro-macos-v#{version.csv.first}.dmg"
   name "Sozoro"
