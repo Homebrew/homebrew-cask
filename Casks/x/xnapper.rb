@@ -1,6 +1,6 @@
 cask "xnapper" do
-  version "1.18.4,76"
-  sha256 "7f814957111728714268cfc0431ef33abcaa946f0b5e07ce0b9871f55fab6a1b"
+  version "1.18.5,77"
+  sha256 "9076789b0762f189351033079001416a672c5e385f3baf70b64076327beae054"
 
   url "https://xnapper.com/dmg/Xnapper-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Xnapper"
