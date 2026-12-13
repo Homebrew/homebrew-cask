@@ -1,6 +1,6 @@
 cask "gridtracker2" do
-  version "2.261130.0"
-  sha256 "8eeabb21c5ff9989762acd4c965c0d503a318f294d39428fddd694fc9074c46d"
+  version "2.261211.0"
+  sha256 "65ad9af1ed3fe931b405737d879c63d1402fc958a4aefb37224984b91db8383b"
 
   url "https://download2.gridtracker.org/GridTracker2-#{version}-universal-mac.zip"
   name "GridTracker2"
@@ -12,7 +12,7 @@ cask "gridtracker2" do
     strategy :electron_builder
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "GridTracker2.app"
 
