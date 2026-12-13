@@ -103,6 +103,9 @@ end
 
         return f"https://fonts.google.com/specimen/{self.name_path()}"
 
+    def folder_url(self):
+        return f"https://github.com/google/fonts/tree/main/{self.folder}"
+
     def files(self):
         results = [font.filename for font in self.meta.fonts]
         results.sort()
@@ -439,7 +442,7 @@ Download the or clone the repository from https://github.com/google/fonts, then 
               urllib.request.urlopen(cask.homepage())
             except urllib.request.URLError as e:
               if e.code == 404:
-                cask.homepage_override = existing_cask['homepage']
+                cask.homepage_override = existing_cask['homepage'] or cask.folder_url()
 
           updated_casks[cask.token()] = cask
         else:
@@ -447,7 +450,7 @@ Download the or clone the repository from https://github.com/google/fonts, then 
              urllib.request.urlopen(cask.homepage())
           except urllib.request.URLError as e:
             if e.code == 404:
-              cask.homepage_override = cask.meta.source.repository_url
+              cask.homepage_override = cask.meta.source.repository_url or cask.folder_url()
 
           # Only new casks get a generated `desc`: existing ones keep theirs as maintainers left it.
           cask.desc = font_description(cask.meta, styles.get(cask.font_name()), script_names)
