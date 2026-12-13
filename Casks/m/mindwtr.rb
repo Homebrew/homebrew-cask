@@ -9,6 +9,8 @@ cask "mindwtr" do
          x86_64_linux: "f5a47fd9b9229c1f67821d0ecdc8927ebfd6e7d3eccdace2c0c29e7b70339ace"
 
   on_macos do
+    depends_on macos: :monterey
+
     app "Mindwtr.app"
 
     zap trash: [
