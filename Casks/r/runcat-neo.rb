@@ -1,6 +1,6 @@
 cask "runcat-neo" do
-  version "1.2.0"
-  sha256 "973e83da94d37772e44a43876cd1e1f3e7f86d14e3c2e479ad589d3ffdce4b89"
+  version "1.3.0"
+  sha256 "762c9d5aa349762782a50d96c495b48041029deff441c50cce29021211a8a033"
 
   url "https://github.com/runcat-dev/RunCatNeo/releases/download/#{version}/RunCatNeo_#{version}.dmg"
   name "RunCat Neo"
