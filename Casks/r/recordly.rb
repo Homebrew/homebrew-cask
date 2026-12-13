@@ -16,7 +16,9 @@ cask "recordly" do
     uninstall quit: "dev.recordly.app"
 
     zap trash: [
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/dev.recordly.app.sfl*",
       "~/Library/Application Support/Recordly",
+      "~/Library/Logs/Recordly",
       "~/Library/Preferences/dev.recordly.app.plist",
       "~/Library/Saved Application State/dev.recordly.app.savedState",
     ]
