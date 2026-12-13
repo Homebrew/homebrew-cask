@@ -8,7 +8,7 @@ cask "clash-verge-rev" do
   url "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v#{version}/Clash.Verge_#{version}_#{arch}.dmg"
   name "Clash Verge Rev"
   desc "Continuation of Clash Verge - A Clash Meta GUI based on Tauri"
-  homepage "https://clash-verge-rev.github.io/"
+  homepage "https://www.clashverge.dev/"
 
   livecheck do
     url :url
