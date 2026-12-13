@@ -7,7 +7,7 @@ cask "font-google-sans-lao-loopless" do
       only_path: "ofl/googlesanslaoloopless"
   name "Google Sans Lao Loopless"
   desc "Sans serif typeface for Lao and Latin"
-  homepage ""
+  homepage "https://github.com/google/fonts/tree/main/ofl/googlesanslaoloopless"
 
   font "GoogleSansLaoLoopless-Italic[opsz,wght].ttf"
   font "GoogleSansLaoLoopless[opsz,wght].ttf"
