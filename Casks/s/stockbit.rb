@@ -1,6 +1,6 @@
 cask "stockbit" do
-  version "2.12.0"
-  sha256 "0a5d91060dace82ad8ebaa6979130d70daa355cd13f888cbe449d74382ae4cb1"
+  version "2.13.0"
+  sha256 "4c4f75489232e3702665acf99ef45cef1186e7daf09c7cd05eeb32b69a92174b"
 
   url "https://sda-release-v2.stockbit.com/release/#{version}/macos/Stockbit.dmg",
       user_agent: :browser
