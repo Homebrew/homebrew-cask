@@ -15,15 +15,17 @@ cask "rclone-ui" do
 
     app "Rclone UI.app"
 
-    uninstall quit: "com.rclone.ui"
+    uninstall launchctl: "org.rclone.ui",
+              quit:      "org.rclone.ui"
 
     zap trash: [
       "~/Library/Application Support/*.rclone.ui",
       "~/Library/Caches/*.rclone.ui",
-      "~/Library/HTTPStorages/com.rclone.ui.binarycookies",
-      "~/Library/Logs/com.rclone.ui",
-      "~/Library/Preferences/com.rclone.ui.plist",
-      "~/Library/Saved Application State/com.rclone.ui.savedState",
+      "~/Library/HTTPStorages/*.rclone.ui.binarycookies",
+      "~/Library/LaunchAgents/org.rclone.ui.plist",
+      "~/Library/Logs/*.rclone.ui",
+      "~/Library/Preferences/*.rclone.ui.plist",
+      "~/Library/Saved Application State/*.rclone.ui.savedState",
       "~/Library/WebKit/*.rclone.ui",
     ]
   end
@@ -31,9 +33,11 @@ cask "rclone-ui" do
     app_image "Rclone-UI-linux-#{arch}.AppImage", target: "Rclone UI.AppImage"
 
     zap trash: [
-      "~/.cache/com.rclone.ui",
-      "~/.config/com.rclone.ui",
-      "~/.local/share/com.rclone.ui",
+      "~/.cache/*.rclone.ui",
+      "~/.config/*.rclone.ui",
+      "~/.config/autostart/org.rclone.ui.desktop",
+      "~/.local/share/*.rclone.ui",
+      "~/.local/share/applications/org.rclone.ui-handler.desktop",
     ]
   end
 
