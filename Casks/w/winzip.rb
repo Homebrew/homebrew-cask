@@ -14,15 +14,16 @@ cask "winzip" do
       major_version = page[regex, 1]
       next if major_version.blank?
 
-      cask = CaskLoader.load(__FILE__)
       download_url = "https://download.winzip.com/winzipmacedition#{major_version}.dmg"
-      Homebrew::Livecheck::Strategy::ExtractPlist.find_versions(cask:, url: download_url)[:matches].values
+      strategy_matches(:extract_plist, url: download_url).values
     end
   end
 
   depends_on :macos
 
   app "WinZip.app"
+
+  uninstall quit: "com.winzip.WinZip-Mac"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.winzip.winzip-mac.sfl*",

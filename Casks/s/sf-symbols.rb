@@ -48,9 +48,8 @@ cask "sf-symbols" do
         major_version = page[regex, 1]
         next if major_version.blank?
 
-        cask = CaskLoader.load(__FILE__)
         download_url = "https://devimages-cdn.apple.com/design/resources/download/SF-Symbols-#{major_version}.dmg"
-        Homebrew::Livecheck::Strategy::ExtractPlist.find_versions(cask:, url: download_url)[:matches].values
+        strategy_matches(:extract_plist, url: download_url).values
       end
     end
 
