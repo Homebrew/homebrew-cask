@@ -1,6 +1,6 @@
 cask "hol-guard" do
-  version "3.0.154"
-  sha256 "9e434db97871a61a7262c8a6ff553d89e1276d0149ce4962b680a83192fa93cf"
+  version "3.0.155"
+  sha256 "849773d4494f33519cf519f1257e6e28e602d6b76eb8e1ed3f27543597df73f8"
 
   url "https://hol.org/api/guard/desktop/download?platform=macos&version=#{version}",
       user_agent: :browser
