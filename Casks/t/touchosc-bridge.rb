@@ -1,6 +1,6 @@
 cask "touchosc-bridge" do
-  version "1.7.3.152"
-  sha256 "fcc6d30e0c2fff5031c6ca8fa731fff832e0f0bb39e370c961b35d0d291c725a"
+  version "1.8.0.154"
+  sha256 "2bb832f3653f9b56e9ad3c654c462f5bcd7c77023648a3e40f4e6ad35fb5711a"
 
   url "https://hexler.net/pub/touchosc/touchosc-bridge-#{version}-macos.dmg"
   name "TouchOSC Bridge"
