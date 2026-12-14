@@ -1,6 +1,6 @@
 cask "virtualdj" do
-  version "2026,9746,C02395E7"
-  sha256 "3c7eeb996ee6806f53f77c25de420a3f4ccbe5fecf379e006bb3d743ea177979"
+  version "2026,9811,7A2A3700"
+  sha256 "185f1308925eda89697a2f6e03a2f5749be8f6f8da6bd75f9c39b7e29e4e83d2"
 
   url "https://download.virtualdj.com/b#{version.csv.second}/#{version.csv.third}/install_virtualdj_#{version.csv.first}_b#{version.csv.second}_mac.pkg"
   name "VirtualDJ"
