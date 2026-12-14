@@ -9,6 +9,8 @@ cask "font-nordwand-mono" do
 
   font "NordwandMono-Bold.ttf"
   font "NordwandMono-BoldItalic.ttf"
+  font "NordwandMono-Book.ttf"
+  font "NordwandMono-BookItalic.ttf"
   font "NordwandMono-ExtraLight.ttf"
   font "NordwandMono-ExtraLightItalic.ttf"
   font "NordwandMono-Italic.ttf"
@@ -17,6 +19,8 @@ cask "font-nordwand-mono" do
   font "NordwandMono-Medium.ttf"
   font "NordwandMono-MediumItalic.ttf"
   font "NordwandMono-Regular.ttf"
+  font "NordwandMono-Retina.ttf"
+  font "NordwandMono-RetinaItalic.ttf"
   font "NordwandMono-SemiBold.ttf"
   font "NordwandMono-SemiBoldItalic.ttf"
   font "NordwandMono-Thin.ttf"
