@@ -1,6 +1,6 @@
 cask "pdf-expert@beta" do
-  version "3.13.6,1187"
-  sha256 "1e3f14f1d62d0e508d35acebfec9b0e8cf5a176fd2b8caf3da911d80441f3c20"
+  version "3.13.7,1189"
+  sha256 "4631ae71da7478fba3157e976b03799b1a772017dd85cc359168c9b4917c6a49"
 
   url "https://downloads.pdfexpert.com/pem#{version.major}/versions/#{version.csv.second}/PDFExpert.zip"
   name "PDF Expert"
