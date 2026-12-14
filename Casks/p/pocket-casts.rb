@@ -1,6 +1,6 @@
 cask "pocket-casts" do
-  version "2.4.6"
-  sha256 "4e8290a96ab233c8dacde5807d6a792efa18fc2d58d4eae33e9b8dc2d8d98068"
+  version "2.4.7"
+  sha256 "51a3b15f7a695c3ea653b20b69620f0cd18c1ea8342cc2a8d92cabcfc3f32f52"
 
   url "https://cdn.a8c-ci.services/pocket-casts-desktop/pocket-casts-desktop-darwin-universal-v#{version}.dmg"
   name "Pocket Casts"
