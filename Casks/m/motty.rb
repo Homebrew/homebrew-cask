@@ -1,9 +1,9 @@
 cask "motty" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.78"
-  sha256 arm:   "b7d49281cb926f906aed4ad7512f6c826f24e755d3255cae08e177eaac06ff35",
-         intel: "394598a90c08a17755121a0e715b53c54cacd4fda7204c7cfe3de7b663ea3266"
+  version "0.4.79"
+  sha256 arm:   "cebff2e91bf2d0da4dbf46d299bcf85f4dc4db4c8c133160c79a51c045aad0ed",
+         intel: "9de0a7fcd07abfb488dd7bb8618915cefc246e91a44f108613f7ef68b19618eb"
 
   url "https://github.com/t8y2/motty/releases/download/v#{version}/motty-#{version}-darwin-#{arch}.dmg"
   name "Motty"
