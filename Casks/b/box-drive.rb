@@ -1,6 +1,6 @@
 cask "box-drive" do
-  version "2.56.271"
-  sha256 "d4223d66bbcbb367d35ce43e4f27dc0ba2669364482b1f73f7296c8c93df7247"
+  version "2.56.281"
+  sha256 "dc8736c7d31ec7a0c699c3312708a0b1355452c1afaf6ec35b87399312001632"
 
   url "https://e3.boxcdn.net/desktop/releases/mac/BoxDrive-#{version}.pkg"
   name "Box Drive"
