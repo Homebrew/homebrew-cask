@@ -1,6 +1,6 @@
 cask "douyin" do
-  version "8.8.0,7044145585217083655,540056698"
-  sha256 "f73361a50066704a64f0839b330c208ce1e89dfd8719336cbaf1f47422d6d816"
+  version "8.8.1,7044145585217083655,593955887"
+  sha256 "08d553aba402bf667a35a2c712734cb800adafcaf94f846bc036b1b017f4e5f1"
 
   url "https://www.douyin.com/download/pc/obj/douyin-pc-web//douyin-pc-client/#{version.csv.second}/releases/#{version.csv.third}/#{version.csv.first}/darwin-universal/douyin-v#{version.csv.first}-darwin-universal.dmg"
   name "Douyin"
