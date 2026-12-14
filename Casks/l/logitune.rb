@@ -1,5 +1,5 @@
 cask "logitune" do
-  version "3.14.72"
+  version "3.15.96"
   sha256 :no_check
 
   url "https://software.vc.logitech.com/downloads/tune/LogiTuneInstaller.dmg"
@@ -8,16 +8,8 @@ cask "logitune" do
   homepage "https://www.logitech.com/en-us/video-collaboration/software/logi-tune-software.html"
 
   livecheck do
-    url "https://support.logi.com/api/v2/help_center/en-us/articles.json?label_names=webcontent=productdownload,websoftware=ef17cf4f-8e0b-11e9-9708-775e53090089"
-    regex(/Software[\s-]Version:.*?v?(\d+(?:\.\d+)+)/i)
-    strategy :json do |json, regex|
-      json["articles"]&.map do |item|
-        match = item["body"]&.match(regex)
-        next if match.blank?
-
-        match[1]
-      end
-    end
+    url :url
+    strategy :extract_plist
   end
 
   auto_updates true
