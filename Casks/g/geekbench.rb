@@ -1,6 +1,6 @@
 cask "geekbench" do
-  version "7.0.0"
-  sha256 "68e8e3821aa65f1b5d7e3b3e307c9f002c0f1efc02b3e62b96244a9e54bf1933"
+  version "7.1.1"
+  sha256 "045184789aa5850b271b184bf429b8ad413b3c98c2e43f28adea3c95c737d759"
 
   url "https://cdn.geekbench.com/Geekbench-#{version}-Mac.zip"
   name "Geekbench"
