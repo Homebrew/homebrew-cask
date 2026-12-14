@@ -1,10 +1,10 @@
 cask "bitbox" do
   url_end = on_system_conditional macos: "macOS.dmg", linux: "x86_64.AppImage"
 
-  version "4.53.0"
-  sha256 arm:          "add5933b807fde91b6d7a8c24f9cc7f176e5e64d8b4826b55715c9a26156443b",
-         intel:        "add5933b807fde91b6d7a8c24f9cc7f176e5e64d8b4826b55715c9a26156443b",
-         x86_64_linux: "a2bebc2584eff6f2a0454950b51150bc41ce3526f3a5fd5cc9475518bca961c1"
+  version "4.53.2"
+  sha256 arm:          "356fe145aa9aadd4d7c20aad7a3c92448f45dbe9f31288cdd3afd09ac68249b6",
+         intel:        "356fe145aa9aadd4d7c20aad7a3c92448f45dbe9f31288cdd3afd09ac68249b6",
+         x86_64_linux: "c27c6ac9255ee519c84f130aa988b759a815e9e93c0b9ed94e59d599ea4e8d86"
 
   on_macos do
     depends_on macos: :monterey
