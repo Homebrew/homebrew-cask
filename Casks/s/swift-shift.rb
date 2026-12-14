@@ -1,6 +1,6 @@
 cask "swift-shift" do
-  version "1.6.1"
-  sha256 "c1ae2083b8e2299339027fc4d5c5e3d8eed7aeb2572c64a4124ba6d756bedf27"
+  version "1.6.2"
+  sha256 "b4e0216d4276e39e79a877639f668bdf48d3d4e6b5cd89fe67ffec52297ee2c5"
 
   url "https://github.com/pablopunk/SwiftShift/releases/download/#{version}/SwiftShift.zip"
   name "Swift Shift"
