@@ -1,6 +1,6 @@
 cask "wallpapermachine" do
-  version "1.20.0"
-  sha256 "f53167fdbb6ae9f75903f220c554a12b4079c04bec9d17e6c2af7fd3060e46b0"
+  version "1.21.0"
+  sha256 "e810da7ea73506fe6cbee5e8d2977715565524a5db67d46df85beb0df0d0cf50"
 
   url "https://github.com/MMFoundation/WallpaperMachine/releases/download/v#{version}/WallpaperMachine-#{version}-arm64.dmg"
   name "WallpaperMachine"
