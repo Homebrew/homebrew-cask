@@ -1,6 +1,6 @@
 cask "superhuman-docs" do
-  version "1.0.31"
-  sha256 "63a5722a4402bd01de5dd256a5a84fa907d036e600b72957a8f0596ac1ad3ffe"
+  version "1.0.35"
+  sha256 "019ee1a94e3e0b62fb9e6cd58863f028931922ef376cbb1389d92467f8b4228e"
 
   url "https://docs-desktop.superhuman.com/releases/Superhuman-Docs-#{version}-universal.dmg"
   name "Superhuman Docs"
@@ -13,7 +13,7 @@ cask "superhuman-docs" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Superhuman Docs.app"
 
