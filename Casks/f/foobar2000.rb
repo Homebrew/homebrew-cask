@@ -1,7 +1,7 @@
 cask "foobar2000" do
   # NOTE: "2000" is not a version number, but an intrinsic part of the product name
-  version "2.26.3"
-  sha256 "f35864f94f4e90a656ee94b4331eb84cf94b724c165fd591bc5a822cd7998b35"
+  version "2.26.4"
+  sha256 "124857a2062bffaf6ec9d0b764298439e30c7dc177360fd6d1bd92944abea447"
 
   url "https://www.foobar2000.org/files/foobar2000-v#{version}.dmg"
   name "foobar2000"
