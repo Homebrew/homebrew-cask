@@ -1,6 +1,6 @@
 cask "pixpin" do
-  version "3.6.7.0"
-  sha256 "0a275367c1a48810ed8d41d97ad32cbfb872b0ebe3a607a37f14ecea43e7a567"
+  version "3.7.4.5"
+  sha256 "e28e8a2f8764a231f0c857f1a3b8a1056b687630cf65181c164daa93b2aaf879"
 
   url "https://down.pixpin.cn/PixPin_mac_#{version}_uni.dmg"
   name "PixPin"
