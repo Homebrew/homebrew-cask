@@ -1,5 +1,5 @@
 cask "roon" do
-  version "2.75"
+  version "2.76"
   sha256 :no_check
 
   url "https://download.roonlabs.net/builds/Roon.dmg"
