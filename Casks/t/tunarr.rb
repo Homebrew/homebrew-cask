@@ -1,9 +1,9 @@
 cask "tunarr" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026.11.3"
-  sha256 arm:   "2daf1948cd349a9302ae4f35c5b434cf410daacfff8b1a932292ecdb9474adb0",
-         intel: "89a525948a4bdd640af77e26e75df629e70d44f857ebb99ffdcefff120936285"
+  version "2026.12.0"
+  sha256 arm:   "1181b798d0659c1f1e1a18a751a76fabfd759a6fd61d54c3336c10d2709a5452",
+         intel: "b6ac3005aaf67087783a10f45d1397df16b0925adc2fb70e8590350eb9d5cc40"
 
   url "https://github.com/chrisbenincasa/tunarr/releases/download/v#{version}/Tunarr-v#{version}-macos-#{arch}.dmg"
   name "tunarr"
