@@ -2,10 +2,10 @@ cask "devin-cli" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux"
 
-  version "3000.17.16"
-  sha256 arm:          "0aba8924136a5c7ed5eb88b7ea8961e10433061a4e8b4aa6bf8cf9dba2caa54f",
-         intel:        "dd48025245de332a6b41798ce92229fa1ac19c788286f10ab77f6d1c48b24c35",
-         x86_64_linux: "5cba0c2d804949ef864fc6933efd61fddfd0b413fbc4d66e8c9a966895f6b9f1"
+  version "3000.17.20"
+  sha256 arm:          "3d3d5e31f123eaa31f856cd4eeefa4ebf924642ccc58ad199ba2dc39d8337bce",
+         intel:        "763534d55761bf8b6587f38acb21fca0dcbd4029c950d2af428d7229b05fb811",
+         x86_64_linux: "a78743a1469192f4d747a6bda4b20781b86d1c7820a4f85012eccb0e11edec18"
 
   on_linux do
     depends_on arch: :x86_64
