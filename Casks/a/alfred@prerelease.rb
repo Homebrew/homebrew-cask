@@ -1,6 +1,6 @@
 cask "alfred@prerelease" do
-  version "6.0.6,3247"
-  sha256 "46d1845e6fb97201ed9b5dbfff2c7f77dbeed975ba11ab49e07fe493401d153e"
+  version "6.0.7,3248"
+  sha256 "2dae18c0a822424b01cdbe48cfd9e78277eb67f348f71c5de834946cd19ef46b"
 
   url "https://cachefly.alfredapp.com/Alfred_#{version.csv.first}_#{version.csv.second}.tar.xz"
   name "Alfred"
