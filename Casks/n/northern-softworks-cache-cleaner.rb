@@ -1,5 +1,5 @@
 cask "northern-softworks-cache-cleaner" do
-  version "27.2"
+  version "27.3"
   sha256 :no_check
 
   # Homepage, livecheck regex, and app change with major macOS releases
