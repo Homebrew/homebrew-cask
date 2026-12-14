@@ -1,6 +1,6 @@
 cask "luna-display" do
-  version "5.3.9,5015"
-  sha256 "49b09e879ad47b8553f63d90cc16d5d2d1403fbba65d53813665ccfa0098c69d"
+  version "5.3.10,5049"
+  sha256 "369ee92c1234c275035d2fd6b96e648bb4c156f86563621c165f2056fa8bd27e"
 
   url "https://downloads.astropad.com/luna/mac/LunaDisplay-#{version.csv.first}.#{version.csv.second}.dmg"
   name "Luna Display"
