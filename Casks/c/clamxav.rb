@@ -1,6 +1,6 @@
 cask "clamxav" do
-  version "3.11.1,11930"
-  sha256 "7131aaf936b7445b4887c47906c8ee8938d823a6ac9f024c5f42b0085430502a"
+  version "3.12,11978"
+  sha256 "8a35b1ac2043d655f1f0342dc3548e2e083b5fda794726a3d0ac14186b9ed14b"
 
   url "https://cdn.clamxav.com/ClamXAVdownloads/ClamXAV_#{version.csv.first}_#{version.csv.second}_Installer.pkg"
   name "ClamXAV"
