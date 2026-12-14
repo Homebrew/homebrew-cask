@@ -1,6 +1,6 @@
 cask "writer" do
-  version "0.8.0"
-  sha256 "b651ddd976417404a85afd24684078d98c6551078691cfbafd2eee3373f37300"
+  version "0.9.0"
+  sha256 "32742c05a16006273d8456b8d5d636a86a4c6b611bac063c893c1cb89b3da64c"
 
   url "https://github.com/joelbqz/writer-computer/releases/download/v#{version}/Writer_#{version}_aarch64.dmg"
   name "Writer"
