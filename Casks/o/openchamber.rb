@@ -3,11 +3,11 @@ cask "openchamber" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.10.0"
-  sha256 arm:          "37354708007d21e1bf8a1ec8ddeb75a93be93f50505590d65f2883a308d0b0c6",
-         intel:        "e138ace0c619e1d52ddd3ecc00e9f3605c48a1831a5541c956d935876773bfe9",
-         arm64_linux:  "a892a25e06de2623c2c709ea61ed3a8f8399c01f4ac14700e24761fee184999d",
-         x86_64_linux: "aa50cd2735a4180371c6cafcc20acdc1d152a848be3ec0a3f720f68ea7bc8bc2"
+  version "2.10.1"
+  sha256 arm:          "0f01745a4a0c24faee23dfbff23e375a949309e192308e3b8541ccc5722efbd9",
+         intel:        "1f76816e7efc0a5cf4fd69ebfd55a6080ee63ddcd283b09e7b94ce8bf2e7d19a",
+         arm64_linux:  "3f6b1ffc0796f3cc9a9346fa5e12998eea2988d9fead01329cacb8c63f83645b",
+         x86_64_linux: "d73553431f148c9cda47f3e5164ac0e64cbd3eff3a852efdf9cf4acb0407711e"
 
   on_macos do
     depends_on macos: :ventura
