@@ -1,9 +1,9 @@
 cask "devtools" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.12.0"
-  sha256 arm:   "8a88a42ce16563157c38704c65607325e998de9ef469af98d16f00a575a80075",
-         intel: "244a978ddc39303331c738fd418d52bf1b74c980bf191435395ba13b82311e70"
+  version "2.13.0"
+  sha256 arm:   "347f50c241b5bb1e5c7bd13348005f651ecebe4b3c9cbf97970901d68da87f7a",
+         intel: "e84b2d19c9a9c4fe9e483182a43da0b5e156046cfdf25f48913a865782b0482a"
 
   url "https://github.com/me-shaon/devtools/releases/download/v#{version}/DevToolsApp-macos-#{arch}.dmg"
   name "DevTools"
