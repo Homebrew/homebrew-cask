@@ -1,6 +1,6 @@
 cask "deepseek-harness" do
-  version "0.3.0-rc.1"
-  sha256 "e60cc97c9bf6499ac630c98e50a96b4440e9fa6096dbf36e4198a34376d2cd43"
+  version "0.3.0-rc.2"
+  sha256 "d774c0f3ca10023d71c5d68071374a72dd675889760251b13b645a27d77da30d"
 
   url "https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-#{version}-mac-arm64.zip"
   name "DeepSeek Harness"
