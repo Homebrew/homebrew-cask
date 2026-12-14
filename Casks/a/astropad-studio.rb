@@ -1,6 +1,6 @@
 cask "astropad-studio" do
-  version "5.5.3,5019"
-  sha256 "55d0b89f15ea8efe827adfd7b7d2abb5212a733c0f584c26074c941671b6569d"
+  version "5.5.4,5046"
+  sha256 "32d16f24eae8d49fc82a70874f7cf36a2e2d10e2e71a49166311b075f9e95cab"
 
   url "https://downloads.astropad.com/studio/mac/AstropadStudio-#{version.csv.first}.#{version.csv.second}.dmg"
   name "Astropad Studio"
