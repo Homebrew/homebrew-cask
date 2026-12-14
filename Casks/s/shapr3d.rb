@@ -1,6 +1,6 @@
 cask "shapr3d" do
-  version "26.230.0.12636"
-  sha256 "812dfab4877733afcd758d8897613c23932b1ad66dedd3b376b0362ca093c2dc"
+  version "26.231.0.12704"
+  sha256 "931c46b49ee68ddf70cb84473153df68f7a5cedc7bca0bdb887fc4274b8da346"
 
   url "https://download.shapr3d.com/mac/Shapr3D-#{version}.dmg"
   name "Shapr3D"
