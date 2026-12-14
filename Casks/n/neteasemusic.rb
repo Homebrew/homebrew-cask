@@ -1,6 +1,6 @@
 cask "neteasemusic" do
-  version "3.1.14,3459"
-  sha256 "44f49fdd04806d48c9291bbc036b656459ccd6846eb25fc273ca3ae817581f5d"
+  version "3.1.15,3480"
+  sha256 "4ae21f682fb5fb2cd4817675c9edc1960b239a466fc82bc74266e13c17a83c83"
 
   url "https://d1.music.126.net/dmusic/NeteaseCloudMusic_Music_official_#{version.csv.join(".")}.dmg",
       user_agent: :fake
