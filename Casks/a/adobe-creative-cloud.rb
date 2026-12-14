@@ -1,9 +1,9 @@
 cask "adobe-creative-cloud" do
   arch arm: "macarm64", intel: "osx10"
 
-  version "6.11.0.478.6"
-  sha256 arm:   "724c1e76ff4886cb135988d1bf46d28bf33e784840e9b160b3c6932cac62c541",
-         intel: "addca3ba7819bb0fdbe1394b8d0ff6a2614e599ded91a3ba5839672c996ec750"
+  version "6.11.1.1.9"
+  sha256 arm:   "b863dd8bedf952e8bea7b4dbf7c8414aa81e8c5dfe17d154e0fec97f17af2280",
+         intel: "8c54a98f3d03c8fcd76c16b0a61c3c845a0c604ef0100d5a46da628fff229386"
 
   # If url breaks you can find the latest static urls - https://helpx.adobe.com/download-install/kb/creative-cloud-desktop-app-download.html
   build_number = version.split(".")[3..4].join(".")
