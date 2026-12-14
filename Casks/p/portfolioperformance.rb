@@ -1,9 +1,9 @@
 cask "portfolioperformance" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.90.0"
-  sha256 arm:   "57fcb2c1e6223f2ef38372d51f9e5a42e745f970a395bcd28b68701d66e67e7a",
-         intel: "410056fb500c139117d26d0a3984ee6a0e0a97391ca58fb01414a69e23b09c28"
+  version "0.91.0"
+  sha256 arm:   "aecb57fc0d033fd09ad20b35fc4c4c4205c86339b70ec86ed8fea27d0034f347",
+         intel: "1968bc734e460c8e26a8376c8e2551ed08d5b700de5c4e9083dd020da5fa777c"
 
   url "https://github.com/buchen/portfolio/releases/download/#{version}/PortfolioPerformance-#{version}-#{arch}.dmg"
   name "Portfolio Performance"
