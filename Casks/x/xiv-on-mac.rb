@@ -1,6 +1,6 @@
 cask "xiv-on-mac" do
-  version "5.7"
-  sha256 "26efe2c3febde970277f115e6912bc79271e058c8929b0a4137b67f24065c0e4"
+  version "5.7.1"
+  sha256 "98533167b9208bdfcd49af3a3a73672c4c60cc545d24af32f9abe9a1945afc40"
 
   url "https://softwareupdate.xivmac.com/sites/default/files/update_data/XIV%20on%20Mac#{version}.tar.xz"
   name "XIV on Mac"
