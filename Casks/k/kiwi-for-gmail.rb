@@ -1,6 +1,6 @@
 cask "kiwi-for-gmail" do
-  version "5.0.2"
-  sha256 "4d4ee4bf87a49051eefc076f3a31b1cd17073627ddcc65102240c91915d3a7d8"
+  version "5.0.3"
+  sha256 "57cdedb31591f691245c20ab7202515c2d208dae09fd5799de47a769ae606a13"
 
   url "https://downloads.kiwiforgmail.com/kiwi/release/consumer/Kiwi%20for%20Gmail-#{version}-universal-mac.zip"
   name "Kiwi for Gmail"
