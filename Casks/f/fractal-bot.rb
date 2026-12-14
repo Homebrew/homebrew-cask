@@ -1,6 +1,6 @@
 cask "fractal-bot" do
-  version "3.01.00"
-  sha256 "de9ec7a5dbf314310531bef7b7fd6d8b59b41cdcf33e7982054ae85ff664a099"
+  version "3.01.01"
+  sha256 "eee718f1f25fcf28110f2c5acc2952dfc2308d02919f2d563b7ebe00a3bea4bb"
 
   url "https://www.fractalaudio.com/downloads/fractal-bot/Fractal-Bot-Mac-v#{version.tr(".", "p")}.dmg"
   name "Fractal Bot"
