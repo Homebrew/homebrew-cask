@@ -1,6 +1,6 @@
 cask "biscotti" do
-  version "1.0.0"
-  sha256 "a519a352c612f6461cd5b68d4b296fdd17e0c94277b048c675cd23f6f2466fc7"
+  version "1.2.0"
+  sha256 "e943d744b9b29f3c3656b9676823dee92fa40a59f1dcd5e6c47c3fa4b931a5e0"
 
   url "https://github.com/scosman/Biscotti/releases/download/v#{version}/Biscotti.dmg"
   name "Biscotti"
