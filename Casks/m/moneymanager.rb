@@ -1,6 +1,6 @@
 cask "moneymanager" do
-  version "1.9.2"
-  sha256 "3967a5f83379175f43557a795830fb5aba63cc925dcaddc8b91c77cb0e8a5d6b"
+  version "1.9.3"
+  sha256 "626db287d212f81ad5890e3d2451c793cb943300e271d4f4e164527c2fc9479b"
 
   url "https://download.realbyteapps.com/MoneyManager-#{version}-universal.dmg"
   name "MoneyManager"
@@ -13,7 +13,7 @@ cask "moneymanager" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "MoneyManager.app"
 
