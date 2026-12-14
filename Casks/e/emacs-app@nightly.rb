@@ -1,8 +1,8 @@
 cask "emacs-app@nightly" do
   arch arm: "arm64-11", intel: "x86_64-11"
 
-  version "2026-12-13_00-09-19,ab5082fa325372b27f19c04536fd719b2fc3ed25"
-  sha256 "6b2c32ae0cf1f0c5137b24fab6a704ea5e1b80a4b4015fe02421dc70616a3542"
+  version "2026-12-14_00-09-17,8539588b0d8ae80831b7513bb3d27a3af476a8b6"
+  sha256 "bd113288a309db2c3ba621e245526cee31c524b0a48ad1c6c60123f647ade734"
 
   url "https://emacsformacosx.com/emacs-builds/Emacs-#{version.csv.first}-#{version.csv.second}-universal.dmg"
   name "Emacs"
