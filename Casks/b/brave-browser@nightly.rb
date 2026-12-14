@@ -2,11 +2,11 @@ cask "brave-browser@nightly" do
   arch arm: "arm64", intel: "x64"
   folder = on_arch_conditional arm: "nightly-arm64", intel: "nightly"
 
-  sha256 arm:   "142d5447f566243306bff4e3ba515bbba5b86972e70e6eaa06b915d3bf648b1f",
+  sha256 arm:   "bbeb9273c1f0f0a23f9d89829866d2914db5ea525858ebaefc857821ee0fff96",
          intel: "fef67ae84c482cdfbebbc706fd94483399fedbfc5114e6cb2cd6080d509072ee"
 
   on_arm do
-    version "1.103.31.0,203.31"
+    version "1.103.36.0,203.36"
   end
   on_intel do
     version "1.103.35.0,203.35"
