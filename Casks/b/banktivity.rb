@@ -1,6 +1,6 @@
 cask "banktivity" do
-  version "10.2.2,440"
-  sha256 "037519753669985e36e371ed4802c0fea734b9117d659d22cb3b4bbf03c6a19b"
+  version "10.3.0,447"
+  sha256 "8dedef3b9ec14abb35dde3397eb5d76477f4218ac554136be53f60b615a57b3a"
 
   url "https://www.iggsoft.com/banktivity/Banktivity#{version.csv.first}-#{version.csv.second}.dmg"
   name "Banktivity"
