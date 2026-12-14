@@ -14,6 +14,7 @@ cask "mymonero" do
   app "MyMonero.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.mymonero.mymonero-desktop.sfl*",
     "~/Library/Application Support/MyMonero",
     "~/Library/Logs/MyMonero",
     "~/Library/Preferences/com.mymonero.mymonero-desktop.plist",
