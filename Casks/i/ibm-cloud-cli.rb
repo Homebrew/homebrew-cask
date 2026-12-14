@@ -1,9 +1,9 @@
 cask "ibm-cloud-cli" do
   arch arm: "_arm64"
 
-  version "2.49.0"
-  sha256 arm:   "bceb012532df91490c8b89628b8d54a5b44a08f12293fd064d6ede3a231611b6",
-         intel: "53f62815c506f5db9be973cbfb093933d038d880951c33ec5fc1bc6a8ab70e89"
+  version "2.50.0"
+  sha256 arm:   "0a616fd6ae74707a6ffb9f2c920cc1bbe8dedebfd422986db5e9927b7d015ee0",
+         intel: "d2885f5974aff211b08e1d69c42acedadbe4837fe432e1e9b99cabfd6054aae2"
 
   url "https://download.clis.cloud.ibm.com/ibm-cloud-cli-dn/#{version}/IBM_Cloud_CLI_#{version}#{arch}.pkg"
   name "IBM Cloud CLI"
