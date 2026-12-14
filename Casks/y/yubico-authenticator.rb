@@ -1,6 +1,6 @@
 cask "yubico-authenticator" do
-  version "7.5.0"
-  sha256 "551fdf19e17a7848ad45837b90896327c7fd0449d569e781db8627fc06a1540b"
+  version "7.5.2"
+  sha256 "004f3109c618be8ed667f7006354b3cdaec3772e7970d27abf7bfd7453a8a24e"
 
   url "https://developers.yubico.com/yubioath-flutter/Releases/yubico-authenticator-#{version}-macos.dmg"
   name "Yubico Authenticator"
