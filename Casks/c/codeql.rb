@@ -2,11 +2,11 @@ cask "codeql" do
   arch arm: on_system_conditional(macos: "64", linux: "-arm64"), intel: "64"
   os macos: "osx", linux: "linux"
 
-  version "2.27.6"
-  sha256 arm:          "ded9d52294b4ba4f89e6d1e83053bb94d07c50c9bdea9841ec9897e5fa2ffbc9",
-         intel:        "ded9d52294b4ba4f89e6d1e83053bb94d07c50c9bdea9841ec9897e5fa2ffbc9",
-         arm64_linux:  "43a11308c1821029d748db1289627c789b84c86469e6d38dd4d1643015220c9a",
-         x86_64_linux: "6c79af6d18c48f23a05fc11810f35061a70134b9e143dd40d8e563703af1525a"
+  version "2.27.7"
+  sha256 arm:          "855d710fe2e199b9361778e758b9db3e14c2e132ecb3786f94fc1163af2f45df",
+         intel:        "855d710fe2e199b9361778e758b9db3e14c2e132ecb3786f94fc1163af2f45df",
+         arm64_linux:  "124892b1434a922e32f47af6a96307bf2d7d1a65cc4bc8e2e0bc832ea01b70a4",
+         x86_64_linux: "f325d37889af1cc74222b40cf6e2fd4c399dde5b93783ddda8c268165823901f"
 
   url "https://github.com/github/codeql-cli-binaries/releases/download/v#{version}/codeql-#{os}#{arch}.zip"
   name "CodeQL"
