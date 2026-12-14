@@ -1,9 +1,9 @@
 cask "cra" do
   arch intel: "-Intel"
 
-  version "0.1.70"
-  sha256 arm:   "688ab5f89ee6780483aaef42527e9c4d271f19b05daf7e5648ec7989539c1f2a",
-         intel: "ed42cbfa7a6728a97b093c06cb89c778a3730b735b7607ddd25cbd1d6bfb544d"
+  version "0.1.71"
+  sha256 arm:   "6bcacef42774267274a4aa5cb087912e92e17d08892bfbec9bf44eb5075e519f",
+         intel: "1bbe5c4bb9b6ced5e314701568ff40e970883e3c2b52c988e15c05202560fb26"
 
   url "https://github.com/VictorKildahl/cra/releases/download/v#{version}/Cra#{arch}.dmg"
   name "Cra"
