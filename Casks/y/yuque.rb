@@ -1,6 +1,6 @@
 cask "yuque" do
-  version "4.2.1.1333,BJ573111a41a6d47e0a380a8cac832ae49"
-  sha256 "671d849c158cd3e893d52d992b6cc855f3bd25f43caa73e776723c694c23a7b1"
+  version "4.2.7,BJbfb8f24bf8a0470e9b2f8e3bbed87d47"
+  sha256 "e213dcc1306b175d839c2ff1b8663339afe48ef9271317b62f7d8eedcdc22245"
 
   url "https://app.nlark.com/yuque-desktop/#{version.csv.first}/#{version.csv.second}/Yuque-#{version.csv.first}.dmg"
   name "Yuque"
