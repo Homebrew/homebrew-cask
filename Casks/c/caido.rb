@@ -1,9 +1,9 @@
 cask "caido" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.60.0"
-  sha256 arm:   "33581483d0aea23afcc4d937f72e8ad361dc800edb5dff39f0088385b7112453",
-         intel: "9482209d341071df79065de2723e4f13164553dce5c1b390f289c80bcae9d721"
+  version "0.60.1"
+  sha256 arm:   "f3a9d66c0beb6098eebd8c5dba5175388804fb745699f43527fc17f9f21ccd31",
+         intel: "d2127b29b5c2c0b663891b03705b5353b90b5774da75ccdfa1bb647323e31710"
 
   url "https://caido.download/releases/v#{version}/caido-desktop-v#{version}-mac-#{arch}.dmg"
   name "Caido"
