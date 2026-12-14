@@ -14,8 +14,7 @@ cask "dawn" do
   livecheck do
     url "https://cdn.dawn.gg/launcher/site/manifest.json"
     strategy :json do |json|
-      platforms = json["installers"]&.map { |installer| installer["platform"] } || []
-      next unless (["mac-aarch64", "mac-amd64"] - platforms).empty?
+      next unless json["installers"]&.any? { |installer| installer["platform"] == "mac-#{arch}" }
 
       json["version"]
     end
@@ -24,18 +23,17 @@ cask "dawn" do
   auto_updates true
   depends_on macos: :monterey
 
-  # The launcher updates itself in place, so the app must keep this exact name
   app "Dawn (Feather).app"
 
   uninstall launchctl: "gg.dawn.launcher.login",
             quit:      "gg.dawn.launcher",
             pkgutil:   "gg.dawn.launcher.pkg"
 
-  # Leaves ~/.dawn alone - it holds your Minecraft worlds and profiles
   zap trash: [
-    "/Applications/.dawn-update.lock",
-    "~/Library/LaunchAgents/gg.dawn.launcher.login.plist",
-    "~/Library/Preferences/gg.dawn.launcher.plist",
-    "~/Library/Saved Application State/gg.dawn.launcher.savedState",
-  ]
+        "/Applications/.dawn-update.lock",
+        "~/Library/LaunchAgents/gg.dawn.launcher.login.plist",
+        "~/Library/Preferences/gg.dawn.launcher.plist",
+        "~/Library/Saved Application State/gg.dawn.launcher.savedState",
+      ],
+      rmdir: "~/.dawn"
 end
