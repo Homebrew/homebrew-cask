@@ -2,10 +2,10 @@ cask "codeburn-app" do
   arch arm: "-arm64"
   os macos: "dmg", linux: "AppImage"
 
-  version "0.9.28"
-  sha256 arm:          "37ce4922d7d04531a486bc743307329c21325b2f573fea7caf20eabd072efc5a",
-         intel:        "c04cb1370c27cbe4df8dca9259c1ada6f32c5193f9f92a7683203f7444b78317",
-         x86_64_linux: "0d1e9fc8ab3ca4382e73d8ba21a477e8ac029f83f90a29037b3a3ffe1c7104fe"
+  version "0.9.29"
+  sha256 arm:          "ae1128d17f08594570a08dfb44b84803d205debab642abd9305903f149aad610",
+         intel:        "dd53dfe61ff26da07660579b53f5271aaf1c8aa68d7f0e165b8abc6076805a6c",
+         x86_64_linux: "164267c4dc18c808920026b9ca7158593ad73ad0a546d3980f8a88146a3f322f"
 
   on_macos do
     depends_on macos: :monterey
