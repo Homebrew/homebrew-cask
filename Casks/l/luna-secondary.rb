@@ -1,6 +1,6 @@
 cask "luna-secondary" do
-  version "5.3.9,5015"
-  sha256 "293e57d0f70674c06d543337ac3cc07448f0e6f3ba972df08724f9534e31e59d"
+  version "5.3.10,5049"
+  sha256 "7bd1dc22940c00e5ea69a04c2d0312a450b37182eb849577bfe521d49d94dd63"
 
   url "https://downloads.astropad.com/luna-secondary/mac/LunaSecondary-#{version.csv.first}.#{version.csv.second}.dmg"
   name "Luna Secondary"
