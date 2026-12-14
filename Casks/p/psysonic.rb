@@ -2,10 +2,10 @@ cask "psysonic" do
   arch arm: "aarch64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.56.0"
-  sha256 arm:          "b748b6b76fece78df681dac7a97b15a1002f557ccae753256f174d81a96e743e",
-         intel:        "65341489c765a7120615de12c8e9fd1abbbb592d9f0bad0c38db16a959d15b9a",
-         x86_64_linux: "cae2a7290f5de3e332cc240e5ab3867d2dadaa58ec5fe05cb77dbfc59709fd99"
+  version "1.57.0"
+  sha256 arm:          "a143b393359c09017a5fa61eb037b882af298e36788ad6d255b423a47b1b3a92",
+         intel:        "5eb15e0b7969bfeb590acf81481a2ff361ae49ad432230f7a91d0ede1d483159",
+         x86_64_linux: "49a6ede06a5bbe9564542379044cc788f4a430b537fd559481495c4d3efa2589"
 
   on_macos do
     auto_updates true
