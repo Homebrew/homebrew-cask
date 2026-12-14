@@ -1,6 +1,6 @@
 cask "font-devicons" do
-  version "2.4.0"
-  sha256 "35ac50ba9a7e5b2e08556c47eb6355da3f1c83598cd2f8f9b79cc5ca81a4a3dc"
+  version "2.5.0"
+  sha256 "9c471c1c0e3be4de10ea2785e46b32b184ca28075dd1d483c0eccc22fd026a08"
 
   url "https://registry.npmjs.org/devicons/-/devicons-#{version}.tgz"
   name "Devicons"
