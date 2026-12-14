@@ -1,6 +1,6 @@
 cask "airbuddy" do
-  version "3.1,1055"
-  sha256 "4e12c51b3793310026062a1c1057b85cf9f21a2bf8b5e3e6d6bb7a28fa4c7cec"
+  version "3.2,1133"
+  sha256 "5f92c86311af475189844c03e4d5a4f7bbcf93cb3b15dafbc7eaa94919f7fabb"
 
   url "https://su.airbuddy.app/lleMaylxgd/AirBuddy_v#{version.csv.first}-#{version.csv.second}.dmg",
       user_agent: :browser
