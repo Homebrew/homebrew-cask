@@ -11,6 +11,7 @@ cask "whisky" do
   # As the cask is reasonably popular, disabling could be delayed beyond 12 months
   # from deprecation date, if it is still functional.
   deprecate! date: "2025-04-09", because: :unmaintained
+  disable! date: "2026-12-14", because: :unmaintained
 
   auto_updates true
   depends_on arch: :arm64
