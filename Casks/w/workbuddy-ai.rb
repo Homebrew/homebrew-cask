@@ -1,9 +1,9 @@
 cask "workbuddy-ai" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.12.4.46031840-59e2205b"
-  sha256 arm:   "b5039e427a9639011ee523df30d3644935407f981b6595f2ca707f4b421b019b",
-         intel: "743817b6db0d18ad6acf3cb2b3a177530a6e05153379814036468e718ee4f1b1"
+  version "5.12.4.46298231-3f3f211d"
+  sha256 arm:   "1c8ad2a2011e7b117c728626b70a30b9e4f31ae8c74bae290bef395280fe2a35",
+         intel: "3b69403aa2de983a673fc899f84fe5c1b2e8a07fc37fabda7571ebc2c44110e9"
 
   url "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/workbuddy/saas/darwin-#{arch}/WorkBuddy-darwin-#{arch}-#{version}.dmg"
   name "WorkBuddy AI"
