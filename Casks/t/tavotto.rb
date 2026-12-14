@@ -17,7 +17,12 @@ cask "tavotto" do
   desc "Scientific figure editor"
   homepage "https://www.tavotto.com/"
 
+  auto_updates true
+
   app "Tavotto.app"
 
-  zap trash: "~/Library/Caches/com.tavotto.tavotto"
+  zap trash: [
+    "~/Library/Caches/com.tavotto.tavotto",
+    "~/Library/Logs/com.tavotto.tavotto",
+  ]
 end
