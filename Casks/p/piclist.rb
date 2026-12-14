@@ -1,9 +1,9 @@
 cask "piclist" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.7.0"
-  sha256 arm:   "8f55bf1a5df1d039e495dadae691cb0e10c3e90983e692da2858bd07eec101d8",
-         intel: "4845e0af4e10f9e9879158f7a54c19a8b7c5c0fbf8cb5295de80ce0b09ce2ce1"
+  version "3.7.1"
+  sha256 arm:   "c791b77e37f1766b95dad15c8e1fd1f2518465fa44a4daf96602d7c7f1a7c7f1",
+         intel: "9ece5b44712304bf934d00ea1795ac509cbd49022010d31eb2485dcb1b1c38e6"
 
   url "https://github.com/Kuingsmile/PicList/releases/download/v#{version}/PicList-#{version}-#{arch}.dmg"
   name "PicList"
