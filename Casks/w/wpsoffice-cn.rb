@@ -1,9 +1,9 @@
 cask "wpsoffice-cn" do
   arch arm: "arm64", intel: "x64"
 
-  version "12.1.30313"
-  sha256 arm:   "64e68dd6e571a9538b66851061f15879d25e7198064add76b91acdd2c45645de",
-         intel: "83f70b1c7d1b7c76ce73d0e06c1f50174acd03f0ba24aaf5e54581ffb6c3cd6b"
+  version "12.1.30324"
+  sha256 arm:   "bcc843fdbd0193bfde4d4b9825cd92fa2537806798e6273e1a30bef5bd801c2b",
+         intel: "2074faf3f99d6aafe8888a49403922c33ab12bb3e4d8c40ea18e8c41c99f351a"
 
   url "https://package.mac.wpscdn.cn/mac_wps_pkg/#{version}/WPS_Office_#{version}(#{version.patch})_#{arch}.dmg"
   name "WPS Office"
