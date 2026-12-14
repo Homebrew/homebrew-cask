@@ -1,9 +1,9 @@
 cask "razorsql" do
   arch arm: "_aarch64"
 
-  version "11.0.4"
-  sha256 arm:   "1e6dd1a03d16cef166e8574ce5525fa1176931944fede6e8058748a358bf3490",
-         intel: "deda7d7dabbe365d3eac553f44c1fd1ffa562d9b9f2ea0aac8031ba40c5acadb"
+  version "11.1.0"
+  sha256 arm:   "c940cce12ce7af6b6b244ca21e7ed9c6016f68b33b468a42337e87d6bd84b423",
+         intel: "bdb2101481d4ffbc8a9d1893e938d1043e44002a444479b9c9be071b614cfb11"
 
   url "https://s3.amazonaws.com/downloads.razorsql.com/downloads/#{version.dots_to_underscores}/razorsql#{version.dots_to_underscores}#{arch}.dmg"
   name "RazorSQL"
