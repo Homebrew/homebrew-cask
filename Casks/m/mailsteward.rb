@@ -1,6 +1,6 @@
 cask "mailsteward" do
-  version "18.2.2"
-  sha256 "271366882033d7418a1307f977804457845c27c9a760dde1024fd2a54678c9b1"
+  version "18.2.3"
+  sha256 "3596dac0360ffd7d58f79928bb88a0d029bc7fac3feee479f3d1c1015b022a74"
 
   url "https://s3.amazonaws.com/mailsteward/images/MailSteward_#{version}.zip"
   name "MailSteward"
