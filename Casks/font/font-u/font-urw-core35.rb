@@ -1,6 +1,6 @@
 cask "font-urw-core35" do
-  version "2.2.0"
-  sha256 "0c4217d028293ee97c5ae38bab31af6291e5941672a768b55bc97748c7041b1b"
+  version "2.2.3"
+  sha256 "e160920860983f872555e5f50d5fea9090cf2567969869765f22b9f8d5a4632a"
 
   url "https://github.com/twardoch/urw-core35-fonts/archive/refs/tags/v#{version}.tar.gz"
   name "URW Core 35 Fonts"
