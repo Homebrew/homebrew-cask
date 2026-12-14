@@ -19,5 +19,8 @@ cask "zwift" do
   uninstall quit:    "com.zwift.ZwiftLauncher",
             pkgutil: "com.zwift.ZwiftLauncher"
 
-  zap trash: "~/Library/Application Support/Zwift"
+  zap trash: [
+    "~/Documents/Zwift",
+    "~/Library/Application Support/Zwift",
+  ]
 end
