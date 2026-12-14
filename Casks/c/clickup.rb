@@ -1,9 +1,9 @@
 cask "clickup" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.5.452,261201b6psn2xzb"
-  sha256 arm:   "2cbb8856c963052b6cb71104edf6382bb6f1dfa20a45fe06c67f4e40e259c783",
-         intel: "cc1323554fb52231712ed342894d6c38ec9394b93c7a97a73bcd7341d0b73bd8"
+  version "3.5.484,261209ais40n9kx"
+  sha256 arm:   "1f894119e742d05a4a715a8c12cf9523319be19ffff52703dc5bfe53cad70115",
+         intel: "47bdb128c758c7ce7b470e540d6ce860ae823458590a60123c0d5970d2b9c501"
 
   url "https://download.todesktop.com/221003ra4tebclw/ClickUp%20#{version.csv.first}%20-%20Build%20#{version.csv.second}-#{arch}.dmg"
   name "ClickUp"
