@@ -1,9 +1,9 @@
 cask "lumide" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "0.27.0"
-  sha256 arm:   "9416332b16982b12fc11402656f0116d01203efe8d222e8feaddb984389ef70f",
-         intel: "d1cd8f678f98f19f932a0d17877b649962c11c33a5d45cc9c371631562a05fe4"
+  version "1.0.0"
+  sha256 arm:   "9ddc817542fe189d8d7340456aa61a5065b574d7c0ff8b922f4a41293b8571ad",
+         intel: "4eb5b78d7bcd90959f9f4a2e433b0aa60b912afe1638920b34f821a1c0808d26"
 
   url "https://github.com/SoFluffyOS/lumide/releases/download/#{version}/Lumide-#{arch}-#{version}.dmg"
   name "Lumide"
