@@ -1,9 +1,9 @@
 cask "wifiman" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.3.0"
-  sha256 arm:   "544c06d9c9a9b5abbf0d51f7a427b095d5d4708970d3f510d43d620bdff7a7fc",
-         intel: "5754875dd25e4e23516d98df2e9a60eb9659e2ce69b1ef8bd75af4d00f51140b"
+  version "1.3.3"
+  sha256 arm:   "4ad10e9a3630fc76b63f74329cb17dd0f07ccf7485824e263abef2e3bb4e9875",
+         intel: "3a2d5e5834584405b54afaf574eca6763c8b7842f54ed588fa2bd16b26bf1024"
 
   url "https://desktop.wifiman.com/wifiman-desktop-#{version}-#{arch}.pkg"
   name "WiFiman Desktop"
@@ -31,6 +31,7 @@ cask "wifiman" do
             pkgutil:   [
               "ui.wifiman.com",
               "ui.wifiman.network.helper.WiFimanNetworkHelper",
+              "ui.wifiman.service",
             ],
             delete:    "/Applications/WiFiman Desktop.app"
 
