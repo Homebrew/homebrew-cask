@@ -5,7 +5,7 @@ cask "autoclip" do
   url "https://github.com/zhouxiaoka/autoclip/releases/download/v#{version}/AutoClip.Desktop_#{version}_aarch64.dmg"
   name "AutoClip Desktop"
   desc "Create video highlights and compilations with AI"
-  homepage "https://github.com/zhouxiaoka/autoclip"
+  homepage "https://autoclip.tv/"
 
   livecheck do
     url :url
@@ -14,7 +14,7 @@ cask "autoclip" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "AutoClip Desktop.app"
 
