@@ -1,9 +1,9 @@
 cask "girru" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.5.0"
-  sha256 arm:   "ac9f0d58803c0062f42a6469feae7409c478d79ea4cbd70c293e2e5e799860ba",
-         intel: "74c6d8378289d471e284ba3162ad2961ca8feaf130680cc04b6fc492b46ac255"
+  version "1.6.0"
+  sha256 arm:   "ea40af5b16d2b92d00506ae6c561c0d2d785743a9d7452bfc04400f7d465d296",
+         intel: "fc18d1ecbad1ec340ea6004d2e5e63607af73c6e713c23dd41c1a1740312b89e"
 
   url "https://github.com/Dpro-at/Girru/releases/download/v#{version}/Girru-#{version}-mac-#{arch}.zip"
   name "Girru"
