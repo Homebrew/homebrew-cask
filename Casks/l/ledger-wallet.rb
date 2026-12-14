@@ -1,6 +1,6 @@
 cask "ledger-wallet" do
-  version "4.32.0"
-  sha256 "c861cc9b0acf959d7ab0795e5b16cafdeeea9bf3b8725db14046419b99df161b"
+  version "4.32.1"
+  sha256 "1cd9160571dba082f5d33a54dd90e8d760763c4b6a721204c1d860073d32eefc"
 
   url "https://download.live.ledger.com/ledger-live-desktop-#{version}-mac.dmg"
   name "Ledger Wallet"
