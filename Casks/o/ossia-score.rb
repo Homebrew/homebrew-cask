@@ -1,15 +1,9 @@
 cask "ossia-score" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  sha256 arm:   "382e1e6ac976215ddaf8d60d5ae978f87e9ab8b2f99ce3dfd1370488286088ba",
-         intel: "87d02b89412a1d74059aaba546978f7f4d85d57e06844cdcb89b7b1c02ef7ef4"
-
-  on_arm do
-    version "3.9.0"
-  end
-  on_intel do
-    version "3.8.2"
-  end
+  version "3.9.1"
+  sha256 arm:   "ca2b88df85980897cd12fc431c1d5977fa66d19c27d61433c56b3f7e1e4a5ee1",
+         intel: "7eeb129a679a2de1ed854d5f2fe0f41863665c19824c9ff7ad55a34a4cf56292"
 
   url "https://github.com/ossia/score/releases/download/v#{version}/ossia.score-#{version}-macOS-#{arch}.dmg"
   name "ossia score"
