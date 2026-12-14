@@ -3,10 +3,10 @@ cask "wox" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.5.1"
-  sha256 arm:          "7d18207c5ec0976360cd407a87f28d1c3314b7a8c7a6116e9324c53412421a19",
-         intel:        "eb8e29f7b489925633cafb69f2e4be52807cb860981913b516c84a5c6c3960ab",
-         x86_64_linux: "45ee3905cc3d4f7571a43eb935f75dbb53ef8492cbea8ef67359ccb5e2f2a500"
+  version "2.5.2"
+  sha256 arm:          "b366c0a30276bc3ec876a9bac787e5c7c1d31c0b5e873cc0896da2c7f5eff3ad",
+         intel:        "aca9cdb0466a1e09cf6c965c3f76c70185f5b49d5e4b859aa648a7e4ebc9fa12",
+         x86_64_linux: "16a8f1e5350d17057ba7191f2b760415430c50d86f62f89141fa4fa48bd0eabb"
 
   on_macos do
     depends_on macos: :monterey
