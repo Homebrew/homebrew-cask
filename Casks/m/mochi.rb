@@ -1,9 +1,9 @@
 cask "mochi" do
   arch arm: "-arm64"
 
-  version "26.12.1"
-  sha256 arm:   "afb829a86975d5905f35657a3d00eb033e46c32a8a817f1c91c5154ccd8bea6a",
-         intel: "f69921469f85c9cc52fedd886942ed32530489a75ceaf273140434e2f4726197"
+  version "26.12.2"
+  sha256 arm:   "e5fafd20da691b335f27536495c9d1528e921b4d06601cefb8d7c95ea092d933",
+         intel: "acf43bb48db4e46de9b345097444acb5f53c8a8d62619f20782cd1f1ae92a8f8"
 
   url "https://download.mochi.cards/releases/Mochi-#{version}#{arch}.dmg"
   name "Mochi"
