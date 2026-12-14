@@ -1,9 +1,9 @@
 cask "redis-insight" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.10.2"
-  sha256 arm:   "0fd7a18c8c6ba4fe0985b0d30c21fd7b55facb41499dff1e7cf3d58a9cf5b743",
-         intel: "771162bfbebe76b80eb324324dbcfa06ffe7f0c8c7a08ab9ea7d637f11bb94c1"
+  version "3.12.0"
+  sha256 arm:   "c468fe0049e4bc07b6332079d61c22c70235f49e721c75b6751498c1eab5f7ce",
+         intel: "b7e3a87e149419aec449cf7085c7bf325f57e88354313d2e6ea85ed4f9423f1b"
 
   url "https://s3.amazonaws.com/redisinsight.download/public/releases/#{version}/Redis-Insight-mac-#{arch}.dmg"
   name "Redis Insight"
