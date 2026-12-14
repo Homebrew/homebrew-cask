@@ -2,11 +2,11 @@ cask "artcraft-launcher" do
   arch arm: "aarch64", intel: "x86_64"
   platform_suffix = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.20.9"
-  sha256 arm:          "22ca068a3484c049f269b15d55c5eeb8a3f1ea6816ef50e3acb318f4941b6f89",
-         intel:        "22ca068a3484c049f269b15d55c5eeb8a3f1ea6816ef50e3acb318f4941b6f89",
-         arm64_linux:  "4953be10689657413273375ce73fec83a9117dec2fa009c51b34a215d8767e6b",
-         x86_64_linux: "0e9bf194af1dc111e50720d25cabcb6a9b303cfb4160e1e26aa1e3262fd9465c"
+  version "0.21.0"
+  sha256 arm:          "abab581fb8933f8f0ab882475f10f187a244faca4e2834817a2682ad50c3e313",
+         intel:        "abab581fb8933f8f0ab882475f10f187a244faca4e2834817a2682ad50c3e313",
+         arm64_linux:  "882c2dec7060b48e2c9083f4a4df7a9f5572417de4a19c79078fe8a84d395fdf",
+         x86_64_linux: "b85d4f58ecfb7c9d9315e474951d47373c4d53f580bd5495d52f9a95c164c0ee"
 
   on_macos do
     app "ArtCraft Launcher.app"
