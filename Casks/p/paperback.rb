@@ -1,6 +1,6 @@
 cask "paperback" do
-  version "1.1.0"
-  sha256 "912bd0966b23325762171a6092b15cfb7708d9dccd0a2e3f261e0e2ea794c8b8"
+  version "1.2.0"
+  sha256 "15e9938a20c36bcc0dbb811b3f3b4298b5c7c717576652fb892201870b792d33"
 
   url "https://github.com/trypsynth/paperback/releases/download/#{version}/paperback.dmg"
   name "Paperback"
