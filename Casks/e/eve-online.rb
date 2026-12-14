@@ -1,6 +1,6 @@
 cask "eve-online" do
-  version "1.17.11"
-  sha256 "621dcb974cb80b39773c3e0d2f081ebc63cdd037c093d54a1a7f205797e4a8a3"
+  version "1.17.12"
+  sha256 "35e9f4b5204a59b3a14934c4bb6f59b1bddb187fdc9ee453f12ede623a0c68cc"
 
   url "https://launcher.ccpgames.com/eve-online/release/darwin/universal/eve-online-darwin-universal-#{version}.zip"
   name "EVE Online"
