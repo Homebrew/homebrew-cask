@@ -16,5 +16,8 @@ cask "touchosc-bridge" do
 
   app "TouchOSC Bridge.app"
 
-  zap trash: "~/Library/Preferences/net.hexler.TouchOSCBridge.plist"
+  zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.hexler.touchoscbridge.sfl*",
+    "~/Library/Preferences/net.hexler.TouchOSCBridge.plist",
+  ]
 end
