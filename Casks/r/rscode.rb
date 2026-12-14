@@ -21,22 +21,28 @@ cask "rscode" do
     zap trash: [
       "/Library/Logs/DiagnosticReports/rscode_*.cpu_resource.diag",
       "~/.rscode",
+      "~/.vscode-gpui-shared",
       "~/Library/Caches/com.rokartur.rscode",
       "~/Library/Caches/com.rokartur.rscode.ShipIt",
       "~/Library/HTTPStorages/com.rokartur.rscode",
       "~/Library/Preferences/com.rokartur.rscode.plist",
+      "~/Library/Saved Application State/com.rokartur.rscode.savedState",
       "~/Library/WebKit/com.rokartur.rscode",
     ]
   end
   on_linux do
     app_image "RSCode-#{version}-linux-#{arch}.AppImage", target: "RSCode.AppImage"
 
-    zap trash: "~/.rscode"
+    zap trash: [
+      "~/.cache/rscode",
+      "~/.rscode",
+      "~/.vscode-gpui-shared",
+    ]
   end
 
   url "https://github.com/rokartur/rscode/releases/download/v#{version}/RSCode-#{version}-#{os}-#{arch}.#{url_end}"
   name "RSCode"
-  desc "Code editor based on Visual Studio Code, built in Rust"
+  desc "Code editor"
   homepage "https://rscode.app/"
 
   livecheck do
