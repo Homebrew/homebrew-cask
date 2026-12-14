@@ -1,10 +1,10 @@
 cask "stirling-pdf" do
   os macos: "macos-universal.dmg", linux: "linux-x86_64.AppImage"
 
-  version "3.6.0"
-  sha256 arm:          "3cff91d5194099a5224451f213dfbbecec3c94bde215e64de022e67f29d556f6",
-         intel:        "3cff91d5194099a5224451f213dfbbecec3c94bde215e64de022e67f29d556f6",
-         x86_64_linux: "6895ef3d3537c8e743b7cd82a109f784e441df35b9be6164f9ab8aa18687e471"
+  version "3.6.1"
+  sha256 arm:          "24c9f2f2212540179b4fb3d819dfc8fa346f8c2212f08b4077e91858469761ef",
+         intel:        "24c9f2f2212540179b4fb3d819dfc8fa346f8c2212f08b4077e91858469761ef",
+         x86_64_linux: "0f84bfdc36ab05785a38e1e089425336e44772e0384d19f834705f44faf1692b"
 
   on_macos do
     app "Stirling PDF.app"
