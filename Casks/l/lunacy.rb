@@ -1,6 +1,6 @@
 cask "lunacy" do
-  version "15.0"
-  sha256 "a7e886fb5096521646b1c2f8ba4cee733fa58c17d866e6260eca78d90b58aab8"
+  version "16.0"
+  sha256 "28e57cdcd2942f7c0ea67a3e95c8cae209ce15675730015bf32772f4f0bff298"
 
   url "https://lcdn.icons8.com/setup/Lunacy_#{version}.dmg"
   name "Lunacy"
@@ -12,7 +12,7 @@ cask "lunacy" do
     regex(/Lunacy[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :sonoma
 
   app "Lunacy.app"
 
