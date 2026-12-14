@@ -1,9 +1,9 @@
 cask "front" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.82.4"
-  sha256 arm:   "3426108da6448cca48cadccd6118bc673cafcf77650413af220556d43cdbf302",
-         intel: "00423238f789ba20bf07dc4d9064c24fd6349ecf2a6d0a3a815c873db52331b0"
+  version "3.83.1"
+  sha256 arm:   "7d9636b7276b649d5e6af04e02473e07f6fb17266b73cb777590b6cda77d1f66",
+         intel: "c69bd4697359abeb0f66586c009db2da68948c8d067693d00978ebfa145aab91"
 
   url "https://dl.frontapp.com/desktop/builds/#{version}/Front-#{version}-#{arch}.zip"
   name "Front"
