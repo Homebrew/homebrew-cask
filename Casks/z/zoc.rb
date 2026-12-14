@@ -1,6 +1,6 @@
 cask "zoc" do
-  version "9.05.0"
-  sha256 "ddd7ba68944d9f68a50fc9fbd59266c3cb8c645a8db7c0fd14421390a9b169c0"
+  version "9.05.1"
+  sha256 "07495506e804922ef1ffbc2eee891755393f9791f04776ee3643f2d8f5512fe2"
 
   url "https://www.emtec.com/downloads/zoc/zoc#{version.no_dots}.dmg"
   name "ZOC"
