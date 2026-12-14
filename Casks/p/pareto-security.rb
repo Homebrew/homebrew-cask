@@ -1,6 +1,6 @@
 cask "pareto-security" do
-  version "1.52.0"
-  sha256 "b494328fcb8f8feb6c20251add31eadda3e6736cf82617e59a5ac392f550ad4d"
+  version "1.53.0"
+  sha256 "dedb5255b3049830ccbf1c1b45fd1554e937e0b50e2feac49e7d6f3c73d69616"
 
   url "https://github.com/ParetoSecurity/pareto-mac/releases/download/#{version}/ParetoSecurity.dmg"
   name "Pareto Security"
