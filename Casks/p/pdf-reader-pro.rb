@@ -1,6 +1,6 @@
 cask "pdf-reader-pro" do
-  version "6.5.0"
-  sha256 "31399e6749333e7b9e8b48f1e3e399f6170f173352335e35706acdf1307924c7"
+  version "6.6.0"
+  sha256 "f55ed79e974fb73546315edcdf8ae07652442c01a9f7271e30cc39623297e9fe"
 
   url "https://download.pdfreaderpro.com/download/mac/PDFReaderPro_v#{version}.dmg"
   name "PDF Reader Pro"
