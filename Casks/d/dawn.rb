@@ -10,7 +10,6 @@ cask "dawn" do
   desc "Minecraft launcher and client"
   homepage "https://dawn.gg/"
 
-  # Only offer a version once both Mac builds are live
   livecheck do
     url "https://cdn.dawn.gg/launcher/site/manifest.json"
     strategy :json do |json|
