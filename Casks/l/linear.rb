@@ -1,6 +1,6 @@
 cask "linear" do
-  version "1.32.9"
-  sha256 "e68d7a425f298d69112a10f6ad64bea79b917befc0a365799065bd26aea20351"
+  version "1.32.10"
+  sha256 "fa72d2d12aed675c5c03119fdba78d38c0db12068a22112c2556ae72f8b1dbb8"
 
   url "https://releases.linear.app/Linear-#{version}-universal.dmg"
   name "Linear"
