@@ -1,6 +1,6 @@
 cask "volumehud" do
-  version "4.0.1"
-  sha256 "3195e903aeecd1c1c32e8a61ac01ce819613cca854d2056dc14ede97a86cb038"
+  version "4.1.0"
+  sha256 "6a515076f257f0bd83cc0cb00706d8f43cee8612c28f342d1ae286ef4fd04c81"
 
   url "https://github.com/dannystewart/volumeHUD/releases/download/v#{version}/volumeHUD-#{version}.dmg"
   name "volumeHUD"
