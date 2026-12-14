@@ -1,6 +1,6 @@
 cask "videofusion" do
-  version "11.9.3.13630"
-  sha256 "26ffb07eac751c488ff028864ba59c911cdbd911e2891da79f04e509f1d984d8"
+  version "12.0.0.13700"
+  sha256 "19e7be73c5e628142251618e66face15b322a74dbfbb9e696c1b7f0fc71f3c3a"
 
   url "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_#{version.dots_to_underscores}_jianyingpro_0_creatortool_nosandbox.dmg"
   name "VideoFusion"
