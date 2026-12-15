@@ -1,5 +1,5 @@
 cask "tight-studio" do
-  version "3.2.5"
+  version "3.2.6"
   sha256 :no_check
 
   url "https://downloads.tight.studio/TightStudio.zip"
