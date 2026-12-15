@@ -1,6 +1,6 @@
 cask "autoclip" do
-  version "1.7.5"
-  sha256 "0b181d49825cee9dfa78989a44d24ebb5763c2c222e2987bb489e3b00dc972c5"
+  version "1.7.6"
+  sha256 "9e8342386762132e06e792bc6b243fbd525cd99d72510af4818b5d50d469a18f"
 
   url "https://github.com/zhouxiaoka/autoclip/releases/download/v#{version}/AutoClip.Desktop_#{version}_aarch64.dmg"
   name "AutoClip Desktop"
@@ -19,6 +19,7 @@ cask "autoclip" do
   app "AutoClip Desktop.app"
 
   zap trash: [
+    "~/Library/Application Support/AutoClip",
     "~/Library/Application Support/com.autoclip.desktop",
     "~/Library/Caches/com.autoclip.desktop",
     "~/Library/Logs/com.autoclip.desktop",
