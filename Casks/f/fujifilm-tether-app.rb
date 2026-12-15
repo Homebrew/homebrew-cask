@@ -1,6 +1,6 @@
 cask "fujifilm-tether-app" do
-  version "1.34.1,9dhb25wz"
-  sha256 "438b8545c64e84cb41a4646c095a1a9f043118518090a3e7255c9c3ef55382c7"
+  version "1.35.0,xx12xm15"
+  sha256 "d94cb501c406a4c9c1ebdd99a1e8bf7010852750b407e390465c152e3e673e52"
 
   url "https://dl.fujifilm-x.com/support/software/tether-app-mac#{version.csv.first.no_dots}-#{version.csv.second}/FUJIFILM_TetherApp_Mac#{version.csv.first.no_dots}.pkg"
   name "FUJIFILM TETHER APP"
