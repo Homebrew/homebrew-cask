@@ -8,8 +8,8 @@ cask "genymotion" do
     end
   end
   on_ventura :or_newer do
-    version "3.11.0"
-    sha256 "5429306195396fb2a64a53ee3db41e3ef61f4c45fdbfcd74a20604724fbc7895"
+    version "3.12.0"
+    sha256 "994c24a56cd66dfd78e142a16f26cabf600c30efe831fd7f1415d78c9977cd42"
 
     livecheck do
       url "https://www.genymotion.com/product-desktop/download/"
