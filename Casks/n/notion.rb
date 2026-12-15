@@ -2,14 +2,14 @@ cask "notion" do
   arch arm: "-arm64"
   livecheck_folder = on_arch_conditional arm: "arm64", intel: "latest"
 
-  sha256 arm:   "a0f618442994d7d1f20af779921b4eb2b4d7105f28b8390a5d5ead314a4c5332",
-         intel: "46650254a9c57b356c689960512a1f2ae61a0fd3d0ee806a53a6e284692a9b18"
+  sha256 arm:   "d9138909b74e7c40666f714e0d7cd79e11129e77260c1246ae40b4314d871c8b",
+         intel: "4d43ab5105027e420fbbfb53da3f7b1ad1993eadb397931d45ce3ec4423587c9"
 
   on_arm do
-    version "7.46.1"
+    version "7.48.0"
   end
   on_intel do
-    version "7.46.1"
+    version "7.48.0"
   end
 
   url "https://desktop-release.notion-static.com/Notion-#{version}#{arch}.dmg"
