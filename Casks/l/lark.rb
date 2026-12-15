@@ -3,12 +3,12 @@ cask "lark" do
   livecheck_arch = on_arch_conditional arm: "_m1"
 
   on_arm do
-    version "8.10.11,920bd5cc"
-    sha256 "06f7952fb5e9a08eb9886fadc95c21d8a44c1f425e268101c2b69634283073e3"
+    version "8.11.11,b79dda82"
+    sha256 "289118a7c5eb735000cc641a6629fd9b407ace1bd2871f804a52e8937003686d"
   end
   on_intel do
-    version "8.10.11,447312bc"
-    sha256 "477e72d2914b75284c97076ab5c75aba12956fdfb62e4b5a123dbc9dc0c50565"
+    version "8.11.11,6db62079"
+    sha256 "75660105a11cb6aa831fbaf10ac94ff2c11fafea82051704e3ca5364da662efe"
   end
 
   url "https://sf16-sg.larksuitecdn.com/obj/lark-version-sg/#{version.csv.second}/Lark-darwin_#{arch}-#{version.csv.first}-signed.dmg"
