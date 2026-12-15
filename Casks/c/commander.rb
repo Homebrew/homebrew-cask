@@ -1,6 +1,6 @@
 cask "commander" do
-  version "0.7.1055"
-  sha256 "66ce8aa7fa4b6e82ee6413fe76a32ec121f90396433eb3f71ffa566360f133e7"
+  version "0.7.1071"
+  sha256 "d5a339896f287c6b8f6703252f83b357092cc6dca8b9ba3e86f01b4a8a59bfc4"
 
   url "https://download.thecommander.app/release/Commander-#{version}.zip"
   name "Commander"
