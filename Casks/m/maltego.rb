@@ -1,6 +1,6 @@
 cask "maltego" do
-  version "4.14.1"
-  sha256 "b2bbc9041dfd3eedcba352079b0e32fd56e0d4752d6221c6b6487f2a84b98a37"
+  version "4.15.0"
+  sha256 "5d5b01f8a1bf67f667e2c9bd185947bac20e3fd4baa22e481a645cb3293d6e87"
 
   url "https://downloads.maltego.com/maltego-v#{version.major}/mac/Maltego.v#{version}.dmg"
   name "Maltego"
