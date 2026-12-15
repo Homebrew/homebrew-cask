@@ -1,6 +1,6 @@
 cask "fujifilm-x-raw-studio" do
-  version "1.28.0,10wt23dg"
-  sha256 "9963268c999cd9b96c102fcf3673248a6f5c6dd3c428f9da69d8827e163fa634"
+  version "1.29.0,xx12xm15"
+  sha256 "8be277084cdbd4865c031d29ff716c94f07aa1421f9c6040f70c716d0801ffcb"
 
   url "https://dl.fujifilm-x.com/support/software/x-raw-studio-mac#{version.csv.first.no_dots}-#{version.csv.second}/XRawStudio#{version.csv.first.no_dots}.dmg"
   name "FUJIFILM X RAW STUDIO"
