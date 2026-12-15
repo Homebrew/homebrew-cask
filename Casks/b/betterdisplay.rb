@@ -62,13 +62,17 @@ cask "betterdisplay" do
             login_item: "BetterDisplay"
 
   zap trash: [
+    "~/Library/Application Scripts/299YSU96J7.pro.betterdisplay.BetterDisplay.controls",
+    "~/Library/Application Scripts/pro.betterdisplay.BetterDisplay.OSD",
     "~/Library/Application Support/BetterDisplay",
     "~/Library/Application Support/BetterDummy",
     "~/Library/Application Support/pro.betterdisplay.BetterDisplay",
     "~/Library/Caches/pro.betterdisplay.BetterDisplay",
     "~/Library/Caches/SentryCrash/BetterDisplay",
+    "~/Library/Containers/pro.betterdisplay.BetterDisplay.OSD",
+    "~/Library/Group Containers/299YSU96J7.pro.betterdisplay.BetterDisplay.controls",
     "~/Library/HTTPStorages/pro.betterdisplay.BetterDisplay",
     "~/Library/HTTPStorages/pro.betterdisplay.BetterDisplay.binarycookies",
-    "~/Library/Preferences/pro.betterdisplay.BetterDisplay.plist",
+    "~/Library/Preferences/pro.betterdisplay.BetterDisplay*.plist",
   ]
 end

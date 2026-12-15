@@ -22,6 +22,7 @@ cask "ultdata" do
   zap trash: [
     "~/Library/Application Support/com.tenorshare.TenorshareUltData",
     "~/Library/Application Support/UltData",
+    "~/Library/Application Support/UltData(TSAI)",
     "~/Library/Caches/com.tenorshare.TenorshareUltData",
     "~/Library/HTTPStorages/com.tenorshare.TenorshareUltData*",
     "~/Library/Preferences/com.tenorshare.TenorshareUltData.plist",
