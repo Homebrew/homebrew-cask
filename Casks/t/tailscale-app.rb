@@ -1,6 +1,6 @@
 cask "tailscale-app" do
-  version "1.106.5"
-  sha256 "69f0bc28f15215b8b48b8406683c690980624ef04e7dd665c150d2cd8bd7d5ba"
+  version "1.106.6"
+  sha256 "06b334f84cc785c759c22f456ab76abcca2e13988c53329797540651888ba3db"
 
   url "https://pkgs.tailscale.com/stable/Tailscale-#{version}-macos.pkg"
   name "Tailscale"
