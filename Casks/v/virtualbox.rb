@@ -1,9 +1,9 @@
 cask "virtualbox" do
   arch arm: "macOSArm64", intel: "OSX"
 
-  version "7.2.22,175245"
-  sha256 arm:   "8a5b76de792340071dd7660d3bdec9d71e2d259a843d286c98b4763469513a2d",
-         intel: "8ef68977c21eb94d82f0d05306d79dc2141ac2b94dcb050594fa1bc518d56a8c"
+  version "7.2.24,175303"
+  sha256 arm:   "f3561eaeca926c4b06796c3b24b4dd30dac35f9b7488d4cd4e8744e22ccff755",
+         intel: "a08f60077a0244a0444a0c6fa2cda5c62daf8cf2032477d8851025d7d56caefb"
 
   on_arm do
     desc "Virtualiser for arm64 hardware"
