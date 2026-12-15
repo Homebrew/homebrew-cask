@@ -1,6 +1,6 @@
 cask "pairpods" do
-  version "0.8.0"
-  sha256 "96e7f85fab45e0923df5e6b06e96a6d04ee312a4487bcf0c4388a2c75790b1aa"
+  version "0.8.1"
+  sha256 "ca3b2f8c50abcdcd6d3dff402ed5ea46bd64913b32375caccf94961658c997a8"
 
   url "https://github.com/wozniakpawel/PairPods/releases/download/v#{version}/PairPods-#{version}.app.zip"
   name "PairPods"
