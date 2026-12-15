@@ -1,9 +1,9 @@
 cask "logos" do
   arch arm: "-arm"
 
-  version "55.0.0.0362"
-  sha256 arm:   "86b0ce5e7eed2ad60a26986a760b3ba4fc9b4793678e4a4ef7c25d6fbc8c5d02",
-         intel: "91e4a6ae0a789de0078a9607a56962e7534db25d4ab9d6a5ebafbdaf55bf87e6"
+  version "56.0.0.0242"
+  sha256 arm:   "11f7d5543c8dff79b1d818aac3c2a196995632497cae07f31a434394b6e50f03",
+         intel: "b5cee5b7bfdc66fc7dc1abd82d49db4fa69b45384a092d1d0154659868ad20d8"
 
   url "https://downloads.logoscdn.com/LBS10/Installer/#{version}/LogosMac#{arch}.dmg"
   name "Logos"
