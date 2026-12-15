@@ -23,6 +23,7 @@ cask "yuque" do
   app "语雀.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.yuque.app.sfl*",
     "~/Library/Application Support/yuque-desktop",
     "~/Library/Preferences/com.yuque.app.plist",
     "~/Library/Saved Application State/com.yuque.app.savedState",
