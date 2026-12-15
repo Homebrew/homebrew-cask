@@ -1,9 +1,9 @@
 cask "phoenix-code" do
   arch arm: "aarch64", intel: "x64"
 
-  version "5.5.11"
-  sha256 arm:   "911abf90c1d1972c54d4fa010af691e6c05354f942b495719392a2413129299e",
-         intel: "531843aa53127001ea0e8fc2825e79342ad300e9e42bb990ae09a283aad20428"
+  version "5.5.13"
+  sha256 arm:   "7419ea32a4b1fbc92ad46407ce3dea6ac93655206a36e3a7c4a134b129434acf",
+         intel: "ad205024ef79d43566310a0213509295a6ade4e48d85cc938c50b6f9e057294d"
 
   url "https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v#{version}/Phoenix.Code_#{version}_#{arch}.dmg"
   name "Phoenix Code"
