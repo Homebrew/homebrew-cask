@@ -1,9 +1,9 @@
 cask "local@beta" do
   arch arm: "-arm64"
 
-  version "10.2.0,7017"
-  sha256 arm:   "166435b1beb0e161e0a474da5ffd1dd9c694a7345011f424462ebbf222eaf1b1",
-         intel: "dd72f96cb98cc9881217d62314af17b13254e17cba8a99238c0db932c9c32305"
+  version "10.2.1,7043"
+  sha256 arm:   "5821dcd816321979892d2e8f9f4392864c72ddbaf1d11d14b804dfaeb45defb5",
+         intel: "ba34cb92edd48816cf8037de3b4dbc3b18db12ac139a84968524822893a4338d"
 
   url "https://cdn.localwp.com/releases-beta/#{version.csv.first}+local-beta-#{version.csv.second}/local-beta-#{version.csv.first}-b#{version.csv.second}-mac#{arch}.dmg"
   name "Local Beta"
@@ -21,11 +21,12 @@ cask "local@beta" do
     end
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Local Beta.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.getflywheel.lightning.local-beta.sfl*",
     "~/Library/Application Support/Local Beta",
     "~/Library/Logs/local-beta.log",
     "~/Library/Preferences/com.getflywheel.lightning.local-beta.plist",
