@@ -1,6 +1,6 @@
 cask "orcaslicer" do
-  version "2.5.3"
-  sha256 "7bc16298bf452f6c497e639c7e87d7f91725c0758ba97828fb48282a129af7bc"
+  version "2.5.4"
+  sha256 "f66f3cc9879bdbc829a813a7e7890c62b163a28606b17742aa93426630cc7c64"
 
   url "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v#{version}/OrcaSlicer_Mac_universal_V#{version}.dmg"
   name "Orca Slicer"
