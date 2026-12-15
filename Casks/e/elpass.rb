@@ -1,6 +1,6 @@
 cask "elpass" do
-  version "2.0.1,536"
-  sha256 "1c2be5da087f50193e59e0fab5842d188d5c6c9b6468a62d1c3981f5314f56ee"
+  version "2.0.2,539"
+  sha256 "62e7e4891900ccc434ce64d29c4396246e1444bf1fbfcca74054c78c055b78de"
 
   url "https://elpass.app/macos/Elpass-#{version.csv.first}-#{version.csv.second}.zip"
   name "Elpass"
