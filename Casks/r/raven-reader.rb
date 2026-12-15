@@ -16,6 +16,7 @@ cask "raven-reader" do
   app "Raven Reader.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/app.ravenreader.sfl*",
     "~/Library/Application Support/Raven Reader",
     "~/Library/Caches/app.ravenreader",
     "~/Library/Caches/app.ravenreader.ShipIt",
