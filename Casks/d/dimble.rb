@@ -1,6 +1,6 @@
 cask "dimble" do
-  version "1.0.0"
-  sha256 "1969cbb8060eb5dda3989d2d4d0dd95f5044da86884eaf67298618bf47a35f86"
+  version "1.0.1"
+  sha256 "75803e9dcfbc3d5389fef6a163c590ac42b5bfe96456c2010d23de8040cca756"
 
   url "https://github.com/fif7y/dimble/releases/download/v#{version}/Dimble-#{version}.dmg"
   name "Dimble"
