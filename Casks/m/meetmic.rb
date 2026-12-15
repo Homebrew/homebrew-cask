@@ -1,6 +1,6 @@
 cask "meetmic" do
-  version "1.39.669"
-  sha256 "26729449195eaaf6a305f132f56ea97d2bd90bd31cfe59a0cc0b975bef7d5bce"
+  version "1.40.698"
+  sha256 "98b2dd33e713abe42a4cfad0efa8a3cc8f09dff283a53f022aa33e81b7d989ac"
 
   url "https://meetmicapp.s3.us-west-002.backblazeb2.com/MeetMic-#{version}.zip"
   name "MeetMic"
