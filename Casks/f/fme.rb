@@ -2,9 +2,9 @@ cask "fme" do
   arch arm: "aarch64", intel: "x64"
   folder = on_arch_conditional arm: "-aarch64"
 
-  version "2026.3.2,26682"
-  sha256 arm:   "88bfdcd770cad788f08c7fb2a039a189aade19445fcfec3c1e5a32e1652edb28",
-         intel: "babf7228624da9169d34cc07b48408faf73f486e3fdca561ac5088891d049c99"
+  version "2026.4,26835"
+  sha256 arm:   "3dc7bdff6b52da5dbf4cb1b7ec1329df5f70a5654e66c41b9ac9404f9423ae05",
+         intel: "3d8b4170a3281405f2b25858b55dd43ad6242a03adbb27baa10cb24cbae05c5e"
 
   url "https://downloads.safe.com/fme/#{version.major}/macos#{folder}/fme-form-#{version.csv.first}-b#{version.csv.second}-macosx-#{arch}.pkg"
   name "FME Form"
