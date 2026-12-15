@@ -1,9 +1,9 @@
 cask "dash-dash" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "24.0.6"
-  sha256 arm:   "1cac9392aee46ce93185d15a2435fc5726241d658205f8993560f937c29d2f5a",
-         intel: "09913164eb43bf7123c175b860a4867cd5dca8b05338a5d0b04da1cde0e8df92"
+  version "24.0.7"
+  sha256 arm:   "01b85cf6a2944e667815ee1fa1d9c1dab6169ffb0726fb5615930c7365148d1f",
+         intel: "2c0c792a39487ddce4f34743c5b4025301fbef1e6d83ba9f18fa31b8a2c55958"
 
   url "https://github.com/dashpay/dash/releases/download/v#{version}/dashcore-#{version}-#{arch}-apple-darwin.zip"
   name "Dash"
