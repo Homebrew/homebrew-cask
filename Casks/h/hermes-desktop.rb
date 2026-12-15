@@ -1,39 +1,42 @@
 cask "hermes-desktop" do
-  version "0.23.6,4ca1d3b7596d"
-  sha256 "b61e047efe3059faf1c55fec3252e661f2d2a993a7a3eebf5cc6a9aa5c1790f5"
+  version "1.0.0,rc.3"
+  sha256 "5bafeb9644a6aab40b61a230eb97fac85f602e100c840972058f685f8989a61f"
 
-  url "https://hermes-assets.nousresearch.com/Hermes-Setup.dmg?build=#{version.csv.second}"
+  url "https://hermes-assets.nousresearch.com/releases/tag/#{version.csv.second}-v#{version.csv.first}/HermesBundled-#{version.csv.first}-mac-arm64.dmg"
   name "Hermes Agent Desktop"
   desc "Open-source desktop AI agent"
-  homepage "https://hermes-agent.nousresearch.com/desktop"
+  homepage "https://hermesagent.com/desktop"
 
-  # The homepage only provides the build number and the install script checks
-  # the latest release on GitHub for the version, so we check both sources.
   livecheck do
-    url "https://github.com/NousResearch/hermes-agent"
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
-    strategy :github_latest do |json, regex|
-      version_match = json["tag_name"]&.match(regex)
-      next unless version_match
+    url "https://hermes-assets.nousresearch.com/releases/darwin/stable/stable-mac.yml"
+    regex(%r{/([^/]+?)[._-]v?(\d+(?:\.\d+)+)/HermesBundled[._-]v?\d+(?:\.\d+)+[._-]mac[._-]arm64\.dmg}i)
+    strategy :electron_builder do |yaml, regex|
+      yaml["files"]&.map do |item|
+        match = item["url"]&.match(regex)
+        next if match.blank?
 
-      desktop_page = Homebrew::Livecheck::Strategy.page_content("https://hermes-agent.nousresearch.com/desktop")
-      build_match = desktop_page[:content]&.match(/Hermes[._-]Setup\.dmg\?[^"' >]*?build=(\h+)/i)
-      next unless build_match
-
-      "#{version_match[1]},#{build_match[1]}"
+        "#{match[2]},#{match[1]}"
+      end
     end
   end
 
-  depends_on :macos
+  auto_updates true
+  depends_on arch: :arm64
+  depends_on macos: :ventura
 
-  app "Hermes.app"
+  app "Hermes Agent.app"
 
-  uninstall quit: "com.nousresearch.hermes.setup"
+  uninstall launchctl: "ai.hermes.gateway",
+            quit:      "com.nousresearch.hermes-bundled"
 
   zap trash: [
+        "~/.cache/hermes-pycache",
         "~/Library/Application Support/Hermes",
+        "~/Library/Caches/com.nousresearch.hermes-bundled.ShipIt",
         "~/Library/Caches/com.nousresearch.hermes.setup",
         "~/Library/Caches/hermes-setup",
+        "~/Library/Caches/hermesbundled-updater",
+        "~/Library/Preferences/com.nousresearch.hermes-bundled.plist",
         "~/Library/Preferences/com.nousresearch.hermes.plist",
         "~/Library/WebKit/com.nousresearch.hermes.setup",
         "~/Library/WebKit/hermes-setup",
