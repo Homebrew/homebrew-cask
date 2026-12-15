@@ -1,6 +1,6 @@
 cask "ssl-360" do
-  version "2.1.12.72214"
-  sha256 "f107d1d8f45df087ff0e0ae73f50e4bc0df5e694abf8ab65b017da6936368201"
+  version "2.2.12.74312"
+  sha256 "37ae5e5a2cf23363e6bd64708412b6dc71ce12e4a0019d76422c3490daecacb0"
 
   url "https://s3.dualstack.eu-west-2.amazonaws.com/zendesk.download.solidstatelogic.com/SSL%20360/SSL_360_v#{version}.dmg"
   name "SSL 360"
