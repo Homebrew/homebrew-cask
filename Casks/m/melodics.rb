@@ -1,6 +1,6 @@
 cask "melodics" do
-  version "5.0.2168,67EA81FB-B664-4A54-8E23-E536FF993E35"
-  sha256 "74fc0b6734dad56e424d7621c09be59608e75ae5a7cf52d4b5c3d5d4251b7556"
+  version "5.1.1,EAD2093C-B33F-46EC-B9EC-D3986464B91C"
+  sha256 "1848499f31a732648059f0c966e19ffd640ac2ff22db154a4a9e213dbbfe2a7a"
 
   url "https://web-cdn.melodics.com/download/#{version.csv.second}.zip"
   name "Melodics"
