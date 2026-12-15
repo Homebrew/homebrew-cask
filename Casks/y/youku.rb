@@ -1,6 +1,6 @@
 cask "youku" do
-  version "9.5.6.1001"
-  sha256 "760731a825c63be82f96a2b460125d844121a956334123e176398961b9670abf"
+  version "9.5.7.1001"
+  sha256 "641de15d40bd0009744ddbb33f85a9c85dde27c1e53094a5b2f3c13d3ed3e4bc"
 
   url "https://pcclient.download.youku.com/iku_electron_client/youkuclient_setup_#{version}.dmg",
       user_agent: :fake
