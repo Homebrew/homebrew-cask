@@ -1,6 +1,6 @@
 cask "freefilesync" do
-  version "14.13"
-  sha256 "1b68234019cc502ef58cdabf07e72c32caec78384f0588a792198dcd9aa05225"
+  version "14.14"
+  sha256 "8e080ed9b8572a36a454c4110ace1e7d8f70c1a4cf083038f27559637430574b"
 
   url "https://freefilesync.org/download/FreeFileSync_#{version}_macOS.zip"
   name "FreeFileSync"
