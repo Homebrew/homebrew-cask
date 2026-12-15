@@ -1,5 +1,5 @@
 cask "pokemon-tcg-live" do
-  version "1.44.0"
+  version "1.45.1"
   sha256 :no_check
 
   url "https://installer.studio-prod.pokemon.com/installer/PokemonTCGLiveInstaller_Mac.dmg"
