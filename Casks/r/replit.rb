@@ -1,6 +1,6 @@
 cask "replit" do
-  version "1.1.35,1796875386072117"
-  sha256 "f8c29935dfecadf5414c4700c380675cfd5aa070c6bba742ae598fbebf1f12a9"
+  version "1.1.36,1797296037631945"
+  sha256 "a50f68f9084d1edb1f0fb0008fbdddc25991f2a8a53e5e3cbb2b7cd7b145659d"
 
   url "https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/#{version.csv.first}/#{version.csv.second}/Replit-#{version.csv.first}-arm64-mac.zip"
   name "Replit"
