@@ -3,9 +3,9 @@ cask "qqnews" do
   url_arch = on_arch_conditional arm: "arm64", intel: "intel"
   livecheck_arch = on_arch_conditional arm: "arm64", intel: "intel"
 
-  version "2.4.60"
-  sha256 arm:   "5371a6b6fe657e6000ff48a5abbe960b3899d051ca38bb5b8fd815c1373ac7a1",
-         intel: "7cfc5224fee5cee7d4634089841d9112f769cdfd8af2b7e8d74cfad32b4d72bc"
+  version "2.4.70"
+  sha256 arm:   "a122869c4bdcb4f125e432e6094ac42c7d38a386fda6958847cb3376dd893417",
+         intel: "369cf6fe010e371c9ca27dee0970ec451cf235cf1a47064a385d1ac920c97e52"
 
   url "https://h5.news.qq.com/qqnews-desk/mac-#{url_arch}/qqnews_#{version}_#{arch}_signed.zip"
   name "qqnews"
