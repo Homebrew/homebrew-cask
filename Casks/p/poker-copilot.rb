@@ -1,6 +1,6 @@
 cask "poker-copilot" do
-  version "8.27,11132"
-  sha256 "de62a2d280eb898a0a814cd86a72245ca6b43cda0700dbf1b7b02273870c44cb"
+  version "8.28,11291"
+  sha256 "21d40974d147dad1cbea148049c81466aa7c40ac80d82e8ed8bd1a67f1f693e8"
 
   url "https://static.pokercopilot.com/pokercopilot_macos_universal_#{version.csv.first.dots_to_underscores}_build_#{version.csv.second}.dmg"
   name "Poker Copilot"
