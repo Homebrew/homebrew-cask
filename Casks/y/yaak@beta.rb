@@ -3,11 +3,11 @@ cask "yaak@beta" do
   os macos: "Yaak", linux: "yaak"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2026.10.0-beta.2"
-  sha256 arm:          "ecc1d2c9a164a04b207db038857aed4488226995b6ab1f114fe2f261d69a759f",
-         intel:        "84a7dd34f61b74cc6ac1cbb718192ef1cbbc00b253b3a7886564b004c203d0b0",
-         arm64_linux:  "a31ae14ff763b94a927ba0fd38df8b6d81cd22b3ab5eaed621c579d3e2e20222",
-         x86_64_linux: "7aa1b84ab39b52b6aadc52dedb25ff3abbaa26b4c4eab40136ba57069e6e6f38"
+  version "2026.10.0-beta.4"
+  sha256 arm:          "0d968dc59e7b74e52de1a6b38e573467c619e534c54f74d4980e7bcac6c40002",
+         intel:        "b91c7459bf3e75f073a162db704e1ce174c59372b1e001786859abe96f4737a7",
+         arm64_linux:  "18c2f8b4c64097fb655dcace52e142509d238a3599919af24b55fea4ae2558d1",
+         x86_64_linux: "5cf59e728fab4ee07de947bf8671bd45ccba5e49cd26603fcb720db9aa07ac42"
 
   on_macos do
     auto_updates true
