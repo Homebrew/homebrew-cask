@@ -1,6 +1,6 @@
 cask "qlab" do
-  version "5.6.5"
-  sha256 "0e3a2c894f03fdcd29588fa0ac3f632c061f304a83b56fc1971c167c57733a98"
+  version "5.6.6"
+  sha256 "9fd6bf4696b840755fe12a7e6da93820fc451f5a5eaf2e1f6c03a93cc77b4f03"
 
   url "https://qlab.app/downloads/archive/QLab-#{version}.zip"
   name "QLab"
