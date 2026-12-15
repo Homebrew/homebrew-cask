@@ -1,6 +1,6 @@
 cask "pixel-shift-combiner" do
-  version "1.7.1,1071,azni331w"
-  sha256 "9ef68715310c7c6cef528fe19c9670e2b919e8cbc553b4f960d9d10b2607be4c"
+  version "1.8.0,1080,xx12xm15"
+  sha256 "45f987cb37f46049e423ef0cb20b4983cf9ed8bb3749ed62781841e3b193e04e"
 
   url "https://dl.fujifilm-x.com/support/software/pixel-shift-combiner-mac#{version.csv.second}-#{version.csv.third}/FUJIFILM_PixelShiftCombiner#{version.csv.second}.pkg"
   name "Fujifilm Pixel Shift Combiner"
