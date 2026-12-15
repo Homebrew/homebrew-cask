@@ -1,6 +1,6 @@
 cask "elgato-studio" do
-  version "2.0.0.2230"
-  sha256 "7a9735e3a48ec181c704c5e8a1b163272dfd284b6e2c2ca5cbf5739874fb0095"
+  version "2.1.0.2482"
+  sha256 "e787dfa8b75afb43e024c466c5087ba8058a2af560951c22723e86f2ab8d4574"
 
   url "https://edge.elgato.com/egc/macos/estm/release/ElgatoStudio-#{version}.dmg"
   name "Elgato Studio"
