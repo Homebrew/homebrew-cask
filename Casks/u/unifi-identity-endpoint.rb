@@ -1,6 +1,6 @@
 cask "unifi-identity-endpoint" do
-  version "4.4.0,04ef3838-1fad-5dde-80fc-be3c3cf5dc0e,f850"
-  sha256 "ebdfab90f94540daefc8479c1a018eed417eebf3f1e7baee8cf32254a01fc890"
+  version "4.4.1,04407979-c91f-5102-a99d-5697af241213,ff7d"
+  sha256 "ae20185f70fb88f7a48786808905f41ae20dcf413c15e38dab5c7224da0c6bc8"
 
   url "https://fw-download.ubnt.com/data/uid-identity-standard-desktop-app/#{version.csv.third}-macOS-#{version.csv.first}-#{version.csv.second}.pkg"
   name "UniFi Identity Endpoint"
