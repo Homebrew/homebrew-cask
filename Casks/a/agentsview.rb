@@ -3,11 +3,11 @@ cask "agentsview" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.51.0"
-  sha256 arm:          "31c94225c45e8ea04064cd0077ce14c857fb00caed1f5fa023efdfb8c68eeef5",
-         intel:        "b3d6950a4e4f638882d951f7c52a32f197f2d601d7e3e302bba624b4011b1fb6",
-         arm64_linux:  "3378c67fd5f62686d643155ba22776244b2e11fd089321a6cc17b60fccaac624",
-         x86_64_linux: "4b38d2e54b6d1b327f0f795eb1953a74d33369494ac02e3b188237ccc4f4f710"
+  version "0.52.0"
+  sha256 arm:          "56988bba5fc6e428a45d1b8393fa8d733253410896fae52693c7f7b829866e7e",
+         intel:        "533b954d877a9c6694470fffcec2f69fdbc3e492f3bf43b5277133b523d3b075",
+         arm64_linux:  "b0e2bd4e65da413ec562bc66438b0bf131a8fdb80be562eada5f569bf7181a2d",
+         x86_64_linux: "b561cbf7ba74ffc4cf3781684f94975b28706da65d50e07a460bfbf070d4742b"
 
   on_macos do
     app "AgentsView.app"
