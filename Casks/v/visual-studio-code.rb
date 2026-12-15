@@ -11,9 +11,9 @@ cask "visual-studio-code" do
     end
   end
   on_monterey :or_newer do
-    version "1.150.0"
-    sha256 arm:   "31a90ddefe68a95eb6164aa6e34e9fcbf565ca0fd500f9135fc85629ff1a8a33",
-           intel: "ab9e4fff1b9c211697b417c034197f929c1ea05395919dbf06e76b9730a20669"
+    version "1.151.0"
+    sha256 arm:   "8c989517a3b48e8e76e27265c82bfe37b4817919aa67d6303aa5a0e7531a6624",
+           intel: "26ef6851ce3059962830f876eb754a768a588c423e4c33ef89e20e842d25e027"
 
     livecheck do
       url "https://update.code.visualstudio.com/api/update/#{arch}/stable/latest"
