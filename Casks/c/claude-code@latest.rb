@@ -2,11 +2,11 @@ cask "claude-code@latest" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "2.1.347"
-  sha256 arm:          "5dc9dac5dede526b8c9fc7b8cceebc3c8b731f0bf705ba59b569897412894e57",
-         intel:        "39cf563e114bd99f1fddda6e12cd0732e2ca608aceafbe345ecfd48449dbea48",
-         arm64_linux:  "de4bc35db98b4fe09ebfb22ef405aa2f713b6fb51789540b82af90d765c34874",
-         x86_64_linux: "4e4eea994ca6eb684ac161b897e1871aa286d900b57cd7a0a813c96cdc394fb9"
+  version "2.1.348"
+  sha256 arm:          "a95db1e78c6bc8c8554f5b88f3db8876b0990f60947bfc394bfd6aab237dedfc",
+         intel:        "45ed6967930db0554af970dd7685b489b8e3462bc819a1191a60efa050c495d9",
+         arm64_linux:  "e39ac5dcb574a0bb2055c2e1b192f9ec81e4a2b9d42fd07e7fa119d04f06f8ee",
+         x86_64_linux: "4b9d91c439fe61367d06c797a894a59838b82b8b381425660361cf04cfcc5257"
 
   url "https://downloads.claude.ai/claude-code-releases/#{version}/#{os}-#{arch}/claude"
   name "Claude Code"
