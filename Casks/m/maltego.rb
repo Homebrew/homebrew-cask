@@ -30,6 +30,5 @@ cask "maltego" do
 
   caveats do
     depends_on_java "11"
-    requires_rosetta
   end
 end
