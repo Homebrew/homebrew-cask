@@ -2,11 +2,11 @@ cask "brave-origin@nightly" do
   arch arm: "arm64", intel: "x64"
   folder_arch = on_arch_conditional arm: "-arm64"
 
-  sha256 arm:   "7396993958a462dc7ee1761d4240a02408f6ff1b0c58ebed1b2fc6073896d731",
+  sha256 arm:   "de3de2315f359f5ebda3f59984e55b48a96b497eb2b78b887a3ccd5b06569e3f",
          intel: "0ea86dd710ebeec8caecabc9788c5f3c518cd79cdcef80d55c486c5b7d89ac4d"
 
   on_arm do
-    version "1.103.31.0,203.31"
+    version "1.103.41.0,203.41"
   end
   on_intel do
     version "1.103.36.0,203.36"
