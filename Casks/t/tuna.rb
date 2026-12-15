@@ -1,6 +1,6 @@
 cask "tuna" do
-  version "0.118,2550"
-  sha256 "0022da0093fcf9ee6e4045913557c588564ec250123ee085d9a09a5bed5aaf0a"
+  version "0.119,2556"
+  sha256 "77329a3a131b85ce2ce858dde198dba0202aebc1408abc81a8eb5b3e8c4471d9"
 
   url "https://tunaformac.com/download/releases/#{version.csv.second}"
   name "Tuna"
