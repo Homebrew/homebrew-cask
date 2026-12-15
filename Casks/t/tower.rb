@@ -1,6 +1,6 @@
 cask "tower" do
-  version "18.5,568,1befb557"
-  sha256 "950898ff838223c99851c0409382d5632e336df45b6f8f8a4c55275b2094a2c0"
+  version "18.6,573,b4b7f6f9"
+  sha256 "569c5760cac0d5436ead425bac6e01c5a9222b459808025b5c193ad7a9426ff8"
 
   url "https://www.git-tower.com/apps/tower3-mac/#{version.csv.second}-#{version.csv.third}/Tower-#{version.csv.first}-#{version.csv.second}.zip"
   name "Tower"
