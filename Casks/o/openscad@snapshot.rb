@@ -1,6 +1,6 @@
 cask "openscad@snapshot" do
-  version "2026.10.11"
-  sha256 "79fe93d09169c1f6d1fbb68320a8f1cdded2383d504088ad241a435ffd3431df"
+  version "2026.12.14"
+  sha256 "216b62b7bf1b6d9f1eece1c322752891001ac50d2194c99bff35a9022bb198fe"
 
   url "https://files.openscad.org/snapshots/OpenSCAD-#{version}.dmg"
   name "OpenSCAD"
@@ -8,7 +8,7 @@ cask "openscad@snapshot" do
   homepage "https://www.openscad.org/downloads.html#snapshots"
 
   livecheck do
-    url "https://files.openscad.org/snapshots/.snapshot_macos.js"
+    url "https://files.openscad.org/snapshots/.snapshots.js"
     regex(/OpenSCAD[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
   end
 
