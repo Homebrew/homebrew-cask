@@ -1,5 +1,5 @@
 cask "rightfont" do
-  version "2026.2"
+  version "2026.3"
   sha256 :no_check
 
   url "https://rightfontapp.com/update/rightfont.zip"
