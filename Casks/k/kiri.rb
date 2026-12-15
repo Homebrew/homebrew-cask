@@ -1,9 +1,9 @@
 cask "kiri" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.2"
-  sha256 arm:   "7286fa1f1c0634099e5681ce9b04f0ba61bc599a923c0c44c90edd8df7527a77",
-         intel: "637fbe519ace873b9c36baaae4c52cd570216be0a8adaa400024a41e85837aed"
+  version "0.3.3"
+  sha256 arm:   "9fa1a79908d6f719a1070e471db1b5320834841bd7a025b0222cbe627d0ed85b",
+         intel: "441ebc9aa15e74fb92dfa91061f0a6a755704d2769bdb193f15b7db502154f68"
 
   url "https://github.com/libracoder/kiri/releases/download/v#{version}/Kiri-#{version}-#{arch}.dmg"
   name "Kiri"
@@ -16,7 +16,7 @@ cask "kiri" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :monterey
 
   app "Kiri.app"
   binary "#{appdir}/Kiri.app/Contents/MacOS/kiri"
