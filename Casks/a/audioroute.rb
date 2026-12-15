@@ -1,6 +1,6 @@
 cask "audioroute" do
-  version "1.3.2"
-  sha256 "bbd44f453879910c666f6a6684f1706e27f7bcf30b1f889b72f5ec78351a3d14"
+  version "1.3.3"
+  sha256 "c570c1f8269d01b0b89dbbda79ed3caf9565e4e40849bbab0c811d09ba4da4ee"
 
   url "https://pub-ee5d9eb8d65945d1ba1716bc9ca61b0e.r2.dev/AudioRoute-#{version}-signed.pkg"
   name "AudioRoute"
