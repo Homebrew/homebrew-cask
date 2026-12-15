@@ -1,6 +1,6 @@
 cask "auto-tune-central" do
-  version "2.1.1,8020"
-  sha256 "fefeb1575a812e89eaa2914dd74c59494ca306a6677009cc7e85eb03993e4dfe"
+  version "2.2.1,8152"
+  sha256 "dcac726117fa87424726b96d09833f36e04aef96a09382e31c6c1626ca060c70"
 
   url "https://antares.sfo2.cdn.digitaloceanspaces.com/auto-tune-central/auto-update/mac/Auto_Tune_Central_#{version.csv.first}_universal_x#{version.csv.second}.dmg"
   name "Auto-Tune Central"
