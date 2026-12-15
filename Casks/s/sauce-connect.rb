@@ -1,6 +1,6 @@
 cask "sauce-connect" do
-  version "5.5.7"
-  sha256 "19ddfa236362a4b770feee18f17a64df6261fb5b87a44ac55c185b3add2bba0c"
+  version "5.5.8"
+  sha256 "8f6653f12727c37355ae3830f4775c478ac38c5e69fab11a70301e64a6ac4024"
 
   url "https://saucelabs.com/downloads/sauce-connect/#{version}/sauce-connect-#{version}_darwin.all.zip"
   name "Sauce Connect"
