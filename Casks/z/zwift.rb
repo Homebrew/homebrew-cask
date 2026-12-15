@@ -20,7 +20,13 @@ cask "zwift" do
             pkgutil: "com.zwift.ZwiftLauncher"
 
   zap trash: [
-    "~/Documents/Zwift",
-    "~/Library/Application Support/Zwift",
+      "~/Library/Application Support/Zwift",
+      "~/Documents/Zwift/Activities",
+      "~/Documents/Zwift/cp",
+      "~/Documents/Zwift/Gear",
+      "~/Documents/Zwift/Logs",
+      "~/Documents/Zwift/knowndevices.xml",
+      "~/Documents/Zwift/prefs.xml",
+      "~/Documents/Zwift/stale_devices.xml",
   ]
 end
