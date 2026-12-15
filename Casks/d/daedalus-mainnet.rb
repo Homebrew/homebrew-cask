@@ -1,9 +1,9 @@
 cask "daedalus-mainnet" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "11.6.3,88729,18e0288d9"
-  sha256 arm:   "74128c694035e3a5fcd3ddfe5f380ea5e0f8ea99c55abccc9e37ebbac5b60e94",
-         intel: "33ec8f4a3db6535a915959d2cb6b2d002e35c71978453a2f192359a0bf34f835"
+  version "11.6.4,89331,38b31ecb8"
+  sha256 arm:   "778480662827c243bc1067f62cffa986ef93c1833fd3b173ab2e085f73e85f1f",
+         intel: "c25bf724023cf932f576622b402e2262d50107efc2434808aafa2c60d099fbd9"
 
   url "https://update-cardano-mainnet.iohk.io/daedalus-#{version.csv.first}-#{version.csv.second}-mainnet-#{version.csv.third}-#{arch}-darwin.pkg"
   name "Daedalus Mainnet"
