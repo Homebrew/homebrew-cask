@@ -34,8 +34,8 @@ cask "blender" do
     end
   end
   on_intel do
-    version "4.5.17"
-    sha256 "52aacbe2adcde47d49634e48ae8097eab740a5522fb2c5ab76721753cb92cbba"
+    version "4.5.18"
+    sha256 "3a63826aa6611f00cfbd1dd6d5861af3c59559a45a7c233c53777b10924dee35"
 
     # Intel support is limited to version 4.5.x series.
     livecheck do
