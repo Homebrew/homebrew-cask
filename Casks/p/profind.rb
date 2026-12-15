@@ -1,6 +1,6 @@
 cask "profind" do
-  version "1.44"
-  sha256 "464a909edc97f754a1665552061ed0d2c8167a00e1ec98774699a87eb99fbbaa"
+  version "1.45"
+  sha256 "027bc1c0f0f0e6277fed70af0c9058364dee41e5bd3e4e87373b5958cf5166bb"
 
   url "https://www.zeroonetwenty.com/profind/downloads/ProFind#{version.major_minor.no_dots}.dmg"
   name "ProFind"
