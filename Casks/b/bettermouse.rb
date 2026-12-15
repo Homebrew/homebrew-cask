@@ -2,7 +2,7 @@ cask "bettermouse" do
   version "1.7,9171"
   sha256 "25fbb46bc0954fadcd44ab22af3d78dd8fd4c54d17001b3e9b181a60b8519650"
 
-  url "https://better-mouse.com/wp-content/uploads/BetterMouse.#{version.csv.first}.#{version.csv.second}.zip"
+  url "https://github.com/BetterMouseNA/bettermouse-dist/releases/download/bettermouse/BetterMouse.#{version.csv.first}.#{version.csv.second}.zip"
   name "BetterMouse"
   desc "Utility improving 3rd party mouse performance and functionalities"
   homepage "https://better-mouse.com/"
