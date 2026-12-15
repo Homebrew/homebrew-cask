@@ -1,6 +1,6 @@
 cask "dorso" do
-  version "1.17.0"
-  sha256 "7463f92ea0413c4e87111ceda7584308eede6716aace987782a392d577f0a5a4"
+  version "1.18.0"
+  sha256 "aa8aa256f544f6729c56c5199522195db85017486dab3eaca3e48603301a0481"
 
   url "https://github.com/tldev/dorso/releases/download/v#{version}/Dorso-v#{version}.dmg"
   name "Dorso"
