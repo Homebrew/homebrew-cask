@@ -1,6 +1,6 @@
 cask "keyty" do
-  version "1.9.0"
-  sha256 "43f05fd29e6c80cce9761e7987bb07ef55146cad61eab357cf0552935b936dba"
+  version "1.10.0"
+  sha256 "ad0f7972daec6f5900627e6c3e855c7ec20032f149d18978acf71d312c87bd94"
 
   url "https://github.com/keytyapp/Keyty/releases/download/v#{version}/Keyty.dmg"
   name "Keyty"
