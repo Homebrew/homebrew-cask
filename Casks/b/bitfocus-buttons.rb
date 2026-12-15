@@ -3,10 +3,10 @@ cask "bitfocus-buttons" do
   livecheck_arch = on_arch_conditional arm: "arm", intel: "intel"
 
   on_arm do
-    version "1.10.3,8414,2a618a9a,cdc92f2267540c12d91cf3c0d6eed75f7491a96f0e04c50e87189cb0e4ce1a78"
+    version "1.10.3,8414,2a618a9a,cdc92f2267540c12d91cf3c0d6eed75f7491a96f0e04c50e87189cb0e4ce1a78,f535cbc3b57ab1d7e610339f3c80fa7e6853c64d7c2e81eee054b84c121b6cb6"
     sha256 "f535cbc3b57ab1d7e610339f3c80fa7e6853c64d7c2e81eee054b84c121b6cb6"
 
-    url "https://cf-pub.bitfocus.io/buttons/#{version.csv.fourth}/darwin-arm64/#{sha256}/bitfocus-buttons-mac-#{arch}-#{version.csv.first}-#{version.csv.second}-stable-#{version.csv.third}.pkg"
+    url "https://cf-pub.bitfocus.io/buttons/#{version.csv.fourth}/darwin-arm64/#{version.csv.fifth}/bitfocus-buttons-mac-#{arch}-#{version.csv.first}-#{version.csv.second}-stable-#{version.csv.third}.pkg"
   end
   on_intel do
     version "1.6.11,5658,cea7b6bf"
@@ -32,7 +32,7 @@ cask "bitfocus-buttons" do
         manifest = package["manifestSha256"]
         next if manifest.blank? && livecheck_arch == "arm"
 
-        [match[1], match[2], match[3], manifest].compact.join(",")
+        [match[1], match[2], match[3], manifest, (package["sha256"] if manifest)].compact.join(",")
       end
     end
   end
