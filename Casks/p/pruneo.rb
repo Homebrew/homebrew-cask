@@ -24,10 +24,12 @@ cask "pruneo" do
 
   zap trash: [
     "~/.local/bin/pruneo",
+    "~/Library/Application Support/CrashReporter/Pruneo_*.plist",
     "~/Library/Application Support/Pruneo",
     "~/Library/Caches/com.pruneo.app",
     "~/Library/HTTPStorages/com.pruneo.app",
     "~/Library/LaunchAgents/com.pruneo.app.scheduled.plist",
+    "~/Library/Logs/DiagnosticReports/Pruneo-*.ips",
     "~/Library/Preferences/com.pruneo.app.plist",
     "~/Library/Saved Application State/com.pruneo.app.savedState",
   ]
