@@ -1,6 +1,6 @@
 cask "kicad" do
-  version "10.0.8"
-  sha256 "501d3e2933a385f1833497469f55326662df7e5d40401239826c40d6fa583f16"
+  version "10.0.9"
+  sha256 "1d4ee0a26649559b257616255f1efbfbf4094ebd3fe493bb72cf7a5a6a8ec742"
 
   url "https://github.com/KiCad/kicad-source-mirror/releases/download/#{version}/kicad-unified-universal-#{version}.dmg"
   name "KiCad"
