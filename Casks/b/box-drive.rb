@@ -32,8 +32,11 @@ cask "box-drive" do
 
   zap trash: [
     "~/.Box_*",
+    "~/Library/Application Scripts/com.box.desktop.boxfileprovider",
+    "~/Library/Application Scripts/com.box.desktop.findersyncext",
     "~/Library/Application Support/Box/Box",
     "~/Library/Application Support/FileProvider/com.box.desktop.boxfileprovider",
+    "~/Library/Containers/com.box.desktop.boxfileprovider",
     "~/Library/Containers/com.box.desktop.findersyncext",
     "~/Library/Logs/Box/Box",
     "~/Library/Preferences/com.box.desktop.plist",
