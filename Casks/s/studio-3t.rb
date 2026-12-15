@@ -2,9 +2,9 @@ cask "studio-3t" do
   arch arm: "-aarch64"
   livecheckarch = on_arch_conditional arm: "_aarch64"
 
-  version "2026.16.0"
-  sha256 arm:   "ece65c552c8670451ef59190a4b17b45068e6ede6259f67561efe823d6640c89",
-         intel: "2e65d993d35ba496f9077d9a2f65a2a2eb6a8fd2fb806cddeeca4d1843f95166"
+  version "2026.17.0"
+  sha256 arm:   "da03d052b9b978869636389089d1ccc88af2b4a5fe2364173a865a5ebb9a4596",
+         intel: "9a7002c51749fa2691cecf1513e309c7b284b50066b55108a9d991f78bae5143"
 
   url "https://download.studio3t.com/studio-3t/mac#{arch}/#{version}/Studio-3T.dmg"
   name "Studio 3T"
