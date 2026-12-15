@@ -1,9 +1,9 @@
 cask "microsoft-azure-storage-explorer" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.47.1"
-  sha256 arm:   "bee06b5d49a281b7ddc11846925cdc1849358752732ee17af7806d02b6125f87",
-         intel: "f50db6b43f4644e189b5b3ae1f13f28b0cf1d5cc07cdbfe1f63e644da88d4b5c"
+  version "1.48.0"
+  sha256 arm:   "9a1c2c729e6ac43546d9dc2381de01736a4fe6adae17cb2e8480f59db82ce794",
+         intel: "e8cb6d5f7455010235df95e73fc96c7b33e1337ee981899d40dfbd5fd25ee3d3"
 
   url "https://github.com/microsoft/AzureStorageExplorer/releases/download/v#{version}/StorageExplorer-darwin-#{arch}.zip"
   name "Microsoft Azure Storage Explorer"
