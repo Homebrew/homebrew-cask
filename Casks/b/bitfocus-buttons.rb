@@ -3,8 +3,8 @@ cask "bitfocus-buttons" do
   livecheck_arch = on_arch_conditional arm: "arm", intel: "intel"
 
   on_arm do
-    version "1.10.3,8414,2a618a9a,cdc92f2267540c12d91cf3c0d6eed75f7491a96f0e04c50e87189cb0e4ce1a78,f535cbc3b57ab1d7e610339f3c80fa7e6853c64d7c2e81eee054b84c121b6cb6"
-    sha256 "f535cbc3b57ab1d7e610339f3c80fa7e6853c64d7c2e81eee054b84c121b6cb6"
+    version "1.10.4,8418,d48bb7bc,4fe6ceb7583045f9afb2e49c33fe1807e7072ce2e701bd23c2751db4191cfeb2,8443550813b1dd378989dce3b4ebc2da859e674dac6c560e344f9e0336194bc8"
+    sha256 "8443550813b1dd378989dce3b4ebc2da859e674dac6c560e344f9e0336194bc8"
 
     url "https://cf-pub.bitfocus.io/buttons/#{version.csv.fourth}/darwin-arm64/#{version.csv.fifth}/bitfocus-buttons-mac-#{arch}-#{version.csv.first}-#{version.csv.second}-stable-#{version.csv.third}.pkg"
   end
