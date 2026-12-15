@@ -1,9 +1,9 @@
 cask "mongodb-compass" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.53.4"
-  sha256 arm:   "c270ec7d8f8bc960fa750469d5d6dccf2cf08ac4161b07604741b653a0c97819",
-         intel: "b766ed9a3d5f5d7e86bc5eb5e67cdb93d24c6cc9671a4594e1b6b5e6014fa5c6"
+  version "1.54.0"
+  sha256 arm:   "d4e66654f69e119a5e2d7ce859a9661d58ba05da8d6822047c273b3fb91b5a0d",
+         intel: "a90e9f01a5d910f0385ce2ef032e81e7230719424a25941ba5521234a45f9bb2"
 
   url "https://downloads.mongodb.com/compass/mongodb-compass-#{version}-darwin-#{arch}.dmg"
   name "MongoDB Compass"
