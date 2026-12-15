@@ -1,9 +1,9 @@
 cask "foxglove" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.7.0"
-  sha256 arm:   "66e26e5afbf6353af5724def1cd95aa5904f7c193f371765a3327ee5dcd59c90",
-         intel: "e63017c60b97a94646362aea8fcc48c231808cdccf309fda91ad9f89be5975e1"
+  version "3.8.0"
+  sha256 arm:   "dfbc778e16385f9275e9f5ed0b58da0971c3c3f1d67c94580f66f2ba2ee312df",
+         intel: "99c29551aa41e95748d20c933ea9fec0bd540156c0f2c58b08e76af9efcde6fc"
 
   url "https://get.foxglove.dev/desktop/latest/foxglove-#{version}-mac-#{arch}.dmg"
   name "Foxglove"
