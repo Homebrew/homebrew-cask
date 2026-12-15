@@ -1,6 +1,6 @@
 cask "speedify" do
-  version "17.3.0,4125"
-  sha256 "afabfe8443f657ad5fb0d87c8d96faa65a0185b110bd8b3f5fc1db21af74ad72"
+  version "17.4.0,4129"
+  sha256 "7087e137a7e14587b482cb504dab019fb73a12854f2294939b7b2334ac0ee5d3"
 
   url "https://downloads.speedify.com/Speedify-#{version.csv.first}.#{version.csv.second}.dmg"
   name "Speedify"
@@ -12,7 +12,7 @@ cask "speedify" do
     strategy :extract_plist
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Speedify.app"
 
