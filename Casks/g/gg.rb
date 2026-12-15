@@ -1,6 +1,6 @@
 cask "gg" do
-  version "0.46.0"
-  sha256 "3b1c360bf8e95f8ff16b78c86471982553416dc46efaae289fd831b262cf01f8"
+  version "0.48.0"
+  sha256 "9c4cddaa5b15f31079ada16c9994c7e9057dc718c2ee6ab4fc8dfaa5e5c4a693"
 
   url "https://github.com/gulbanana/gg/releases/download/v#{version}/gg_#{version}_universal.dmg"
   name "GG"
