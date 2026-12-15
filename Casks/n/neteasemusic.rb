@@ -1,8 +1,11 @@
 cask "neteasemusic" do
-  version "3.1.15,3480"
-  sha256 "4ae21f682fb5fb2cd4817675c9edc1960b239a466fc82bc74266e13c17a83c83"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://d1.music.126.net/dmusic/NeteaseCloudMusic_Music_official_#{version.csv.join(".")}.dmg",
+  version "3.1.15,3480"
+  sha256 arm:   "0d8a43895cdc12db0d533402486ed370ead419e52655aa6dd29093f5e6335bb2",
+         intel: "23fc4e31157c539eae95c622d08b3f15427cd14547e25938cfb2df5e5b97002c"
+
+  url "https://d1.music.126.net/dmusic/NeteaseCloudMusic_Music_official_#{version.csv.join(".")}_#{arch}.dmg",
       user_agent: :fake
   name "NetEase cloud music"
   name "网易云音乐"
@@ -10,7 +13,7 @@ cask "neteasemusic" do
   homepage "https://music.163.com/"
 
   livecheck do
-    url "https://music.163.com/api/mac/package/download/latest?arch=arm64&productName=music"
+    url "https://music.163.com/api/mac/package/download/latest?arch=#{arch}&productName=music"
     strategy :json do |json|
       version = json.dig("data", "appVer")
       build = json.dig("data", "buildVer")
