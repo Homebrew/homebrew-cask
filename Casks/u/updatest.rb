@@ -1,6 +1,6 @@
 cask "updatest" do
-  version "3.1.2"
-  sha256 "e20d2e890d52eaded74c9b5d7bfede5ba66e3e948bb6e20bdf82239330b9355a"
+  version "3.1.3"
+  sha256 "2e3ced8e6df970f86704e313eacc8cc62ac79690e1e2ff2667f9b4c721421f45"
 
   url "https://updatest.app/download/Updatest-#{version}.zip"
   name "Updatest"
