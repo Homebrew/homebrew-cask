@@ -1,7 +1,7 @@
 cask "focusrite-control-2" do
   # NOTE: "2" is not a version number, but an intrinsic part of the product name
-  version "1.1232.0.0"
-  sha256 "ee1db295eb8d1ba9efb0601e09e4900909f7e64f8cdd6c61359491f5a8c90a21"
+  version "1.1250.0.0"
+  sha256 "00c7bae100a99fc2ab8a0a7072baa0cbc06af42ef12d82025a4adb3cc55dfc37"
 
   url "https://releases.focusrite.com/com.focusrite.focusrite-control/release/Focusrite-Control-2-#{version}.dmg"
   name "Focusrite Control 2"
