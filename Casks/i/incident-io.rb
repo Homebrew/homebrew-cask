@@ -1,6 +1,6 @@
 cask "incident-io" do
-  version "1.4.20"
-  sha256 "2c584bb5339be75300ee2311cd64cad9f997afdd682fd938dd55d443f98ed40a"
+  version "1.4.21"
+  sha256 "5f964f6f61ae1195ee061e3934654ef60d3498bd9d51b656c88fabac547af671"
 
   url "https://storage.googleapis.com/incident-io-production-downloads/incident.io-#{version}.zip"
   name "incident.io"
