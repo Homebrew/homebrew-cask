@@ -3,10 +3,10 @@ cask "kdenlive" do
   os macos: "macOS", linux: "linux"
   file_ext = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "26.08.3"
-  sha256 arm:          "22b385f1e2e5bf45c5bb6954bd58a97db34cead219a9a9ae6faa499f0096d71e",
-         intel:        "b684c02ab48923d6a3297f0b1f676fada53c66e04d933d5d924d350957c2b7fd",
-         x86_64_linux: "2c8322edfc86605e4c98a78a019310d9b4fc46bb8e94e6fe313dc7dd987e7671"
+  version "26.12.0"
+  sha256 arm:          "cce81689424ecc5a8b70ba442d4c8bdb7e7842724f3675dd4b7ec690fa860b65",
+         intel:        "914bca6397b898dd7eec632bc7be4e55bf8dcfdaf754a84f269c114a3c5b82cc",
+         x86_64_linux: "a0efae4698e10fff8dbbeba62c233ef0a401274ead6f66d09a205a014d32ae94"
 
   version_suffix = "-#{version.csv.second}" if version.csv.second
   on_macos do
