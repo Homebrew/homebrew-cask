@@ -1,6 +1,6 @@
 cask "dcp-o-matic-player" do
-  version "2.19.2"
-  sha256 "f7e3918cfd19d1adc1ddaa53f222c3f17c7f8e41de9c721d6eeb78f0344d6594"
+  version "2.19.3"
+  sha256 "b9c24202d6f5762c09b17b5e5fb05743228fa7b6871d2c6a0e7b091850246938"
 
   url "https://download.dcpomatic.com/dl.php?id=osx-10.10-player&version=#{version}"
   name "DCP-o-matic Player"
