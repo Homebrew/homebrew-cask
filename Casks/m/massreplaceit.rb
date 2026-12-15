@@ -1,5 +1,5 @@
 cask "massreplaceit" do
-  version "4.0"
+  version "4.0.1"
   sha256 :no_check
 
   url "https://www.hexmonkeysoftware.com/files/MassReplaceIt.dmg"
@@ -12,7 +12,7 @@ cask "massreplaceit" do
     regex(/MassReplaceIt\s+(\d+(?:\.\d+)+)/i)
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "MassReplaceIt.app"
 
