@@ -3,11 +3,11 @@ cask "drawio" do
   os macos: "draw.io", linux: "drawio"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "32.8.0"
-  sha256 arm:          "8281abc30a2c7d02ce116b4339e5d542a51a81595f29c415d89e937c63de5303",
-         intel:        "8a929d0bedab633783e845ab5ad8d6584d47a39227b1e94a91ed6b84b2a804e3",
-         arm64_linux:  "3da7acb278b315fc6ec05ee44110e77e7b937db3d69908e0402544c75adbb2bf",
-         x86_64_linux: "bfbb60f03b23e941130d663b4ece92190ed762d5fe01979031997eb8862953ce"
+  version "32.8.8"
+  sha256 arm:          "a805769fcf5bf8a219dc2b042b960f12c7beef1f5c0f8ff9ed28c67d28698260",
+         intel:        "05269713bed9ab2c813e235a81e6dd5f1355fa537b44bf59f9f29f4493d43d7a",
+         arm64_linux:  "f5ec58157fbce19e33bf51cca45e9caf9287e18cc4ae3dc005f93a82e5e69253",
+         x86_64_linux: "a67314709218cbafe2e78d9afe778e3f55f66b1f88914ea18f9033d8cc24985b"
 
   on_macos do
     depends_on macos: :ventura
