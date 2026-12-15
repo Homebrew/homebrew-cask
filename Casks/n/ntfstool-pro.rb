@@ -1,4 +1,4 @@
-cask "ntfstool" do
+cask "ntfstool-pro" do
   version "5.1.3.2"
   sha256 "fd0504fab75fc6c353ca1f3b0284f3be25e79e1afd04be9f76e09761fb1314f9"
 
