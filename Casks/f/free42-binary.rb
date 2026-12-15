@@ -1,5 +1,5 @@
 cask "free42-binary" do
-  version "3.5.5a"
+  version "3.5.5e"
   sha256 :no_check
 
   url "https://thomasokken.com/free42/download/Free42Mac.zip"
