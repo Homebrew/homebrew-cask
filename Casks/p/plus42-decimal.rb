@@ -1,5 +1,5 @@
 cask "plus42-decimal" do
-  version "1.5.5a"
+  version "1.5.5e"
   sha256 :no_check
 
   url "https://thomasokken.com/plus42/download/Plus42Mac.zip"
