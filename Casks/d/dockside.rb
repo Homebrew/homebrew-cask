@@ -19,9 +19,9 @@ cask "dockside" do
 
   zap trash: [
     "~/Library/Application Scripts/8T2DC9NRXS.group.com.hachipoo.Dockside",
-    "~/Library/Application Scripts/com.hachipoo.Dockside.Dockside*",
+    "~/Library/Application Scripts/com.hachipoo.Dockside.*",
     "~/Library/Caches/com.hachipoo.Dockside",
-    "~/Library/Containers/com.hachipoo.Dockside.Dockside*",
+    "~/Library/Containers/com.hachipoo.Dockside.*",
     "~/Library/Group Containers/8T2DC9NRXS.group.com.hachipoo.Dockside",
     "~/Library/HTTPStorages/com.hachipoo.Dockside",
     "~/Library/Preferences/com.hachipoo.Dockside.plist",
