@@ -1,9 +1,9 @@
 cask "clash-verge-rev" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.5.10"
-  sha256 arm:   "40d4a7da4543d75f573a5cfcc31543b0b4bf7e02caa122a9ca50654859585839",
-         intel: "b1d6938680f3e411b5961e56591faaa92c95e9676f54ebfdfa98b7eab374023e"
+  version "2.6.0"
+  sha256 arm:   "e0360833025103b036bd9b2f3480290f977046139e97f82926602da943c13bd4",
+         intel: "bae56dc12ee370f5ed1871fe84dc9fba0a77b13edf75aaf367f0b9811baf57b5"
 
   url "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v#{version}/Clash.Verge_#{version}_#{arch}.dmg"
   name "Clash Verge Rev"
