@@ -2,11 +2,11 @@ cask "gcloud-cli" do
   arch arm: "arm", intel: "x86_64"
   os macos: "darwin", linux: "linux"
 
-  version "595.0.0"
-  sha256 arm:          "f78bca4bd1223f6ad86294f240e62c69744bf3ef6e81d445113d07d709b8f908",
-         intel:        "9f296e89bf68ec81162b9a208a5cd8783d21c1332cae0745a04975650893e238",
-         arm64_linux:  "3b18e6179c79ec5b29b8adc4b8b4084f80c2d59cdd2d438bcc3cd0f960808895",
-         x86_64_linux: "74261a128caf8741c2b6aefff463cc452d2d39c0ece612b8d105a50526853134"
+  version "596.0.0"
+  sha256 arm:          "0cc416deea1cc44c5a2353d0af1e43a3d545300c49bfd39da9716f3e0a69242f",
+         intel:        "4f06933431387260a2b39ed879d1ac19336226eba5b9b18735cc832daf1cdf03",
+         arm64_linux:  "63ab26852e061b17ec864021e38ef86afc4ef0fe242fb98c786cee409851e353",
+         x86_64_linux: "766c7843bb19bbdad8699531532af6a7d30b7b39709a245529f92b3410fc4ea8"
 
   google_cloud_sdk_root = "#{HOMEBREW_PREFIX}/share/google-cloud-sdk"
 
