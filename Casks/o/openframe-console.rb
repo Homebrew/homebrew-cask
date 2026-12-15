@@ -1,6 +1,6 @@
 cask "openframe-console" do
-  version "1.0.376"
-  sha256 "1494f10eeb73d559886039720e1c6d0cff7891a1684dc6a39d77b9a5b44cabdb"
+  version "1.0.385"
+  sha256 "bc413a06a84b9e59340df9ac18bd1d7a2e7216a3e9a0371f42ea8b4b31e6f4ad"
 
   url "https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/#{version}/OpenFrame-Console_#{version}_universal.dmg"
   name "OpenFrame Console"
