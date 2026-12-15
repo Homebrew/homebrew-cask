@@ -1,6 +1,6 @@
 cask "jellybox" do
-  version "2.13.0"
-  sha256 "0e7515cff2910f491b15dcd592782fddc1bcb767e9bed5c5340b9f05e3c1b472"
+  version "2.14.0"
+  sha256 "4a6c922170d27328f7f0181504346c318cb72b839626c7fae442c9ee9e91de7f"
 
   url "https://github.com/avdept/JellyBoxPlayer/releases/download/v#{version}/JellyBox-notarized.dmg"
   name "JellyBox"
