@@ -1,6 +1,6 @@
 cask "tone3000" do
-  version "0.0.12"
-  sha256 "c1f09461522076385e4060caa9bf583afb6a6ca96155acb5b52728d8a2266fa7"
+  version "0.0.14"
+  sha256 "803cbf97d9aca03a72e710a9a0836678328a4d048c5acd7d04585ccf1ea22cf0"
 
   url "https://github.com/tone-3000/tone3000-plugin/releases/download/v#{version}/TONE3000-v#{version}-macos-universal.pkg"
   name "TONE3000"
