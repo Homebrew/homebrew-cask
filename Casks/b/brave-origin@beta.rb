@@ -3,13 +3,13 @@ cask "brave-origin@beta" do
   folder_arch = on_arch_conditional arm: "-arm64"
 
   sha256 arm:   "559bc5e0b6f939eed7ee8a53690c6c5986a8c803705ed2175ded5609e5cc2154",
-         intel: "5de2cb805a9e5c826f4b8df75386e717ef1b9aba4fbc67ef5547623494378fe6"
+         intel: "c368bc8a749f48c172c66da092c0f8833cd98f4846d04b55b7c930f50876772f"
 
   on_arm do
     version "1.102.66.0,202.66"
   end
   on_intel do
-    version "1.102.66.0,202.66"
+    version "1.102.69.0,202.69"
   end
 
   url "https://updates-cdn.bravesoftware.com/sparkle/Brave-Origin/beta#{folder_arch}/#{version.csv.second}/Brave-Origin-Beta-#{arch}.dmg"
