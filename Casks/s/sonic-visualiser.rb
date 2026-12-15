@@ -1,6 +1,6 @@
 cask "sonic-visualiser" do
-  version "5.2.2"
-  sha256 "e505b1044444a3b763424e31a9b205ce9dbf26f535a6a1bca73008be34afd34d"
+  version "5.2.3"
+  sha256 "214b1cfb5f6f1f6ad183fcc8f89a994b567d55309ffb555f707440e4259b7319"
 
   release_version = version.csv.second || version.csv.first
   url "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v#{release_version}/Sonic.Visualiser.#{version.csv.first}.dmg"
