@@ -2,12 +2,12 @@ cask "voov-meeting" do
   arch arm: "arm64", intel: "x86_64"
 
   on_arm do
-    version "3.43.0.510,676602c370071da9c30765f945f41b83"
-    sha256 "e0b770f1770557f72ac2869395304c1cc901bc519c93ccddb096349891467de7"
+    version "3.43.3.510,38d4a493b89a7f8da909253a849cc149"
+    sha256 "d73bdf8752b7240884a8b530eb20c933f3fb93b385a4f54afc33d842759a5fc9"
   end
   on_intel do
-    version "3.43.0.510,09ec308a02c61e0ede83ffac486e5cea"
-    sha256 "fa46b369a658468e77a3a11eb65b48ab5c9668dd05376e64821e82d4c2721685"
+    version "3.43.3.510,efd95e0adadf7622355b2509f7c52eb8"
+    sha256 "d15a90faa5b6b6a779fce2b2405b93de3ab274b2527562f43310b0a772bbb759"
   end
 
   url "https://updatecdn.meeting.qq.com/cos/#{version.csv.second}/VooVMeeting_1410000198_#{version.csv.first}.publish.#{arch}.dmg"
@@ -32,6 +32,8 @@ cask "voov-meeting" do
   depends_on :macos
 
   app "VooV Meeting.app"
+
+  uninstall quit: "com.tencent.tencentmeeting"
 
   zap trash: [
     "~/Library/Application Support/com.tencent.bugly",
