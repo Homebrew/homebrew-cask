@@ -1,6 +1,6 @@
 cask "djuced" do
-  version "6.8.1"
-  sha256 "a76200de7cc2fced9b765d83edd02c8a07aa302d77c87c81ddf2f4c91330e2a2"
+  version "6.9.0"
+  sha256 "a5e87a63c791c66c97be27df58898ff3801452227f11bcdf2f1fe0dac0e09c8d"
 
   url "https://ts.hercules.com/download/djuced/#{version.major_minor}/DJUCED_#{version}.dmg"
   name "DJUCED"
