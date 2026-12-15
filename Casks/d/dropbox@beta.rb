@@ -1,9 +1,9 @@
 cask "dropbox@beta" do
   arch arm: "&arch=arm64"
 
-  version "283.3.6202"
-  sha256 arm:   "dcfb73d69aa0e22ccc2990a6038eca937d636eda6bb93eae972bab284bee5ebb",
-         intel: "e1c9c2f1350bea3877a1c565dcf10314b2f54d5ca4e26664301c8234a3762e3d"
+  version "284.3.5233"
+  sha256 arm:   "b210b8090683ef482f33a657bfbf6059d265c90c9cadfa1de548e9e633748497",
+         intel: "2cb7720b990aa9e743fba92c1a9e73aea6e2c194f18e2c1489c6897797bb7b07"
 
   url "https://www.dropbox.com/download?build=#{version}&plat=mac&rtoken=&type=full#{arch}"
   name "Dropbox"
