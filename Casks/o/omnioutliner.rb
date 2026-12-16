@@ -18,8 +18,8 @@ cask "omnioutliner" do
     end
   end
   on_sequoia :or_newer do
-    version "6.3.1"
-    sha256 "f4050904b5769401ce784f6c7866abe2db739d9894ed9d0b5ddd24e2e638e792"
+    version "6.4.1"
+    sha256 "9750f93ec6e3ea66c53e1d41b89674b33777cb55cba74e64f1a51d6bf74f4cd8"
 
     url "https://downloads.omnigroup.com/software/macOS/15/OmniOutliner-#{version}.dmg"
 
