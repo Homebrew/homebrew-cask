@@ -1,6 +1,6 @@
 cask "cleanmymac" do
-  version "5.7.5,50705.0.2612010949"
-  sha256 "a26df5c3a810b010dc07e85b0a247a1de6715a8edb4d7e372b4191ab1d07a567"
+  version "5.7.7,50707.0.2612152006"
+  sha256 "8b2af96794c34418c43ebb5a03cbe1e79ff2d078a027301ef0dd527b8c48c59f"
 
   url "https://updates.cleanmymac.com/com.macpaw.cleanmymac#{version.major}/releases/CleanMyMac#{version.major}_#{version.csv.second}.zip"
   name "CleanMyMac"
