@@ -1,6 +1,6 @@
 cask "prisma-access-browser" do
-  version "159.21.6.59,dcab7909"
-  sha256 "76e49d202a19302e670639af2d739b2f2d07788fc1fddccaf8a1a8912f3efdaf"
+  version "159.21.8.108,4e71d00a"
+  sha256 "ad8d9bb29a265e5dbd0308234108f6267fc74ad5d721c31f50e21ada561562e6"
 
   url "https://updates.talon-sec.com/releases/Prisma%20Access%20Browser/mac/packaged/universal/Prisma%20Access%20Browser-#{version.csv.first}-#{version.csv.second}.pkg"
   name "Prisma Access Browser"
