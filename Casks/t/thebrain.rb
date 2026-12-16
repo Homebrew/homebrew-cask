@@ -1,9 +1,9 @@
 cask "thebrain" do
   arch arm: "arm64", intel: "x64"
 
-  version "15.0.658"
-  sha256 arm:   "001a9a22d2d94d7aa7e278ac460d9bbd90ada0930c31b7c115063fabad7a58c2",
-         intel: "823e034cccda0ac5f311a06f1b00928147917fe6442c85e9a9fc5c5f463736b9"
+  version "15.0.667"
+  sha256 arm:   "e455c26c6c91daf161db175e6f74110d7e39450d36ebef1474ef1317d668547b",
+         intel: "3f234681609cb4ee83e1b7a6009f01b3091e9ed9e1e5b5e1017cc6939531ff12"
 
   url "https://updater.thebrain.com/files/TheBrain-#{version}-#{arch}.dmg"
   name "TheBrain"
