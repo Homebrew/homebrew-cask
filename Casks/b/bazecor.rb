@@ -2,10 +2,10 @@ cask "bazecor" do
   arch arm: "arm64", intel: "x64"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.13.0"
-  sha256 arm:          "70ad1a8a9cf1e4c422fe1e3684fb3e4cc47a13cbf2725ccaa5f2962833fe88fc",
-         intel:        "7c5e8004e02040d7c144f59a20d61f6d500adb6207f05b6a04b384c3f7fad2b9",
-         x86_64_linux: "22e6abe94bfa81f421e26ff0b5826cccfee598fdd92572e6f8b8022498ece62f"
+  version "1.14.0"
+  sha256 arm:          "a249be5c93b0c05050717f7bede5af91c709d0b1bd6840e409a36fbdf976e21e",
+         intel:        "b5b09e72aa201839ac04d146c0d011f3d02685fe053dc6980c84189c66bd0f80",
+         x86_64_linux: "87f7b1c19165fefdacc51945fe09af4002a897e122a14830b272961fd90fec37"
 
   on_macos do
     app "Bazecor.app"
