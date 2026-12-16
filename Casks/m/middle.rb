@@ -1,6 +1,6 @@
 cask "middle" do
-  version "1.15"
-  sha256 "b9b924e909fa7ab953c71ba8e2fc197f958bdd23c445839539271348691436f0"
+  version "1.16"
+  sha256 "e70bfa5aac3c0f108c99b31456e46304e7f945e7a9f1a4c2c73d3c8694c9d2b5"
 
   url "https://middleclick.app/downloads/Middle#{version}.dmg"
   name "Middle"
