@@ -1,6 +1,6 @@
 cask "ruswitcher" do
-  version "3.5.1"
-  sha256 "9803286ef6caa92811441372a1fe74b45e916caa3edb42c8540308146364c350"
+  version "3.6.0"
+  sha256 "deffbf8360bd6de01cfa4c8339f267dcabbae40b25c2567d1f9105ee60fea803"
 
   url "https://github.com/rashn/RuSwitcher/releases/download/v#{version}/RuSwitcher-#{version}.dmg"
   name "RuSwitcher"
