@@ -1,6 +1,6 @@
 cask "saega" do
-  version "1.9.10"
-  sha256 "13715ac7b3032867efd3a1b24eb0e9ee77566e80e0fe6b87f18fc547760b5e3f"
+  version "1.9.11"
+  sha256 "d1d569ef7d8f68a8c108616df587f51f2a3c0188e723e0d9c22c7ccfb5811331"
 
   url "https://storage.googleapis.com/saega-downloads/Saega-#{version}.dmg"
   name "Saega"
