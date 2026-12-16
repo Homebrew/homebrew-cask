@@ -1,5 +1,5 @@
 cask "alcove" do
-  version "1.7.7"
+  version "1.7.10"
   sha256 :no_check
 
   url "https://download.tryalcove.com/Alcove.dmg"
