@@ -19,6 +19,7 @@ cask "massreplaceit" do
   zap trash: [
     "~/Library/Application Support/MassReplaceIt",
     "~/Library/Caches/com.hexmonkey.massreplaceit",
+    "~/Library/HTTPStorages/com.hexmonkey.massreplaceit",
     "~/Library/Preferences/com.hexmonkey.massreplaceit.plist",
     "~/Library/Saved Application State/com.hexmonkey.massreplaceit.savedState",
   ]
