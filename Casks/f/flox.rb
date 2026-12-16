@@ -2,8 +2,8 @@ cask "flox" do
   arch arm: "aarch64", intel: "x86_64"
 
   on_arm do
-    version "1.21.0"
-    sha256 "3004840f2ae030f685d2295252bc42ecd073c32a05d9d2e5b9bfbb340f0cdb2d"
+    version "1.21.1"
+    sha256 "a308cdd76f44db68735084b14dcd96efcacf7c2b333b2146c2e5a036304b515d"
 
     livecheck do
       url "https://downloads.flox.dev/by-env/stable/LATEST_VERSION"
