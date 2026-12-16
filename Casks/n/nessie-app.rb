@@ -1,6 +1,6 @@
 cask "nessie-app" do
-  version "1.4.6375"
-  sha256 "6a07e4d8a0e4c76a94fc49f01c95b0239001027656f1520a56c9eb64b141eec5"
+  version "1.4.6436"
+  sha256 "4aa4740665bf37f198240a818dce2ea56aaeb9fa0b321b2be6c2bcc31fa5df06"
 
   url "https://nessie-notes-app-auto-updates.s3.us-west-2.amazonaws.com/Nessie_#{version}.zip"
   name "Nessie"
