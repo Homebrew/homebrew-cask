@@ -1,9 +1,9 @@
 cask "freeshow@beta" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.8"
-  sha256 arm:   "5851c6c6d7f24d15b869e6d3dffc4f7bc750a5b805c6f4818f866a1782955065",
-         intel: "542dbe3e152fc1922097cdc6daa17a357865ca9caa5ae7bd20207981b7ffa602"
+  version "1.6.9-beta.1"
+  sha256 arm:   "d8e054f25d508f7c96af08f7ef5a2e8955b6c8c5f02499102ebe4d6ffb2c2a07",
+         intel: "7ba667ce7a9bba9c8bb871ecfd951150aba364256ff8b931d6c5a0262c096add"
 
   url "https://github.com/ChurchApps/FreeShow/releases/download/v#{version}/FreeShow-#{version}-#{arch}.zip"
   name "FreeShow"
