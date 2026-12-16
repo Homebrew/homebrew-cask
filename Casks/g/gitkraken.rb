@@ -2,9 +2,9 @@ cask "gitkraken" do
   arch arm: "arm64", intel: "x64"
   livecheck_arch = on_arch_conditional arm: "-arm64"
 
-  version "12.7.1"
-  sha256 arm:   "59d4c439fa3372f7a5dd93975af047d1dc0e63bb633a69a3dded310c219bb967",
-         intel: "eaa8b37af8bf52a14782b1cc8496642fe4db3ad15e167e05732da32c567ad33b"
+  version "12.8.0"
+  sha256 arm:   "b8e4f1b2d438e483d8850619afb7d7cc65a89e9bc6ffd29ea50bbbd81513a413",
+         intel: "ff9318326404a30252cdfc033b1de9a0964d8721f06477512a3463b6f0560c51"
 
   url "https://api.gitkraken.dev/releases/production/darwin/#{arch}/#{version}/GitKraken-v#{version}.zip"
   name "GitKraken"
@@ -20,7 +20,7 @@ cask "gitkraken" do
 
   auto_updates true
   conflicts_with cask: "gitkraken-on-premise-serverless"
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "GitKraken.app"
 
