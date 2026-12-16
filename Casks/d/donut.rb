@@ -2,14 +2,14 @@ cask "donut" do
   arch arm: "aarch64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  sha256 arm:          "47a717f079914cd1091d7ca00b2dab9120d9b97ba16aa3695180a78c087f209a",
+  sha256 arm:          "c2e5088c58710b849d4db41550a533516c3390e8b81cb3e8c64c8e46d73ef467",
          intel:        "082ee5c53582b54f6e8df010860b7444011351bcc21d604b459707779451fa1c",
-         arm64_linux:  "f1c92d51072fd1033e2602c52d8d681b8869564044fd29aeee4fffc09060e80e",
-         x86_64_linux: "8468bcac6008af24c8a8ba63e907ee5b43504380fbd291d921c8949ad784a3a7"
+         arm64_linux:  "743a11fde7ff5382d8919ddd77e5117826b750a58a1530777e8b4fa351476e03",
+         x86_64_linux: "9b2be4db047182b985bb0c049d66698efe3c547e755a57dee6ccb789f23955c5"
 
   on_macos do
     on_arm do
-      version "0.36.0"
+      version "0.38.0"
 
       livecheck do
         url :url
@@ -42,7 +42,7 @@ cask "donut" do
     ]
   end
   on_linux do
-    version "0.36.0"
+    version "0.38.0"
 
     livecheck do
       url :url
