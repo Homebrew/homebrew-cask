@@ -2,10 +2,10 @@ cask "requestly" do
   arch arm: "-arm64"
   os macos: "dmg", linux: "AppImage"
 
-  version "26.6.29"
-  sha256 arm:          "e8eebb6db725b079306973f74a453c2b707924d8a44c641b3a531eac83758bfc",
-         intel:        "022f8aa3fa9de5425c57b21fa4095459769b653763e3a9af66b525322be7be5d",
-         x86_64_linux: "4e71c4b7908218d6fbe4ab43133b836e4a9b6ba5792aa925d4990f7c74fa74f2"
+  version "26.12.16"
+  sha256 arm:          "f93d1d954717d8433c2c429454a88293fe99fb61961905a2f1e4bc618f539865",
+         intel:        "61de4ad4ad2b4563964b25521ca49790b5c8254c48438a0e8cf85e5a5efefcf5",
+         x86_64_linux: "164cad2071ca4ea13503edb87bbabc31c1047746fdb77f10766ce4b067386fd6"
 
   on_macos do
     depends_on macos: :monterey
