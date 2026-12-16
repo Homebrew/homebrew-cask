@@ -21,6 +21,9 @@ cask "visual-paradigm" do
     end
   end
 
+  # Builds take days to be notarized and old versions are not retained
+  disable! date: "2026-12-16", because: :no_longer_meets_criteria
+
   depends_on :macos
 
   app "Visual Paradigm.app"
