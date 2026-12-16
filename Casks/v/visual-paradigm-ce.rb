@@ -1,9 +1,9 @@
 cask "visual-paradigm-ce" do
   arch arm: "AArch64", intel: "WithJRE"
 
-  version "18.1,20261101"
-  sha256 arm:   "9aae3fe0fc2d7f3bc8973617e89bec6c43c1c82decdd386fc6bc88f34733170c",
-         intel: "de327a8b3b18ee94d17f7f8111e36bac4df1fa7c4524b963663a7439c87334b1"
+  version "18.1,20261213"
+  sha256 arm:   "bcd2621e8dc70855943981c8c9d4a3de9641fd57ddfa6a562f441afbd31c1eea",
+         intel: "035ad785240da2dd3dacc6b276e732b33e5944f2e582fc0b0ecc6dc6bdb32c9c"
 
   url "https://eu8.dl.visual-paradigm.com/visual-paradigm/vpce#{version.csv.first}/#{version.csv.second}/Visual_Paradigm_CE_#{version.csv.first.dots_to_underscores}_#{version.csv.second}_OSX_#{arch}.dmg"
   name "Visual Paradigm Community Edition"
