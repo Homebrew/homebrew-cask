@@ -1,6 +1,6 @@
 cask "ray" do
-  version "4.0.2"
-  sha256 "282097095f760592747aaefccd8785d0f058ce06eeb828f2969101cc099934f7"
+  version "4.0.3"
+  sha256 "8511d9463e685ac95f6c056fe0ade7829b97f6903a7ccfb70b8594dbb5700bdc"
 
   url "https://ray-app.s3.eu-west-1.amazonaws.com/ray-app-updates-v#{version.major}/mac/stable/ray-#{version}-stable-mac-universal.dmg"
   name "Ray"
