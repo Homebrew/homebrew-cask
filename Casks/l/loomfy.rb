@@ -1,9 +1,9 @@
 cask "loomfy" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.2"
-  sha256 arm:   "126d27e2153e353c5601e6b2a74632e097b6bdf7467786bb919bd58691d88a2b",
-         intel: "838f61242d1472713d10d515ac55c5c94c09b2d296dd0f21e1e89c6613b573f3"
+  version "2.0.3"
+  sha256 arm:   "82308be2314626f50867783a7af04740bdaa097b820fcf76b47fb14302398a01",
+         intel: "fd5fea6ba8fd65d9894373ba332858f8ef7fdd33610673b222e11887a96a7eed"
 
   url "https://dl.loomfy.ai/releases/v#{version}/Loomfy-#{version}-#{arch}.dmg"
   name "Loomfy"
@@ -17,7 +17,7 @@ cask "loomfy" do
     end
   end
 
-  depends_on macos: :sequoia
+  depends_on macos: :ventura
 
   app "Loomfy.app"
 
