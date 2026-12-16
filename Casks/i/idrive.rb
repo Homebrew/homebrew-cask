@@ -1,6 +1,6 @@
 cask "idrive" do
-  version "4.0.1.3,121326"
-  sha256 "2c78f1fc5b668d9f288113dfbf736f684cef061550abc8649d9226e5d711011b"
+  version "4.0.1.4,121626"
+  sha256 "b6f7a8cabcd0970c2739147105db1c66139881b3ec0345f1f70ae18790221277"
 
   url "https://static.idriveonlinebackup.com/downloads/#{version.csv.second}/IDrive.dmg"
   name "iDrive"
