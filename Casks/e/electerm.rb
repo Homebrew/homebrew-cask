@@ -3,11 +3,11 @@ cask "electerm" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "6.5.8"
-  sha256 arm:          "b7869c1d77de26ccab63d5fe1fc6cbc9ea1bb810f6eb54e6b0d0bb7c26a9f2fb",
-         intel:        "034994a85995ee367d0214eaf6d537f5d584dcd8b67d3287c98dee9600901871",
-         arm64_linux:  "5c6755925861e89d8182e473f27991d1f154a7a0f2e8eb11c45f086bfc255efa",
-         x86_64_linux: "392e2a59875fae963e5d983c9f41ea23bc538858844faa11d2c08411a0c259f4"
+  version "6.6.6"
+  sha256 arm:          "f56a0e16d86561ddad0cfedae04889e17197830c014b241b64f21c7014ea89c4",
+         intel:        "9822342bc4e0b341986979b6069ea104a5df90c7b410d462487fb0daaece4f1c",
+         arm64_linux:  "c47c2ce4fdbc3556f8a1675eefc78692bada70da958c0e7c63320a642c962764",
+         x86_64_linux: "4160f816c361c2affbd211135e6a00c5ea769697b9613babeed8b3e19693c1a5"
 
   on_macos do
     depends_on macos: :ventura
