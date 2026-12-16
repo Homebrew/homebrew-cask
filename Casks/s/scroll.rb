@@ -20,6 +20,7 @@ cask "scroll" do
   uninstall quit: "com.knollsoft.Scroll"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.knollsoft.scroll.sfl*",
     "~/Library/Application Support/Scroll",
     "~/Library/Caches/com.knollsoft.Scroll",
     "~/Library/Cookies/com.knollsoft.Scroll.binarycookies",
