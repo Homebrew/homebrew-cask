@@ -1,6 +1,6 @@
 cask "vicinae" do
-  version "0.31.1"
-  sha256 "cac6a26c85f12ac9ce5437d3a157652e70e715ec5fd7b797d5ac26ae78e6e907"
+  version "0.31.2"
+  sha256 "845c0c40ca85c0c2327ee3d7eef669c8ce4e824b24c555bb21d0f1d8f1339820"
 
   url "https://github.com/vicinaehq/vicinae/releases/download/v#{version}/Vicinae.dmg"
   name "Vicinae"
