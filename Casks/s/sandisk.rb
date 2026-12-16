@@ -1,5 +1,5 @@
 cask "sandisk" do
-  version "3.5.0,2960"
+  version "3.5.1,3058"
   sha256 :no_check
 
   url "https://downloads.sandisk.com/downloads/sandiskapp-mac.dmg"
