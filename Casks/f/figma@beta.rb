@@ -1,9 +1,9 @@
 cask "figma@beta" do
   arch arm: "mac-arm", intel: "mac"
 
-  version "127.0.3"
-  sha256 arm:   "44e3568c30ea69ac8eb2e59cbd66e071dd0cffa573589fb7b62b631aad465e33",
-         intel: "120dcebd79d3ea41cda228ecf3037ed879e5f2f945bc520ab60102db193309f8"
+  version "127.0.4"
+  sha256 arm:   "d8de279c64fca8df7b56bcd545ae9fe6d3b7f11bf845910a30b0c334d4493915",
+         intel: "1599dd78e203ffec3954a12cac0f666f21104295bbd6a713416492ba8752b73b"
 
   url "https://desktop.figma.com/#{arch}/beta/FigmaBeta-#{version}.zip"
   name "Figma Beta"
