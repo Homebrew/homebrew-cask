@@ -1,6 +1,6 @@
 cask "numi" do
-  version "3.35.743"
-  sha256 "f6fb2d60ae58cfce066ec409c24d69a4fe13dca1faa61ed0e147e0631f74c264"
+  version "3.37.750"
+  sha256 "7171ae8a82bd180c0e6f8913d7ceb4f14ffc5e0aa3ff51f2cfbc2719f72ad597"
 
   url "https://cdn.numi.app/updates/#{version}/Numi.dmg"
   name "Numi"
@@ -15,7 +15,7 @@ cask "numi" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Numi.app"
 
