@@ -1,6 +1,6 @@
 cask "dictionaries" do
-  version "3.0"
-  sha256 "8ec8a8ba471238def7749364bdd9fe026554c00f4815f3042cdd11231c796680"
+  version "3.1"
+  sha256 "194a5eb8347f8c19f427c9d3212a75fae7d81db4eb238ffea34b60e3f9a0d57b"
 
   url "https://download.dictionaries.io/mac/Dictionaries-#{version}.zip"
   name "Dictionaries"
