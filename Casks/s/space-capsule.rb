@@ -1,6 +1,6 @@
 cask "space-capsule" do
-  version "2.0.1"
-  sha256 "41385a4de5649da7e80df6ac0c900f4e4c3591f935e8cee03ab094e9f9bcb3e1"
+  version "2.0.2"
+  sha256 "ff92acfcb6c28025fa547036bd78bf362f2ac626c1ec53ba6a9c2e3ce7a70224"
 
   url "https://spacecapsule.app/downloads/Space%20Capsule%20#{version}.dmg"
   name "Space Capsule"
