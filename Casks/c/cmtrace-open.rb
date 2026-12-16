@@ -1,9 +1,9 @@
 cask "cmtrace-open" do
   url_end = on_system_conditional macos: "aarch64.dmg", linux: "amd64.AppImage"
 
-  version "1.6.3"
-  sha256 arm:          "f0ff69fdf4565a485ee5043e3e03e4e4a68480d53d2dd8ceb58edce0035e75fb",
-         x86_64_linux: "b0aedac1321f46dfa14bae9ca74f68b9cee4b22806988d06c60fb4e41dc38ab3"
+  version "1.6.4"
+  sha256 arm:          "5f7b5c07b3959bc93ae64add792ef5a654862c955853f14aa83f5bdef9d8ff4b",
+         x86_64_linux: "27345e057d310e0866e513f68d54374a4eaa577e860c2a4bc28d36b8704c62cf"
 
   on_macos do
     depends_on arch: :arm64
