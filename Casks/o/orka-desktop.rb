@@ -7,6 +7,8 @@ cask "orka-desktop" do
   desc "Run macOS virtual machines locally and build images for use with Orka"
   homepage "https://github.com/macstadium/orka-desktop"
 
+  deprecate! date: "2026-12-16", because: :discontinued
+
   depends_on macos: :ventura
 
   app "Orka Desktop.app"
