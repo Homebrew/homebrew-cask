@@ -1,6 +1,6 @@
 cask "wireshark-chmodbpf" do
-  version "5.0.0"
-  sha256 "a4545aa5d53239ffe5ade902ccb016fe178bd7f80bf917e60482b0c23168bb4a"
+  version "5.0.1"
+  sha256 "9f2eb88e41793003f82b72774d0bfaa5626a37b0a740175722559d054cc2e53b"
 
   url "https://www.wireshark.org/download/osx/all-versions/Wireshark%20#{version}.dmg"
   name "Wireshark-ChmodBPF"
