@@ -1,5 +1,5 @@
 cask "sharemouse" do
-  version "7.0.32"
+  version "7.0.33"
   sha256 :no_check
 
   url "https://www.sharemouse.com/ShareMouseSetup.dmg"
