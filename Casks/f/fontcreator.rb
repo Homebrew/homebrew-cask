@@ -1,6 +1,6 @@
 cask "fontcreator" do
-  version "16.0.0.3090"
-  sha256 "6a7588150bd1ce9bbab78a5ec3b9b14443576e36cbc19629db5c2ea31dd7eafb"
+  version "16.0.0.3091"
+  sha256 "b944c35c4884ae80ddcad4fe796a1eeb2315819b0725ab129b712fb90dcd1fb3"
 
   url "https://www.high-logic.com/previousrelease/FontCreator#{version}.dmg"
   name "FontCreator"
