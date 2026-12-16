@@ -1,6 +1,6 @@
 cask "prusaslicer@preview" do
-  version "3.0.0-alpha15"
-  sha256 "8b3dcba3bb1065e78c51e022e524d88d9efc20962cf1e4467f02880f12075c7c"
+  version "3.0.0-beta1"
+  sha256 "37c925e8bded752191f69f3ede8545280e565fff0c5c2a9370f6ba71611caa06"
 
   url "https://github.com/prusa3d/PrusaSlicer/releases/download/version_#{version}/PrusaSlicer-#{version}.dmg"
   name "PrusaSlicer Preview"
