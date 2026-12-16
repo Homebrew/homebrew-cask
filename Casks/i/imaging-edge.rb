@@ -1,6 +1,6 @@
 cask "imaging-edge" do
-  version "1.2.02.08050,Uxaf4233f5"
-  sha256 "6887ed04c4a676b833ac7c55bbd321bdd48fdf5f75d0155bce5fc403f8bebc54"
+  version "1.2.03.11020,PI377656b5"
+  sha256 "beea51ec74d77d34fdfd86b8e5d5dfa5de7949eae7b7b1682fe13bb94b4ca618"
 
   url "https://di.update.sony.net/NEX/#{version.csv.second}/ied_#{version.csv.first.dots_to_underscores}.dmg"
   name "Sony Imaging Edge Desktop"
