@@ -1,6 +1,6 @@
 cask "paper-design" do
-  version "0.5.19,261113wtgdq1unn"
-  sha256 "a4c2b929be9d1b5de5321a63e3e5589c7aec9e3d5e10ea56f88d3c21ca30593c"
+  version "0.5.20,261216k8c31fnyo"
+  sha256 "0ffe0aa2251b339d7151e99ca3df0c32ac2ff03094e5a444c1a82b764b3ec0fe"
 
   url "https://download.todesktop.com/2601167vjw8xe/Paper%20#{version.csv.first}%20-%20Build%20#{version.csv.second}-arm64.dmg"
   name "Paper"
