@@ -31,6 +31,7 @@ cask "hermes-desktop" do
 
   zap trash: [
         "~/.cache/hermes-pycache",
+        "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.nousresearch.hermes-bundled.sfl*",
         "~/Library/Application Support/Hermes",
         "~/Library/Caches/com.nousresearch.hermes-bundled.ShipIt",
         "~/Library/Caches/com.nousresearch.hermes.setup",
