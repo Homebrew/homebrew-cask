@@ -1,6 +1,6 @@
 cask "dropdmg" do
-  version "3.7.2"
-  sha256 "909dd48743423465505038ddfe631f0c1216afc4c5ba021e74d9ff9fc91ddddb"
+  version "3.7.3"
+  sha256 "811e7029e4de21837536d2e2a8d5511e63600bb4c1a2b11d985014a203f95811"
 
   url "https://c-command.com/downloads/DropDMG-#{version}.dmg"
   name "DropDMG"
