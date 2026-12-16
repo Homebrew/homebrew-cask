@@ -3,10 +3,10 @@ cask "elasticvue" do
        intel: on_system_conditional(macos: "x64", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  version "2.0.1"
-  sha256 arm:          "ead3641731c9e50883c4577f00098ea282183417030832c69084924728b15995",
-         intel:        "728240acb3a9e2acacf5bc8eb6216646d13a5bbd1a2f7001f67da70e78efc5e9",
-         x86_64_linux: "e7c31dbda7c3a077b1cd46c945daa03c94e99386e8bcca04d0959b9ee9e8443e"
+  version "2.0.2"
+  sha256 arm:          "e0412ffec6855bc2a037116b0f144be7b5a94586426bf3942255e5d2c24ded7a",
+         intel:        "aa0739f928fd9e14a05717d293e67537cf329f193725dd323dcf02b418867784",
+         x86_64_linux: "706100925447ae10d2619d2cf08b5991bd3a3a13ec1f1381353e9e0a43fd6d51"
 
   on_macos do
     app "elasticvue.app"
