@@ -1,6 +1,6 @@
 cask "superkey" do
-  version "1.70"
-  sha256 "e488ba92fa5fc02e2ac973c64cb0a1e33bf4510f83df7fe93c9fc5676361385c"
+  version "1.71"
+  sha256 "e7d638e06bb8b61b7fb776c33a336ff2fefcb092533789801200c33d5e645d40"
 
   url "https://superkey.app/downloads/Superkey#{version}.dmg"
   name "Superkey"
