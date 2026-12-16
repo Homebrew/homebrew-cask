@@ -2,16 +2,16 @@ cask "cap" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "darwin", linux: "linux"
 
-  sha256 arm:          "abec01df9f51b2f92e8385a22bb5c7e2aa3f17d9c144d8a12c1f149d39fe8d10",
-         intel:        "d2a213c94af95c96bbbe11a8bea013c9159882c5ea60c32f9179c580b1b48be3",
-         x86_64_linux: "be4779d34513d927c6959fbc07d08242cf24df1213dbdc3f5f3c4ecccc48258d"
+  sha256 arm:          "54c6df26a20a715d3f94c4ea36531d8b63c668b2db29b463ce89e70c667a1469",
+         intel:        "27cb068b5c9eb5d45176e59b9034c8d69113d0817897224b22627c49236ae74f",
+         x86_64_linux: "2b98532355571822935eacb0e2d8f355189f65982b0e3d78f3a00f42f9933381"
 
   on_macos do
     on_arm do
-      version "0.7.0,01M9P3CMTHE5H1KYPCR1GTNBZ6"
+      version "0.7.1,01M9QZT5708FF35KMFS34QKJ8V"
     end
     on_intel do
-      version "0.7.0,01M9P3D9NG13DDMEG918QR22JX"
+      version "0.7.1,01M9QZRXEXX05086QARD8YQG5Y"
     end
 
     depends_on macos: :monterey
@@ -30,7 +30,7 @@ cask "cap" do
     ]
   end
   on_linux do
-    version "0.7.0,01M9P45SKX2P571ZRMBAVFM55H"
+    version "0.7.1,01M9R0KMF9MWE2RKT0W6CCK4V0"
 
     depends_on arch: :x86_64
 
