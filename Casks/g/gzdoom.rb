@@ -8,22 +8,13 @@ cask "gzdoom" do
   desc "Adds an OpenGL renderer to the ZDoom source port"
   homepage "https://github.com/ZDoom/gzdoom"
 
-  livecheck do
-    url :url
-    regex(%r{/g?(\d+(?:\.\d+)+)/gzdoom(?:-bin)?[._-]v?(\d+(?:[.-]\d+)+[a-z]?)(?:(?:-macOS)?\.dmg|-macOS\.zip)}i)
-    strategy :github_latest do |json, regex|
-      json["assets"]&.map do |asset|
-        match = asset["browser_download_url"]&.match(regex)
-        next if match.blank?
-
-        [match[2].tr("-", "."), match[1]].uniq.join(",")
-      end
-    end
-  end
+  deprecate! date: "2026-12-16", because: :discontinued
 
   depends_on :macos
 
   app "GZDoom.app"
+
+  uninstall quit: "org.drdteam.gzdoom"
 
   zap trash: "~/Library/Preferences/gzdoom.ini"
 end
