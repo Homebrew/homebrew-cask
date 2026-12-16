@@ -1,9 +1,9 @@
 cask "tikz-editor" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.4.0"
-  sha256 arm:   "24d0d4fadde4fc53699fd0d583a22cc57647267e39242c9b42f234ffe8a84c2c",
-         intel: "f868c7de8829bc584762e0b94b0f4093f1304e797aed19e3cc6873f98af25136"
+  version "1.4.1"
+  sha256 arm:   "a1c244a78d30cf21a8bf3ad63a2f0eb6064b587f3e83d244f7006e7b87cdaaee",
+         intel: "effd0929b86ac22ebf09615eba353dd3773dfb88da581a00232a2aa988c93a93"
 
   url "https://github.com/DominikPeters/tikz-editor/releases/download/app-v#{version}/TikZ.Editor_#{version}_#{arch}.dmg"
   name "TikZ Editor"
