@@ -40,8 +40,10 @@ cask "commander" do
 
   zap trash: [
     "~/Library/Application Support/Commander",
+    "~/Library/Caches/com.krzyzanowskim.Commander",
     "~/Library/Caches/Commander",
     "~/Library/Commander",
+    "~/Library/HTTPStorages/com.krzyzanowskim.Commander",
     "~/Library/Preferences/com.krzyzanowskim.Commander.plist",
   ]
 end
