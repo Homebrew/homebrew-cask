@@ -24,6 +24,7 @@ cask "deepseek-harness" do
     "~/.dsh",
     "~/Library/Application Support/@deepseek-ai/dsh-desktop",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.deepseek.dsh.sfl*",
+    "~/Library/Application Support/DeepSeek Harness",
     "~/Library/Caches/@deepseek-ai/dsh-desktop",
     "~/Library/Caches/@deepseek-aidsh-desktop-updater",
     "~/Library/Caches/com.deepseek.dsh",
