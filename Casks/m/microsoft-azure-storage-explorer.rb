@@ -15,7 +15,7 @@ cask "microsoft-azure-storage-explorer" do
     strategy :github_latest
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Microsoft Azure Storage Explorer.app"
 
