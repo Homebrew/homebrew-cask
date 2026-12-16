@@ -1,6 +1,6 @@
 cask "silhouette-studio" do
-  version "5.0.556.001_M6R"
-  sha256 "9b405833851e3de961beb1b5859d3ef0c5840f48e521b87ce4ba1bbefdfc9cf6"
+  version "5.0.574.001_M6R"
+  sha256 "67cd092dc653c7af19e145c4ace6af9f1fa820d98af16efd3df5e80ac01a56f9"
 
   url "https://d62nvtdcnsm38.cloudfront.net/files/softwares/ss/SS_V#{version}.dmg"
   name "Silhouette Studio"
