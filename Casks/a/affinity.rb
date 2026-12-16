@@ -1,6 +1,6 @@
 cask "affinity" do
-  version "3.3.3,5004"
-  sha256 "91fb16eadeea616831da95dcd7093cae4ce81d979640e5588a01cdd8c462025f"
+  version "3.3.4,5118"
+  sha256 "651b21c9de61fdd9403f0ce766fd03ea964a66d7bde96d3d5f0743857ec20f4c"
 
   url "https://affinity-update.s3.amazonaws.com/mac2/retail/Affinity%20Affinity%20Store%20#{version.csv.second}.zip"
   name "Affinity"
