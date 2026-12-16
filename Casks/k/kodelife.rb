@@ -1,6 +1,6 @@
 cask "kodelife" do
-  version "1.3.0,216"
-  sha256 "af884c04511b8616da334b14deefc755aaba11b4ee220e404b6f121b6c67c941"
+  version "1.3.1,220"
+  sha256 "42215bfdc7f2c9a15ed36b033a39bdd3f3fb0b0fe619d2d7660a3b901f94e2ae"
 
   url "https://hexler.net/pub/kodelife/kodelife-#{version.csv.first}.#{version.csv.second}-macos.dmg"
   name "KodeLife"
