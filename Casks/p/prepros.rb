@@ -1,9 +1,9 @@
 cask "prepros" do
   arch arm: "-Mac"
 
-  version "7.40.8"
-  sha256 arm:   "e52fb109838abe26f13243ef21a847313c51400678205881566e8012451378db",
-         intel: "4b0405c887f739268c6f0f1d9dec8ebf73cade91ece7a40073e53e9a747351b1"
+  version "7.41.0"
+  sha256 arm:   "0b407d8f801602700ffa94a5a3a13b5ed2c0ab229b4100c9f4ee588b41ee86f7",
+         intel: "4dd9d8ab27e37461a3412a8f5cedacb173a64cf622889070e433fb9099d161ea"
 
   url "https://downloads.prepros.io/v#{version.major}/#{version}/Prepros#{arch}-#{version}.zip"
   name "Prepros"
