@@ -1,6 +1,6 @@
 cask "tunnelbear" do
-  version "5.10.0"
-  sha256 "f1a4ff16be2945bd766d3c796a6da8fb55319a086437a53fc5bb3e0d3dd66044"
+  version "5.11.0"
+  sha256 "85f89b6200c7eca8dcf71ddec1ef51e5d383e367bfc44bbd58844f19263d57bb"
 
   url "https://tunnelbear.s3.amazonaws.com/downloads/mac/TunnelBear-#{version}.zip"
   name "TunnelBear"
@@ -17,7 +17,7 @@ cask "tunnelbear" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "TunnelBear.app"
 
@@ -26,6 +26,7 @@ cask "tunnelbear" do
             delete:    "/Library/PrivilegedHelperTools/com.tunnelbear.mac.tbeard"
 
   zap trash: [
+    "~/Library/Application Scripts/P2PHZ9K5JJ.group.com.tunnelbear.main.DataContainer",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.tunnelbear.mac.tunnelbear.sfl*",
     "~/Library/Application Support/com.tunnelbear.mac.TunnelBear",
     "~/Library/Application Support/TunnelBear",
@@ -34,6 +35,7 @@ cask "tunnelbear" do
     "~/Library/Caches/com.tunnelbear.*",
     "~/Library/Caches/io.fabric.sdk.mac.data/com.tunnelbear.mac.TunnelBear",
     "~/Library/Cookies/com.tunnelbear.mac.TunnelBear.binarycookies",
+    "~/Library/Group Containers/P2PHZ9K5JJ.group.com.tunnelbear.main.DataContainer",
     "~/Library/HTTPStorages/com.tunnelbear.mac.TunnelBear",
     "~/Library/LaunchAgents/com.tunnelbear.mac.tbeara.plist",
     "~/Library/Logs/TunnelBear",
