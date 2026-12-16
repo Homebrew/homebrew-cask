@@ -1,6 +1,6 @@
 cask "multitouch" do
-  version "2.2"
-  sha256 "6c735aa65e8139fb4fad6733c3237fdddb37fd081fde04be297f92c5d5a38668"
+  version "2.4"
+  sha256 "1b9f09e462dd0ce3b25a958406e582abaac771635e9c1f350d49cf87755e6ac6"
 
   url "https://multitouch.app/downloads/multitouch#{version}.dmg"
   name "Multitouch"
