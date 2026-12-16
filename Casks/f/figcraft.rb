@@ -4,11 +4,11 @@ cask "figcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.20.0"
-  sha256 arm:          "862249c3c6b1a814bd901e6d57275029324b84aa10175e4ed9b040e75d73887e",
-         intel:        "862249c3c6b1a814bd901e6d57275029324b84aa10175e4ed9b040e75d73887e",
-         arm64_linux:  "518829d197902e59a4f76ac6da1b12e78a2fb28793c1c995214412b3ce8bc7d9",
-         x86_64_linux: "eea8dcd11f767ec2ac9a302721cb88228fd3341d855c978e2b88ff197d444c08"
+  version "0.21.0"
+  sha256 arm:          "54dc8c49ae2e1231790d39db819ff59cfec293ee71fae25098b61b2ff1ee4fd4",
+         intel:        "54dc8c49ae2e1231790d39db819ff59cfec293ee71fae25098b61b2ff1ee4fd4",
+         arm64_linux:  "e8bac0bab653cc81373a27d200c069a3577abee1a5b68d05b86f3e9f5dfe5d84",
+         x86_64_linux: "cbba42e6f9173c68e76dbbfbc1ea08e0be9736191b876353ae39e96e0e441e27"
 
   on_macos do
     app "FigCraft.app"
