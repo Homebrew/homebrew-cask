@@ -4,11 +4,11 @@ cask "zed" do
   filename_start = on_system_conditional macos: "Zed", linux: "zed-linux"
   filename_ext = on_system_conditional macos: "dmg", linux: "tar.gz"
 
-  version "1.32.0"
-  sha256 arm:          "93c3534a5947ad3064ea676ffeb36750e98397b0724c9819c8abb07dbb7ceaae",
-         intel:        "5cd5b054c87d5610102c1a2c62e509c6314a590feb9a3c4b660dd33c132d3f8a",
-         arm64_linux:  "5d173bfe96b879093257d32e0aaa0d4c80911cb9ac553626a10f151d1eae1372",
-         x86_64_linux: "ce164b3f1f92cc947379c6c1dad359d0d7ac05fe1439a5ef387f4ddbc2a8221c"
+  version "1.33.0"
+  sha256 arm:          "5d80497d046a802b9b9f418a35a3ff6ff31ccb691bcbba4328a8f0168e626938",
+         intel:        "41f993a702f64ade9d17f717faa7ea9888b9586d5d35f493834937c889017695",
+         arm64_linux:  "c5070589df922cdad12f247d2da66229a79baf648961171fcf6bd4e5b463158f",
+         x86_64_linux: "6faf1458d6b77315b9db8d1e5d2ce8d38bf0b0ed31b70d546abc040760da3eba"
 
   on_macos do
     depends_on macos: :monterey
