@@ -1,9 +1,9 @@
 cask "pinegrow" do
   arch arm: "ARM64", intel: "X64"
 
-  version "10.01"
-  sha256 arm:   "7b11197b37eb0458a75fcfbf49f4afb4686f42c688fb9e30192f5d6cf394c8d5",
-         intel: "f3f2cf29a27029000aeae2f69a634d796bf1c2d99be4c81f10acdde31da07e91"
+  version "10.2"
+  sha256 arm:   "2345cb1a27767a9c66f9b08bbef904a37c60eadd06a3803ccf2b57adca75c27e",
+         intel: "8531a1778f59c78757a39599110e585c225bce7568908ac832f0aabb23c78483"
 
   url "https://github.com/Pinegrow/PinegrowReleases/releases/download/pg#{version}/PinegrowMac#{arch}.#{version}.dmg"
   name "Pinegrow"
