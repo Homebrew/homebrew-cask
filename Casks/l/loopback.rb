@@ -1,5 +1,5 @@
 cask "loopback" do
-  version "2.5.1"
+  version "2.5.2"
   sha256 :no_check
 
   url "https://cdn.rogueamoeba.com/loopback/download/Loopback.zip"
