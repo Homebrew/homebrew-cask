@@ -38,7 +38,8 @@ permissions:
 
 jobs:
   # Any job on the default branch can save a cache under any key, and restoring one runs whatever it holds.
-  # So jobs only get a key if the newest scheduled `git-cache.yml` run has exactly one cache, saved while it ran.
+  # So jobs only get a key if the newest scheduled `git-cache.yml` run has exactly one cache, saved while it ran,
+  # whose ID and key match the record that run uploaded as an artifact.
   # Otherwise they restore nothing and `setup-homebrew` clones the tap in full.
   # Nothing is checked out here, so a pull request's tree can't change the key.
   git_cache:
@@ -50,7 +51,7 @@ jobs:
     steps:
       - name: Find Git cache
         id: git-cache
-        uses: Homebrew/actions/find-git-cache-key@find-scheduled-cache-key
+        uses: Homebrew/actions/find-git-cache-key@0b16b605ebbe8881267b416ec353d8c56db035f2 # 2026.12.16.1
 
   tap_syntax:
     name: tap_syntax${{ case(matrix.stable, ' (stable)', '') }}

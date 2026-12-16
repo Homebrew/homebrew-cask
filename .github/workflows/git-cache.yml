@@ -29,7 +29,8 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      # Only scheduled runs may save, with a key that can't be guessed. Every other `git-snapshot-` cache is deleted
-      # once the new one is listed; if it isn't, the run fails and `ci.yml` keeps using the previous run's cache.
+      # Only scheduled runs may save, with a key that can't be guessed. The run records the cache's ID and key in an
+      # artifact for `ci.yml` to check, then deletes every other `git-snapshot-` cache. If the new cache can't be
+      # found, the run fails and `ci.yml` keeps using the previous run's cache.
       - name: Save Git cache
-        uses: Homebrew/actions/save-git-cache@find-scheduled-cache-key
+        uses: Homebrew/actions/save-git-cache@0b16b605ebbe8881267b416ec353d8c56db035f2 # 2026.12.16.1
