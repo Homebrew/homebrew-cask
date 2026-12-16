@@ -1,6 +1,6 @@
 cask "cline-app" do
-  version "0.0.51"
-  sha256 "a7b7aee9056b66a5fb5e2308d303bee383d7bf1279bf1629b05d297523397930"
+  version "0.0.52"
+  sha256 "d6a08277b3f1149cdc05b3a5b0eda82146a61305fcfc42973b93b7114e998a0f"
 
   url "https://github.com/cline/cline/releases/download/desktop-v#{version}/Cline_#{version}_universal.dmg"
   name "Cline"
