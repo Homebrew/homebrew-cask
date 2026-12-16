@@ -18,6 +18,8 @@ cask "screenkite" do
 
   app "ScreenKite.app"
 
+  uninstall quit: "com.screenkite.mac"
+
   zap trash: [
     "~/Library/Application Scripts/com.screenkite.mac.ScreenKitePreviewExtension",
     "~/Library/Application Scripts/com.screenkite.mac.ScreenKiteThumbnailExtension",
