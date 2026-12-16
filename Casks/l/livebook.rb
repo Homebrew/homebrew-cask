@@ -3,11 +3,11 @@ cask "livebook" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.19.12"
-  sha256 arm:          "9832252d1cbeda10774df7a95777e3589ccc144fcd4a7fe55bdc363bb5fd722a",
-         intel:        "f6a57b3a96f53035ec43b8810728ac05ff617c856cf4f49086a5444d9b41dbe1",
-         arm64_linux:  "e833446012355e6c92de015f3536649731384d9f378e126ce278977a39c42744",
-         x86_64_linux: "b45080fd5c7e51593123cf7500796991f19dedf7131d71d7de1b00ba6588f638"
+  version "0.19.13"
+  sha256 arm:          "7790fdfdd437f9e3fe0afcf556b0a161034efc2b44e2b6866e7b249657c48cd5",
+         intel:        "667d3040549cf28cf39da5bde2712d0d0b43091faf86c6547a97c5d5166bfa95",
+         arm64_linux:  "efdfb194ae2fa7653f548aa46f76ef44e28fd2b2f13fa36d89ed122183eec80a",
+         x86_64_linux: "5429858bc66cc402a847acffefb6e9c69ab276626a26cb002bc608a7c6b310b7"
 
   on_macos do
     app "Livebook.app"
