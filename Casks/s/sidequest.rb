@@ -2,10 +2,10 @@ cask "sidequest" do
   arch arm: "-arm64"
   os macos: "dmg", linux: "AppImage"
 
-  version "1.4.2"
-  sha256 arm:          "6eeb811aa36db6948e9f214c651ad6204255caa8347dc5f5c9175cd8bff2e315",
-         intel:        "80bc0884af3c9dc474d61be0f0c2401fc8a103603569edd640810a88dcb3cf40",
-         x86_64_linux: "a5a66bd8af1ff2778a5a4137174ab3b93d615d7e1c180377c6690365fd7d3c11"
+  version "1.5.0"
+  sha256 arm:          "1a5ebbaa87a7cef05bf751afe58b9dfa9c3481b0c63614ca40920606209ba185",
+         intel:        "582cb8efc13ddde062e52925b34b2afaec9f966626082f8a08a47baa8ac98627",
+         x86_64_linux: "ebb128ef4e6ce8f7202ef56f9f13048bc81feb5ce40078ca580db486094c1f94"
 
   on_macos do
     depends_on macos: :monterey
