@@ -28,6 +28,7 @@ cask "precize" do
   app "precize#{version.major}/Precize.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/co.eclecticlight.precize.sfl*",
     "~/Library/Caches/co.eclecticlight.Precize",
     "~/Library/HTTPStorages/co.eclecticlight.Precize",
     "~/Library/Preferences/co.eclecticlight.Precize.plist",
