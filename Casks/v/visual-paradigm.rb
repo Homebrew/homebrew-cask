@@ -1,9 +1,9 @@
 cask "visual-paradigm" do
   arch arm: "AArch64", intel: "WithJRE"
 
-  version "18.1,20261101"
-  sha256 arm:   "31f5252060e0c7b8481c740f1fa1f35d0a9a262d2394df5bd4cf0e5ee4229fe0",
-         intel: "6111faba42d0706625301b5ab072e0b6d0d5d8cf7c17ddb59c38cdefdf1f1549"
+  version "18.1,20261213"
+  sha256 arm:   "cbb790462bb25d1aa845015b50bf536fe7f2e71abadaae73746a126ae6b0e6e7",
+         intel: "fd9239daef62f94d19b9c2b4def205337cb6ed1797c7b21b6ccdf5fc30e6439e"
 
   url "https://eu8.dl.visual-paradigm.com/visual-paradigm/vp#{version.csv.first}/#{version.csv.second}/Visual_Paradigm_#{version.csv.first.dots_to_underscores}_#{version.csv.second}_OSX_#{arch}.dmg"
   name "Visual Paradigm"
@@ -20,6 +20,9 @@ cask "visual-paradigm" do
       "#{match[1]},#{match[2]}"
     end
   end
+
+  # Builds take days to be notarized and old versions are not retained
+  disable! date: "2026-12-16", because: :no_longer_meets_criteria
 
   depends_on :macos
 
