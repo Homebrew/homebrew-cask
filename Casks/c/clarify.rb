@@ -1,6 +1,6 @@
 cask "clarify" do
-  version "1.8.1"
-  sha256 "e5bcc95367bcd4837f674b8fe93ad28f64d79219d8b3d5de3a7b65f2f25f0441"
+  version "1.8.2"
+  sha256 "8ebc3ee1f5bcc705fb101e125ac510a9b0c183422f64106c4fc1ccd1f4e5a26d"
 
   url "https://github.com/clarifyhq/desktop-app-releases/releases/download/v#{version}/Clarify.dmg"
   name "Clarify"
