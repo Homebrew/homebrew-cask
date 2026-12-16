@@ -1,6 +1,6 @@
 cask "expo-orbit" do
-  version "2.10.1"
-  sha256 "31ea20a89911831b9af207478000c9c229cf392ddec31ee86802b1220fba1725"
+  version "2.10.2"
+  sha256 "fa26da9994937951013964005d46dc6540cbe09fb7036c5ad4282c125bf19cfc"
 
   url "https://github.com/expo/orbit/releases/download/expo-orbit-v#{version}/expo-orbit.v#{version}-macos.zip"
   name "Expo Orbit"
