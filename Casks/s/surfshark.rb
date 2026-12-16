@@ -1,6 +1,6 @@
 cask "surfshark" do
-  version "4.31.1,4707"
-  sha256 "2e6fd121e8b791c282fd2ed99fbc328ff68d56bd50f57e02bf03b7eef377a296"
+  version "4.32.0,4801"
+  sha256 "a7c0a7f559c2e2e1fc15438e9b3c47274edebdf45e931f3223190e13ca0f93b0"
 
   url "https://downloads.surfshark.com/macOS/stable/#{version.csv.first}/#{version.csv.second}/Surfshark.dmg"
   name "Surfshark"
