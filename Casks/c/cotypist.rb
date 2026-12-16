@@ -1,6 +1,6 @@
 cask "cotypist" do
-  version "2026.5.3"
-  sha256 "5f64dc09e594c91e68da762f19765a1e6f6206e142762ef41b1dea94e00f01cb"
+  version "2026.6"
+  sha256 "15b1e4b14cdfa0e44021e1b0b3842fcddae2be83cb18c60d46a1077cbb1c3bbc"
 
   url "https://cotypist.app/download/Cotypist-#{version}.dmg"
   name "Cotypist"
