@@ -1,6 +1,6 @@
 cask "yacreader" do
-  version "10.5.1.261113516"
-  sha256 "df4b99593d2808f294eb932ef7fcbea6cc9e60d5892687be85b0e24046d9cfeb"
+  version "10.6.0.261216547"
+  sha256 "c1f22effe72c9dc41be06dd98e3187b93bc76159510689eb796bc3c87d4889e1"
 
   url "https://github.com/YACReader/yacreader/releases/download/#{version.major_minor_patch}/YACReader-#{version}.MacOSX-U.Qt6.dmg"
   name "YACReader"
