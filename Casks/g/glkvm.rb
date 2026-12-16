@@ -1,6 +1,6 @@
 cask "glkvm" do
-  version "1.6.0,1789007253290,release,release1"
-  sha256 "9d62edd809623caf2382f6d9f10f53610a05fcd143c1b1539115562fcf414288"
+  version "1.6.1,1797406533319,release1,release1"
+  sha256 "f2259aabdd14d5ab7187e86b7980884c963f18b00766f271e5e0a40fd76a6b64"
 
   url "https://static.gl-inet.com/edge-app-staging/kvm-mac/#{version.csv.first}-#{version.csv.third}/#{version.csv.second}/gl-kvm-#{version.csv.first}-#{version.csv.fourth}.dmg"
   name "GLKVM"
