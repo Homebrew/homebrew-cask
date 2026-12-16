@@ -3,13 +3,13 @@ cask "brave-browser@nightly" do
   folder = on_arch_conditional arm: "nightly-arm64", intel: "nightly"
 
   sha256 arm:   "6c08d5552a9332684a374ec9ceb6fbfef6e25a67a7fbbfe9e2eab2202ad9f032",
-         intel: "e6ccc09dc10e0059325586172818a6ad22a18ae2678cd0dbccf2df4488be0323"
+         intel: "26a5617a7a2cf1edd3e79e541b7cdd03df733de4b94a74761709ac8b6589ebc6"
 
   on_arm do
     version "1.103.45.0,203.45"
   end
   on_intel do
-    version "1.103.41.0,203.41"
+    version "1.103.45.0,203.45"
   end
 
   url "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/#{folder}/#{version.csv.second}/Brave-Browser-Nightly-#{arch}.dmg"
