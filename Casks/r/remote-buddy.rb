@@ -1,5 +1,5 @@
 cask "remote-buddy" do
-  version "2.8"
+  version "2.8.1"
   sha256 :no_check
 
   url "https://www.iospirit.com/products/remotebuddy/download/RemoteBuddy.zip"
