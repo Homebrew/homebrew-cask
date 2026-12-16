@@ -2,10 +2,10 @@ cask "mend" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "26.11.2"
-  sha256 arm:          "99c5dece94036ff22ba377fc711676c2b12a32fcd676870c5e5941b72251032b",
-         intel:        "68ee79f1b0a302b1d60392587cd60a5868b4343c03e8184c1142053125b7f390",
-         x86_64_linux: "5df3c22336d06c4cc5aba224e261f0c7fd7977c0262da9ac0e424dabec9d94e1"
+  version "26.11.2-hf1"
+  sha256 arm:          "3bd4fc77697ea5fb96dc028163150a61e987b2fea8f936ea10defdd70c4210e1",
+         intel:        "63001b3b1c41828191494cf544492d85de0a22f18410f8e5fcda83ef618f9832",
+         x86_64_linux: "86a84db34846432e311ba9850d1591c8e07fe8647544ddad2ea7fdbd8f6b43c9"
 
   on_linux do
     depends_on arch: :x86_64
