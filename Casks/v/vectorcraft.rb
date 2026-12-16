@@ -4,11 +4,11 @@ cask "vectorcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.25.3"
-  sha256 arm:          "140024ce2f21ad467207f4d87aa7e815024cfc1e49c3e4ab26d19a942135c6f1",
-         intel:        "140024ce2f21ad467207f4d87aa7e815024cfc1e49c3e4ab26d19a942135c6f1",
-         arm64_linux:  "2a4804d1ecc8787fb7db39aa232037b07c193e5db0b43a5219bb7b0599602a45",
-         x86_64_linux: "de07b088d5645b5c79b7473f15841377c81ade4ae0186dc6c364a47cd9271744"
+  version "0.26.0"
+  sha256 arm:          "45f16c11365922be0c412cbf7203aec4b8730dd5a0d0d83664ed3ad3bd7e44fb",
+         intel:        "45f16c11365922be0c412cbf7203aec4b8730dd5a0d0d83664ed3ad3bd7e44fb",
+         arm64_linux:  "9829352f1dec617d99e179c55bb21d657f7b0cebead2c5f8c5aaeb0d4c0e711e",
+         x86_64_linux: "91aafaa78d57a5bf69d249981e6bb2ab3c0e4796fe278945694ab2cdf649c558"
 
   on_macos do
     app "VectorCraft.app"
