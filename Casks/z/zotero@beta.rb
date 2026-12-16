@@ -1,6 +1,6 @@
 cask "zotero@beta" do
-  version "11.0-beta.13,ef6c373e3"
-  sha256 "0bf9b4c4679c078617391753a7540fc498dba26d6335c99ce0d3eebcf68f3782"
+  version "11.0-beta.14,f765caea8"
+  sha256 "8c5c91089188249eef66ee63ea6a36454bce4fa2decec85e7abbe588ba7c3e50"
 
   url "https://download.zotero.org/client/beta/#{version.csv.first}%2B#{version.csv.second}/Zotero-#{version.csv.first}%2B#{version.csv.second}.dmg"
   name "Zotero Beta"
