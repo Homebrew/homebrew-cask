@@ -1,9 +1,9 @@
 cask "wispr-flow" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.1850"
-  sha256 arm:   "30d320f4072fab45936b9a7e46f0d131255cb55c67a445a54dda598bb7e2ca7d",
-         intel: "cd26f34f65ab5464681e9f19c98b330045ceaadeb3662c6336c3708fc2b0c740"
+  version "1.6.1865"
+  sha256 arm:   "5017bb4460edd3e14dd8e78390c0e23ae07e62fef49762ebd8987e9632aecd6a",
+         intel: "0ccd8384e08b91e592d84ed994129b0d3fbfd031a03a99778eecca4412ac2ece"
 
   url "https://dl.wisprflow.com/wispr-flow/darwin/#{arch}/dmgs/Flow-v#{version}.dmg"
   name "Wispr Flow"
