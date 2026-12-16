@@ -1,6 +1,6 @@
 cask "eaglefiler" do
-  version "1.9.22"
-  sha256 "de2b9b58b9e29df0bf2af3622bb59b06876aabec4afa6a9e56df6ebc2af0df01"
+  version "1.9.23"
+  sha256 "02275d7a8ffb7f6b764ed30c21f44c82f9b32a7bd4cd2a26a038a42a9016ee9e"
 
   url "https://c-command.com/downloads/EagleFiler-#{version}.dmg"
   name "EagleFiler"
