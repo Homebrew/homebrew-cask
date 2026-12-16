@@ -1,6 +1,6 @@
 cask "thetimemachinemechanic" do
-  version "2.03,2025.06"
-  sha256 "d1eafe2bb10465822d24b15ed42a5c618364cb2a36816326a63b0babceaa6247"
+  version "2.04,2026.12"
+  sha256 "20353a8fce990b93dfb603a54b1ab7da2a0a8868e859f47a8193b0b3cbc38b22"
 
   url "https://eclecticlight.co/wp-content/uploads/#{version.csv.second.major}/#{version.csv.second.minor}/t2m2#{version.csv.first.no_dots}.zip"
   name "The Time Machine Mechanic"
@@ -24,7 +24,7 @@ cask "thetimemachinemechanic" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "t2m2#{version.csv.first.major}#{version.csv.first.minor}/TheTimeMachineMechanic.app"
 
