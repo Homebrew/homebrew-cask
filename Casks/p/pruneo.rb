@@ -1,5 +1,5 @@
 cask "pruneo" do
-  version "2.1.0"
+  version "2.1.2"
   sha256 :no_check
 
   url "https://pruneo.app/d"
