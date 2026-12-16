@@ -1,6 +1,6 @@
 cask "splashtop-streamer" do
-  version "3.8.6.3"
-  sha256 "bde3c94222fd72ee35501b383af32e091c504606c53c07e7912d9cab0a3018f7"
+  version "3.8.6.6"
+  sha256 "ae597db9da15fb7494660b2779ddf53dfa2e73862f49dcf544464fe35d37e37b"
 
   url "https://d17kmd0va0f0mp.cloudfront.net/mac/Splashtop_Streamer_Mac_INSTALLER_v#{version}.dmg"
   name "Splashtop Streamer"
