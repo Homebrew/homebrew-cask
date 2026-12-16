@@ -7,10 +7,9 @@ cask "macsvg" do
   desc "App for designing HTML5 Scalable Vector Graphics"
   homepage "https://macsvg.org/"
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
-  archive_version = version.chomp(".0").dots_to_underscores
-  app "macSVG_v#{archive_version}/macSVG.app"
+  app "macSVG.app"
 
   zap trash: [
     "~/Library/Application Scripts/com.arkphone.macsvg",
