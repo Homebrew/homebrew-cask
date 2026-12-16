@@ -1,6 +1,6 @@
 cask "ditto" do
-  version "1.11.11"
-  sha256 "f16ad061a2b005eaa4d6ce2d0d1c8f3fed9e421e3e5fc3b12cd4ca86a7bb0904"
+  version "1.11.12"
+  sha256 "5862d7a5e845a1209106acc76e864ddd3de980a9028227cca7d10865e185b177"
 
   url "https://download.airsquirrels.com/Ditto/App/Mac/Ditto-#{version}.dmg"
   name "Ditto"
