@@ -1,5 +1,5 @@
 cask "ltspice" do
-  version "26.0.2"
+  version "26.2.1"
   sha256 :no_check
 
   url "https://ltspice.analog.com/software/LTspice_#{version.major}.pkg"
