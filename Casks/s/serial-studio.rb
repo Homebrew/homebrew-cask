@@ -1,6 +1,6 @@
 cask "serial-studio" do
-  version "4.2.3"
-  sha256 "1684cb9eab9a04129d272d7aab8453774a35d4eed851dab18c0b2e541fece110"
+  version "4.2.4"
+  sha256 "b797cfb91cdfe820012ebd89a735f8591d740b19b975af7151b39634f464d6b7"
 
   url "https://github.com/Serial-Studio/Serial-Studio/releases/download/v#{version}/Serial-Studio-Pro-#{version}-macOS.dmg"
   name "Serial Studio"
