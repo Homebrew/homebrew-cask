@@ -1,6 +1,6 @@
 cask "textexpander" do
-  version "8.6,908.6.999"
-  sha256 "c4bf220e40b48170d272e586514535ba56f77365ec0b59addb78ea4a020c1b1e"
+  version "8.7,908.7.999"
+  sha256 "b1bb80c692000b96ccf04a2bd3f6c1bc80052ed1a294ae4f387c375edd4c92d4"
 
   url "https://cdn.textexpander.com/electron-mac/#{version.csv.second}/TextExpander_#{version.csv.first}.dmg"
   name "TextExpander"
