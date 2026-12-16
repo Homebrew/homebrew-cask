@@ -1,6 +1,6 @@
 cask "jami" do
-  version "2.43,2026111021"
-  sha256 "b942d7318c1638a445a96b0d22753d1dd4aeab8c5b6fdf1092c8efce1a0dbcce"
+  version "2.43,2026121610"
+  sha256 "26c52333c3deb2fa143450548541fbc70e9cb6c93a915e97f0d32424754caa2e"
 
   url "https://dl.jami.net/mac_osx/jami#{version.csv.second}.dmg"
   name "Jami"
