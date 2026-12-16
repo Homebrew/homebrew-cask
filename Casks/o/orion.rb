@@ -1,7 +1,7 @@
 cask "orion" do
   on_big_sur :or_older do
     version "1.1.5,154"
-    sha256 "98e2d885dd157fb6f2903ffa3120fc6c24619dbe0930acc7a9b3274463f4d633"
+    sha256 "1600d357a3139f1bcd3dba984875cb9c55b395e727b3d145c13945f5313bd9f7"
 
     url "https://cdn.kagi.com/updates/11_0/#{version.csv.second}.zip"
 
@@ -12,7 +12,7 @@ cask "orion" do
   end
   on_monterey do
     version "1.1.5,154"
-    sha256 "ca8633332777e191908e4ce1324676cad94e4667705a4321aa9a0c891faaa114"
+    sha256 "c1b0f1ea773b51e0a8e0e6f153d4d4a915df3247d4f396f29ca5b2d69109b3fe"
 
     url "https://cdn.kagi.com/updates/12_0/#{version.csv.second}.zip"
 
@@ -23,7 +23,7 @@ cask "orion" do
   end
   on_ventura do
     version "1.1.5,154"
-    sha256 "7870be0ad275f61dfbe59146927b2c00d07c314c8716f538a54538ba43eb5ade"
+    sha256 "43f1f449af7f688cc16ef5bc1fe173a097105b2fea3bd9b66bc8ff2e1c99f4b8"
 
     url "https://cdn.kagi.com/updates/13_0/#{version.csv.second}.zip"
 
@@ -34,7 +34,7 @@ cask "orion" do
   end
   on_sonoma do
     version "1.1.5,154"
-    sha256 "37a77c0871ebdd33282cd6ce4236f23018c43c815a97c656bdcf532cbc6746b9"
+    sha256 "45f684c1f098129793d0ea24f97cb285df445c12c908e19cc9ef093fc5d9467d"
 
     url "https://cdn.kagi.com/updates/14_0/#{version.csv.second}.zip"
 
@@ -45,7 +45,7 @@ cask "orion" do
   end
   on_sequoia do
     version "1.1.5,154"
-    sha256 "3f72aab840752c6d85b4614e5e538f1393c31e686c275dc253dc7c4c20af8f11"
+    sha256 "422743091d4e6c9ab5136574068faf18672c9080cccb95249bc464cc2b962468"
 
     url "https://cdn.kagi.com/updates/15_0/#{version.csv.second}.zip"
 
