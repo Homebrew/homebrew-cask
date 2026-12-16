@@ -1,6 +1,6 @@
 cask "comfy" do
-  version "1.2.5,2612089j3jd34zh"
-  sha256 "cf71766e330726093951013d32e5d8c5466e0b3587b9999cd36ad6b0f250c0ba"
+  version "1.3.0,261215j6adxhuvh"
+  sha256 "c282450bb9f43b641c677f2cb59b03868b71a6bae3efa1683bb17fadf8c858cc"
 
   url "https://download.todesktop.com/241012ess7yxs0e/Comfy%20Desktop%20#{version.csv.first}%20-%20Build%20#{version.csv.second}-arm64-mac.zip"
   name "Comfy Desktop"
