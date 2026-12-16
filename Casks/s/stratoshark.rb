@@ -1,8 +1,8 @@
 cask "stratoshark" do
   arch arm: "arm64", intel: "x86-64"
 
-  version "1.0.0"
-  sha256 "e62f6529016e4c8b531b677614616e724d4e4bf8153f2b5f98a92714d7660c3c"
+  version "1.0.1"
+  sha256 "bc6720c694700ebbfd4b314b52bacdebcfb6c3bb942987fc79cb48744b1703bb"
 
   url "https://www.wireshark.org/download/osx/all-versions/Stratoshark%20#{version}.dmg"
   name "Stratoshark"
