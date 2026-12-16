@@ -1,9 +1,9 @@
 cask "toolhive-studio" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.44.0"
-  sha256 arm:   "f4f2586ea9139d5d85462630cae22774ac09e32c6e1b001776c8dca80cd25eeb",
-         intel: "d26c736bfba1e94e440c69f39eb55bd3022a1ae39cd1785b87f5d9c1261e4653"
+  version "0.44.1"
+  sha256 arm:   "760b93fce6005d0926af7c45a29e015393d0545a72009b99eab53063e39efacd",
+         intel: "24fdf3459931304f496e21fc23087d79eb4fa694413e00010ea0f63efa935830"
 
   url "https://github.com/stacklok/toolhive-studio/releases/download/v#{version}/ToolHive-#{arch}.dmg"
   name "ToolHive"
