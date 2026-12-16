@@ -3,11 +3,11 @@ cask "librewolf" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "package.dmg", linux: "appimage.AppImage"
 
-  version "162.0,1"
-  sha256 arm:          "ef29717a34cfa665be44808394ff486c56cfe8a9e14c06aeb4a7bf182e499afa",
-         intel:        "dfa5fb725fd9a32ee0b2e5525a4717318a0c479ef1bf00cea3e99106b0e0b9fd",
-         arm64_linux:  "8a1d0666c676da8824948ca64ea72b357e3ac83c06953f2f6a149ff5979f7788",
-         x86_64_linux: "fcfe62436a3b45583398210c3245cf2799f3b614f458ee36f62f30478c439b58"
+  version "162.0.1,1"
+  sha256 arm:          "c9318e4501b371585ca6f927acbb7ba6fd55d9168e25803929ddad0df52e51e1",
+         intel:        "20f9d5c6b71100b03686108f778b37c17b8f6a844d4f58d52b58bf9d702ed727",
+         arm64_linux:  "fa864d391059b2c62f5a81c617b0dc9cd535f416035a4ccab995ad25c4d7452f",
+         x86_64_linux: "30815144ebee1fe815d3d61dba880129cbf996a2f9ce94c31a260e3a55ed12b1"
 
   on_macos do
     auto_updates true
