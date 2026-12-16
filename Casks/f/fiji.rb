@@ -1,9 +1,9 @@
 cask "fiji" do
   arch arm: "-arm64", intel: "64"
 
-  version "20261123-0817"
-  sha256 arm:   "c26c755357ea7098bf628dc76b53f495e9d2cf4bdead069ea6e6989d04a9ae09",
-         intel: "6d314bced89bbed5822e1726d17dc2bf050f747453aed326f084b87759da3208"
+  version "20261215-1817"
+  sha256 arm:   "a9ec5cc1ff2a97f98da24f0e19f643bd829c208225edaf7f658fd93b07524964",
+         intel: "0600220894d93a65986a9a39253715987e443a17d61ca5a28b54ae0ab70e2f1e"
 
   url "https://downloads.imagej.net/fiji/archive/latest/#{version}/fiji-latest-macos#{arch}-jdk.zip"
   name "Fiji"
