@@ -1,6 +1,6 @@
 cask "taskbar" do
-  version "1.6.3,2026,09"
-  sha256 "6754d2b90b9201685fb6bcb978c96274e626fbda91446b70ed361d29048ebb01"
+  version "1.8.1,2026,12"
+  sha256 "4968abe267ab2b5da02ce3087141e9da6811d998d18c5699ebdf49068f2336ff"
 
   url "https://lawand.io/wp-content/uploads/#{version.csv.second}/#{version.csv.third}/taskbar-#{version.csv.first}.zip"
   name "Taskbar"
