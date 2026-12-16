@@ -1,6 +1,6 @@
 cask "tabletist" do
-  version "0.10.0"
-  sha256 "34ae98f482178e48ba15ae4176519b6e6fee59a75aaf8005e12d22a0a595cafc"
+  version "0.11.0"
+  sha256 "dbb94305e5457f1f4049726c82753f05cd9d33868796df1c342a07760690eb66"
 
   url "https://github.com/igor-alexandrov/tabletist/releases/download/v#{version}/tabletist-v#{version}-macos-universal.dmg"
   name "Tabletist"
