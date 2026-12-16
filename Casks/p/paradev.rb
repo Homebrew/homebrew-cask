@@ -2,10 +2,10 @@ cask "paradev" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "dmg", linux: "AppImage"
 
-  version "2.0.17"
-  sha256 arm:          "198e168b4c6523bd96c7ade9f74dbaee8aa95ff17f6d6b839c7114d4ffc40e60",
-         intel:        "6f50908e77d766094bd28d7142598e4b764bd50ee339abc3c72c21603d974aa2",
-         x86_64_linux: "5775e6c9e4d36774c42e89c3752f7a3fa89d3425e544bdbf98204ff8e8a139be"
+  version "2.0.18"
+  sha256 arm:          "30198301488d3ea3216b59bdcb87f55ede8fde1ffb0adbcc83a93d05e80e16a1",
+         intel:        "26bbdd0ac9bf1d564f12b68e47d72a478164a5ce9449d82169b88b018b8e5af3",
+         x86_64_linux: "fa5f28e5229d882943ee5fdaaf3ec08cf0caab019b5a3a57c78ae84aa5bfb951"
 
   on_macos do
     depends_on macos: :ventura
