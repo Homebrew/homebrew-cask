@@ -1,6 +1,6 @@
 cask "spamsieve" do
-  version "3.3.2"
-  sha256 "aee0d32e4b5a7c3c8fd955cf9682ab554af03104da557b3bdccea404bf6e51f6"
+  version "3.3.3"
+  sha256 "25fd3dcbea3448ba4bfd2185c474091dc06a94d6942d6affddaa11f1196520ab"
 
   url "https://c-command.com/downloads/SpamSieve-#{version}.dmg"
   name "SpamSieve"
