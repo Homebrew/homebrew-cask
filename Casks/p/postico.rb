@@ -1,6 +1,6 @@
 cask "postico" do
-  version "2.3.5,9817"
-  sha256 "34ec7730de0796c008e0caf9f366629a3043c5813c79f749e47d22084afb6e0f"
+  version "2.3.6,9828"
+  sha256 "8843d9cf44201004adc3f5bc05d85ae60741bc5978afe53520922205e4066995"
 
   url "https://downloads.eggerapps.at/postico/postico-#{version.csv.second}.dmg"
   name "Postico"
