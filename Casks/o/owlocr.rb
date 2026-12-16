@@ -1,6 +1,6 @@
 cask "owlocr" do
-  version "7.25.7"
-  sha256 "1e39ec4074fe487fedbea24e3c3395877eb9d13d8fae2f1997fdd964b4cabd9e"
+  version "7.25.9"
+  sha256 "afa0a70a4b9f42eb01bfa9722dfb8f790256f77681c4e191b4ac6ea641171916"
 
   url "https://owlocr.com/updates/mac/OwlOCR-#{version}-universal.dmg"
   name "OwlOCR"
