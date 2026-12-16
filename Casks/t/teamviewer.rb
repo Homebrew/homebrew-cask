@@ -33,8 +33,8 @@ cask "teamviewer" do
     pkg "TeamViewer.pkg"
   end
   on_sonoma :or_newer do
-    version "15.84.8"
-    sha256 "9b1bc036afa8519b23d3446f03ec8f0103c3a045a02051e749d6dbb7e6537fab"
+    version "15.85.3"
+    sha256 "1015219c4560140e3b630e438753e0f7ec18ddc540b89adbeb55b056be24bdda"
 
     livecheck do
       url "https://download.teamviewer.com/download/update/macupdates.xml?id=0&lang=en&version=#{version}&os=macos&osversion=14.7&type=1&channel=1"
