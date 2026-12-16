@@ -1,9 +1,9 @@
 cask "postman-cli" do
   arch arm: "osx_arm64", intel: "osx64"
 
-  version "1.99.0"
-  sha256 arm:   "18d245772a05eab0b3d43044497f2765b12b2286341fe57bab4831ed6ca8004d",
-         intel: "2acb731dc4151630d0787d4d406cfae32954ccdb9c48d05fe08e598f0afcc411"
+  version "1.102.0"
+  sha256 arm:   "bbac083755963f873f79b1296e00b48d02c26b55e782b9cd6b23805e865439f8",
+         intel: "e92fe59293270c2e1c3e523bbb2c77b53266e591a781cd11b89bf672235126bf"
 
   url "https://dl-cli.pstmn.io/download/version/#{version}/#{arch}"
   name "Postman CLI"
