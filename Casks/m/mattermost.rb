@@ -1,9 +1,9 @@
 cask "mattermost" do
   arch arm: "arm64", intel: "x64"
 
-  version "6.4.2"
-  sha256 arm:   "723cb7a068ccf1a5d5c02bf62fa5e1d79c99bab7ab11ef4cffba682701712f02",
-         intel: "97ec4d5b36ae5a55c9de90e1f8a912b688e4411862dad283b56607e01caeefb1"
+  version "6.4.3"
+  sha256 arm:   "1b105e576438a5c04bc12579ef02e9ca56942be9cd67d2c95377f98eae26f4d3",
+         intel: "16c9a60e8403beac3ef5d657dc9c46be332eb45998643a2cf5cdbc07634b1566"
 
   url "https://releases.mattermost.com/desktop/#{version}/mattermost-desktop-#{version}-mac-#{arch}.zip"
   name "Mattermost"
