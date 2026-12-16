@@ -1,6 +1,6 @@
 cask "scroll" do
-  version "2.12"
-  sha256 "ce1abdea25668029b8726f8467f3e1588af88190cec2b62b304fd49817ec2296"
+  version "2.13"
+  sha256 "ef69846b821619e985328e83f7ca1451303bb91752492467f52567188f0f7dba"
 
   url "https://ryanhanson.dev/scroll/downloads/Scroll#{version}.dmg"
   name "Scroll"
@@ -13,7 +13,7 @@ cask "scroll" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Scroll.app"
 
