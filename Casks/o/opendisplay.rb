@@ -1,6 +1,6 @@
 cask "opendisplay" do
-  version "1.36.0"
-  sha256 "471920c1aa60c1dde17002816dd223175f28e8789ae7b6bc7ef670d7d33b34ef"
+  version "1.37.1"
+  sha256 "4c057bc0669d6d27d3c27fc13fe289279b8d4f5730b478c5d26545585bbd3b31"
 
   url "https://github.com/peetzweg/opendisplay/releases/download/v#{version}/OpenDisplay.dmg"
   name "OpenDisplay"
