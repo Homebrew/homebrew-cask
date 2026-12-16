@@ -1,6 +1,6 @@
 cask "adguard@nightly" do
-  version "2.21.0.2644"
-  sha256 "22aedd794d7617114c4ce76f32c95ae6bea3172a641eb7fce206b34742f9729e"
+  version "2.21.0.2648"
+  sha256 "1c12bc6c6c3fc3f92673ee1eca7fb4b41d43044cb49be310607fc8b334a72377"
 
   url "https://static.adguard.com/mac/nightly/AdGuard-#{version}.dmg"
   name "Adguard"
