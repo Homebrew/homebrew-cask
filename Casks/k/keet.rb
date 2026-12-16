@@ -1,9 +1,9 @@
 cask "keet" do
   arch intel: "-Intel"
 
-  version "4.27.2"
-  sha256 arm:   "76b2af85b740232d8118272d9a428308d239b2bfab7a6346f54d87e10744f582",
-         intel: "4e5e5b1172ea9b6476cfb121b8c5eb6b8503fcb842dde49839d2782f84251402"
+  version "4.28.0"
+  sha256 arm:   "a76e10b631dcfd884915ddced2ada87b022831ecbb1cf6a86d7d6c0d43d7e37a",
+         intel: "17297d88cf216b6b7e8a2a8132f11e295233a2eef8e9ad5f4eff382db96f5153"
 
   url "https://static.keet.io/downloads/#{version}/Keet#{arch}.dmg"
   name "keet"
