@@ -1,9 +1,9 @@
 cask "tidal" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.48.0"
-  sha256 arm:   "771fdb0f007d11685228212f04afe9ac03ce6a1bbc02df41cf00864191354103",
-         intel: "552d1d2d2884bc88642570b30ed2034f384f6479d5e3472a2a5f52f687c135df"
+  version "2.49.0"
+  sha256 arm:   "87034ab2494ff420ae5694bf3f41e2221ed29867d378d25bd26a3f028eccf088",
+         intel: "13ee02a5dd53af91f09a8618ca8ba482bd62d9f518b401b909dc362443e44360"
 
   url "https://download.tidal.com/desktop/mac/TIDAL.#{arch}.#{version}.zip"
   name "TIDAL"
