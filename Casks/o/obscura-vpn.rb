@@ -1,6 +1,6 @@
 cask "obscura-vpn" do
-  version "1.188"
-  sha256 "0fa480a52d18e9227ebc6ead0eb3f8cb124cefc25d680bae70bfc4c9348707f8"
+  version "1.189"
+  sha256 "4169911bf3c9566781d2807a2cada35c852dc3647f257d9ac882d8aac692bbc1"
 
   url "https://pkgs.obscura.net/macos/obscura-#{version}.dmg"
   name "Obscura VPN"
