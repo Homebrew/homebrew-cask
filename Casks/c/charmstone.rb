@@ -1,6 +1,6 @@
 cask "charmstone" do
-  version "1.45"
-  sha256 "aa91d7ce26c09a6a7e051bdab83c7ba7a68c3320414946c3b9dda5db821d0086"
+  version "1.46"
+  sha256 "e2f35d667c936a0f0c43551dd8a062d14b8bb0c857a256bd3d8ef8cc883fc231"
 
   url "https://charmstone.app/downloads/Charmstone#{version}.dmg"
   name "Charmstone"
