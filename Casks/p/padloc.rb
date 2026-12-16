@@ -19,8 +19,12 @@ cask "padloc" do
 
   app "Padloc.app"
 
+  uninstall quit: "app.padloc"
+
   zap trash: [
     "~/Library/Application Support/Caches/padloc-updater",
     "~/Library/Application Support/Padloc",
+    "~/Library/Caches/app.padloc",
+    "~/Library/WebKit/app.padloc",
   ]
 end
