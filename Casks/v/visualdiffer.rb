@@ -1,6 +1,6 @@
 cask "visualdiffer" do
-  version "2.2.3"
-  sha256 "a7fbd0d59b4c46b58e21b2b6a20c44a966dc6ca9fa4118855331cc2664dad86a"
+  version "2.2.4"
+  sha256 "977dc97e0a423305d7743a1110441822dbb2128012a4c6035c43de09d3807dea"
 
   url "https://github.com/visualdiffer/visualdiffer/releases/download/v#{version}/VisualDiffer-#{version}.zip"
   name "VisualDiffer"
