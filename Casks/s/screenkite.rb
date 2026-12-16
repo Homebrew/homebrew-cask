@@ -1,6 +1,6 @@
 cask "screenkite" do
-  version "3.2.0,754"
-  sha256 "99abb2504a2472c1b090c3c19e4bd291ddbc432473e348499415175c1c3f9e70"
+  version "3.3.0,755"
+  sha256 "b9ea4fb37cb3496866e4676d86d6916b233395ca8d1768310d4dbef2cf120202"
 
   url "https://downloads.screenkite.com/mac-releases/ScreenKite-#{version.csv.second}.zip"
   name "ScreenKite"
@@ -17,6 +17,8 @@ cask "screenkite" do
   depends_on macos: :sequoia
 
   app "ScreenKite.app"
+
+  uninstall quit: "com.screenkite.mac"
 
   zap trash: [
     "~/Library/Application Scripts/com.screenkite.mac.ScreenKitePreviewExtension",
