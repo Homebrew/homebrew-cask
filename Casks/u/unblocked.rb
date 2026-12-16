@@ -1,9 +1,9 @@
 cask "unblocked" do
   arch arm: "arm", intel: "intel"
 
-  version "1.0.2912"
-  sha256 arm:   "99bf772bec44117700fa732c10e3fb7bb4b871634252cb04d47d285740ca1841",
-         intel: "11406e4738cfbda8d8230a7492370485edb4defad37725ca3903196427981e26"
+  version "1.0.2974"
+  sha256 arm:   "48fc3a8e32da2b02d193494bad545f6ed009ac1f7546c997e7b4ffe000cbc3b5",
+         intel: "d16d88783a1c425bbf2426857d442f03e1b5315fca26ec9fcfc133be123e5c7d"
 
   url "https://getunblocked.com/releases/macos/unblocked-desktop-#{arch}-#{version}.pkg"
   name "Unblocked"
