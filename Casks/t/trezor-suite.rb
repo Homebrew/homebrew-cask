@@ -1,9 +1,9 @@
 cask "trezor-suite" do
   arch arm: "arm64", intel: "x64"
 
-  version "26.11.2"
-  sha256 arm:   "23533d9f06c7c0bc78793d57ee274571f681cbb3952efc567bc37474888031de",
-         intel: "d9dd74b079174830c7a9fad2d87ff63be3354e0c96d2881fdf6e004d3aa41fed"
+  version "26.12.1"
+  sha256 arm:   "0f357ea15c119f5ac2c92e3ad8e0dbfa1530dc93c5fd26406b8d2d3fde3f02c3",
+         intel: "0d3aab99ea213367090316170ab27902093a359c6f53b213416902ee84f5415c"
 
   url "https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-#{version}-mac-#{arch}.dmg"
   name "TREZOR Suite"
