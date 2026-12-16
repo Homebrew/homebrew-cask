@@ -1,6 +1,6 @@
 cask "dingtalk" do
-  version "9.0.15,60835758"
-  sha256 "1dd10f7e3510d23d2f871cf65cbd8d8abadd2c610e789d924902f087f4a707ad"
+  version "9.0.18,61061623"
+  sha256 "9274ba45d23e4bb44367bc749beca7e2dafe1670c24270e32deaa95be334f6e9"
 
   url "https://dtapp-pub.dingtalk.com/dingtalk-desktop/mac_dmg/Release/DingTalk_v#{version.csv.first}-Installer_#{version.csv.second}_universal.dmg"
   name "DingTalk"
