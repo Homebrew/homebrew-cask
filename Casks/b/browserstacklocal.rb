@@ -1,8 +1,10 @@
 cask "browserstacklocal" do
+  arch arm: "mac-arm64/"
+
   version "3.7.8"
   sha256 :no_check
 
-  url "https://www.browserstack.com/local-testing/downloads/native-app/BrowserStackLocal.tar.gz"
+  url "https://local-downloads.browserstack.com/native-app/release/#{arch}BrowserStackLocal.tar.gz"
   name "BrowserStack Local Testing"
   desc "Test localhost and staging websites"
   homepage "https://www.browserstack.com/"
@@ -27,8 +29,4 @@ cask "browserstacklocal" do
     "~/Library/HTTPStorages/com.browserstack.local.binarycookies",
     "~/Library/Preferences/com.browserstack.local.plist",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
