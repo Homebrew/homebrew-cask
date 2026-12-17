@@ -90,5 +90,6 @@ cask "gpgfrontend" do
     "~/Library/Preferences/GpgFrontend.plist",
     "~/Library/Preferences/pub.gpgfrontend.gpgfrontend.plist",
     "~/Library/Saved Application State/pub.gpgfrontend.gpgfrontend.savedState",
+    "~/Library/WebKit/com.bktus.gpgfrontend",
   ]
 end
