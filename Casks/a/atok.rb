@@ -1,14 +1,15 @@
 cask "atok" do
-  version "36.3"
-  sha256 "aeb891df12b1caf6f879a442554f3365fa96087c675b27cb133a2409c36c2e46"
+  version "36.4"
+  sha256 "a678492c3cf7535047f78d73c4c8ce2e168ef1a9bd53799ed665860d9837c036"
 
   url "https://gate.justsystems.com/download/atok/ut/mac/at#{version.dots_to_underscores}.dmg"
   name "ATOK"
   desc "Japanese input method editor (IME) produced by JustSystems"
-  homepage "https://www.justsystems.com/jp/products/atokmac/"
+  homepage "https://atok.com/mac/", browsed: "2026-12-17"
 
   livecheck do
-    url "https://mypassport.atok.com/install/install_mac.html"
+    url "https://mypassport.atok.com/install/install_mac.html",
+        user_agent: :browser
     regex(/href=.*?at[._-]?v?(\d+(?:[._]\d+)+)\.dmg/i)
     strategy :page_match do |page, regex|
       page.scan(regex).map { |match| match[0].tr("_", ".") }
