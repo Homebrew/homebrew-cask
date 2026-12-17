@@ -1,6 +1,6 @@
 cask "microsoft-auto-update" do
-  version "4.86.26110224"
-  sha256 "9f0b5b7b697a187175aa86efb6aa83071d91d39a8d4bc8bd1ff9509cd6bc21a7"
+  version "4.87.26121439"
+  sha256 "1c46ce6153986c9edc72c247d49c46ead0aa7553680ac00611bd6ec7b93c6445"
 
   url "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_AutoUpdate_#{version}_Updater.pkg"
   name "Microsoft Auto Update"
