@@ -1,6 +1,6 @@
 cask "yandex-document" do
-  version "1.2.8"
-  sha256 "06f2617f6605f2532640928ca463b840c26511737cffff4f6b50cbdfeb121d68"
+  version "1.3.2"
+  sha256 "71146ff50e713d213f89c3359ec7d8a9b706c348326a079fe94966b82c6e8e04"
 
   url "https://cdn.docs.yandex.net/releases/public/#{version}/macos/universal/yandex-document.pkg"
   name "Yandex Document"
