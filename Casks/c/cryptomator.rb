@@ -5,11 +5,11 @@ cask "cryptomator" do
   name_prefix = on_system_conditional macos: "Cryptomator", linux: "cryptomator"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.19.7"
-  sha256 arm:          "c4818d38cb3f9919bfe276c812714596cc50da4d01a82ac2f22bf2e64b441677",
-         intel:        "5c575fcebf7e092e4bd7b9bdda99d4d9721128db8ab9bdbeeb21c89db1faa91b",
-         arm64_linux:  "92a9a2d461b227e7a9e09a155630fb36776ab9da9e780b0ec3c061b5a57a5139",
-         x86_64_linux: "7f0367d8b83fcda665016e1a907683a9037e61589f2493c4206ea850d55fef4e"
+  version "1.20.0"
+  sha256 arm:          "64a264f4b3f313f793170e655bcc28309664eff1005ba81f6baeac1fb113ed4b",
+         intel:        "917267e011e951cb3d546e14aa2aa605ec5150fde4f77c4fbc4a2dd5cbb29e5c",
+         arm64_linux:  "ba1292f18711774f9c64541707448146272e05b8e3a6316f7a6d1672bf220fbf",
+         x86_64_linux: "a36995f81234a2748b0636285cf726ae0fa2d8c07f34fe06ad4fb89d0b25db86"
 
   on_macos do
     app "Cryptomator.app"
