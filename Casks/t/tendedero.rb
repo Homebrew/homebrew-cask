@@ -1,6 +1,6 @@
 cask "tendedero" do
-  version "2.2.0"
-  sha256 "e6d5800fc43acdc93c58a0f5e77cdf412064e21296458148c65c51fca8e2916c"
+  version "2.3.0"
+  sha256 "577b8e457cc9d2a38adfdc40ae3f6fd2fa20046aa22c75903535d59463def8ce"
 
   url "https://github.com/alejandrobujan/tendedero/releases/download/v#{version}/Tendedero-#{version}.dmg"
   name "Tendedero"
