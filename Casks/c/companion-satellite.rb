@@ -3,13 +3,13 @@ cask "companion-satellite" do
   livecheck_arch = on_arch_conditional arm: "arm", intel: "intel"
 
   sha256 arm:   "880e7014974e2838e96f52e659b0359a9a8048245ba77097bb40addfd274a13d",
-         intel: "b4821f9078d02b4edf50c6043aaeb0c06421ac528827e989318bf1428396e373"
+         intel: "5816c1384c2baaf329eb74f2326d13d1e87841a90f04bcedb47c7f019f7b43c6"
 
   on_arm do
     version "3.9.0,817,a055972"
   end
   on_intel do
-    version "3.9.0,817,a055972"
+    version "3.9.1,822,26222ed"
   end
 
   url "https://s4.bitfocus.io/builds/companion-satellite/companion-satellite-#{arch}-#{version.csv.second}-#{version.csv.third}.dmg"
