@@ -1,15 +1,15 @@
 cask "cardhop" do
-  version "2.5.2"
-  sha256 "d753304b878e7beca04c3c5252ea1b524dc243c2a1e97a39f95f4c8c14b8c301"
+  version "2.5.3,1435"
+  sha256 "7fe23cf4a0073804ae72c3b4fcd35b14111de0ff7dba35de06b72f7a1b15fa9c"
 
-  url "https://cdn.flexibits.com/Cardhop_#{version}.zip"
+  url "https://cdn.flexibits.com/Cardhop_#{version.csv.first}_#{version.csv.second}.zip"
   name "Cardhop"
   desc "Contacts manager"
   homepage "https://flexibits.com/cardhop"
 
   livecheck do
     url "https://flexibits.com/cardhop/appcast.php"
-    strategy :sparkle, &:short_version
+    strategy :sparkle
   end
 
   auto_updates true
