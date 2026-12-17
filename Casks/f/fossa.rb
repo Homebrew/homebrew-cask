@@ -1,9 +1,9 @@
 cask "fossa" do
   arch arm: "arm64", intel: "amd64"
 
-  version "3.24.0"
-  sha256 arm:   "804e8f42eb34d41273658af88395b4b1ceeb20f1d44fe8e2fa95ce591c22679b",
-         intel: "501d7729c103b09f670edd0f4f717cf2564fa3b28a6a80bd7ba4e754e9087b59"
+  version "3.24.1"
+  sha256 arm:   "1ad368b2b94df2b4e991a44f8648da8be3ab07b198f05e9c13d0c4155c22b830",
+         intel: "12ebe9fea29b81f9cbbc8b4deca76d9ff316af9181ee0489ed7ec75e35d96b8b"
 
   url "https://github.com/fossas/fossa-cli/releases/download/v#{version}/fossa_#{version}_darwin_#{arch}.zip"
   name "FOSSA"
