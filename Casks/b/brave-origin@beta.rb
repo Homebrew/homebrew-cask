@@ -2,11 +2,11 @@ cask "brave-origin@beta" do
   arch arm: "arm64", intel: "x64"
   folder_arch = on_arch_conditional arm: "-arm64"
 
-  sha256 arm:   "559bc5e0b6f939eed7ee8a53690c6c5986a8c803705ed2175ded5609e5cc2154",
+  sha256 arm:   "207d0e1f3d0e88fbc34201cd50fa9b4698144478ed09e7582854a2ab3ed21344",
          intel: "c368bc8a749f48c172c66da092c0f8833cd98f4846d04b55b7c930f50876772f"
 
   on_arm do
-    version "1.102.66.0,202.66"
+    version "1.102.71.0,202.71"
   end
   on_intel do
     version "1.102.69.0,202.69"
