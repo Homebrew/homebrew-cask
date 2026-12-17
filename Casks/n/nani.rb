@@ -1,6 +1,6 @@
 cask "nani" do
-  version "1.1.18"
-  sha256 "e59237acd695ef1cb9774d3a0f6caa00037faca34e3e747d4ae1b4e2e03fced7"
+  version "1.1.19"
+  sha256 "f9a295269ac99d227d8e46d5a6851af2a9b0e18f811a1523665cc3cb62d6d454"
 
   url "https://nani-desktop.kiok.jp/artifacts/nani-#{version}.dmg"
   name "Nani Translate"
