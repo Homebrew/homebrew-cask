@@ -33,6 +33,7 @@ cask "quba" do
     "~/Library/Application Support/Quba",
     "~/Library/Preferences/org.quba-viewer.quba.#{version.major}.plist",
     "~/Library/Preferences/org.quba-viewer.viewer.plist",
+    "~/Library/Preferences/org.quba.viewer.manager.plist",
     "~/Library/Saved Application State/org.quba-viewer.viewer.savedState",
   ]
 end
