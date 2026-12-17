@@ -1,6 +1,6 @@
 cask "nordlayer" do
-  version "3.14.0"
-  sha256 "61d7d8dfb22f729e35acd64eb3121af925ad050fab344d0d83ca05278d966ecd"
+  version "3.14.1"
+  sha256 "b298086e8540cdf1ce7db1a104f7872bf141a694944d0333af8049efa74a979b"
 
   url "https://downloads.nordlayer.com/mac/latest/NordLayer_v#{version}.pkg"
   name "NordLayer"
