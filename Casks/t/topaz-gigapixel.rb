@@ -2,9 +2,9 @@ cask "topaz-gigapixel" do
   arch arm: "arm64", intel: "x86_64"
   livecheck_arch = on_arch_conditional intel: "/intel"
 
-  version "1.5.1"
-  sha256 arm:   "a7b7fbb353c7a73fbb3043754d49011cb9728be4e01ce7a0d703909732856321",
-         intel: "849a7fbbfd59e9a10bb1cff6c59b4db11559fb269ce79eaa68ba9ef2a6080574"
+  version "1.5.2"
+  sha256 arm:   "9a055c70a84c5636bf1cea609aeb6ccbb667d6abcf0d16f7a35e3295b0eac4e4",
+         intel: "f6948f10f5ab580f1bbc1f99b9203366e9adf965f8ababf936b75e76b2cfd4eb"
 
   url "https://downloads.topazlabs.com/deploy/TopazGigapixel/#{version}/TopazGigapixel-#{version}-#{arch}.pkg"
   name "Topaz Gigapixel"
