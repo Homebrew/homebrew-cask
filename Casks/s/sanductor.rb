@@ -1,6 +1,6 @@
 cask "sanductor" do
-  version "1.1.0"
-  sha256 "57cc7dec6c0f0d52dfc02f84f3e10d3b9da10e34c617dcfa4347e76ed23bfebb"
+  version "1.1.1"
+  sha256 "2f2d17c0ab15c658e86bcc651ade4bb0e96ca2029c5007a0298f352d421c7420"
 
   url "https://github.com/MikeMcQuaid/Sanductor/releases/download/#{version}/Sanductor-#{version}.zip"
   name "Sanductor"
