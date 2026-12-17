@@ -1,6 +1,6 @@
 cask "hytale" do
-  version "2026.12.03-bbec887"
-  sha256 "a12a6681d41118401528a121a5022bdd323c2842a49afaf0f053277e6da5af15"
+  version "2026.12.16-87a7459"
+  sha256 "a0432973c1a35b3cc3e20430d0e69e2667427740af9999de5b884d394d22cfe2"
 
   url "https://launcher.hytale.com/builds/release/darwin/arm64/hytale-launcher-#{version}.dmg"
   name "Hytale"
