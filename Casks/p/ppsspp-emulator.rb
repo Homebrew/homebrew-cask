@@ -1,6 +1,6 @@
 cask "ppsspp-emulator" do
-  version "2.0"
-  sha256 "480a0d02acbf41cee200bc7ec8db0c51a8013625140adfc406c5ec9a08ebe286"
+  version "2.0.1"
+  sha256 "122a31d71b52f4a8930214072cf2720a512dc5a18bec052d637206920d8885cb"
 
   url "https://www.ppsspp.org/files/#{version.dots_to_underscores}/PPSSPP_macOS.dmg"
   name "PPSSPP"
