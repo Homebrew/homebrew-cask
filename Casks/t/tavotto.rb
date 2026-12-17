@@ -23,7 +23,6 @@ cask "tavotto" do
 
   zap trash: [
     "~/Library/Application Support/com.tavotto.tavotto",
-    "~/Library/Application Support/Tavotto",
     "~/Library/Caches/com.tavotto.tavotto",
     "~/Library/Logs/com.tavotto.tavotto",
     "~/Library/WebKit/com.tavotto.tavotto",
