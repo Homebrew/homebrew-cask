@@ -3,11 +3,11 @@ cask "ollama-binary" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: ".tgz", linux: "-#{arch}.tar.zst"
 
-  version "0.40.22"
-  sha256 arm:          "52d17a0e4611b998c30aab437361a93503e0a9d0c9dc89e8f7eec21794aaa042",
-         intel:        "52d17a0e4611b998c30aab437361a93503e0a9d0c9dc89e8f7eec21794aaa042",
-         arm64_linux:  "4bb660af9bfc4314f88ee6645860b95c261be56a1c8eaf1614cc97330dbaad1a",
-         x86_64_linux: "6145ff43ff5238ad5ff4ddec271f45ab87e6f068dd6be8c288b95417e78c4bc2"
+  version "0.40.23"
+  sha256 arm:          "db9a87f4340ab65a2231d728f15a44cb63532c6882994dc3bdb16469e53093ed",
+         intel:        "db9a87f4340ab65a2231d728f15a44cb63532c6882994dc3bdb16469e53093ed",
+         arm64_linux:  "8e390d3bc05f75e48eedc23f26d169de84f820c121c05e63f33ce34e296502a9",
+         x86_64_linux: "fbf188459b018a528cfac8b6b0c084bf090999a4d68e7508d74cc714b30b5963"
 
   on_macos do
     conflicts_with cask: "ollama-app"
