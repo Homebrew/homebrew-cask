@@ -1,6 +1,6 @@
 cask "wallspace" do
-  version "1.7.2"
-  sha256 "a5fa37c63c3e7cc21c2b751ee10750cb92981d8b699ba8db5e8ac2c58d6e32e0"
+  version "2.0"
+  sha256 "8f7918c45717eaa0b509193e4fd33abbf4ff39dd7d28d46dedbff397923fdd50"
 
   url "https://dvivcibhncrefmnjtjeq.supabase.co/functions/v1/download-version?v=#{version}"
   name "Wallspace"
