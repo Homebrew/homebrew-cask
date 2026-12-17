@@ -1,6 +1,6 @@
 cask "keeperdb" do
-  version "3.1.1"
-  sha256 "70a0ca5a1674b67d863e81edc7851244c4a0ec91f2d2264e17f983126c0f3872"
+  version "3.1.2"
+  sha256 "2feba6273e095c6ecb0ec4a24ccbd2f961ff5fa2e3d75b9a2c9dea6afd561738"
 
   url "https://keepersecurity.com/pam/keeperdb/v#{version}/KeeperDB_#{version}_universal.dmg"
   name "KeeperDB"
