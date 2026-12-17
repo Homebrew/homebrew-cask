@@ -1,9 +1,9 @@
 cask "turbovnc-viewer" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.3.2"
-  sha256 arm:   "ff43c9d6e9251cb960f43cb959257db31838a8e98b727328a1ff3f31ae917044",
-         intel: "a34de10b9b98e4eae146c0ad7b428906a3d1bcb44d0190d84325996212487a80"
+  version "3.3.3"
+  sha256 arm:   "34b3de1ad99978e84557273aeae96af28bd5abd72e5b91d324916340d153063c",
+         intel: "a9d1f23eba0d289beac4db09a2e8a1e378e2552ccc3e4484a2ff5fc5f44ffd10"
 
   url "https://github.com/TurboVNC/turbovnc/releases/download/#{version}/TurboVNC-#{version}-#{arch}.dmg"
   name "TurboVNC"
