@@ -22,8 +22,8 @@ cask "microsoft-outlook" do
     end
   end
   on_sequoia :or_newer do
-    version "16.115.26110837"
-    sha256 "89a5f392de320615c0940716d19778d8c1ef3a012130147aef87d000a0c25675"
+    version "16.118.26121439"
+    sha256 "08af27aaa8f55d8f15669ac5246ffa92d7c8266e3879971145010c8c50a78509"
 
     livecheck do
       url "https://go.microsoft.com/fwlink/p/?linkid=525137"
