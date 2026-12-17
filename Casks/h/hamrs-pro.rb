@@ -1,9 +1,9 @@
 cask "hamrs-pro" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.54.0"
-  sha256 arm:   "71cba57a89df2ef7f53f9df5d050940f6fae335c3f77c5b37a7648622acbc5c8",
-         intel: "36c503aea35c2ef7a018aa2603e1e583a37d7af3a59bbfa267a0c68f9eb3256e"
+  version "2.55.0"
+  sha256 arm:   "c7bfaa2e0f55b0f9cc897128c466d09db8a08ee7d6b8d52a0918df86fbe88417",
+         intel: "05474ab4cfd7aa4b434fdd860ee949a8a7340f14ac081b383a693ecc217933b3"
 
   url "https://hamrs-dist.s3.amazonaws.com/hamrs-pro-#{version}-mac-#{arch}.dmg"
   name "HAMRS Pro"
