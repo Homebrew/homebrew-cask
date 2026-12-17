@@ -1,6 +1,6 @@
 cask "forel" do
-  version "1.2.2"
-  sha256 "005dbf9a4c08eee19f0d55cecf144d82e80f7a6e3bedd218a1be3aee7a13ef58"
+  version "1.3.0"
+  sha256 "d9c2f0f3aed819a89fce0769dd27c2978d7bd6ac5ef9998ead3936b772b114d1"
 
   url "https://github.com/lab421/forel/releases/download/v#{version}/Forel-v#{version}.dmg"
   name "Forel"
