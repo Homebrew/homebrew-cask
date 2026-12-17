@@ -1,9 +1,9 @@
 cask "quiet-md" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.12"
-  sha256 arm:   "a972bcfd935533801e1de8c64e5365f02e28b8540020c679af6bac163dc02078",
-         intel: "0fca1a507f50086afd7d3a1f6bf1b118ec158fce4fa55fbf3e861e603afba87e"
+  version "0.2.13"
+  sha256 arm:   "c27a67151696a862491ccf4e2042bd231d166b5dce9c0384eb5ffc8929501670",
+         intel: "263cce1f2ae3b2f0f36bb1de4925e39fe14ca3e33f308893826e1c208560bce4"
 
   url "https://github.com/s1dashu/quiet-md/releases/download/v#{version}/quiet-md-#{version}-macos-#{arch}.dmg"
   name "Quiet"
