@@ -1,6 +1,6 @@
 cask "fanny" do
-  version "26.1.0"
-  sha256 "4963bca4fa5e3b780bd0d0601442c391ef68a12d874e3ce3b847717da7607bc7"
+  version "26.2.0"
+  sha256 "3cace82528d152d45a3894d9ac8b20864c5fa8cf645213acff389eed0173492d"
 
   url "https://github.com/DanielStormApps/Fanny/releases/download/#{version}/Fanny_#{version.dots_to_hyphens}.zip"
   name "Fanny"
