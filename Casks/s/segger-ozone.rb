@@ -1,9 +1,9 @@
 cask "segger-ozone" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.52a"
-  sha256 arm:   "2ae67884811811dad5f6a66c6a5cc9a408ec312a64ee19d577230cdd17904ab4",
-         intel: "153e3c2b267dbe1bb853686641847c4e815c9e0906c7893e45f625aa333d7487"
+  version "3.52b"
+  sha256 arm:   "beba7bb396f425c82c3d53c94db52e4804536a820839125328d69401e647d659",
+         intel: "f6263839898c3bcb061bb665efd36ced8b7ceb8c4b5e67226372d5dcc03b5048"
 
   url "https://www.segger.com/downloads/jlink/Ozone_MacOSX_V#{version.no_dots}_#{arch}.pkg",
       using: :post,
