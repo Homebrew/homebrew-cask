@@ -1,6 +1,6 @@
 cask "wireless-workbench" do
-  version "7.9.0,104"
-  sha256 "b432d38b1a7684ed2a29d3e0307bd425a54fb5c52e043f8d313fa06501f4ffe0"
+  version "7.9.1,64"
+  sha256 "6e33706ed3fc92902c9f082567ebd3e868f35f5838e9dc17b1e01f3dea188051"
 
   version_suffix = ".#{version.csv.second}" if version.csv.second
   url "https://content-files.shure.com/Software/wireless-workbench/#{version.csv.first.dots_to_hyphens}/ShureWWB_x64-mac.#{version.csv.first}#{version_suffix}.pkg"
