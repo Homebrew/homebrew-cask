@@ -1,6 +1,6 @@
 cask "nozbe" do
-  version "2026.21"
-  sha256 "5de0526ff1b7b0cd17a477189b9bf5620414dd554477a9806bbf24c8c4ec6b6d"
+  version "2026.22"
+  sha256 "f9e6f6b4e07d062659db1cbcaf92adac57781fbb57308126a45746195316d3eb"
 
   url "https://builds.nozbe.com/mac/#{version}/Nozbe.app.zip"
   name "Nozbe"
