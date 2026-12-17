@@ -1,6 +1,6 @@
 cask "fore-studio-vitals" do
-  version "1.16.10"
-  sha256 "53168b40632c6b4101a36b0e58daa15fd2e551d6975729f8bd4c2e382fda5f41"
+  version "1.16.11"
+  sha256 "7e1e5c7d044f4442199eb8204b688d69eb97725d80f61b2e022c65b6fdd5f560"
 
   url "https://statics.fore.studio/vitals/downloads/Vitals-#{version}.dmg"
   name "Vitals"
