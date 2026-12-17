@@ -16,6 +16,7 @@ cask "solidtime" do
   app "solidtime.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/io.solidtime.desktop.sfl*",
     "~/Library/Application Support/solidtime",
     "~/Library/Caches/io.solidtime.desktop",
     "~/Library/Caches/io.solidtime.desktop.ShipIt",
