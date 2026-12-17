@@ -1,6 +1,6 @@
 cask "forecast" do
-  version "0.9.6,139"
-  sha256 "5323c8afcc5114ebeb3d97c02e7f367e2c7e7a776a4e8b57809ef8c305272501"
+  version "0.9.7,140"
+  sha256 "0cac64e39b8edf7e2a3d97ebdabf637106575fe2769ce7b6f5e406e999d1cdbb"
 
   url "https://d2uzvmey2c90kn.cloudfront.net/appcast_download/Forecast_#{version.csv.first}_#{version.csv.second}.zip"
   name "Forecast"
@@ -12,7 +12,7 @@ cask "forecast" do
     strategy :sparkle
   end
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Forecast.app"
 
