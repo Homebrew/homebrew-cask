@@ -1,9 +1,9 @@
 cask "anka-build-cloud-controller" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.52.3-5a9d8d20"
-  sha256 arm:   "526ec6b0e24ad8f2979c1038ea2b674b3b8ad584869c01935f0a961e3e4f39bb",
-         intel: "a1a4ae50b76b0bc08131b70d58a608f6069625976e6fb1b2cf87ce1f8ce58f44"
+  version "1.53.0-b44a1cd1"
+  sha256 arm:   "a936f1dec8d54922619ec9b7c678aa0d2daa325ac0f8b096efcfeab03227793e",
+         intel: "60bc4916a9ad607a70ef85584bff7736a03d5e8b4aed2bb0bb4f2cd311feab2f"
 
   url "https://downloads.veertu.com/anka/anka-controller-#{arch}-#{version}.pkg"
   name "Anka Build Cloud Controller"
