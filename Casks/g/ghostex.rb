@@ -1,6 +1,6 @@
 cask "ghostex" do
-  version "13.5.0"
-  sha256 "8b2489dd08973520c7058644ebc8d8382928747043769af6a804e8b742f8330d"
+  version "13.6.0"
+  sha256 "5e53fade01a0dfdf0ef9d4ad0f54dd4f2fd24a23c037fc183c49f1a9e56cbdf6"
 
   url "https://github.com/maddada/Ghostex/releases/download/v#{version}/ghostex-#{version}-arm64.dmg"
   name "Ghostex"
