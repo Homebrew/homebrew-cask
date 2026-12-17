@@ -1,9 +1,9 @@
 cask "anka-build-cloud-registry" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.52.3-5a9d8d20"
-  sha256 arm:   "8e2322ab665a914e7a92c1507c693d99f9366891cabb8fd4248b2b045be2e647",
-         intel: "62c8ed233c06342951b73960865294e35926e1d0814d1fd3503f3699dbe3b839"
+  version "1.53.0-b44a1cd1"
+  sha256 arm:   "4fe5df2eae489a7e2ab8fb8d2a594b7cf05feac8bfcca1df5c9886689b752660",
+         intel: "cb16ab97915d963e7689fa60dc5fa2e4c7e824cdef4b4c07f8f0bf1a77d73421"
 
   url "https://downloads.veertu.com/anka/anka-registry-#{arch}-#{version}.pkg"
   name "Anka Build Cloud Registry"
