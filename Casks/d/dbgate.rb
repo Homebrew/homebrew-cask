@@ -3,11 +3,11 @@ cask "dbgate" do
   os macos: "mac_universal", linux: "linux_#{arch}"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "7.3.7"
-  sha256 arm:          "fc12d8507ac7905a57784973615f116d61f9d959941085cde9459eec19679547",
-         intel:        "fc12d8507ac7905a57784973615f116d61f9d959941085cde9459eec19679547",
-         arm64_linux:  "edc376ac74a2b289593516d9d0cc81f8884668f10d7743f24f025ef9fb334d3d",
-         x86_64_linux: "ff806488ab6df4f9daecba35bc098591a6f1b549a420d692bfa7e2888aca8eda"
+  version "7.4.0"
+  sha256 arm:          "8a49185ffbca89838c8d719c39f4dfd97853457def69bff59814531cdd0c140d",
+         intel:        "8a49185ffbca89838c8d719c39f4dfd97853457def69bff59814531cdd0c140d",
+         arm64_linux:  "3c50899887c7ec5611cf5cac38ae93063c95d11536cf8092d8f96fea7ee0a2d8",
+         x86_64_linux: "880daac1feb12d42cf5b149c5c66a5f3b2e26c876154c0b4ae5870c10d9947c4"
 
   on_macos do
     depends_on macos: :ventura
