@@ -1,6 +1,6 @@
 cask "disk-expert" do
-  version "6.0.4,638"
-  sha256 "3d9926b26004e196a1edede9b60e47b950b07f77c529427372ffbd960d5f4081"
+  version "6.0.5,667"
+  sha256 "3c6aa169b700ccc5c8bf6dcd692fa2f1d27f24eefb62add83ad30fd282fc2837"
 
   url "https://download.nektony.com/download/diskexpert/disk-space-analyzer.dmg?build=#{version.csv.second}"
   name "Disk Expert"
