@@ -1,6 +1,6 @@
 cask "triggerflo" do
-  version "2.13.0"
-  sha256 "d76e27c6a08dc9de174e7d35280ce0cb02c42442a1b70c9271af9da8b2a4e6c3"
+  version "2.14.0"
+  sha256 "a3c2d38864200fbcfd0a3dece6b42726293d3feb632b17da46b030dd1bc99d44"
 
   url "https://triggerflo.app/downloads/TriggerFlo-#{version}.dmg"
   name "TriggerFlo"
