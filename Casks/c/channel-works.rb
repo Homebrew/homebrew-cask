@@ -1,6 +1,6 @@
 cask "channel-works" do
-  version "13.0.0"
-  sha256 "211020eb28f9e9caa6180350d97d2969dea279f8d1b602122d2ea1c06006714e"
+  version "13.0.2"
+  sha256 "13b93fd34711941d1df0c036a6d5537c9f71d2c2f639d968e44d9a68bcbff8bc"
 
   url "https://github.com/channel-io/channel-works-macos/releases/download/v#{version}/Channel.Works-darwin-universal-#{version}.zip"
   name "Channel Works"
