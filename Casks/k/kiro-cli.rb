@@ -1,6 +1,6 @@
 cask "kiro-cli" do
-  version "3.11.1"
-  sha256 "11f6217f62b3e0d4b60a510ba85cf2ece5c5f081c4fb206da454d1ff18eb8b2f"
+  version "3.12.0"
+  sha256 "2959a2505290744871412ed43c7b0b2340ace878877948cf307a6cf24efeecb7"
 
   url "https://desktop-release.q.us-east-1.amazonaws.com/#{version}/kirocli-universal-darwin.zip"
   name "Kiro CLI"
