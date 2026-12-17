@@ -1,9 +1,9 @@
 cask "goland" do
   arch arm: "-aarch64"
 
-  version "2026.3.1,263.8311.214"
-  sha256 arm:   "352fcc04f48ff02c555135eaab302c0c933a68a9fb7c8b5c050a29505db50262",
-         intel: "154c4d186e7b145d10888fa59c7fbe6938877a08f9804efe8e6c617003900ef8"
+  version "2026.3.2,263.9005.82"
+  sha256 arm:   "940c0a160cab3a9b8be21c1c69bb487b67949d704c168e3306307811d451d633",
+         intel: "33e8f2cc8651d380e5a0bd7c0edf286890606982461a7f2eb51125163c45dfc7"
 
   url "https://download.jetbrains.com/go/goland-#{version.csv.first}#{arch}.dmg"
   name "Goland"
