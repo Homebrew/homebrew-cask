@@ -1,8 +1,8 @@
 cask "raspberry-pi-imager" do
-  version "2.0.12"
-  sha256 "15b1a94c712c0032750855653c2bf129dceb401329fbce0a83d7cf05dc58a421"
+  version "2.1.0"
+  sha256 "3632c03a55bf31a3d061ce344a70f4bdd5a86104e01605fae4ec2e6a8001a8b8"
 
-  url "https://github.com/raspberrypi/rpi-imager/releases/download/v#{version}/rpi-imager-v#{version}.dmg"
+  url "https://github.com/raspberrypi/rpi-imager/releases/download/v#{version}/imager_#{version}.dmg"
   name "Raspberry Pi Imager"
   desc "Imaging utility to install operating systems to a microSD card"
   homepage "https://www.raspberrypi.com/software/"
@@ -12,7 +12,7 @@ cask "raspberry-pi-imager" do
     strategy :github_latest
   end
 
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "Raspberry Pi Imager.app"
 
