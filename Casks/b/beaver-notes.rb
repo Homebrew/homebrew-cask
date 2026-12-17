@@ -3,11 +3,11 @@ cask "beaver-notes" do
   url_end = on_system_conditional macos: "_universal.dmg", linux: "#{arch}.AppImage"
   name_start = on_system_conditional macos: "Beaver.Notes_", linux: "Beaver-Notes-"
 
-  version "5.0.1"
-  sha256 arm:          "689eabc198121d61fe0b4f4d35d7ea77e9f67ad198242fec5ea750e153bb8e27",
-         intel:        "689eabc198121d61fe0b4f4d35d7ea77e9f67ad198242fec5ea750e153bb8e27",
-         arm64_linux:  "bcd6e017abe9fc45bd1075e4a425c18acfab8363c6c7cd8cba5a73c364f7879c",
-         x86_64_linux: "375a991663fc77f4d0acc07774f033d95d0e71e098eaa00697bef8577383df7e"
+  version "5.0.2"
+  sha256 arm:          "ab755c927d5a54efb547bdb80ecb247c42b900a6d6d2f70117f0268e007d0f68",
+         intel:        "ab755c927d5a54efb547bdb80ecb247c42b900a6d6d2f70117f0268e007d0f68",
+         arm64_linux:  "041659128477d5edece2faf1949278c86a1b7194324b3848e345d61de9e781ad",
+         x86_64_linux: "adcc4d94defb9a1b025d86e912c4f85bc21f4789916aac95d705e15b96eb6813"
 
   on_macos do
     depends_on macos: :monterey
