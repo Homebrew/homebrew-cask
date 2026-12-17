@@ -2,9 +2,9 @@ cask "apidog-europe" do
   arch arm: "-macOS-arm64"
   livecheck_folder = on_arch_conditional arm: "-arm64"
 
-  version "2.8.56"
-  sha256 arm:   "1c9226d1257fbc11200aa002884495f00695cb68f42a13764623316eb1f35239",
-         intel: "101f8cc42a8a4955bc6b448f98acdfb13e9b5f2007147b8bf87b04e7865f3526"
+  version "2.8.58"
+  sha256 arm:   "57ab2e00d2ee3eefbfc782160ae507a6009df475dfd2f7eefd444de8632b73db",
+         intel: "52c40fa2f33e3d4b631465eb300dda29b15802a132d39971898a4171462cdea5"
 
   url "https://file-assets.eu.apidog.com/download/#{version}/Apidog%20Europe#{arch}-#{version}.dmg"
   name "Apidog Europe"
