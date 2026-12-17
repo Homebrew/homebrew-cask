@@ -1,6 +1,6 @@
 cask "mixin" do
-  version "7.1.5"
-  sha256 "2cd02d6376a503a71e178ccf45dc6cf2cf841a7900b1beaa8122f8fae9f63d49"
+  version "7.1.6"
+  sha256 "35ea1327f39f1452c5ee919d747db3a6948f90130bdb86ff174cce33a261bfba"
 
   url "https://github.com/MixinNetwork/flutter-app/releases/download/v#{version}/mixin-#{version}.dmg"
   name "Mixin Messenger Desktop"
