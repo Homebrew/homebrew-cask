@@ -1,9 +1,9 @@
 cask "anytype" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.57.7"
-  sha256 arm:   "9441a156afe2ca6a5e12ddbc8f4098605a6e5c90ca7ce0dfcb373e53d1fd4c10",
-         intel: "8eef5ee92759c038673b00ebe16a1c6b863fe747a308f973b4b1ed8d872fa9c1"
+  version "0.58.0"
+  sha256 arm:   "11f3fd841eff37b850262eb03407ee6c4f07abb88588e2547cb1852dafd668b0",
+         intel: "a08ee15cce99afabecc37897b99f4f2ffc3e586bd5c67e9393251087bad96040"
 
   url "https://anytype-release.fra1.cdn.digitaloceanspaces.com/Anytype-#{version}-mac-#{arch}.dmg"
   name "Anytype"
@@ -20,7 +20,7 @@ cask "anytype" do
     "anytype@alpha",
     "anytype@beta",
   ]
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Anytype.app"
 
