@@ -2,11 +2,11 @@ cask "arm-performix" do
   arch arm: "arm64", intel: "x64"
   appimage_arch = on_arch_conditional arm: "arm64", intel: "x86_64"
 
-  version "2026.4.2"
-  sha256 arm:          "6222806867b33c9d98aa1861152cf6dac306e4483e266e088480a98cde87a7e7",
-         intel:        "59866631d17d82d72f17fae3223939aaa4412ba95969f37841620ae9485fe4cf",
-         arm64_linux:  "40446ac01dd20b92d118d44a898bae3bfdc7407e186ce6c7c83c82bfd73c52ef",
-         x86_64_linux: "2a4b5217d330d6c2bb28e928259ce7e05614c8e81acc4d41ebbdf9fe232c97af"
+  version "2026.4.3"
+  sha256 arm:          "e4860d89e6af83de694dac3097c48d3c4986078cc0e517b6ff5ed50a5f2c77c4",
+         intel:        "a8232375bbad944fce71b1ff16dc0cf7bf8bc6510ed02c3a4b2be1492c1296b2",
+         arm64_linux:  "5f59334fcb1310048d135b6796ad3941d68e615404db48ff3c3b36654b5b2c41",
+         x86_64_linux: "ea0ad0345123f58fa27f1179f5643956721ce48e43a18b314eb15f133eed4bd8"
 
   on_macos do
     url "https://artifacts.tools.arm.com/arm-performix/app/#{version}/darwin/#{arch}/ArmPerformix-darwin-#{arch}.pkg"
