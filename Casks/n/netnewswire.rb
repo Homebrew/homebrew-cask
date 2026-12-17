@@ -15,8 +15,8 @@ cask "netnewswire" do
     end
   end
   on_sequoia :or_newer do
-    version "7.3.1"
-    sha256 "280ffd15e2df86a39146410d362f2bafca2c559f33cab78cd538669e96245ab9"
+    version "7.4"
+    sha256 "a138ab3a3506c438ed03295b9d8157ee13c23705b30504d3f494e7e1236d4351"
 
     livecheck do
       url "https://ranchero.com/downloads/netnewswire-release.xml"
