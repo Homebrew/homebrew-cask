@@ -1,9 +1,9 @@
 cask "semeru-jdk-open@25" do
   arch arm: "aarch64", intel: "x64"
 
-  version "25.0.5.0"
-  sha256 arm:   "523f85b78b49f5f0d50b09a73ef813d5268771d01f6e3cf22235ee431598c7b7",
-         intel: "ceb2f10b9dbc496e1e4fd0210376101c4c34da78d3d6e68e3961bc77bd223216"
+  version "25.0.5.10"
+  sha256 arm:   "0893ca5456cb294cfdba158f22a93a76b028c5393669542a0be953e64e1860df",
+         intel: "f2087ab4cb67a512f61d8d773e5f82b6db0fc724d6beaa4ec1e5e0083a375fa2"
 
   url "https://github.com/ibmruntimes/semeru#{version.major}-binaries/releases/download/jdk-#{version}/ibm-semeru-open-jdk_#{arch}_mac_#{version}.pkg"
   name "IBM Semeru Runtime (JDK 25) Open Edition"
