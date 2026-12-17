@@ -1,9 +1,9 @@
 cask "kettu" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.80"
-  sha256 arm:   "1d34dd3760fef674a5e46fa6268b77cfcd5f2383b505741db289f424d5d5c674",
-         intel: "55deffb04c52ef53a5b0e4afc6a97143c645089b9f337e0983a250b25dc4a1f0"
+  version "0.1.82"
+  sha256 arm:   "59716d9eca722fb230e018fad07682de06e6cd9f655838cc957b1c4d88ef1494",
+         intel: "ce83841492f5e55a10ea8e12375b4708b9586fd53c547e4f8ca49bc42725e2b9"
 
   url "https://github.com/KettuAI/Kettu/releases/download/v#{version}/Kettu-#{version}-#{arch}.dmg"
   name "Kettu"
@@ -22,6 +22,7 @@ cask "kettu" do
 
   zap trash: [
     "~/.kettu",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/sh.kettu.app.sfl*",
     "~/Library/Application Support/Kettu",
     "~/Library/Caches/kettu-updater",
     "~/Library/Caches/sh.kettu.app",
