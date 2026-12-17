@@ -1,6 +1,6 @@
 cask "lifesize" do
-  version "3.0.20"
-  sha256 "c2df41bb7d5179c46e308ccb40b3cb2b84effccb4722486f647b0ca78ec8635a"
+  version "3.0.21"
+  sha256 "9b07d199a5ac304fb4edbaea31e027d5c8769aca56a10aa0ddd12670e9504c95"
 
   url "https://download.lifesizecloud.com/Lifesize-#{version}-mac.zip"
   name "lifesize"
