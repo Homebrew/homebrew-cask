@@ -1,6 +1,6 @@
 cask "moonfin" do
-  version "3.1.1"
-  sha256 "15eeb4f1c282795999d8c2ba8ebc307f18a501382323f9408c00b01eb166da59"
+  version "3.2.0"
+  sha256 "55ade681683d026ff4801d80b9146efde77a940dfa1f43875276186203b0413e"
 
   url "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/#{version}/Moonfin_macOS_v#{version}.dmg"
   name "Moonfin"
