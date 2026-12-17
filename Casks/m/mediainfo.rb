@@ -1,6 +1,6 @@
 cask "mediainfo" do
-  version "26.10"
-  sha256 "91b4d2018587fb5dece499c6d337549e954941247d0fdb034b2b333692d743d4"
+  version "26.12"
+  sha256 "261fe4ede58830364f0b06c45256a11002e4c5265bea892682f87002c263a92f"
 
   url "https://mediaarea.net/download/binary/mediainfo-gui/#{version}/MediaInfo_GUI_#{version}_Mac.dmg"
   name "MediaInfo"
