@@ -1,9 +1,9 @@
 cask "owncloud" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "7.1.1.19543"
-  sha256 arm:   "55446e9774933768d74a56e32d03605029a430abcae595e6426eab5d8555c5d9",
-         intel: "18ef6fde072ba4da112a4b7980e0f25fe816c7247b82838cd285a041a3a7672c"
+  version "7.2.0.20063"
+  sha256 arm:   "5cb93aa3e91c774b5a393da1e9e41094b64eb40b9072cd85b1b8c0385b5785db",
+         intel: "4cb3af9ed1a481e06291c35dc5a229fed2bd84944599f73791a201906cd9af2f"
 
   url "https://download.owncloud.com/desktop/ownCloud/stable/#{version}/mac/ownCloud-#{version}-#{arch}.pkg"
   name "ownCloud"
