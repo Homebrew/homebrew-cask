@@ -1,6 +1,6 @@
 cask "typinator" do
-  version "10.3"
-  sha256 "7251fcfa50a9922f6d36c159400d3608e724a31e9bbb37660ceff1f0da353b3d"
+  version "10.4"
+  sha256 "fce7ac7fbf4f1b5ca2186cab03378e405fee545e4bb102087dfc703324f060c9"
 
   url "https://storage.ergonis.com/apps/production/typinator/archive/Typinator_#{version.no_dots}.dmg"
   name "Typinator"
