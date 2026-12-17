@@ -11,8 +11,12 @@ cask "macsvg" do
 
   app "macSVG.app"
 
+  uninstall quit:   "com.arkphone.macsvg",
+            signal: ["TERM", "com.arkphone.macsvg"]
+
   zap trash: [
     "~/Library/Application Scripts/com.arkphone.macsvg",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.arkphone.macsvg.sfl*",
     "~/Library/Containers/com.arkphone.macsvg",
   ]
 end
