@@ -1,6 +1,6 @@
 cask "font-noto-sans-mono" do
-  version "2.014"
-  sha256 "090cf6c5e03f337a755630ca888b1fef463e64ae7b33ee134e9309c05f978732"
+  version "2.015"
+  sha256 "0ae8a469e7a4bcd2be9c340c3327c8caeb8455bc28d708a70ec3a7a824b8d455"
 
   url "https://github.com/notofonts/latin-greek-cyrillic/releases/download/NotoSansMono-v#{version}/NotoSansMono-v#{version}.zip"
   name "Noto Sans Mono"
@@ -12,7 +12,7 @@ cask "font-noto-sans-mono" do
     regex(/^NotoSansMono-v?(\d+(?:\.\d+)+)$/i)
   end
 
-  font "NotoSansMono/unhinted/variable/NotoSansMono[wdth,wght].ttf"
+  font "NotoSansMono/unhinted/variable-ttf/NotoSansMono[wdth,wght].ttf"
 
   zap :not_required
 end
