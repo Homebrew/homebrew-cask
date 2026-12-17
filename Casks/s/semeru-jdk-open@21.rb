@@ -1,9 +1,9 @@
 cask "semeru-jdk-open@21" do
   arch arm: "aarch64", intel: "x64"
 
-  version "21.0.13.0"
-  sha256 arm:   "b410176b7fbba39433ae93df36bd778db2c90df222f8972d55c8f8ea2f149c7e",
-         intel: "9c18979f3a6cfa0a5a760ee4ca7a1cf2a6b816bdd5d2d9a268939f22ae4bf4ec"
+  version "21.0.13.10"
+  sha256 arm:   "108aac7c2f7310da54bed1af11cd47d92e74d2d234f97f77c10c366d0b4700d5",
+         intel: "f82c3180160cc78f3c691b58c6bca7016f96a8d7ec97cdf55fdb0afc8c29da4f"
 
   url "https://github.com/ibmruntimes/semeru#{version.major}-binaries/releases/download/jdk-#{version}/ibm-semeru-open-jdk_#{arch}_mac_#{version}.pkg"
   name "IBM Semeru Runtime (JDK 21) Open Edition"
