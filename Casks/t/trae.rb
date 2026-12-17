@@ -1,9 +1,9 @@
 cask "trae" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.3.106769"
-  sha256 arm:   "12b1160a512d14c4239703aec6d4eb28056be524ff8004991d87d6c502508861",
-         intel: "bf80707312ba96d4d3ddc841b2329745d0c61d86dd667b6685ff5558cbc8107e"
+  version "2.3.119966"
+  sha256 arm:   "5c300c75d3d6beb2d4275176f443b4f79e0501e201ad63693e14df493935124b",
+         intel: "7a954939b23ef6faf39e06e910c4801e52b8134cdd417175b09c9b34aeb1ff33"
 
   url "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/#{version}/darwin/TRAE-darwin-#{arch}.dmg"
   name "Trae"
