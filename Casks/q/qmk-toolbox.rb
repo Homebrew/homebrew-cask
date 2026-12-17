@@ -1,13 +1,13 @@
 cask "qmk-toolbox" do
-  version "0.3.4"
-  sha256 "0a051496d914d588a756ee4be2ee8aa03dc9d5d328733012e6f06fea4f425d08"
+  version "0.5.0"
+  sha256 "41df050d29e1eba3191afaf00abbbd6cd8ccdc517111eed80860c8ea72af8246"
 
-  url "https://github.com/qmk/qmk_toolbox/releases/download/#{version}/QMK.Toolbox.app.zip"
+  url "https://github.com/qmk/qmk_toolbox/releases/download/#{version}/qmk_toolbox-macOS.app.zip"
   name "QMK Toolbox"
   desc "Toolbox companion for QMK Firmware"
   homepage "https://qmk.fm/"
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "QMK Toolbox.app"
 
