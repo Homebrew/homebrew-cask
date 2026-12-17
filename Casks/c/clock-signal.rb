@@ -1,6 +1,6 @@
 cask "clock-signal" do
-  version "2026-12-10"
-  sha256 "ebcc17be5afe368c3503413bfe082ae6717040a65deba52cd8fe2d175cd79de6"
+  version "2026-12-17"
+  sha256 "ef7fdc58c302322839a2542db1a4c1f918659acf92a2a0bf791736f30e609d03"
 
   url "https://github.com/TomHarte/CLK/releases/download/#{version}/Clock.Signal.MacOS.#{version}.zip"
   name "Clock Signal"
