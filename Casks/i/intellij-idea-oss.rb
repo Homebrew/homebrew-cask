@@ -1,9 +1,9 @@
 cask "intellij-idea-oss" do
   arch arm: "-aarch64"
 
-  version "2026.3.1"
-  sha256 arm:   "00e2be25fcaa535671a610a2bc28bf10664b5004033c2ff65660a126f4143bc8",
-         intel: "1b58480781f4ad6b44c9e45659c820cf121d0ee7ecd87603df4463bdc6163f11"
+  version "2026.3.2"
+  sha256 arm:   "a83df0a7b8ef42f3a4212baae622170b962b327859f9e31c7dda2a9b286d63f9",
+         intel: "6e731e232235f03f68a04a0e8d47b6b0c13d8f7a9892147f97580b631da0ac4a"
 
   url "https://github.com/JetBrains/intellij-community/releases/download/idea%2F#{version}/idea-#{version}#{arch}.dmg"
   name "IntelliJ IDEA OSS"
