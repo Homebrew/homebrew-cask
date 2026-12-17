@@ -1,9 +1,9 @@
 cask "jetbrains-gateway" do
   arch arm: "-aarch64"
 
-  version "2026.3.1,263.8311.151"
-  sha256 arm:   "4e303d98accf374ade6a29dd86bde1bd0773882ecc097a0ca6c1a3c8a115d762",
-         intel: "d0f99d83177a9ec36e792894dbab892a7b5155bc04df04da98da9dae164cb9d3"
+  version "2026.3.2,263.9005.89"
+  sha256 arm:   "686e1920fa4d3850afe1519f199931620623a26d86e1aed416547cc4e70d8b20",
+         intel: "9d1f21eac7e9716855ab2d2efe62d6205588f9695a3a9a8c119e79f7bde367fe"
 
   url "https://download.jetbrains.com/idea/gateway/JetBrainsGateway-#{version.csv.first}#{arch}.dmg"
   name "jetbrains-gateway"
