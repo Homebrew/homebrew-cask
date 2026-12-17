@@ -1,9 +1,9 @@
 cask "socialstream" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.4.40"
-  sha256 arm:   "0f4e9817552218fe08e33ade8bd6561804ee73c568340e5dd939ed8eb2b245a9",
-         intel: "446b95fa6de9eb9c4a81c167478990dfc94a9148d2eb7c3f7adfb44494f93153"
+  version "0.4.73"
+  sha256 arm:   "a7985244e85af3c12159f40c26ec2dce07c942f8e9b3301f70205e7cf108bd45",
+         intel: "dab69d1825fc35a4a598299a6121e3b0e1b049d3cfddc585aff74e0b1b049a81"
 
   url "https://github.com/steveseguin/social_stream/releases/download/v#{version}/socialstreamninja_mac_v#{version}_#{arch}.dmg"
   name "Social Stream"
