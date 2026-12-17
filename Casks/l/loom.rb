@@ -15,8 +15,8 @@ cask "loom" do
     uninstall login_item: "Loom"
   end
   on_sequoia :or_newer do
-    version "2.0.78"
-    sha256 "1939dc2fabfbec10584c1d962ee11176d362ecb1686f45aec19a0e9892698257"
+    version "2.0.85"
+    sha256 "14323f64c82a4806d5dbe9834c12e9e6b44470ce86141039fe4417a549c7cc14"
 
     url "https://packages.loom.com/mac/Loom-#{version}.zip"
 
