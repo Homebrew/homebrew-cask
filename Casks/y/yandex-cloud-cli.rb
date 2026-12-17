@@ -17,18 +17,12 @@ cask "yandex-cloud-cli" do
     args:       ["-i", "#{staged_path}/#{token}", "-r", "/dev/null"],
   }
   binary "yandex-cloud-cli/bin/yc"
+  command_wrapper "docker-credential-yc",
+                  executable: "#{staged_path}/#{token}/bin/yc",
+                  args:       ["--no-user-output", "container", "docker-credential"]
+  generate_completions_from_executable "yandex-cloud-cli/bin/yc", "completion"
 
   uninstall delete: "#{staged_path}/#{token}"
 
   zap trash: "~/.config/yandex-cloud"
-
-  caveats <<~EOS
-    To install shell completions add this to your profile:
-
-      for bash users
-        source "#{staged_path}/#{token}/completion.bash.inc"
-
-      for zsh users
-        source "#{staged_path}/#{token}/completion.zsh.inc"
-  EOS
 end
