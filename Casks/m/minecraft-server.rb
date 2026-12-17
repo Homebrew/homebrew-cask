@@ -1,6 +1,6 @@
 cask "minecraft-server" do
-  version "26.4,61082a6d523bb729ae1e775a0c3c74bdee576c27"
-  sha256 "1b7108022d738aa558ae4834cc361f9fc0082f63b9d4962f21b191866e62465d"
+  version "26.4.1,20079a472e74225dc17f924ae69eb7710b372f58"
+  sha256 "ca9ff6a1b27e603d4abb3660eb00884019675471f8cfe99a4f4659d2c79ffa96"
 
   url "https://piston-data.mojang.com/v1/objects/#{version.csv.second}/server.jar"
   name "Minecraft Server"
