@@ -1,9 +1,9 @@
 cask "blood-on-the-clocktower-online" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.58.3"
-  sha256 arm:   "f29aa14bf6cf9cb2d123922d0b42e13934f540d7a2144277f72b672447caac9b",
-         intel: "396225c62da7457fddebd71ba466aeb393502b2705b3562403ff93234f475a37"
+  version "3.58.4"
+  sha256 arm:   "1075e2ef70a4966bae9eeef970362d375741218390045c012e05c0147cb4b4f5",
+         intel: "511a15127c9bd813664a75a0ee87b7576c3c3276a915a2e3465dfa12c3d5c95c"
 
   url "https://github.com/ThePandemoniumInstitute/botc-release/releases/download/v#{version}/Blood.on.the.Clocktower.Online_#{version}_#{arch}.dmg"
   name "Blood on the Clocktower Online"
