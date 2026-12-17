@@ -1,6 +1,6 @@
 cask "realvnc-connect" do
-  version "8.6.2"
-  sha256 "a4419f5499cd946b0a7e3906925d8c5a68e85a44589cb4fb0e3cebeeb3c0da93"
+  version "8.7.0"
+  sha256 "40d1183487d14662ea6e3cf2dea410fdb19b74b3ba9d55181c6aa554f1ae7532"
 
   url "https://downloads.realvnc.com/download/file/realvnc-connect/RealVNC-Connect-#{version}-MacOSX-universal.pkg"
   name "RealVNC Connect"
