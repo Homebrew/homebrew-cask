@@ -1,6 +1,6 @@
 cask "microsoft-teams" do
-  version "26304.1206.5384.1209"
-  sha256 "523c173942f1375df8c28fe9721711313cb56456257a180253a80bf27748be83"
+  version "26334.2006.5488.1498"
+  sha256 "0088ff00180a60ea9d6f55e00eb38031aff0407dd9aaf332b53e31fe1f889328"
 
   url "https://statics.teams.cdn.office.net/production-osx/#{version}/MicrosoftTeams.pkg"
   name "Microsoft Teams"
