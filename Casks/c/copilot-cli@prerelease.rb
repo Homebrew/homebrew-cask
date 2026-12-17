@@ -2,11 +2,11 @@ cask "copilot-cli@prerelease" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "1.0.129-2"
-  sha256 arm:          "f6dbde3705972e077cebd2a6d76306f512dcafdd9e0af1eb3fb8c4fbac9b1e9c",
-         intel:        "0f2ee8a5cee5206f218450853c30ab668c59173e72eba2c2e5b81d471c6760bf",
-         arm64_linux:  "a480bc1b25b1923238853d78fa76f513c86ea4f169426f1fb310d1781c6d95de",
-         x86_64_linux: "0447172bc841d8ee5e5ea189b74377d0bf1f42d05be38102b2ade60f3494492d"
+  version "1.0.129-3"
+  sha256 arm:          "4f1bcfb619945a08d99188a1a0f8c36bd5f5d8d1b16c5c59257da3010e605146",
+         intel:        "3f64b0f782f6a4a4fac99dd2409aa92313b251572a59e5fb6ceb0281f7b6a358",
+         arm64_linux:  "14f5a89d9c58567332a9dca1764d58bc13b9b682f267fec30d6995dbf22e473e",
+         x86_64_linux: "49a06e523b92ccd354104b5a45286ea6df925978a5e4c0a97360e18726209e20"
 
   on_macos do
     depends_on macos: :ventura
