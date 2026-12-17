@@ -1,9 +1,9 @@
 cask "semeru-jdk-open@11" do
   arch arm: "aarch64", intel: "x64"
 
-  version "11.0.33.0"
-  sha256 arm:   "eeaf8f266fc17df218cb8a2f7d1809647defc85252b9677b13481c0fc689088c",
-         intel: "ec00434ada0dd33a5f65a3397b42b1e0eeee0c7bc6df3b0979dfb6af3d5f738c"
+  version "11.0.33.10"
+  sha256 arm:   "82ac0ed3bf12965821e7e6896ad38d5d629da73a378ac385fd22ad62ddd149e7",
+         intel: "939aeadf93d5b2e48d2828370786865ba1881a113795550bb0f2de2301e8eb59"
 
   url "https://github.com/ibmruntimes/semeru#{version.major}-binaries/releases/download/jdk-#{version}/ibm-semeru-open-jdk_#{arch}_mac_#{version}.pkg"
   name "IBM Semeru Runtime (JDK 11) Open Edition"
