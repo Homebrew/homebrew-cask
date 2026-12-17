@@ -1,6 +1,6 @@
 cask "ollama-app" do
-  version "0.40.22"
-  sha256 "5e6a73767627f0acf6df31e3b53382507d334ef070b7ddce8a21ab1c8508f14f"
+  version "0.40.23"
+  sha256 "71f42a24f409284e9ed0e5c6820e61177e63249884bb15a53abacb701a5b4338"
 
   url "https://github.com/ollama/ollama/releases/download/v#{version}/Ollama-darwin.zip"
   name "Ollama"
