@@ -1,6 +1,6 @@
 cask "hedy" do
-  version "3.19.0,448"
-  sha256 "7610ad9440f2a97c22a1e5fc8b2e7b7fdfaf2e95a91ad8e66e4b4cf7f5069c83"
+  version "3.20.0,451"
+  sha256 "7977647cda4e263f61da5c93e439a9be2ec7d25808bf8b64c426df1a51507c9f"
 
   url "https://dl.hedy.ai/Hedy-MacOS-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Hedy AI"
