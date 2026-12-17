@@ -1,6 +1,6 @@
 cask "realvnc-connect-viewer" do
-  version "8.6.2"
-  sha256 "e9c70f5ec60c1f70b847a859cb4988b07b15184013106fc5622ae4d15ddcef66"
+  version "8.7.0"
+  sha256 "d918ad593171b686645adf3440024df2a5f8a4cc45e67ad5e60fd9dc97e553b4"
 
   url "https://downloads.realvnc.com/download/file/realvnc-connect-viewer/RealVNC-Connect-Viewer-#{version}-MacOSX-universal.pkg"
   name "RealVNC Connect Viewer"
