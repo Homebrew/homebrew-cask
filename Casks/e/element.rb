@@ -1,6 +1,6 @@
 cask "element" do
-  version "1.12.37"
-  sha256 "f0b0c9e27635b027dc8376ee0ee492ff7bd8bfb6cdc5b8abf5b41fc403355175"
+  version "1.12.38"
+  sha256 "0a5eb632a5fdc92d41f0f8d0e635bddc8ad6eebacba941f0de6257a6bc064c87"
 
   url "https://packages.element.io/desktop/update/macos/Element-#{version}-universal-mac.zip"
   name "Element"
