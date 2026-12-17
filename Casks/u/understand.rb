@@ -1,8 +1,8 @@
 cask "understand" do
-  version "8.1.1269"
-  sha256 "a62fccdaa25044d609fc23bb0fa13724b7b73d8e478cc2bfa767eb78e39b81ef"
+  version "8.1.1270"
+  sha256 "292766fa00aae54018d19d179d95d9d31434639123c78dc08f9cfad732ddb996"
 
-  url "https://latest.scitools.com/Understand/Understand-#{version}-macOS-Universal.dmg"
+  url "https://builds.scitools.com/all_builds/b#{version.patch}/Understand/Understand-#{version}-macOS-Universal.dmg"
   name "SciTools Understand"
   desc "Code visualization and exploration tool"
   homepage "https://scitools.com/features"
