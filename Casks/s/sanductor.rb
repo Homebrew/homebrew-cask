@@ -8,7 +8,7 @@ cask "sanductor" do
   homepage "https://mikemcquaid.com/sanductor/"
 
   depends_on arch: :arm64
-  depends_on formula: %w[herdr ripgrep gh sandvault]
+  depends_on formula: %w[herdr ripgrep gh git sandvault]
   depends_on macos: :tahoe
 
   app "Sanductor.app"
