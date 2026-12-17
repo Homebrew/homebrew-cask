@@ -1,14 +1,17 @@
 cask "superwhisper" do
-  version "3.2.2"
-  sha256 "d6d54e579ed3ff55c2c839fa1639897e730db3b81bdfe22d611ff006d00d9898"
+  arch intel: "-intel"
 
-  url "https://builds.superwhisper.com/v#{version}/superwhisper.zip"
+  version "3.9.0"
+  sha256 arm:   "182fba51235d78810e297b8ce2e1b0cea0b5869994391767b3a9474250ab4fc9",
+         intel: "ef00f7525f61f9efc1c61e72419b638603b402b25c2377e90d80fedccdb46757"
+
+  url "https://builds.superwhisper.com/v#{version}/superwhisper#{arch}.zip"
   name "Superwhisper"
   desc "Dictation tool including LLM reformatting"
   homepage "https://superwhisper.com/"
 
   livecheck do
-    url "https://superwhisper.com/appcast.xml"
+    url "https://builds.superwhisper.com/appcast-v2.xml"
     strategy :sparkle
   end
 
