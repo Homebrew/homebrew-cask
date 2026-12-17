@@ -1,9 +1,9 @@
 cask "longbridge-pro" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.41.1"
-  sha256 arm:   "98b05e2b26ef3d753adbf2b59ece32cb5e6e123e9fe09f843b0bec4141eb894a",
-         intel: "b06fff11a4a5c0dae6dd4b51bac7043205885fd8dcad78c0f0f466315a04e955"
+  version "2.41.2"
+  sha256 arm:   "7b54bad76b3fe0179bfc3f44a0726651537b0567214936e5e9deb59a4cb789e5",
+         intel: "8e594b23dc779e681cc74de53c3b9a8864df3c915c82a62a2aef2b5d1f0b47eb"
 
   url "https://download.lbkrs.com/longbridge-desktop/prod/longbridge-pro-#{version}-mac-#{arch}.dmg"
   name "Longbridge Pro"
