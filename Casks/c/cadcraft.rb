@@ -4,11 +4,11 @@ cask "cadcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.21.0"
-  sha256 arm:          "e5b64321393ae4d2dd3a24c320e57b7d8d4977c0b1b7ec627ee11a4308019c1c",
-         intel:        "e5b64321393ae4d2dd3a24c320e57b7d8d4977c0b1b7ec627ee11a4308019c1c",
-         arm64_linux:  "12c8971398bc005475dd618bd87cba99dad4f78cb90c694325d52efa3b7613df",
-         x86_64_linux: "ff4123478f18e5a7e9d0678c1dd9131ede72868f2bfd4201e09b89be9c5c75ee"
+  version "0.22.1"
+  sha256 arm:          "eeea2d3e6ca219570e6656661748d8bea122ac07d62076bd07cc61c76c0ca2bf",
+         intel:        "eeea2d3e6ca219570e6656661748d8bea122ac07d62076bd07cc61c76c0ca2bf",
+         arm64_linux:  "310128cc6eb73720737c11b66a87ea66ddfa3d60369fd1e58f82a66c4be04b07",
+         x86_64_linux: "29bb67253e8ca5e07b608455a26ea62a92d6a3ef1dfa00711d3669ee6b4ac8fb"
 
   on_macos do
     app "CADCraft.app"
