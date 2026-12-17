@@ -1,11 +1,11 @@
 cask "jabref" do
-  arch arm: "-arm64"
+  arch arm: "silicon", intel: "intel"
 
-  version "5.15"
-  sha256 arm:   "c4637b9bbfa075c9e25636203e0fda73bbf8ef0166ca35866dbdd13d9f589430",
-         intel: "d668ef907b02dfb1941deef5b2896e6bfa343e7ef1aa776effdf248536ae4f99"
+  version "6.0"
+  sha256 arm:   "a8ad2f863c7b475449e8e8f446faad5ec8fea1288c0499351e3d6733c5c9ca56",
+         intel: "4bdf57d25d0b477a99eb2985b70ba25c7d79048e45d4e64c3b09aedf4116cd79"
 
-  url "https://github.com/JabRef/jabref/releases/download/v#{version}/JabRef-#{version}#{arch}.dmg"
+  url "https://github.com/JabRef/jabref/releases/download/v#{version}/JabRef-#{version}_#{arch}.dmg"
   name "JabRef"
   desc "Reference manager to edit, manage and search BibTeX files"
   homepage "https://www.jabref.org/"
@@ -18,6 +18,8 @@ cask "jabref" do
   depends_on :macos
 
   app "JabRef.app"
+
+  uninstall quit: "org.jabref"
 
   zap trash: [
     "/var/db/receipts/JabRef.bom",
