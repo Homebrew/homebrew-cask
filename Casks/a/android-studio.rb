@@ -1,9 +1,9 @@
 cask "android-studio" do
   arch arm: "mac_arm", intel: "mac"
 
-  version "2026.2.3.6,rabbit3"
-  sha256 arm:   "7516e96e286a2b8921f3b8626fd2737cdae74bb046f9118515988b3d071d5d14",
-         intel: "a96517a0ac457f81e1c9959583a19222358eebed5b68b2392f4881abf2c9996e"
+  version "2026.2.3.7,rabbit3-patch1"
+  sha256 arm:   "5c469a647c1e686c241e217faa71cec68c2b84b2755697cc9d2016c2f910bc43",
+         intel: "37d8a6aad2b2908e6a40b3971486891542bbdd08139bda05e1ced192dbae66c8"
 
   version_suffix = "-#{version.csv.second}" if version.csv.second
   url "https://edgedl.me.gvt1.com/android/studio/install/#{version.csv.first}/android-studio#{version_suffix}-#{arch}.dmg"
