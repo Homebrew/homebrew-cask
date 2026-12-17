@@ -1,9 +1,9 @@
 cask "alma" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.4.2768"
-  sha256 arm:   "45ab3ace16a54e7245833509c27e678b3034f18a4c75af2e5c3465fbaa34dc37",
-         intel: "88a9c9d2097f2b2033bbe7f0741a727f7ad25e049f9fdf930a0520d8625fb852"
+  version "0.4.2797"
+  sha256 arm:   "515ca6036794d9a44662f86e39f762c58fcfce8e3ce21ec2238fab78dd36555d",
+         intel: "caa6fd4723f08eb12ea71705b1d3811e12718d94e62aac28e01264af67b2b4db"
 
   url "https://updates.alma.now/alma-#{version}-mac-#{arch}.dmg"
   name "Alma"
