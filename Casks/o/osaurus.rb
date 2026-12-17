@@ -1,6 +1,6 @@
 cask "osaurus" do
-  version "1.0.22"
-  sha256 "ae93e75cadca8a7580a5ab5297072f645d82b3cab60e12b3d0b7ffdce9499a9a"
+  version "1.0.23"
+  sha256 "a4bee51bae20895765e957a72eee85020fffd840ca3f380d73fe320607e6f805"
 
   url "https://github.com/osaurus-ai/osaurus/releases/download/#{version}/Osaurus-#{version}.dmg"
   name "Osaurus"
