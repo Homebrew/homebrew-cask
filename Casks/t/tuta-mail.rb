@@ -1,5 +1,5 @@
 cask "tuta-mail" do
-  version "376.261210.1"
+  version "377.261215.0"
   sha256 :no_check
 
   url "https://app.tuta.com/desktop/tutanota-desktop-mac.dmg"
