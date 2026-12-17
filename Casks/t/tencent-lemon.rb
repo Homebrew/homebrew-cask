@@ -1,6 +1,6 @@
 cask "tencent-lemon" do
-  version "5.3.10,25ADB6BD8E4477801EBE9C19D2F6AC3D"
-  sha256 "d1ae0c612746ffa536185b1f3389edfefd740fc5105d4e6ac661b8beff79f9bd"
+  version "5.3.11,F1D99DA89D601F2E45F68AADA4E8D867"
+  sha256 "8ba5d03da23ac4643923ebb3524845b00a026131392dce0ee81e659928d47432"
 
   url "https://pm.myapp.com/invc/xfspeed/qqpcmgr/module_update/#{version.csv.second}/Lemon#{version.csv.first}.dmg"
   name "Tencent Lemon Cleaner"
