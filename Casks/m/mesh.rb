@@ -1,6 +1,6 @@
 cask "mesh" do
-  version "3.0.24"
-  sha256 "aa77e14a1d9bc2f03148eb324da20b928c51d48e8131bb297e0816d7cc4726d0"
+  version "3.0.25"
+  sha256 "0a1637e3daefb23081faef730318dced9b5dd2870d63f8bb304df5603d8b70d0"
 
   url "https://assets.me.sh/mesh-desktop/mac/Mesh-#{version}-universal.dmg"
   name "Mesh"
