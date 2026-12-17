@@ -1,9 +1,9 @@
 cask "pycharm-oss" do
   arch arm: "-aarch64"
 
-  version "2026.3.1"
-  sha256 arm:   "e164bbb3034b5da4df9bc2e967c79e8e0311fa531d2f64089f73b55c8b1cd184",
-         intel: "e191ec8983646eaa2f6dff66440b6d26e19504b971f19eb10c9734b8adce972a"
+  version "2026.3.2"
+  sha256 arm:   "4c8eaf44b4a8c90a4c3a7597e975ab5f62c525d1e071cc295ad33b44403aee02",
+         intel: "58c4b04bed2865d42959a9f54ba232ee549df57e2bc674707c6931693f48e541"
 
   url "https://github.com/JetBrains/intellij-community/releases/download/pycharm%2F#{version}/pycharm-#{version}#{arch}.dmg"
   name "PyCharm OSS"
