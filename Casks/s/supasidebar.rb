@@ -1,6 +1,6 @@
 cask "supasidebar" do
-  version "1.7.1"
-  sha256 "6b3f932c5f977f4c4e21a55d626c23327f2f143ffcfe2b810ab48a21703167d1"
+  version "1.8.0"
+  sha256 "5a3324544f21e5884e707de94d383903ad2c146f3010e0f7fa57bae163777711"
 
   url "https://github.com/auspy/supasidebar-updates/releases/download/v#{version}/supasidebar_v#{version}.dmg"
   name "SupaSidebar"
