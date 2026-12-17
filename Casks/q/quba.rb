@@ -1,9 +1,9 @@
 cask "quba" do
   on_arm do
-    version "2.0.0"
-    sha256 "3f0ab1ad76c6ca94e686b0eb5cf0f1f9888c4756e90bb3ec5cd2f46d294c6d7e"
+    version "2.1.0"
+    sha256 "d6a8e95eac923e69c77e5e137d20b34370a13a853f039193d11c8762b43f0dba"
 
-    url "https://github.com/ZUGFeRD/quba-viewer/releases/download/#{version}/Quba-#{version}-macos-arm64.dmg"
+    url "https://github.com/ZUGFeRD/quba-viewer/releases/download/v#{version}/Quba-#{version}-macos-arm64.dmg"
 
     livecheck do
       url :url
