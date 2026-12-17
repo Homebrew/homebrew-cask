@@ -1,9 +1,9 @@
 cask "masscode" do
   arch arm: "-arm64"
 
-  version "6.4.0"
-  sha256 arm:   "e2e4262153343d954a0887128bc0c6dbe7895fc1ef17984df4572bfd31e885f7",
-         intel: "ce5016e0ac79aec6317d3dd6e41e51eb85af31eaad459346e5c493d836711d7f"
+  version "6.5.0"
+  sha256 arm:   "1869d64a035fb7671787e55efd3b1031738902a97cc70e225ff0ac54e532770d",
+         intel: "dd105f762a85ce7b82de1c456695fe4ef9d0594419d8219e4abcf9aec6a3986d"
 
   url "https://github.com/massCodeIO/massCode/releases/download/v#{version}/massCode-#{version}#{arch}.dmg"
   name "massCode"
