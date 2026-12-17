@@ -1,9 +1,9 @@
 cask "solidtime" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.2"
-  sha256 arm:   "1b0ef86d94e7a45c512f3c395e9ac8ce0dadb070c8f5a99e5c796c007ec7a7c9",
-         intel: "491132623c219692148e822273865bb8ff104894ea1f59fa5672d5654df28aac"
+  version "0.4.0"
+  sha256 arm:   "48366af6c984bea8efc0a639d6b4f353700dd6f17e8d3b9c9b560f4394c55410",
+         intel: "b4f57ce17900a8f612437b3ea2be27e03b14b80f07695ec998b16bce335fc0d4"
 
   url "https://github.com/solidtime-io/solidtime-desktop/releases/download/v#{version}/solidtime-#{arch}.dmg"
   name "solidtime"
