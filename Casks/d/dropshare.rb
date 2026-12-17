@@ -1,6 +1,6 @@
 cask "dropshare" do
-  version "6.17,6293"
-  sha256 "df2f9b45882ab3dfce48410bac1f886622d1ed1a8e0bb96f4645e96f1c33b50d"
+  version "6.18,6335"
+  sha256 "3394e2760c2a9ee5a7d1435623041915454c74cdf1f6a947c1d3c2156c366d9b"
 
   url "https://d2wvuuix8c9e48.cloudfront.net/Dropshare#{version.major}-#{version.csv.second}.app.zip"
   name "Dropshare"
