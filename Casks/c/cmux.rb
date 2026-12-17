@@ -1,6 +1,6 @@
 cask "cmux" do
-  version "2.0.0"
-  sha256 "d7ba754b78b89b7cfbb52f4b98cfe8308f72e9f80b9c1df9f99692bae8de016d"
+  version "0.65.2.2"
+  sha256 "18e8848e19d4e08ff0aefb30f180fdb3eafb3f32f0b361394351a58e505d397f"
 
   url "https://github.com/manaflow-ai/cmux/releases/download/v#{version}/cmux-macos.dmg"
   name "cmux"
