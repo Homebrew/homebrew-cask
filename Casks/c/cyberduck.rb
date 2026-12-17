@@ -1,6 +1,6 @@
 cask "cyberduck" do
-  version "9.6.0,46406"
-  sha256 "a9195fb3dc904265dbb1b238d707e3ac4ac8a1ed356b188464e8773aad3a8ca8"
+  version "9.7.0,46636"
+  sha256 "d5b96898ebf50c742168805825f865c89b890bb3195dcec7e38c9e5538b3341d"
 
   url "https://update.cyberduck.io/Cyberduck-#{version.csv.first}.#{version.csv.second}.zip"
   name "Cyberduck"
