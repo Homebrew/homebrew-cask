@@ -1,6 +1,6 @@
 cask "wetype" do
-  version "3.0.3,697"
-  sha256 "1b07a07fc2402b7764eac9a3ea27224fca510842a7f4bc1ea972210611a814db"
+  version "3.0.4,702"
+  sha256 "1622d096fec66566c1c1c67bf81bda7c8ad3a64dbf90f7b5cdf75c3a322e4898"
 
   url "https://download.weread.qq.com/app/wxkb/mac/#{version.csv.first}/WeType_#{version.csv.first}_#{version.csv.second}.zip"
   name "WeType"
