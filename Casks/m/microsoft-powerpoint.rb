@@ -22,8 +22,8 @@ cask "microsoft-powerpoint" do
     end
   end
   on_sequoia :or_newer do
-    version "16.115.26112915"
-    sha256 "2a2fd7390ce68d3c03b767f4371da97dccdc9060cfc36e0342e669f1bdd76e2b"
+    version "16.118.26121439"
+    sha256 "efe47a0da9fd2d253be2d7cde5dac2f13ecdd8e8fb25bb02917dede060517835"
 
     livecheck do
       url "https://go.microsoft.com/fwlink/p/?linkid=525136"
