@@ -1,6 +1,6 @@
 cask "opera-gx" do
-  version "142.0.6098.36"
-  sha256 "722d827765ed77d3c61b861b0f91511d3fafb47c5833ba11190d35eb152d3de7"
+  version "142.0.6098.52"
+  sha256 "4b9e1c1f3e5fa906ef94501f8db5d108c88fa84d5587c15060e4b209431e70c0"
 
   url "https://get.geo.opera.com/pub/opera_gx/#{version}/mac/Opera_GX_#{version}_Setup.dmg"
   name "Opera GX"
