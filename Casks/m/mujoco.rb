@@ -1,8 +1,20 @@
 cask "mujoco" do
-  version "4.1.0"
-  sha256 "d32ee72dbb63a9a3e40947fabe89d8f16f19c8709c8a7e18ad43797b0ce4e699"
+  arch arm: "arm64", intel: "universal2"
 
-  url "https://github.com/google-deepmind/mujoco/releases/download/#{version}/mujoco-#{version}-macos-universal2.dmg"
+  on_arm do
+    version "4.2.0"
+    sha256 "88957351b58ed052e06d1c905083f745796ea2b61119800ff3b32c311047f5bf"
+  end
+  on_intel do
+    version "4.1.0"
+    sha256 "d32ee72dbb63a9a3e40947fabe89d8f16f19c8709c8a7e18ad43797b0ce4e699"
+
+    livecheck do
+      skip "Legacy version"
+    end
+  end
+
+  url "https://github.com/google-deepmind/mujoco/releases/download/#{version}/mujoco-#{version}-macos-#{arch}.dmg"
   name "MuJoCo"
   desc "General purpose physics engine"
   homepage "https://mujoco.org/"
