@@ -1,6 +1,6 @@
 cask "geogebra@5" do
-  version "5.4.938.0"
-  sha256 "eb2ffd79da60567496f17067c9542801e04a427b11d49d2f96d1815f2d9d0f5c"
+  version "5.4.940.0"
+  sha256 "747aee846e94758d380c648b23ee9fa0824c8729228f6843e2c25115f0bdfb87"
 
   url "https://download.geogebra.org/installers/#{version.major_minor}/GeoGebra-MacOS-Installer-withJava-#{version.dots_to_hyphens}.zip"
   name "GeoGebra"
