@@ -1,8 +1,8 @@
 cask "flightgear" do
-  version "2024.1.7"
-  sha256 "302e9e068342eed1aac6808b2966b5b0e70fa40cef4bb92bddfef709d098d6fc"
+  version "2024.1.8"
+  sha256 "4f73e3c83f42de593db8d38d4a344a225896a60195936a320c64d2972f4bde32"
 
-  url "https://mirrors.ibiblio.org/flightgear/ftp/release-#{version.major_minor}/flightgear-#{version}-macos-universal.dmg"
+  url "https://download.flightgear.org/release-#{version.major_minor}/flightgear-#{version}-macos-universal.dmg"
   name "FlightGear"
   desc "Flight simulator"
   homepage "https://www.flightgear.org/"
