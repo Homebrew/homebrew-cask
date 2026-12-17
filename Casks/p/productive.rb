@@ -2,8 +2,8 @@ cask "productive" do
   arch arm: "-arm64"
 
   on_arm do
-    version "2.1.0"
-    sha256 "bec6d5b7e0222a267105bf4351f62cc72997aabce24540c2d2ad22d24c5c3441"
+    version "2.1.1"
+    sha256 "a194ea4a3e8c00b4e1996536fc4b12e0515233d8d240f492ec9c8a020f3d49e6"
 
     livecheck do
       url "https://download.productive.io/desktop/electron/latest-mac.yml"
