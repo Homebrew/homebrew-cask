@@ -1,6 +1,6 @@
 cask "mountain-duck" do
-  version "5.4.0,30093"
-  sha256 "a17badf342dc42616a7cb2f9843913fb9c5762401cbbee46876ab1bdd683e0cc"
+  version "5.5.0,30172"
+  sha256 "7855068114346eb62a0ee35dd86838b0261ffe15c8554b0be165663a2d1e4e59"
 
   url "https://dist.mountainduck.io/Mountain%20Duck-#{version.csv.first}.#{version.csv.second}.zip"
   name "Mountain Duck"
