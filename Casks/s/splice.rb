@@ -1,9 +1,9 @@
 cask "splice" do
   arch arm: "aarch64", intel: "amd64"
 
-  version "5.5.0"
-  sha256 arm:   "fcf1fb0a2ca06560a4fb5c9b7f7bbef2da9804e3f113b50ffcfab996f141e1e4",
-         intel: "ef03ac432dc32408f40665398d27a13d5fc1385eb9ba8a9c679f90c7fb706063"
+  version "5.5.1"
+  sha256 arm:   "a691d24224d15e8fbc0c55cad59b6d38295a777af7279b50be968d58e599f8e7",
+         intel: "c0945dcf68545f557a01e634e2647bad2bea487765918ef5f01042d10421c243"
 
   url "https://desktop.splice.com/conveyor/stable/splice-#{version}-mac-#{arch}.zip"
   name "Splice"
