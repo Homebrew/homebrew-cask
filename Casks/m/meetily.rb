@@ -1,6 +1,6 @@
 cask "meetily" do
-  version "0.5.0"
-  sha256 "c7ac63bf80c4085d95388e6c569c95f9a7bcb1b539f3fe964f4522c63eac2ef3"
+  version "0.5.1"
+  sha256 "d5eb43969012cc8020f8b4850ddda80685b263ddbec90db9d73be4333d75b6e9"
 
   url "https://github.com/Zackriya-Solutions/meetily/releases/download/v#{version}/meetily_#{version}_aarch64.dmg"
   name "Meetily"
