@@ -30,7 +30,9 @@ cask "numi" do
     "~/Library/Caches/com.crashlytics.data/com.dmitrynikolaev.numi",
     "~/Library/Caches/com.dmitrynikolaev.numi",
     "~/Library/Caches/io.fabric.sdk.mac.data/com.dmitrynikolaev.numi",
+    "~/Library/Caches/Numi",
     "~/Library/Containers/com.dmitrynikolaev.numi.NumiExtension",
+    "~/Library/HTTPStorages/com.dmitrynikolaev.numi*",
     "~/Library/Preferences/com.dmitrynikolaev.numi.plist",
   ]
 end
