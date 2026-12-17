@@ -1,9 +1,9 @@
 cask "session" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.19.0"
-  sha256 arm:   "2fc6a12e15bc1554b34343bab1d04d121d29f42ff27edef8f3be1d8211e17b77",
-         intel: "e7b39d48780b0ed14e6f661ffcf79765109e2146dd9e3c7d3d2ba293b91e06eb"
+  version "1.19.1"
+  sha256 arm:   "03b8382abf57b6bac4526263980eeb136354a250e0f4d1204a160612793fc214",
+         intel: "966d583cc37f1f91302caeac82c50b1c6d4a0baa90330d364e15c51829514738"
 
   url "https://github.com/session-foundation/session-desktop/releases/download/v#{version}/session-desktop-mac-#{arch}-#{version}.dmg"
   name "Session"
