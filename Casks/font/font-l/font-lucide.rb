@@ -1,6 +1,6 @@
 cask "font-lucide" do
-  version "1.93.0"
-  sha256 "b57ebf0970d02712d02b2e4f1b583c83755286882f8e660d45418e3ff3e60b73"
+  version "1.94.0"
+  sha256 "e389c505a888c9ef8efdf674a9012c6eaca6e73b44f3d03ad41bb8ce26121cf6"
 
   url "https://github.com/lucide-icons/lucide/releases/download/#{version}/lucide-font-#{version}.zip"
   name "Lucide"
