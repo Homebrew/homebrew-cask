@@ -1,6 +1,6 @@
 cask "betterzip" do
-  version "6.2"
-  sha256 "91bbb716426359d2561b87ff9d1606befc52d28f555b4a6464e37da119cd6b8a"
+  version "6.2.1"
+  sha256 "aae324b9ea73f77cca714ae1411dde0b54cf5be844161b6f9b1f44b8949c3fad"
 
   url "https://macitbetter.com/dl/BetterZip-#{version}.zip"
   name "BetterZip"
