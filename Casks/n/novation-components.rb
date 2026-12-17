@@ -1,6 +1,6 @@
 cask "novation-components" do
-  version "1.72.5"
-  sha256 "0d40af81a3cd573d46ab847893eb242839d86016bb08614d8ac634802ee52977"
+  version "1.73.0"
+  sha256 "1642df59c671b040ad8371d9b07235d4659e69ab5c0017cde5d38e04dbd8ffa7"
 
   url "https://components-updates.novationmusic.com/download/version/#{version}/osx_64?filetype=zip"
   name "Novation Components"
