@@ -1,6 +1,6 @@
 cask "pd" do
-  version "0.57-0"
-  sha256 "1025273983272911841e657b2e51f83c160e3b83bb476342a2e75ff62ce133a4"
+  version "0.57-1"
+  sha256 "e62e3f76f7c86e44ede7e2f69424cdb523fb31fcd1aeda6555cfb994cbad424b"
 
   url "https://msp.ucsd.edu/Software/pd-#{version}.macos.zip"
   name "Pd"
