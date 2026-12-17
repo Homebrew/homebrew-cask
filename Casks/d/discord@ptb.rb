@@ -1,6 +1,6 @@
 cask "discord@ptb" do
-  version "0.0.278"
-  sha256 "f131daa2826ff382cee7417bfbc35463fb9dfadd7af691bedbb805ce3903e907"
+  version "0.0.279"
+  sha256 "65b9530d4b7f62d32dd967865a1f94b552052304273adb066d9415cdd2271757"
 
   url "https://ptb.dl2.discordapp.net/distro/app/ptb/osx/universal/#{version}/DiscordPTB.dmg"
   name "Discord PTB"
