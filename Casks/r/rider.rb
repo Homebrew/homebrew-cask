@@ -1,9 +1,9 @@
 cask "rider" do
   arch arm: "-aarch64"
 
-  version "2026.3.1,263.8311.205"
-  sha256 arm:   "47a55d620ed21e92b98a9cabec6c1112e5b7d503a053809a58f189dd759283f3",
-         intel: "8af81ffdb5ec225f0862ab2e039a208ffa3fcd8fd39e93f4d792da6c72ae9680"
+  version "2026.3.2,263.9005.99"
+  sha256 arm:   "a81343a8ea95f2733638ce467e794b7add667f1c8ae33886a43b718a85b496f6",
+         intel: "560951ddb90bae9d7646a101017c2adbc700f1ec2730fc9dc1d7343dd0d3c51a"
 
   url "https://download.jetbrains.com/rider/JetBrains.Rider-#{version.csv.first}#{arch}.dmg"
   name "JetBrains Rider"
