@@ -2,9 +2,9 @@ cask "topaz-photo" do
   arch arm: "arm64", intel: "x86_64"
   livecheck_arch = on_arch_conditional intel: "/intel"
 
-  version "1.8.2"
-  sha256 arm:   "9ca2d86b156a6ca1856bfd4ca29772e95a88e1260dd57e40a59be600873e9466",
-         intel: "9e6976fc142aeb23410157452fecaf1ee63670cd89eaa3beb0f1493ec8665645"
+  version "1.8.3"
+  sha256 arm:   "23aeeb44bbc16bbeedc1ae4364c7b607a9d0a5af97ea7138bfaff9a361bba195",
+         intel: "dcb9341150190dd32cc38f27ea8f9421476845e93160fd65ef7ca6e58196c3e4"
 
   url "https://downloads.topazlabs.com/deploy/TopazPhoto/#{version}/TopazPhoto-#{version}-#{arch}.pkg"
   name "Topaz Photo"
