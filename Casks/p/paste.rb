@@ -1,6 +1,6 @@
 cask "paste" do
-  version "7.2.0"
-  sha256 "b9edb8b29d51a14aac5c5bd67814cb5087b4c9c167f3994c329d8f69ab37a00d"
+  version "7.2.1"
+  sha256 "d1fcef4df7177b1821939279daa45d2214d363a40c0949eb1191e01bcc7237eb"
 
   url "https://downloads.pasteapp.io/dist/stable/Paste-#{version}.zip"
   name "Paste"
