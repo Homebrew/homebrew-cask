@@ -1,6 +1,6 @@
 cask "funter" do
-  version "7.1.4,386"
-  sha256 "b25254e3e596c7d5ca53f58894756a2b4ae2da5bf4247b7edf3b0bc36e9829cb"
+  version "7.1.5,393"
+  sha256 "c8e857e070300debbdfa3b8f54afd57a3470e4f88a369d2774589d8eeb67f8ef"
 
   url "https://download.nektony.com/download/funter/Funter.dmg?build=#{version.csv.second}"
   name "Funter"
