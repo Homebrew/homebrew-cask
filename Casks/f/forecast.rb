@@ -1,6 +1,6 @@
 cask "forecast" do
-  version "0.9.7,140"
-  sha256 "0cac64e39b8edf7e2a3d97ebdabf637106575fe2769ce7b6f5e406e999d1cdbb"
+  version "0.9.7,142"
+  sha256 "c95d34eb8e43580470fb2962ad2bbabf76aa93a7655ea175501368de5a4cd45d"
 
   url "https://d2uzvmey2c90kn.cloudfront.net/appcast_download/Forecast_#{version.csv.first}_#{version.csv.second}.zip"
   name "Forecast"
