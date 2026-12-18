@@ -1,4 +1,4 @@
-cask "studiolinkstandalone" do
+cask "studiolink" do
   version "26.11.0"
   sha256 "a7a1d08b908587b837b1dc877c3ce47a0ddb02747fb92fc2da89bf1f597665bf"
 
