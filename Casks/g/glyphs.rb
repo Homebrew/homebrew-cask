@@ -1,6 +1,6 @@
 cask "glyphs" do
-  version "4.2,4208"
-  sha256 "f7eff3c37c55961647018d238aef03e74b46500a6cb4563f8df6cd0c5c4d1259"
+  version "4.2,4209"
+  sha256 "c01072b533dc0ab173c298edf030f7fdf673c244fe25d74c31223ed5fd14e4c3"
 
   url "https://updates.glyphsapp.com/Glyphs#{version.csv.first}-#{version.csv.second}.zip"
   name "Glyphs"
