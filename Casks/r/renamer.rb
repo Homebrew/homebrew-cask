@@ -1,6 +1,6 @@
 cask "renamer" do
-  version "7.4.0"
-  sha256 "20d41297dab65c21c19385967178bd9bd431cd9dfd769cf859aa57e2d9efe500"
+  version "7.4.1"
+  sha256 "2c9262864a3cda43d8b028fbb08e622b4009583891af408ef916638facd55244"
 
   url "https://github.com/incbee/renamer-#{version.major}-releases/releases/download/v#{version}/Renamer-#{version}-universal-mac.zip"
   name "Renamer"
