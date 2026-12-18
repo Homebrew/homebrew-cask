@@ -1,6 +1,6 @@
 cask "duplicate-file-finder" do
-  version "9.2.5,1146"
-  sha256 "5016580da53a2a4addf27b7d8a76934b24d529dd931924d85821a47342dffd90"
+  version "9.2.6,1185"
+  sha256 "a548a42dcc20b6656c3050fdf41fba4da890cc5a250f4b81c532c082d0f61bb5"
 
   url "https://download.nektony.com/download/duplicate-file-finder/duplicate-file-finder.dmg?build=#{version.csv.second}"
   name "Duplicate File Finder"
