@@ -2,11 +2,11 @@ cask "grok-build" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "macos", linux: "linux"
 
-  version "2.0.21"
-  sha256 arm:          "c4f9068969649f2b16253efd237348d93f34dd06d4f423422e756f149a8662e9",
-         intel:        "e56c3b7a2b51d8fcbf85800d5a5d96d255718ff2eeabcbb58b482e643f62200a",
-         arm64_linux:  "8f2f086ffa707f7780f8633f0ef25257d963e41f353a768a0f079709180dc825",
-         x86_64_linux: "c2e1e0e9b2fdc73e22ca750b739661e937f235ae5813dd2c4549c350f55bc08a"
+  version "2.0.25"
+  sha256 arm:          "56a61d1d2a0636ef581fa187f9e1eaf13d707576035c8bfb06453c6737428ad6",
+         intel:        "f446db804e8bf2384a7cdb6d72dbd1c0974f1cdb677ecaf03e68e9eba9c20bc9",
+         arm64_linux:  "c44083e5302bb9eae96ab6d2a8b6509d26e871dec356832dd3e60c4cbf7f4f0e",
+         x86_64_linux: "beab55874d800d0c12946f349f2508e83c64cf4773c03f377611dafcf30e6f6f"
 
   url "https://x.ai/cli/unified/agent-host-#{version}-#{os}-#{arch}"
   name "Grok Build"
