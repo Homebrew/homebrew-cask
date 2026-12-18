@@ -2,9 +2,9 @@ cask "4k-youtube-to-mp3" do
   # NOTE: "3" is not a version number, but an intrinsic part of the product name
   arch arm: "arm64", intel: "x64"
 
-  version "26.4.1"
-  sha256 arm:   "b6dec4e0ea822d5032edd7e5738d9732d054a634a51b56daeee43d0a665990af",
-         intel: "6056deebe657cabf3ce5491364b4586de83922bb751d7236a16560572f98fac1"
+  version "26.4.2"
+  sha256 arm:   "5bd5f91d66afdca7dba030d8c621d7b3b8f277e1c03e6c2c64ff7fc98d605d3f",
+         intel: "9d0298b16f3d055184668c9a74baba8e4fbb2dd261f0bba7f2774b640570fa0d"
 
   url "https://dl.4kdownload.com/app/4kyoutubetomp3_#{version}_#{arch}.dmg"
   name "4K YouTube to MP3"
