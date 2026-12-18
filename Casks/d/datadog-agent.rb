@@ -1,9 +1,9 @@
 cask "datadog-agent" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "7.86.2-1"
-  sha256 arm:   "36d9c38e7e7523d945f3424a8c34f37d9c0b267309f399b8e613f2d0b66dc7eb",
-         intel: "dfcef2b4475e55cfd155ba5f916398794f27daea8441e4ee3471aea3fd1a4ec5"
+  version "7.86.3-1"
+  sha256 arm:   "787e021d31fb97f5059d2ca519f27577701ec83870d7ec555e545ea4ccb10403",
+         intel: "83f524325762b09810b963f7d16ef2086ab58141b60e90bb3f866892000294ab"
 
   url "https://dd-agent.s3.amazonaws.com/datadog-agent-#{version}.#{arch}.dmg"
   name "Datadog Agent"
