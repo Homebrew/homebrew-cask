@@ -29,7 +29,7 @@ cask "konica-minolta-bizhub-c759-c658-c368-c287-c3851-driver" do
 
   depends_on :macos
 
-  pkg "C759_C658_C368_C287_C3851_#{version.major}.pkg"
+  pkg "C759_C658_C368_C287_C3851.pkg"
 
   uninstall_preflight_steps do
     set_ownership "/Library/Printers/KONICAMINOLTA/Preferences"
