@@ -1,18 +1,21 @@
 cask "electrum" do
-  version "4.8.4"
-  sha256 "f0cd2d62961fb7e528fe05b7899ce1836118453ca17cf3c5205e91c936820832"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://download.electrum.org/#{version}/electrum-#{version}.dmg"
+  version "4.9.0"
+  sha256 arm:   "5591a277355952c74f499be59aa772200ccd7db6c4eb34a9936fcdf3156cd331",
+         intel: "661244a13970edd6892583ce9127d6058951515a79c881c65ecbdbef210d2406"
+
+  url "https://download.electrum.org/#{version}/electrum-#{version}-#{arch}.dmg"
   name "Electrum"
   desc "Bitcoin thin client"
   homepage "https://electrum.org/"
 
   livecheck do
     url :homepage
-    regex(/href=.*?electrum[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
+    regex(/href=.*?electrum[._-]v?(\d+(?:\.\d+)+)-#{arch}\.dmg/i)
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Electrum.app"
 
@@ -22,8 +25,4 @@ cask "electrum" do
     "~/Library/Preferences/org.org.pythonmac.unspecified.Electrum.plist",
     "~/Library/Saved Application State/Electrum.savedState",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
