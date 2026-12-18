@@ -1,6 +1,6 @@
 cask "lookaway" do
-  version "2.5.2"
-  sha256 "0c4eab5d2914fcff22a5720a0f8584161a6de45f0cfc6f46449ae01f975cac61"
+  version "2.5.3"
+  sha256 "f8a49106ee588d71da0bb7465e8b04947d57b0ec07ace29622220996931316c1"
 
   url "https://github.com/mysticalbits/lookaway-releases/releases/download/#{version}/LookAway.dmg"
   name "LookAway"
