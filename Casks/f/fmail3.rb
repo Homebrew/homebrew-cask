@@ -1,6 +1,6 @@
 cask "fmail3" do
-  version "3.1.2"
-  sha256 "be90e704acb5df6e3f49f13d653d18c40d94aa904f170a4ea8a5529eeed2b6cf"
+  version "3.1.3"
+  sha256 "759940da21ed0d90ad4da3c75a009a80f49bf2557f8e653b0befed295cb41cbd"
 
   url "https://fmail3.appmac.fr/update/sparkle/FMail3-#{version}.dmg"
   name "FMail3"
