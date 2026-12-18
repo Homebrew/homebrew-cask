@@ -1,6 +1,6 @@
 cask "blitz-gg" do
-  version "3.0.37"
-  sha256 "1046dd1db907e1d54bd504d8be6825d0d05f4be455b9e8d4d25aeab2a30dc335"
+  version "3.0.38"
+  sha256 "a5d6394febb561170e851d2e9f65b7d8fe19f1bc7bbb16b9a902cbe45bad6884"
 
   url "https://blitz-main.blitz.gg/Blitz-universal-#{version}.dmg"
   name "Blitz"
