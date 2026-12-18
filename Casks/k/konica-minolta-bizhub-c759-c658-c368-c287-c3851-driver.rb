@@ -1,6 +1,6 @@
 cask "konica-minolta-bizhub-c759-c658-c368-c287-c3851-driver" do
-  version "11.9.0A,eb6d403e0fae336969cf627b3e38a647,139511"
-  sha256 "1e21d40a62e37222b350299f95496898e7934fef71421a4990f7e78f0bf91fe2"
+  version "11.11.0A,5d8364ba483b275c23d5f8774ecdedfc,150361"
+  sha256 "283621ba89d729b68c213d2a6c35bf65c185235560d42af755bb100b98ce5966"
 
   url "https://dl.konicaminolta.eu/en?tx_kmdownloadproxy_downloadproxy[fileId]=#{version.csv.second}&tx_kmdownloadproxy_downloadproxy[documentId]=#{version.csv.third}&tx_kmdownloadproxy_downloadproxy[system]=KonicaMinolta&tx_kmdownloadproxy_downloadproxy[language]=EN&type=1558521685"
   name "Konica Minolta Bizhub C759/C658/C368/C287/C3851 Series Printer"
