@@ -1,6 +1,6 @@
 cask "vivaldi" do
-  version "8.3.4191.59"
-  sha256 "52466885a45f3665cb7cff66d896a5d0490d5dae73faf62452e8d88f3c390e21"
+  version "8.3.4191.64"
+  sha256 "48b6ae4b323dccb0d9b37b49e78c5c25d4510815c4ca2622135bf85bc18cb9fc"
 
   url "https://downloads.vivaldi.com/stable-auto/Vivaldi.#{version}.universal.tar.xz"
   name "Vivaldi"
