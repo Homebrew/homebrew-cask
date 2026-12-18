@@ -1,6 +1,6 @@
 cask "microsoft-edge" do
-  version "159.0.4402.55,fbca0922-9e63-4dc1-8060-76d4e588a8ff"
-  sha256 "d4ef1b3b42b9fc2a25e9868b32887b09c7fc3c09d6f25b771ce7ea12f342b43a"
+  version "159.0.4402.70,5df42205-0ff5-4b4d-9268-0336d1f0e5d4"
+  sha256 "e92a6fa41785d27d75d208645013e05ac1afcf6586e26c4b8c2805aa2285c43b"
 
   url "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/#{version.csv.second}/MicrosoftEdge-#{version.csv.first}.dmg"
   name "Microsoft Edge"
