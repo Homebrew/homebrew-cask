@@ -1,6 +1,6 @@
 cask "orchard" do
-  version "2.7.1"
-  sha256 "485efd65cd3740c618e7b1be5784fcad181802778de5285b7fa11751d11f1832"
+  version "2.8.0"
+  sha256 "179f9f99fbd98740025176db27cef46d161965fdae2466cc40a8da429dc390ac"
 
   url "https://github.com/andrew-waters/orchard/releases/download/v#{version}/Orchard-#{version}.dmg"
   name "Orchard"
