@@ -4,10 +4,10 @@ cask "signal" do
   separator = on_system_conditional macos: "-mac-#{arch}-", linux: "_"
   url_end = on_system_conditional macos: ".zip", linux: "_#{arch}.AppImage"
 
-  version "8.39.1"
-  sha256 arm:          "bcefa27501e285ed3c0a177889ad6c65b31f7bf38dc1bebeae96b6611b9625ca",
-         intel:        "c65dd732f506016077cefee83cbae455848f962934b89c31ab267a54a8d0ac2a",
-         x86_64_linux: "913bb2558830620ee218e5da780c08e7b11543ab133d1bbf70802ceafbf805af"
+  version "8.39.2"
+  sha256 arm:          "3f439df10982b3f584f6c5c9e2633f29614847994fd5b8dff8a213ca70699e54",
+         intel:        "4c31b9f09919a2f60d66fc50875948aa306ba48221af108ca4dce9a8e220d6ea",
+         x86_64_linux: "99ea460226c0c32257f3bc5bd31c37ea78c3ce06cc23d689be3781be2827b11b"
 
   on_macos do
     depends_on macos: :ventura
