@@ -18,8 +18,8 @@ cask "calibre" do
     end
   end
   on_sonoma :or_newer do
-    version "9.20.0"
-    sha256 "f8537b8c34f9694eecead09343683ba6f0cebee029926d376ea18c510f998faf"
+    version "9.21.0"
+    sha256 "43e5f3991a8800ad390463b479c3162334d1ccb895ae9276fe92d2f2b715c59e"
 
     livecheck do
       url "https://calibre-ebook.com/dist/osx"
