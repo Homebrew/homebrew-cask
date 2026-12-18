@@ -1,6 +1,6 @@
 cask "my-image-garden" do
-  version "3.6.8,06"
-  sha256 "4e31bfce4bf811fee352945149b4bf868e9db09064e52addea0a0fad90f94eb3"
+  version "3.6.8a,07"
+  sha256 "d84d1699069d3d37eadc8fc4038f9c9737de5b21e788b7c0a9d3f1e102017b02"
 
   url "https://gdlp01.c-wss.com/gds/2/0200006062/#{version.csv.second}/mmig-mac-#{version.csv.first.dots_to_underscores}-ea11.dmg"
   name "Canon My Image Garden"
@@ -8,8 +8,8 @@ cask "my-image-garden" do
   homepage "https://support-asia.canon-asia.com/?personal"
 
   livecheck do
-    url "https://pdisp01.c-wss.com/gdl/WWUFORedirectTarget.do?id=MDIwMDAwNjA2MjA2"
-    regex(%r{/([^/]+)/mmig-mac[._-]v?(\d+(?:[._]\d+)+)-ea11\.dmg}i)
+    url "https://pdisp01.c-wss.com/gdl/WWUFORedirectTarget.do?id=MDIwMDAwNjA2MjA3&cmp=ACY&lang=EN"
+    regex(%r{/([^/]+)/mmig-mac[._-]v?(\d+(?:[._]\d+)+[a-z]?)-ea11\.dmg}i)
     strategy :header_match do |headers, regex|
       match = headers["location"]&.match(regex)
       next if match.blank?
@@ -21,7 +21,10 @@ cask "my-image-garden" do
 
   depends_on :macos
 
-  pkg "My Image Garden V#{version.csv.first.no_dots}.pkg"
+  # The pkg name omits the letter suffix of the url version
+  rename "My Image Garden V*.pkg", "My Image Garden.pkg"
+
+  pkg "My Image Garden.pkg"
 
   uninstall quit:    "jp.co.canon.MyImageGarden",
             pkgutil: "jp.co.canon.MyImageGarden"
