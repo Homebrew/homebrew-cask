@@ -1,9 +1,9 @@
 cask "aws-vpn-client" do
   arch arm: "_ARM64"
 
-  version "6.3.3"
-  sha256 arm:   "6a205986dc615bced15f5a868b6bb91afb44047ac211f1ee72a8b78b5910caf1",
-         intel: "a3fc017835501fa503e295ce478ea63c00b9531bdcb37977a93cb9ac3d70eba4"
+  version "6.4.0"
+  sha256 arm:   "7e840e7a40dc26482f40724251421477f1d12c4345f1db3de9afed4d27c55b43",
+         intel: "7f9ca3cbde67d50cee75e1e0a36bf894915a5ffd756c7e8e43e0f2d1f7e010e6"
 
   url "https://d3c4iklh14o4hj.cloudfront.net/OSX#{arch}/#{version}/AWS_VPN_Client#{arch}.pkg"
   name "AWS Client VPN"
