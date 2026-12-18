@@ -1,6 +1,6 @@
 cask "fork@dev" do
-  version "2.72.0"
-  sha256 "bc3e049d63820d290f86404cf4936468b69f122ef94286878b3e9640d47bff37"
+  version "2.73.0"
+  sha256 "90b1df05ef5efc26f005230dc83714c4431249942978a2c2c275fee2a55c8c1b"
 
   url "https://cdn.fork.dev/mac/Fork-#{version}.dmg"
   name "Fork"
