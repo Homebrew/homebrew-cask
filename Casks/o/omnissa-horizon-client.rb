@@ -1,6 +1,6 @@
 cask "omnissa-horizon-client" do
-  version "2609-8.20.0-42259346108,CART27FQ3_MAC_2609"
-  sha256 "056a6deca882aee8665269da75aa300a6d04c5373ee8a1c14c359ea536dd00fd"
+  version "2609-8.20.1-49466562639,CART27FQ3_MAC_2609.1"
+  sha256 "855047d13973319b59f2813d3a614e4358314c99844960e67379f5042a8c9946"
 
   url "https://download3.omnissa.com/software/#{version.csv.second}/Omnissa-Horizon-Client-#{version.csv.first}.dmg"
   name "Omnissa Horizon Client"
