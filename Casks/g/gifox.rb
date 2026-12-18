@@ -1,6 +1,6 @@
 cask "gifox" do
-  version "2.10.0+0,021000.00"
-  sha256 "569da6cd7d344a9e7f2f4ddebbcbcd83a3dc41d86330197d34fa7ade19529346"
+  version "2.11.0+0,021100.00"
+  sha256 "1b7cbb7516f8fe0871f640eba450a5b8b69f6be6375d175d762f2adf4109c2da"
 
   url "https://d1fqctmfkpkkcg.cloudfront.net/gifox/#{version.csv.second}.dmg"
   name "gifox"
