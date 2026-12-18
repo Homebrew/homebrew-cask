@@ -1,9 +1,9 @@
 cask "4k-video-downloader+" do
   arch arm: "arm64", intel: "x64"
 
-  version "26.4.1"
-  sha256 arm:   "743c7fdd25082a5fc57694b2ca96d710fb4e01ab567ba9e00aadd15731619b01",
-         intel: "4189c83e40136b0a81c13643e591492dde584df3b9b7e278dc0ea98a582ce86a"
+  version "26.4.2"
+  sha256 arm:   "a0b85f0716d2c3682d42fcc76611589eeaa9cfc5887fac5f7565dcd4f939fdf4",
+         intel: "00b34d0bff98097bcda0ddb858ceb978ac34f587861c44913f73c4351417a45a"
 
   url "https://dl.4kdownload.com/app/4kvideodownloaderplus_#{version}_#{arch}.dmg"
   name "4K Video Downloader Plus"
