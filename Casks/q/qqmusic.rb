@@ -1,6 +1,6 @@
 cask "qqmusic" do
-  version "11.11.0,01,1-97dc0b7931e0d589c76abba60534e1181cba0fbbc1b9215f2c1a7155f57fad3a-6af1327a"
-  sha256 "f2d68151ff27ba1a19adfc6d9c259f2cbebf80b50854daad5419204fdb3b6e2b"
+  version "11.12.0,01,1-0c58d5cc333cbb8768a0b6329cf28434a3ea19671274a416d1f3e64a8f27d73f-6b24d923"
+  sha256 "c2d4f06307ae87e11de131d4cf123bc7261c074084f941b036d26ef69fe158fb"
 
   url "https://c.y.qq.com/cgi-bin/file_redirect.fcg?bid=dldir&file=ecosfile%2Fmusic_clntupate%2Fmac%2Fother%2FQQMusicMac#{version.csv.first}Build#{version.csv.second}.dmg&sign=#{version.csv.third}"
   name "QQ音乐"
