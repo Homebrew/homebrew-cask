@@ -1,9 +1,9 @@
 cask "spectra-app" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.1.0"
-  sha256 arm:   "4dcafae67812d3f0cd7526f00960def776478c823ec174d2ef49420b8c2611b1",
-         intel: "9c983405dd483c2a6c792dadca5293decf14a1d48c6d958a5fbe1cfd251c7ba9"
+  version "3.1.1"
+  sha256 arm:   "fa4616c5dad756b04c0a7fd20579b85d8586684c863b8baf9a58d376c3b041ff",
+         intel: "ac231a7f71447c17132ee90b8fccb979e75f80175d0968f6e779c5672864f400"
 
   url "https://github.com/kaochenlong/spectra-app/releases/download/v#{version}/Spectra_#{version}_#{arch}.dmg"
   name "Spectra"
