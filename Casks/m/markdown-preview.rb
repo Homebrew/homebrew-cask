@@ -1,6 +1,6 @@
 cask "markdown-preview" do
-  version "0.0.77"
-  sha256 "d5c694ff4b9d802e08c8f489f1d9a2997404efb06f17cecc8d045d8af5a46c59"
+  version "0.0.78"
+  sha256 "76ab90ec5596cc216895c7c2467b93ace196799d152388e5ddd5ec020afab136"
 
   url "https://github.com/pluk-inc/markdown-preview/releases/download/v#{version}/Markdown-Preview.dmg"
   name "Markdown Preview"
