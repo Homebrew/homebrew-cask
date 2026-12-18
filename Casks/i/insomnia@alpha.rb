@@ -1,6 +1,6 @@
 cask "insomnia@alpha" do
-  version "13.5.0"
-  sha256 "bf10dc8e0bd59636938b9122fc957632f74e5a8843b6f511101c9083c3a73337"
+  version "13.6.0-beta.0"
+  sha256 "26a4b6ab945a49b0d1de623f5db3e5da461239e197714eccb7eb4338c0c64844"
 
   url "https://github.com/Kong/insomnia/releases/download/core%40#{version}/Insomnia.Core-#{version}.dmg"
   name "Insomnia"
