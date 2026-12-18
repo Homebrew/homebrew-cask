@@ -1,6 +1,6 @@
 cask "ds4-control" do
-  version "1.9.0"
-  sha256 "b3802349b92fcec86728f31b32d1c827330a23b26000b2dc0084ce55c6829661"
+  version "1.10.0"
+  sha256 "79ad92bd10bc654b7ce4cdcf85c94f136a0cfe53b91a504cc17b78502259a9b6"
 
   url "https://github.com/notatestuser/ds4-control/releases/download/v#{version}/DS4-Control-v#{version}.dmg"
   name "DS4 Control"
