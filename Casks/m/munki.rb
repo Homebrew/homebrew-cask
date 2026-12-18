@@ -1,6 +1,6 @@
 cask "munki" do
-  version "7.4.2.5904"
-  sha256 "1e37e2fc1b7babe687ac4f5833c875e458876bea611d4baf073e3a288e4e1d22"
+  version "7.4.3.5906"
+  sha256 "72d96972c5f2d144b35a43a39d62d22f8094baaaf0a2e4793e8f29f4d102c8ae"
 
   url "https://github.com/munki/munki/releases/download/v#{version.major_minor_patch}/munkitools-#{version}.pkg"
   name "Munki"
