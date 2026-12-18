@@ -1,9 +1,9 @@
 cask "sigil" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2.8.6"
-  sha256 arm:   "3be3be094745dfec892a02ac2f8d90934d4da2dc595ec1a95a8525f9ad27efd6",
-         intel: "ea81d6bcd2c14f319e9e034506b8abd3f8f03e0792620e22271a75318286ca15"
+  version "2.8.7"
+  sha256 arm:   "5e8d9679ad656b3b337324de41b9c5bf7c92aa06e359ad3f449fdbc2b6c44390",
+         intel: "23e07cf8437e23da8540c0b6d0341734371802c1fe5799423baa7d85a9cb2e04"
 
   url "https://github.com/Sigil-Ebook/Sigil/releases/download/#{version}/Sigil.app-#{version}-Mac-#{arch}.txz"
   name "Sigil"
