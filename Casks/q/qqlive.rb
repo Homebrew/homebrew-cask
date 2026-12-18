@@ -1,6 +1,6 @@
 cask "qqlive" do
-  version "2.195.0.55985"
-  sha256 "8f2939ffa38f3a71c7f442649a57739844a57689a749a9887c67bfe17a332254"
+  version "2.196.0.55999"
+  sha256 "8acae05eb748a741331f3f0ebe25f37eaf39b1c10434e798ff9f249251e6bf38"
 
   url "https://dldir1.qq.com/qqtv/mac/TencentVideo#{version}.dmg"
   name "QQLive"
