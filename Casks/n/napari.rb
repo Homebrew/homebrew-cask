@@ -1,9 +1,9 @@
 cask "napari" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.10.0"
-  sha256 arm:   "19c1b532d13d1f6e6ed37a3591b15c8acaa73995d54beb1df4c2055544e1ef99",
-         intel: "221b9443cb74fbd88d95dab7d8001f869add8e0e7b6ffb7d89d306143bf80f27"
+  version "0.10.1"
+  sha256 arm:   "7dd9bab2046e0fbf07dc411f3ecc97286bd20015157fee12b56d77a5bd353227",
+         intel: "49efb5138b6a55a342bbcf3db3818b80daa15149c944188f33558a7c98f77f13"
 
   url "https://github.com/napari/napari/releases/download/v#{version}/napari-#{version}-macOS-#{arch}.pkg"
   name "napari"
