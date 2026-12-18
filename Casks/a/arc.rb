@@ -1,6 +1,6 @@
 cask "arc" do
-  version "1.178.1,93817"
-  sha256 "6ce6afc15c421285c9ab8e253e1b75327a73e331de7b287e8e6ab992e5e886e0"
+  version "1.178.2,93916"
+  sha256 "a170533dc8d01128e5bc89ccdcc8423067b47bc72047b1341ec55c9ac5d0ead8"
 
   url "https://releases.arc.net/release/Arc-#{version.csv.first}-#{version.csv.second}.zip"
   name "Arc"
