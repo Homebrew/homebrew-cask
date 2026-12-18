@@ -1,6 +1,6 @@
 cask "get-iplayer-automator" do
-  version "1.29.10,202611111741"
-  sha256 "107221fa8796a882d1771e4222cc9d679284c8708f38fedf650e18d707e4b957"
+  version "1.29.11,202612172213"
+  sha256 "5c82aa34e3152162395eb095602484978a4202412462c828051565fc4b615387"
 
   url "https://github.com/Ascoware/get-iplayer-automator/releases/download/v#{version.csv.first}/Get.iPlayer.Automator.v#{version.csv.first}.b#{version.csv.second}.zip"
   name "Get iPlayer Automator"
