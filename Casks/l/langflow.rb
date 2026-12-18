@@ -1,9 +1,9 @@
 cask "langflow" do
   arch arm: "aarch64", intel: "universal"
 
-  version "1.13.1,v1.13.1"
-  sha256 arm:   "00e01924c59196eddac8d427e6a1100be3727bad3fb85808c71d405aa8583acd",
-         intel: "852c927f1801ed3abe6ac4527ceb944e020c25803eaf31fe84769236d9c3abac"
+  version "1.14.0,v1.14.0"
+  sha256 arm:   "10de41ac2d4ad15115f3fdb5ea87866c7db30c9f6b5b13a277673d816cedd31d",
+         intel: "255d8c9fff330bb6cbb20524114be4f49a7eacb5106b0293a0eed94e299a9376"
 
   release_tag = version.csv.second || version
   url "https://github.com/langflow-ai/langflow/releases/download/#{release_tag}/Langflow_#{version.csv.first}_#{arch}.dmg"
