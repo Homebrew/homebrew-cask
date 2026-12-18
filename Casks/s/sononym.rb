@@ -1,9 +1,9 @@
 cask "sononym" do
   arch arm: "-arm64"
 
-  version "1.6.17"
-  sha256 arm:   "76337e84ef304595e3a447e33af4c7975ff894f53535fc3fe9de148b116f2630",
-         intel: "c32feef0d5d8fb72ee5082b3df0110d9178c705be36dbbb9ba7efb71e656bb31"
+  version "1.6.18"
+  sha256 arm:   "898c0df23ae97abfc9d2bd715c0391a135ba7834479939f33c5d7795241f73a8",
+         intel: "e37a8df5648c51c1b5cd693b36a2c427f5a3b7dd609716fe4a30c2c1422ba477"
 
   url "https://www.sononym.net/download/Sononym-#{version}#{arch}.dmg"
   name "Sononym"
