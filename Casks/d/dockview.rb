@@ -1,5 +1,5 @@
 cask "dockview" do
-  version "2.6.7"
+  version "2.6.8"
   sha256 :no_check
 
   url "https://macplus-software.com/downloads/DockView%202.zip"
