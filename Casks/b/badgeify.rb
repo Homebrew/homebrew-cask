@@ -1,6 +1,6 @@
 cask "badgeify" do
-  version "1.15.0"
-  sha256 "06ddd3b03a31cad33a0f11fcea3aec9dd3c0c8abce51d64fa67ae6069edf99ad"
+  version "1.15.1"
+  sha256 "f79750921488ba09ab689670c1730f8ef757ebe6f3ad60fe50e581698f1b470f"
 
   url "https://api.badgeify.app/release/download/darwin/universal/#{version}"
   name "Badgeify"
