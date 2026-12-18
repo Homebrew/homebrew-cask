@@ -1,6 +1,6 @@
 cask "juicy" do
-  version "1.6.3,2611212215"
-  sha256 "5b68a6c74e28e81c74e4330eedabedd0c0b4ced235b93efe2e557318549128c6"
+  version "1.6.4,2612182159"
+  sha256 "9c4fc2bad7f9d2694bf2d5e00d96c863a76e535076a954fab2736781756f093c"
 
   url "https://cdn.amore.computer/releases/io.sevendegrees.juicy.direct/#{version.csv.first}-#{version.csv.second}/Juicy.dmg"
   name "Juicy"
