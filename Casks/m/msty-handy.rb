@@ -4,7 +4,7 @@ cask "msty-handy" do
 
   url "https://handy-assets.msty.ai/app/releases/#{version.csv.first}-#{version.csv.second}/MstyHandy-#{version.csv.first}.dmg"
   name "Msty Handy"
-  desc "Offline tools for PDFs, images, audio, video, documents and development"
+  desc "Collection of offline utilities"
   homepage "https://handy.msty.ai/"
 
   livecheck do
