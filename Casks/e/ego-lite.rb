@@ -1,7 +1,7 @@
 cask "ego-lite" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.5.36"
+  version "0.6.5.39"
   sha256 :no_check
 
   url "https://cdn.ego.app/setup/macos/#{arch}/egolite.dmg"
