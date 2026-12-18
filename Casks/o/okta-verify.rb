@@ -1,6 +1,6 @@
 cask "okta-verify" do
-  version "9.75.2,6725-87fbfe5"
-  sha256 "4ad017f9d85d6a498f70ee19aee5bd2ffcc61168886e1af0574470500d13d7e2"
+  version "9.76.1,6826-6d4a372"
+  sha256 "8e8d3be25bb9134c667bfe671332faf98fb68a446091c98d3506c9e3894346d7"
 
   url "https://okta.okta.com/artifacts/OKTA_VERIFY_MACOS/#{version.csv.first}/OktaVerify-#{version.csv.first}-#{version.csv.second}.pkg"
   name "Okta Verify"
