@@ -1,6 +1,6 @@
 cask "p4v" do
-  version "2026.3,3148619"
-  sha256 "f48db2796df5ebba0c1afdaed41b3c927c01ea6e0acd3aff33655c0289ab285e"
+  version "2026.4,3184921"
+  sha256 "13834b6027bcd283ed517cdc2d4bd7d4591da56e86f96ea02d769724168974a9"
 
   url "https://filehost.perforce.com/perforce/r#{version.major[-2..]}.#{version.minor}/bin.macosx12u/P4V.dmg"
   name "Perforce Helix Visual Client"
