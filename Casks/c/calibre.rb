@@ -1,5 +1,5 @@
 cask "calibre" do
-  on_ventura :or_older do
+  on_sonoma :or_older do
     on_big_sur :or_older do
       version "6.29.0"
       sha256 "2f76428ae19617875c5725cd892751a80eb2acdda76e06cd19c2f21a63966998"
@@ -12,14 +12,18 @@ cask "calibre" do
       version "9.6.0"
       sha256 "1e20b1a9859eae7411f4ff4fd7f7c64524ca16339d969aeb828b791673d03d4c"
     end
+    on_sonoma do
+      version "9.20.0"
+      sha256 "f8537b8c34f9694eecead09343683ba6f0cebee029926d376ea18c510f998faf"
+    end
 
     livecheck do
       skip "Legacy version"
     end
   end
-  on_sonoma :or_newer do
-    version "9.20.0"
-    sha256 "f8537b8c34f9694eecead09343683ba6f0cebee029926d376ea18c510f998faf"
+  on_sequoia :or_newer do
+    version "9.21.0"
+    sha256 "43e5f3991a8800ad390463b479c3162334d1ccb895ae9276fe92d2f2b715c59e"
 
     livecheck do
       url "https://calibre-ebook.com/dist/osx"
