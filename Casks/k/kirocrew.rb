@@ -2,11 +2,11 @@ cask "kirocrew" do
   arch arm: "aarch64", intel: "x86_64"
   url_end = on_system_conditional macos: ".dmg", linux: "-#{arch}.AppImage"
 
-  version "0.15.0"
-  sha256 arm:          "08538dab96a06031eb66eabc330d84acbd6292815c7e7e9682e5b35800ee3e24",
-         intel:        "08538dab96a06031eb66eabc330d84acbd6292815c7e7e9682e5b35800ee3e24",
-         arm64_linux:  "7e21d73ca4af637d88a156e8fbc239e86ec5ecc36d8ca5d71c6b14ea5b01ca91",
-         x86_64_linux: "bde17a1fe2393957dce577d801ee3111b56f4320b72a3dc249db7550d960734e"
+  version "0.16.0"
+  sha256 arm:          "a69649ee0986ff386c1d8829a2d0d4df7e469d8b3ab862bbcd60d9493b50c4a5",
+         intel:        "a69649ee0986ff386c1d8829a2d0d4df7e469d8b3ab862bbcd60d9493b50c4a5",
+         arm64_linux:  "223db7308adecc209899d8fbf4ef526a93225d55d452f52d7090d3be3d4143e9",
+         x86_64_linux: "6551948dcfccabff7a63268c99da42867610e835fc86e826ae11b229f670b769"
 
   on_macos do
     depends_on macos: :ventura
