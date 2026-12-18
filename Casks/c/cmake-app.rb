@@ -1,6 +1,6 @@
 cask "cmake-app" do
-  version "4.5.1"
-  sha256 "df917aaebeb035966b957ee6edd30dcecf26e65617cad7f381cc846c8f553718"
+  version "4.5.2"
+  sha256 "5bc054262ed27e3fdc5d62ef94148771aa88ccbe0d9d647b10109d8dab6612b6"
 
   url "https://cmake.org/files/v#{version.major_minor}/cmake-#{version}-macos-universal.dmg"
   name "CMake"
