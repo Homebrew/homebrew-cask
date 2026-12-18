@@ -41,7 +41,9 @@ cask "bitfocus-buttons" do
 
   pkg "bitfocus-buttons-mac-#{arch}-#{version.csv.first}-#{version.csv.second}-stable-#{version.csv.third}.pkg"
 
-  uninstall pkgutil: "io.bitfocus.buttons.pkg"
+  uninstall signal:     [["TERM", "io.bitfocus.buttons"]],
+            on_upgrade: :signal,
+            pkgutil:    "io.bitfocus.buttons.pkg"
 
   zap trash: [
     "~/Library/Application Support/Bitfocus Buttons",
