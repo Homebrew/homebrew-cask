@@ -1,9 +1,9 @@
 cask "voicemod" do
   arch arm: "AppleSilicon", intel: "Intel"
 
-  version "3.17.75"
-  sha256 arm:   "fce4ec030e367b48628c58a1c9c1c5ca90906264490539378e3c05a33143317f",
-         intel: "0e550de813a9bb96259fbdd231a436f85bf17c7779fb9875bbebc78802c0624a"
+  version "3.17.83"
+  sha256 arm:   "7c45382ed56f9bb00bf2f3c0f8797c143fa7c84ac380778028ff6069b9c8688e",
+         intel: "956519435b7b68df0ae18210e599ff69fabb2cbfb7e2a7e916192b5b11a2bb88"
 
   url "https://flagship-versions.voicemod.net/#{version}/Voicemod_#{version}-#{arch}_Update.zip"
   name "Voicemod"
