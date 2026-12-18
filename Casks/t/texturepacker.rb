@@ -1,6 +1,6 @@
 cask "texturepacker" do
-  version "9.0.0"
-  sha256 "5d95979bfed7dbd7ded5fee7899c32e96b4b352429476d14f73c2a81119e150e"
+  version "9.1.0"
+  sha256 "2ad430d187f910e0c5a163a400770a5f0f2027c65f54e86681dcbac8eb7249f4"
 
   url "https://www.codeandweb.com/download/texturepacker/#{version}/TexturePacker-#{version}.dmg"
   name "TexturePacker"
