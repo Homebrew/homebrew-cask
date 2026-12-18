@@ -1,9 +1,9 @@
 cask "lunarbar" do
   arch arm: "-apple-silicon"
 
-  version "1.10.1"
-  sha256 arm:   "20bbb944baaf68e32a77f87cbfca908cfb3a1459d5f1d9bad50566725c42e37b",
-         intel: "ffa5538fb5fd2eb669fad2570909751fcaeb8f717a45ec261ec06332ee4b35e3"
+  version "1.10.2"
+  sha256 arm:   "e9ad30f6725d89eea54a55003894c5d1233b94beb9306d4c5269d62ad07b3b2d",
+         intel: "5b5016ef086ea4b2860376a3f1f1ee0f2296d86f353df9c79446f21317ff7d46"
 
   url "https://github.com/LunarBar-app/LunarBar/releases/download/v#{version}/LunarBar-#{version}#{arch}.dmg"
   name "LunarBar"
