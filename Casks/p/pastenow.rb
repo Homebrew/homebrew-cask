@@ -1,6 +1,6 @@
 cask "pastenow" do
-  version "2.45,931"
-  sha256 "ccb14e20fc2b0f1a23e88aa9b5e76a49e9c53e5851234b2d067ca58f996907b5"
+  version "2.46,937"
+  sha256 "dfa289c6fed718ece526ab5e23abf71da40d771dace2200e83f3974b28ab3f82"
 
   url "https://pastenow.app/api/release_manager/downloads/app.pastenow.PasteNow/#{version.csv.second}.zip"
   name "PasteNow"
