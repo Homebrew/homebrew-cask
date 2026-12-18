@@ -1,6 +1,6 @@
 cask "stablebar" do
-  version "0.22.0"
-  sha256 "cd65c7fb2b0b11f94f23f32a979ba8d1643483186819adad9a819d04e1ab355c"
+  version "0.23.0"
+  sha256 "784004553c089069cc35150a14571317ffc2b62527ada5cac2e9ee3e7597d1a4"
 
   url "https://github.com/stablebox/StableBar/releases/download/v#{version}/StableBar.dmg"
   name "StableBar"
