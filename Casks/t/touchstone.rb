@@ -4,7 +4,7 @@ cask "touchstone" do
 
   url "https://dl.tychobrown.dev/touchstone/Touchstone-#{version}.dmg"
   name "Touchstone"
-  desc "Archive the macOS unified log and report findings with evidence"
+  desc "Archive the unified log and report findings with evidence"
   homepage "https://tychobrown.dev/products/touchstone/"
 
   livecheck do
