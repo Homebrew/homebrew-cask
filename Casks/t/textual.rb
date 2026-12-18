@@ -8,8 +8,8 @@ cask "textual" do
     end
   end
   on_monterey :or_newer do
-    version "7.2.10"
-    sha256 "46f190b2b597271012b8c3560e812c786fce46f00fc8895b0b1e70205233ed4c"
+    version "7.2.11"
+    sha256 "081dca3ddc9ddf55368294f191494167cd2ff1657f60b8ae2b29b46f96255345"
 
     livecheck do
       url "https://www.textualapp.com/docs/legacy/guides/direct-download-links"
