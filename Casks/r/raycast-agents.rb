@@ -4,7 +4,7 @@ cask "raycast-agents" do
 
   url "https://agents-r2.raycast-releases.com/RaycastAgents_#{version.csv.first}_#{version.csv.second}_arm64.dmg"
   name "Raycast Agents"
-  desc "Code and get work done with AI agents"
+  desc "Client for AI coding agents"
   homepage "https://www.raycast.com/agents"
 
   livecheck do
