@@ -1,6 +1,6 @@
 cask "moneymanager" do
-  version "1.9.3"
-  sha256 "626db287d212f81ad5890e3d2451c793cb943300e271d4f4e164527c2fc9479b"
+  version "1.9.4"
+  sha256 "3499b3b77dce4570131d5c407e29d9f61f2a2b9ad457f09c9edc9189eb0068f4"
 
   url "https://download.realbyteapps.com/MoneyManager-#{version}-universal.dmg"
   name "MoneyManager"
