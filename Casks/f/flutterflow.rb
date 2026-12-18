@@ -1,6 +1,6 @@
 cask "flutterflow" do
-  version "7.2.72"
-  sha256 "f8cb01da872e653f446fd58dac7051afb1894559c0777b4aa41ac86f3b2e1d97"
+  version "7.2.73"
+  sha256 "006b416c3e3f7061dc09297dbc88e807492682d63415c78e0264f368331575e3"
 
   url "https://storage.googleapis.com/flutterflow-downloads/macos/flutterflow-#{version}-macos.zip"
   name "FlutterFlow"
