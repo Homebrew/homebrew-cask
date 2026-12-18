@@ -21,7 +21,10 @@ cask "deepchat" do
   app "DeepChat.app"
   binary "#{appdir}/DeepChat.app/Contents/MacOS/DeepChat", target: "deepchat"
 
+  uninstall quit: "com.wefonk.deepchat"
+
   zap trash: [
+    "~/.deepchat",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.wefonk.deepchat.sfl*",
     "~/Library/Application Support/DeepChat",
     "~/Library/Logs/DeepChat",
