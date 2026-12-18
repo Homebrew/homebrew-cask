@@ -1,6 +1,6 @@
 cask "app-cleaner" do
-  version "10.0.4,2442"
-  sha256 "aa7184e4b25bc02402da816a7deace2b76aa6c19e1501dee798b3ce2482df4e7"
+  version "10.0.5,2460"
+  sha256 "947880856b59c09485bcad4451d7ee5b431b0e5bc0a92712921971a5788492ca"
 
   url "https://download.nektony.com/download/app-cleaner-uninstaller/app-cleaner-uninstaller.dmg?build=#{version.csv.second}"
   name "Nektony App Cleaner & Uninstaller"
