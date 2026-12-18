@@ -1,6 +1,6 @@
 cask "discord@canary" do
-  version "0.0.1674"
-  sha256 "e543a8cde8e945f72efaadd06d19385a667d6202d21d70bf90a7b4bc0c6dfeb2"
+  version "0.0.1675"
+  sha256 "7cb497e1176dc13db89c3a035666fc49fc777ff11932c6a9fdb2d656687ac395"
 
   url "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/#{version}/DiscordCanary.dmg"
   name "Discord Canary"
