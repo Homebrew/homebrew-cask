@@ -3,11 +3,11 @@ cask "dusklight" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "2.0.3"
-  sha256 arm:          "b3e6aae6c7fc6a4f863b45b64e3bdcf12e5d88213f82bc5a08e215c39e4682f2",
-         intel:        "ab54f38637e3a0a4b50192b5ba26d9052a66426e38ebaaf583d3eff4ac12aa01",
-         arm64_linux:  "7f7d72054847277afccdddb93f7cca4e3b730768da64e30a4cdd6774c23bdbf9",
-         x86_64_linux: "87ec251963c984ad2b3ac075281431d2221db2297dc19f2ab5daad92e969fc06"
+  version "2.0.4"
+  sha256 arm:          "ce9c1115360dd233292b71fed156aea7b0f561c61e75be975db22fc39f2c2f0d",
+         intel:        "97e3cd94a437d873ba919f1974ecfbe4e301c50f8a4a28162cb0b554611b7776",
+         arm64_linux:  "67bda4c9705b8855625f48ae3e1443282113344bb60107f5ade36aaa2d18a67d",
+         x86_64_linux: "63f677eb2514ac7763aca1d52618a7e991d939181f55781c7d433dd955d06cfd"
 
   on_macos do
     depends_on macos: :monterey
