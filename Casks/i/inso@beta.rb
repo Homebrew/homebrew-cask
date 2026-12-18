@@ -1,6 +1,6 @@
 cask "inso@beta" do
-  version "13.5.0"
-  sha256 "01c2945eb535293db55240f1ede0ba83e6311863c514857ee5824df759ce3755"
+  version "13.6.0-beta.0"
+  sha256 "27849b944be82782f076d4cf95bb137d6e6e27b901d52436a205dbd35e9346a6"
 
   url "https://github.com/Kong/insomnia/releases/download/core%40#{version}/inso-macos-#{version}.zip"
   name "inso"
