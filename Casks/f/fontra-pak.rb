@@ -1,6 +1,6 @@
 cask "fontra-pak" do
-  version "2026.10.2"
-  sha256 "8e259c57cf19393d7867a00a921576678968bfbfd3b1dabfc7f026a88315c42f"
+  version "2026.12.0"
+  sha256 "ffe6800424513e7898e26d8dfcf5486591dacefeb170ef74ea96ada3ebe69b41"
 
   url "https://github.com/fontra/fontra-pak/releases/download/#{version}/FontraPak-macOS.dmg"
   name "Fontra Pak"
