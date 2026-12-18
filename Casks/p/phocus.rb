@@ -1,9 +1,9 @@
 cask "phocus" do
-  version "4.3"
-  sha256 "1cf8286cd35a97dd08aa0d0d8f383bb1b6ab49b47e40ac9f5dd37df981bd4bf2"
+  version "4.3.1"
+  sha256 "91bc4d8e1561246c515516c9e6afef23f85543bcdc4f862847cc03a7b53fe1f8"
 
   release_version = version.csv.second || version.csv.first
-  url "https://cdn.hasselblad.com/software/Phocus_for_Mac/#{version.csv.first}/Phocus_#{release_version}.dmg"
+  url "https://cdn.hasselblad.com/software/Phocus_for_Mac/#{version.csv.first}/Phocus-#{release_version}.dmg"
   name "Hasselblad Phocus"
   desc "RAW file image processing software for Hasselblad cameras"
   homepage "https://www.hasselblad.com/phocus/"
