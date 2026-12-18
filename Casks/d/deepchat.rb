@@ -1,9 +1,9 @@
 cask "deepchat" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.5"
-  sha256 arm:   "98562add1115e3aa8c20ab00399248272eda1ff2aa422eb3acb0142706c4e955",
-         intel: "94965bb1f69b517855caba34806e026a722e26c655ae4dc1aa7f371c3d65cea9"
+  version "1.2.0"
+  sha256 arm:   "745b67da8ae91b2e80c6147b53750aa5b5c659b296e3c233bfeeb0bf5f8ddf75",
+         intel: "be0bb0cfc49841e3f5ff401e524d6309331d60d3fbdf64d000bdc4101e7330b9"
 
   url "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v#{version}/DeepChat-#{version}-mac-#{arch}.dmg"
   name "DeepChat"
@@ -21,7 +21,10 @@ cask "deepchat" do
   app "DeepChat.app"
   binary "#{appdir}/DeepChat.app/Contents/MacOS/DeepChat", target: "deepchat"
 
+  uninstall quit: "com.wefonk.deepchat"
+
   zap trash: [
+    "~/.deepchat",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.wefonk.deepchat.sfl*",
     "~/Library/Application Support/DeepChat",
     "~/Library/Logs/DeepChat",
