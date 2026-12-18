@@ -1,9 +1,9 @@
 cask "cmdr" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.64.0"
-  sha256 arm:   "885742ff88b262c74939e4d08383af26651bd86c9b538f42b0fe88e06881ed5a",
-         intel: "01c2e004aa5d492de0cfbbf5fe634a05fab7c8edf99e6ebe81417c055cf78493"
+  version "0.65.0"
+  sha256 arm:   "f58711b05f8e536c284125ffedf53a86a034e3eb52365a219edec43311a49ac0",
+         intel: "a61767ed9033431f0b3d5a5469436962a26abcea53a3062249ef0d7581b0e151"
 
   url "https://license.getcmdr.com/download/#{version}/#{arch}"
   name "Cmdr"
