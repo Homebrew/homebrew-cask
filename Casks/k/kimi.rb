@@ -1,6 +1,6 @@
 cask "kimi" do
-  version "3.2.33"
-  sha256 "76a592a36cb1d2b8d14fd9a2abe1f808bbd8a0ebfd9f10d5cd6c2ae37e972d07"
+  version "3.2.34"
+  sha256 "f52f22c4223de393fdccfae30f539658f74fcdc9f42608e92f0815aa9fe0f461"
 
   url "https://kimi-img.moonshot.cn/app/download/mac/kimi_#{version}.dmg"
   name "kimi"
