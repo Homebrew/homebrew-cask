@@ -1,7 +1,7 @@
 cask "textgrabber2" do
   # NOTE: "2" is not a version number, but an intrinsic part of the product name
-  version "1.12.0"
-  sha256 "3294d464cda1652be11c1cbd960cd8aaafc447e3c1561549051aaf6243e19157"
+  version "1.12.1"
+  sha256 "fe068709014271e9d4c577c5d1cbac8669f75bb1c1eb4c1acb0d894eca23855e"
 
   url "https://github.com/TextGrabber2-app/TextGrabber2/releases/download/v#{version}/TextGrabber2-#{version}.dmg"
   name "TextGrabber2"
