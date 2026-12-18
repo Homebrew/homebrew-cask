@@ -33,6 +33,7 @@ cask "msty-handy" do
     "~/Library/Group Containers/S6CF5A8MX9.ai.msty.handy",
     "~/Library/HTTPStorages/ai.msty.handy",
     "~/Library/Preferences/ai.msty.handy.plist",
+    "~/Library/Saved Application State/ai.msty.handy.savedState",
     "~/Library/WebKit/ai.msty.handy",
   ]
 end
