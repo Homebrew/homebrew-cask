@@ -1,6 +1,6 @@
 cask "modrinth" do
-  version "0.24.2"
-  sha256 "8b1f1456e49a903c2c997e28915a3a1e9f3f3d0035f41baef77cdee131e516d5"
+  version "0.25.0"
+  sha256 "cfe34e4f0fb30bb67afd6520d2925d7fd074b0c48be6ee84e7be9100c60bed6c"
 
   url "https://launcher-files.modrinth.com/versions/#{version}/macos/Modrinth%20App_#{version}_universal.dmg"
   name "Modrinth App"
