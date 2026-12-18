@@ -1,9 +1,9 @@
 cask "nvidia-pair" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.1"
-  sha256 arm:   "f8144bbf777c918e066967a4496d2a0871489d9b01a2a2749e80e80c7e45a6bf",
-         intel: "8c095b4d6f1388a9fc5abde38308a15eb3f3a899ac0fcf68392c719570491925"
+  version "1.2.0"
+  sha256 arm:   "25d879ab579a3acd7cd34cbd6e63b567a5f3a4710c9ea0eaedb695cb5a759b61",
+         intel: "9d0f7753a531708cdd7dbe3ef6a544477344a384c03d479ab23ba1ff7dea9423"
 
   url "https://github.com/NVIDIA/Personal-AI-Router/releases/download/v#{version}/NVPAIR-Setup-#{version}-#{arch}.dmg"
   name "NVIDIA Personal AI Router"
