@@ -1,6 +1,6 @@
 cask "flrig" do
-  version "2.0.12"
-  sha256 "0ec96340ffb656058aefadfc54a39bcf0a2712a1768000b9db85175b9a811ff2"
+  version "2.0.13"
+  sha256 "2ea6a81488dce4c9a645b2e11c42ef8087ff288820a690b53f474bfe376e1336"
 
   url "https://downloads.sourceforge.net/fldigi/fldigi/flrig-#{version}.dmg"
   name "flrig"
