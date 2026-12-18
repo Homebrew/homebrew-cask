@@ -1,9 +1,9 @@
 cask "routine" do
   arch arm: "-arm64"
 
-  version "3.1.0"
-  sha256 arm:   "14a09bd32c396b9edd7594d55edd05b0233a31c63710149e7281abee29ef5787",
-         intel: "b2d6b0097505b95c71043a716fd8ce7fb56eafff18b59d2ac7d513ad2e9d5d09"
+  version "3.2.0"
+  sha256 arm:   "6b83b7a255e6255a02b2b86fd862ba2ceceb00da3a5357a72a391a10226e60f4",
+         intel: "aaaa58bbc574ca2aa11afe75c3e4d986acc2bb263ec0e5b1faa39059d9e0675c"
 
   url "https://releases.routine.co/routine/osx#{arch}/Routine-#{version}.zip"
   name "Routine"
