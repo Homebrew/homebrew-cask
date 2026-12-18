@@ -1,9 +1,9 @@
 cask "figma" do
   arch arm: "mac-arm", intel: "mac"
 
-  version "126.12.8"
-  sha256 arm:   "509a12ff25844f51e0ba11b5bc2fb109b3ba9bced110f8b346f546ae26f9a25a",
-         intel: "d5a292a1b80d3d9d88326a1e41470977236b409d891f28af4f22302073e119b4"
+  version "126.13.7"
+  sha256 arm:   "1a79d5ba9ee81b4a5c0be6c0df990804f6b73a93e338b9eb305d55b357fb4f44",
+         intel: "fea9c75607ec90b7d1215fe791033e240195ce27ff53ea392c6945a9ffc2ff62"
 
   url "https://desktop.figma.com/#{arch}/Figma-#{version}.zip"
   name "Figma"
@@ -18,7 +18,7 @@ cask "figma" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Figma.app"
 
