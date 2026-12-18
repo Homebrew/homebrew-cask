@@ -1,6 +1,6 @@
 cask "memory-cleaner" do
-  version "5.5.5,280"
-  sha256 "315abffee4aed44c6d901052dab1c823360d68f396e2a348929a1f8ea96db968"
+  version "5.5.6,285"
+  sha256 "90fc441d11083bb3160ac22f7e6fb82627b11f8a1243b0bbdf04a07365100b69"
 
   url "https://download.nektony.com/download/memory-cleaner/dmg/memory-cleaner.dmg?build=#{version.csv.second}"
   name "Memory Cleaner"
