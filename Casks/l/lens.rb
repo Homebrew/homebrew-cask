@@ -1,9 +1,9 @@
 cask "lens" do
   arch arm: "-arm64"
 
-  version "2026.11.261430"
-  sha256 arm:   "a7074c8338e977bc4bd08c5196845e143f0fbf2c507723602d5016439607ed5d",
-         intel: "61ad4c6ef191b5794252c3ee1a248d4867859482ccca51be4a2746541d772875"
+  version "2026.12.180832"
+  sha256 arm:   "153e9cb74bb2d4b9850292b793945ad714d9cb9d711e518c7cc6b07c6d10a6d9",
+         intel: "ebc98610ba49cfd477aec90da41debc2ca1c3082610ff845ef2ed640100b875c"
 
   url "https://api.k8slens.dev/binaries/Lens-#{version}-latest#{arch}.dmg"
   name "Lens"
