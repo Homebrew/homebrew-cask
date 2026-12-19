@@ -1,9 +1,9 @@
 cask "anypointstudio" do
   arch arm: "Arm", intel: "64"
 
-  version "7.29.2"
-  sha256 arm:   "fc098b285b904f3ca2a1f4d6cb72de57c030dc80a2a45fa76b30b5a04edb7f68",
-         intel: "d934cf87e02d1ee34f060d81bb8fb58dda97d3ecfc5b72b573cfe7b48ad663b4"
+  version "7.29.3"
+  sha256 arm:   "cf14d74bb38f8fe8ca35b3967c5f7085c421c6171f709dda6ae1fe794a3bb456",
+         intel: "18398e5bda9ed075e107332acd893357adcd03bec8885b3481dc0dff218ba2b0"
 
   url "https://www.mulesoft.com/downloads/studio/latest/AnypointStudio-#{version}-macos#{arch}.zip",
       referer: "https://www.mulesoft.com/api/products"
