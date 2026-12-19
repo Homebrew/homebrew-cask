@@ -30,9 +30,11 @@ cask "gifox" do
             quit:      "com.gifox.gifox#{version.major}"
 
   zap trash: [
+    "~/Library/Application Support/com.gifox.gifox#{version.major}",
     "~/Library/Application Support/Gifox #{version.major}",
     "~/Library/Caches/com.gifox.gifox#{version.major}",
     "~/Library/Cookies/com.gifox.gifox#{version.major}.binarycookies",
+    "~/Library/HTTPStorages/com.gifox.gifox#{version.major}*",
     "~/Library/Preferences/com.gifox.gifox#{version.major}.plist",
   ]
 end
