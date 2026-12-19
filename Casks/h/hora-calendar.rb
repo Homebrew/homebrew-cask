@@ -1,6 +1,6 @@
 cask "hora-calendar" do
-  version "3.1.3,707"
-  sha256 "0473d19196df92005aee724344ab4d5628f7a7dbc5a1201abc1ec34edef0848e"
+  version "3.1.4,711"
+  sha256 "80147b9fcd8e0942fce4810a83af909354efb11421911869a68e9d4be54c5a1b"
 
   url "https://downloads.horacal.app/direct/stable/releases/#{version.csv.first}/#{version.csv.second}/hora-calendar-#{version.csv.first}-#{version.csv.second}.zip"
   name "hora Calendar"
