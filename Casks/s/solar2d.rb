@@ -1,6 +1,6 @@
 cask "solar2d" do
-  version "2026.3739"
-  sha256 "78a545b282a19b7380e1a08dba2c72632bd99c4616d4335aaad3d55c149ae90a"
+  version "2026.3740"
+  sha256 "999a7360214a27eaca5a6c5addf35ac146fc2e6883082ba0efedf42d12ed95f6"
 
   url "https://github.com/coronalabs/corona/releases/download/#{version.minor}/Solar2D-macOS-#{version}.dmg"
   name "Solar2D"
