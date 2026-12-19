@@ -1,9 +1,9 @@
 cask "valkey-admin" do
   arch arm: "-arm64"
 
-  version "1.4.0"
-  sha256 arm:   "ab3cd6cf5857fd141b223666c3417b5d4d493b716b472e2987324b2ddad2775d",
-         intel: "b22670ca6430097453d674f2ce68154a641a23ef64e907b0196e6db7e6a4fe76"
+  version "1.5.0"
+  sha256 arm:   "3c0838c767c472b88808c2d77aa965d8e80e3cd168ac73d082dc11578959ec3c",
+         intel: "a7524742b3aea6bcfc6d586a8d84dacb8350b0fbf730108a9b1af5f4121fbeef"
 
   url "https://github.com/valkey-io/valkey-admin/releases/download/v#{version}/Valkey.Admin-#{version}#{arch}.dmg"
   name "Valkey Admin"
