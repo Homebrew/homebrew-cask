@@ -1,6 +1,6 @@
 cask "font-chiron-sung-hk" do
-  version "1.024"
-  sha256 "813baab1695c34738eaa789d7b4c287fdb6a966878bc9268eda58c810451ed49"
+  version "1.025"
+  sha256 "4dcbf533ee36ef4205a6afc783b12e2276b66b7a961ab228dc2683e27ba345a0"
 
   url "https://github.com/chiron-fonts/chiron-sung-hk/archive/refs/tags/v#{version}.tar.gz"
   name "Chiron Sung HK"
