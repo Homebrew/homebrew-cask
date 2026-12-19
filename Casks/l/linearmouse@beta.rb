@@ -1,6 +1,6 @@
 cask "linearmouse@beta" do
-  version "0.14.0-beta.1"
-  sha256 "81987fd71d25f098226ab3673dcb3e390a992fed1065087ca12eef7ed85a6a2d"
+  version "0.14.0-beta.2"
+  sha256 "ed8d1aa2a9cb7d4714be97ca8c13839f425f982e0ccebc42902ddecca584906d"
 
   url "https://dl.linearmouse.org/v#{version}/LinearMouse.dmg"
   name "LinearMouse"
