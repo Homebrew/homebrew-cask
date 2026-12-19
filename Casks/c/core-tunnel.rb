@@ -1,6 +1,6 @@
 cask "core-tunnel" do
-  version "5.2.2,5011"
-  sha256 "9dc0f8e01ac24ded846b6ed23c6d35d4ea12f2d0cf2f9dbb83d0f81470c900a7"
+  version "5.2.3,5020"
+  sha256 "26934a3fd600355bfd06c7b378b0ae02c2d9f47fca6e8732ba90354c18e15299"
 
   url "https://codinn.com/update/tunnel/Core%20Tunnel-#{version.csv.first}%20(#{version.csv.second}).zip"
   name "Core Tunnel"
