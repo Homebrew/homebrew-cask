@@ -1,6 +1,6 @@
 cask "geph" do
-  version "5.9.4"
-  sha256 "7322cfaa4bf2216df652bb132638e00e07d5134dc18b569c479beed74094332e"
+  version "5.9.5"
+  sha256 "002e0bf112d505a03c3d6ccb1d049fe4c59526f47d7760d648b5b4c7b5db66c9"
 
   url "https://dl.geph.io/geph-releases/macos-stable/#{version}/geph-macos.pkg"
   name "Geph"
