@@ -1,9 +1,9 @@
 cask "lap" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.4.1"
-  sha256 arm:   "5cc7b9563f130540bb678534d299356ab08e8f7743b92ed6abd72d4bd1abeb7c",
-         intel: "f32866482ce1f6a6620caf8c7f6e9472929dac0cd7aa380e3d54df1a53790c79"
+  version "0.4.2"
+  sha256 arm:   "3f79c25a6f3d747014af0ed18b38235eec7408ad9fe6900d87bfdeeecbabeeaf",
+         intel: "27818ced1488c44a570567d99282a9721c6a0494d9d65785a7d94575084218d5"
 
   url "https://github.com/julyx10/lap/releases/download/v#{version}/Lap_#{version}_#{arch}.dmg"
   name "Lap"
