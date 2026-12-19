@@ -1,6 +1,6 @@
 cask "charles" do
-  version "5.2.3"
-  sha256 "c6f08d40d39fc865b0d4e4989f89c428f43ba25b0e5404c7943bd981317ff0d2"
+  version "5.2.4"
+  sha256 "e8a6a54b60fdd9fd8b60adae8007487edd98bcdb51c90e97d07694ff84a29e8d"
 
   url "https://www.charlesproxy.com/assets/release/#{version}/charles-proxy-#{version}.dmg"
   name "Charles"
