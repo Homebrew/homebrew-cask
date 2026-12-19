@@ -2,10 +2,10 @@ cask "claude-devtools" do
   arch arm: "-arm64", intel: "-x64"
   url_end = on_system_conditional macos: "#{arch}.dmg", linux: "-x86_64.AppImage"
 
-  version "0.5.0"
-  sha256 arm:          "f37ec018a4052aa7b73e8ece741cf864bd2ee20c0e25b911211616f672bef441",
-         intel:        "886f7159620f14f3451bfbdb0fc2e473bfc2d0dcf415d597f5a715f6856dd7f1",
-         x86_64_linux: "9f91a8aa42a836b88c2cdab58f040154bb1af9eb1f1be04080ba511a23ac0efc"
+  version "0.6.0"
+  sha256 arm:          "87e070183a7bee4adbcef2385f78a5e4656046675b5d982df6f9972b7888b4aa",
+         intel:        "49fe9c8e9351efc44f674030ef9cdf65b7efc344d61a0447935820d602cd9a3a",
+         x86_64_linux: "75f60dac3f638e27e02a68b2c08fc2bb2279bcf7cbe0987005ac8534deec9baa"
 
   on_macos do
     depends_on macos: :monterey
