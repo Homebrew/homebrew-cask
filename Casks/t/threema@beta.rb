@@ -2,8 +2,8 @@ cask "threema@beta" do
   arch arm: "arm64", intel: "x64"
 
   version "2.0-beta68"
-  sha256 arm:   "4069f3b5e1f667e8f96a0b254323929ad037be931a22d0c0f0b5e9e50d5d39b4",
-         intel: "ec1592f3f113051a7a2376d9e58aedb78c3933a0b9593214dbaad2e3ac0fd781"
+  sha256 arm:   "d1e72214d098e45844099b96386528b4dcf793c11aaa1a09ff13041d9ba9b5a5",
+         intel: "bfb730262b646d79595ec3c8bebb4633b4f9b6c36a71490f5591b177955cd4e1"
 
   url "https://releases.threema.ch/desktop/#{version}/threema-desktop-v#{version}-macos-#{arch}.dmg"
   name "Threema"
