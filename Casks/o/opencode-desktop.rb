@@ -19,10 +19,15 @@ cask "opencode-desktop" do
 
     zap trash: [
       "~/Library/Application Support/ai.opencode.desktop",
+      "~/Library/Application Support/co.anomaly.opencode",
       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/ai.opencode.desktop.sfl*",
+      "~/Library/Application Support/rune-opencode.stable",
       "~/Library/Caches/ai.opencode.desktop",
+      "~/Library/Caches/co.anomaly.opencode",
+      "~/Library/Caches/rune-opencode.stable",
       "~/Library/HTTPStorages/ai.opencode.desktop",
       "~/Library/Logs/ai.opencode.desktop",
+      "~/Library/Logs/opencode-rune.stable",
       "~/Library/Preferences/ai.opencode.desktop.plist",
       "~/Library/Saved Application State/ai.opencode.desktop.savedState",
       "~/Library/WebKit/ai.opencode.desktop",
