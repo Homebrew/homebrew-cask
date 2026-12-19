@@ -1,9 +1,9 @@
 cask "gearboy" do
   arch arm: "arm64", intel: "intel"
 
-  version "3.8.23"
-  sha256 arm:   "1a06b499a70c5e2a7da59b05c9ee470de1721aca21c5bc09397ce98d3d9c1955",
-         intel: "fe12fc0582ea1b8c32d9d3a95c3964ac5b255e6cfbe990e83e78308dd7dc7fa1"
+  version "3.8.24"
+  sha256 arm:   "10324eb27ddaeb98b17c6e0982abc9dd47c5fd3c40ffe9488a989c0289d05108",
+         intel: "e7559a2dc2f9037745a163d2e38376433d50ae8fd2e31741b0be96551a9509cf"
 
   url "https://github.com/drhelius/Gearboy/releases/download/#{version}/Gearboy-#{version}-desktop-macos-#{arch}.zip"
   name "Gearboy"
