@@ -11,6 +11,7 @@ cask "defguard-client" do
   homepage "https://github.com/defguard/client"
 
   deprecate! date: "2025-12-16", because: :moved_to_mas
+  disable! date: "2026-12-19", because: :moved_to_mas
 
   depends_on :macos
 
