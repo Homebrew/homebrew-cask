@@ -1,6 +1,6 @@
 cask "dcp-o-matic" do
-  version "2.19.3"
-  sha256 "06a5b559da69ecceffacfa67cff5491532d37395c683a148926a9233f8c09e0f"
+  version "2.19.4"
+  sha256 "07f10dd60e3c80cf6de602b8d8c1026175f98998a15ce63369251df9e2c520ce"
 
   url "https://download.dcpomatic.com/dl.php?id=osx-10.10-main&version=#{version}"
   name "DCP-o-matic"
