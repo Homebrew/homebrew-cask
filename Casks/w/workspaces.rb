@@ -1,6 +1,6 @@
 cask "workspaces" do
-  version "2.3"
-  sha256 "eff13cfff0c139eeb7c457297c07a16a65253ad56f9c88a592d228fcae8e6336"
+  version "2.3.1"
+  sha256 "f479d12775836d749e1fc5a38e019bff8019362940a0d322c346383e3fc519ed"
 
   url "https://www.apptorium.com/public/products/workspaces/releases/Workspaces-#{version}.zip"
   name "Workspaces"
