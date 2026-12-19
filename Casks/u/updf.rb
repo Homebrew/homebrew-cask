@@ -1,5 +1,5 @@
 cask "updf" do
-  version "3.0.1"
+  version "3.1.0"
   sha256 :no_check
 
   url "https://download.updf.com/updf/basic/mac/apple/updf-mac-full.dmg"
