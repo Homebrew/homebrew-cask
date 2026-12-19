@@ -1,6 +1,6 @@
 cask "obelisk" do
-  version "0.6.5"
-  sha256 "6328ed4fde614dd210c5ee7c1caee09730f26cba72c7a14c9d75cf19d502993c"
+  version "0.7.0"
+  sha256 "210c8670e163488cb55b9c9c320dfea0030fd4da440a3c98b7ec978e79e7624a"
 
   url "https://github.com/Zagrios/Obelisk/releases/download/v#{version}/Obelisk-#{version}-arm64.dmg"
   name "Obelisk"
