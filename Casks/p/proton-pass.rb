@@ -1,6 +1,6 @@
 cask "proton-pass" do
-  version "1.45.0"
-  sha256 "c51c3eade4be5f0f5dbd7cf3ba70fadff711a8cb4a617246a278bf91bd8e01ef"
+  version "1.46.0"
+  sha256 "dd2b7bcc62eb508a8e8c3087dbfe5467c00f85f9126392a22ec1d9bd57734a45"
 
   url "https://proton.me/download/pass/macos/ProtonPass_#{version}.dmg"
   name "Proton Pass"
@@ -22,6 +22,8 @@ cask "proton-pass" do
   depends_on macos: :ventura
 
   app "Proton Pass.app"
+
+  uninstall launchctl: "me.proton.pass.electron.xpcservice"
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/me.proton.pass.electron.sfl*",
