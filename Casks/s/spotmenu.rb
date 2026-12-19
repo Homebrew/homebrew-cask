@@ -22,8 +22,11 @@ cask "spotmenu" do
 
   zap trash: [
     "~/Library/Application Scripts/com.github.kmikiy.SpotMenu",
+    "~/Library/Application Scripts/YSNGHPR4V3.com.github.kmikiy.SpotMenu",
     "~/Library/Application Support/com.github.kmikiy.SpotMenu",
+    "~/Library/Containers/com.github.kmikiy.SpotMenu",
     "~/Library/Group Containers/com.github.kmikiy.SpotMenu",
+    "~/Library/Group Containers/YSNGHPR4V3.com.github.kmikiy.SpotMenu",
     "~/Library/Preferences/com.github.kmikiy.SpotMenu.plist",
   ]
 end
