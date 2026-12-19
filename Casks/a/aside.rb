@@ -1,9 +1,9 @@
 cask "aside" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.2650.118"
-  sha256 arm:   "31aed1f4fe1aa2419707f37f8354c5c3d284f53b19fbb392a02bac0a8e463d8f",
-         intel: "2eaafddbd39b17eef1351abe76dbba5605302d8ede965c6fc6930ebd5a5cacd1"
+  version "2.0.2651.161"
+  sha256 arm:   "231f0d924ec6e662aa480800d99209636d757643a6f2534685f19a66b317d9b3",
+         intel: "8fa271fcfb95136df42917eedf872672f05caad45ee057f19c762b0a278c9c8a"
 
   url "https://releases.aside.com/dev-updater/Aside-#{version}-#{arch}.dmg"
   name "Aside"
