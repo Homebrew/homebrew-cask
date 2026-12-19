@@ -1,8 +1,8 @@
 cask "dockfix" do
-  version "5.6.0"
+  version "5.6.1"
   sha256 :no_check
 
-  url "https://www.dockfix.app/downloads/DockFix.dmg"
+  url "https://api.dockfix.app/downloads/DockFix.dmg"
   name "DockFix"
   desc "Dock replacement"
   homepage "https://www.dockfix.app/"
