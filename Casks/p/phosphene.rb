@@ -1,6 +1,6 @@
 cask "phosphene" do
-  version "1.13.0"
-  sha256 "aaf8200b52e006bb63d028a5f67c2a508aa529b90ef869e1de6ba5c8ae82fa63"
+  version "1.13.1"
+  sha256 "9ba633881eb48b0c8de0bfb4b6a12cb42c5e456869ab4df4cf61947c13c7d79c"
 
   url "https://github.com/kageroumado/phosphene/releases/download/v#{version}/Phosphene-#{version}.dmg"
   name "Phosphene"
