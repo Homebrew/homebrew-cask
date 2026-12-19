@@ -1,6 +1,6 @@
 cask "lg-onscreen-control" do
-  version "7.30,clVHLZBprha2LMY4GyIBsQ"
-  sha256 "bb174c4158876f4c8a0c5393bb69aa20cd14817afd86278926299ff57b7ed070"
+  version "7.39,gPI06ofEqtedIDtWCXJQ"
+  sha256 "2bce614d63ac125ac025b989b89dc260c9212b93c2baa7838750fb7fe49a931e"
 
   url "https://gscs-b2c.lge.com/downloadFile?fileId=#{version.csv.second}"
   name "LG OnScreen Control"
