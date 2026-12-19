@@ -22,6 +22,7 @@ cask "badgeify" do
   zap trash: [
     "~/Library/Application Support/studio.techflow.badgeify",
     "~/Library/Caches/studio.techflow.badgeify",
+    "~/Library/HTTPStorages/studio.techflow.badgeify",
     "~/Library/Logs/studio.techflow.badgeify",
     "~/Library/Preferences/studio.techflow.badgeify.plist",
     "~/Library/WebKit/studio.techflow.badgeify",
