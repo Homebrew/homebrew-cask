@@ -1,9 +1,9 @@
 cask "tableau-reader" do
   arch arm: "-arm64"
 
-  version "2026.3.2"
-  sha256 arm:   "11525b663735adede7a5e51b52411817f5c90fee8bdd2483e744a4b89153429f",
-         intel: "4f020cd38116539bdbda2e7048052fa7416210f2e3b0db8a6ff99726a46653ad"
+  version "2026.3.3"
+  sha256 arm:   "dd826f620cf9be7d10425c56eed948063d286435dc692b48e762868b8edc78c9",
+         intel: "396bfae2dbb4ae44e624d6584524105086ee145adc9d625cc0338a6a5aa0b40f"
 
   url "https://downloads.tableau.com/esdalt/#{version}/TableauReader-#{version.dots_to_hyphens}#{arch}.pkg",
       user_agent: :curl
