@@ -1,6 +1,6 @@
 cask "dockdoor" do
-  version "1.42.5"
-  sha256 "dced8f338319ab22e49101b00d44cbac79c33ab96c16abc2414abcf1c0825021"
+  version "1.42.6"
+  sha256 "e9a0be00ef6b3d785ace1932bf08be12db5e6267da1271c31865af321c258780"
 
   url "https://github.com/ejbills/DockDoor/releases/download/#{version}/DockDoor.dmg"
   name "DockDoor"
