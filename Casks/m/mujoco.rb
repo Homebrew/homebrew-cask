@@ -26,7 +26,9 @@ cask "mujoco" do
 
   zap trash: [
     "~/.mujoco.ini",
+    "~/Library/Application Support/CrashReporter/mujoco_studio_*.plist",
     "~/Library/Caches/org.mujoco.mujoco",
+    "~/Library/Logs/DiagnosticReports/mujoco_studio-*.ips",
     "~/Library/Preferences/org.mujoco.mujoco.plist",
     "~/Library/Saved Application State/org.mujoco.mujoco.savedState",
   ]
