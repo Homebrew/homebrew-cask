@@ -3,11 +3,11 @@ cask "anarlog" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.0.19"
-  sha256 arm:          "f1521861471ec91519af4b3009a58277105e12f1ca278f9e1d27eeab87f208ec",
-         intel:        "fb7b08962e5aa65fcad225f4bb205a35e88168e2eb82d69eb3695baa1f07006a",
-         arm64_linux:  "b6111173ee9f869ecbc93d640c402c7ac5463991c7d27b680cd624f55d7a4dbc",
-         x86_64_linux: "e8cbb8c00ea98d461a0f076d45f519ea0a2b5c0e5158541c44fffbb435da097a"
+  version "2.0.20"
+  sha256 arm:          "6821e3f1f8afaf54a248ae27b16b04127254273dea5eaa11705b7fa4ecc07021",
+         intel:        "4887af95b17a7747662bdac14aaa74555d6221a0f98ccbc30e7479b91a539317",
+         arm64_linux:  "393b63ef2eab1755576a1be9550b28599e2a4181086025fbfaa3984848caceec",
+         x86_64_linux: "95321bb9e25943081170fd16ba811d73913222bba6b7517b3faaadb7969f491a"
 
   on_macos do
     auto_updates true
