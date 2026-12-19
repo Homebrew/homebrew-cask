@@ -3,11 +3,11 @@ cask "subtitle-edit" do
   os macos: "macOS", linux: "Linux"
   url_end = on_system_conditional macos: "dmg", linux: "tar.gz"
 
-  version "5.4.0"
-  sha256 arm:          "23ff6eb5afd79c4448cced84979b3c428bbab6f2de0de9c01a5f3370f91042e6",
-         intel:        "881503bd1ae93ed04fee3fb93439a200373f4463a17c02b1de4f2c224610a56e",
-         arm64_linux:  "ae5ee9f68a0b897f7e5debbd602af1e0be6582e1e59b284177a8b23585c909b0",
-         x86_64_linux: "e41ed6cc8b3d8b2ca69fdc6d573320900f0555a1ea5d2767d6ecc47353967548"
+  version "5.5.0"
+  sha256 arm:          "68c354334181602b7ce191345de2e758978e005465b0d69ebf5a8fb17aafe912",
+         intel:        "8663e5b4ae5a8d28b125bc30de7dfc654bacc521e3be743d6ea423e9d19fa8dd",
+         arm64_linux:  "d2ef4cd874454657cc184f278dfd13c721e70bbe48a772aba8694aad58e8d6dd",
+         x86_64_linux: "4e744c3c057f22bce13f2621406acdb3fa28fa414c653b1238c6a11279f9b937"
 
   on_macos do
     depends_on macos: :monterey
