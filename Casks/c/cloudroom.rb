@@ -1,6 +1,6 @@
 cask "cloudroom" do
-  version "208"
-  sha256 "3572f4facc1282f5ea89843db77feaa83a4b96d3a9b3abc1e9912cbdb7255d45"
+  version "209"
+  sha256 "f705b9c2d1c67e2e9e93929b00f512f35a0e66ff068744b52b3cdcf278139b2a"
 
   url "https://github.com/davidondrej/cloudroom/releases/download/gui-v#{version}/Cloudroom-v#{version}-arm64.zip"
   name "Cloudroom"
