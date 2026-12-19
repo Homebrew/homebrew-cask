@@ -1,6 +1,6 @@
 cask "superhuman-docs" do
-  version "1.0.35"
-  sha256 "019ee1a94e3e0b62fb9e6cd58863f028931922ef376cbb1389d92467f8b4228e"
+  version "1.0.38"
+  sha256 "4c8276fae2151e39cfcd5a97c58020c7d84bfef70cff0cd5b25f746081e0de31"
 
   url "https://docs-desktop.superhuman.com/releases/Superhuman-Docs-#{version}-universal.dmg"
   name "Superhuman Docs"
