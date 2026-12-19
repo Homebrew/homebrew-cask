@@ -1,6 +1,6 @@
 cask "cork" do
-  version "2.1.2.2"
-  sha256 "2208f623cf54eed5cf0720c20e32471ad9f96b0fcfe36eef0d0c91f9b3d350a3"
+  version "2.1.3"
+  sha256 "7142e2b0b3bb2531bc6690e17fe58e1cca777abde5f7ea300806761582cc2e44"
 
   url "https://corkmac.app/RLS/#{version}/Cork.zip"
   name "Cork"
