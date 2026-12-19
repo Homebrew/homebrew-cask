@@ -1,6 +1,6 @@
 cask "dcp-o-matic-encode-server" do
-  version "2.19.3"
-  sha256 "c374da0401c845f2c163aaaec5994a00d1fe970dc8c729bc32fffad6088561ce"
+  version "2.19.4"
+  sha256 "255af03845b0fbef691143c5f6b3f8a70d6c607ffba26c57f0635499b0c355e0"
 
   url "https://download.dcpomatic.com/dl.php?id=osx-10.10-server&version=#{version}"
   name "DCP-o-matic Encode Server"
