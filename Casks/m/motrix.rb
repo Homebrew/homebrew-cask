@@ -2,11 +2,11 @@ cask "motrix" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "dmg", linux: "AppImage"
 
-  version "2.6.1"
-  sha256 arm:          "2f76fdda9882ca960afcf1fa3819dc44ef8ae25308866d9a14a84fb04eedf88c",
-         intel:        "ab22c34e2b1f587cd0f207725da3c97888a45f00dae845d137ecb2816a421d93",
-         arm64_linux:  "c5ef8ac60776f173cb589e9c96906dbf54b06bb38dfa41ff72364233a261e682",
-         x86_64_linux: "63343e98bfa6a56ce9e910b4097afb9796b4c4215d2026c509af6de0331ca836"
+  version "2.7.1"
+  sha256 arm:          "3801876be4a4c30a2a5d55a50c23f13c5e20abdacbfb3dd37a813d9c30d64b59",
+         intel:        "58ce4b186e3c404bedacd9f752692e3fede83ab5c915d709b5fccbe2d97e0ed0",
+         arm64_linux:  "6e35f73c7e26f4465991bbcee48957191ccfcc791b9060550930c939d342ac9a",
+         x86_64_linux: "25d03d20a4502cdf06864e3d6e598bab592662541fb489d31b70e7cbe343548f"
 
   on_macos do
     depends_on macos: :ventura
