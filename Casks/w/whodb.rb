@@ -1,6 +1,6 @@
 cask "whodb" do
-  version "0.142.0"
-  sha256 "8118a840e89427459730646b3463b5e70859f01a2a228b6e3eebe64f8299b9b2"
+  version "0.144.0"
+  sha256 "4f4e3cfd768af17766b0202091cfe7e6abd09c3025f2d50c1d842389573d72e6"
 
   url "https://github.com/clidey/whodb/releases/download/#{version}/whodb.dmg"
   name "WhoDB"
