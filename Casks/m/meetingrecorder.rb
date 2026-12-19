@@ -1,6 +1,6 @@
 cask "meetingrecorder" do
-  version "1.6.11"
-  sha256 "ca23fd33975b28e1384de06467d5a0b3150b47ef5d9d6b87948f9de853ef1b88"
+  version "1.6.12"
+  sha256 "a3270417fc02eabf164b77cda58a0996113f2223fcfead262bf14f4d92e783b1"
 
   url "https://meetingsrecorder.com/downloads/MeetingRecorder-#{version}.dmg"
   name "MeetingRecorder"
