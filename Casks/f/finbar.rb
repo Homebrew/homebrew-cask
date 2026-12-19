@@ -1,6 +1,6 @@
 cask "finbar" do
-  version "1.23"
-  sha256 "fd190a2bc66d1fb268ef0643e1a2661128c0923d0f7a2eee04723c90efe0296c"
+  version "1.24"
+  sha256 "445f0fb4afa70434c459ed1534cf92ce6bf945dc1ae855d2059ff4988eb49524"
 
   url "https://roeybiran.com/apps/finbar/Finbar%20#{version}.dmg"
   name "Finbar"
