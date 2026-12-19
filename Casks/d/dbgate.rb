@@ -4,8 +4,8 @@ cask "dbgate" do
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
   version "7.4.0"
-  sha256 arm:          "8a49185ffbca89838c8d719c39f4dfd97853457def69bff59814531cdd0c140d",
-         intel:        "8a49185ffbca89838c8d719c39f4dfd97853457def69bff59814531cdd0c140d",
+  sha256 arm:          "ad9ebbc808ac102b0e9bed61328406281c28facbc2a7d80836397ee8e5cd7945",
+         intel:        "ad9ebbc808ac102b0e9bed61328406281c28facbc2a7d80836397ee8e5cd7945",
          arm64_linux:  "3c50899887c7ec5611cf5cac38ae93063c95d11536cf8092d8f96fea7ee0a2d8",
          x86_64_linux: "880daac1feb12d42cf5b149c5c66a5f3b2e26c876154c0b4ae5870c10d9947c4"
 
