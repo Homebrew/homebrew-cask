@@ -1,6 +1,6 @@
 cask "timemator" do
-  version "3.5.0"
-  sha256 "e5a1b2a13134cb788399eca10303ab30e92dac3bb84ef6477a4bb6ae32b66ce5"
+  version "3.5.1"
+  sha256 "8af1acd0b48d0a28fa16c7a968891e55463d0a6e8dfcf4ef9062c9bb4a88495e"
 
   url "https://timemator.s3.amazonaws.com/releases/Timemator_#{version}.dmg"
   name "Timemator"
