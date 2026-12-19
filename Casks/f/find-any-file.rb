@@ -17,5 +17,9 @@ cask "find-any-file" do
 
   app "Find Any File.app"
 
-  zap trash: "~/Library/Application Support/Find Any File"
+  zap trash: [
+    "~/Library/Application Support/Find Any File",
+    "~/Library/HTTPStorages/org.tempel.findanyfile",
+    "~/Library/Preferences/org.tempel.findanyfile.plist",
+  ]
 end
