@@ -1,6 +1,6 @@
 cask "diri" do
-  version "2.0.13"
-  sha256 "5a8f0dbd74e095ee81c63b9c3f69378b23ab8097114c87a1a29c76c762466deb"
+  version "2.0.14"
+  sha256 "b0ec16c68a11aa9a438b15c1a68dd3e553a043de842e0522b02a2b2bcffc4e61"
 
   url "https://github.com/cristicretu/diri/releases/download/v#{version}/diri-#{version}-universal.dmg"
   name "diri"
