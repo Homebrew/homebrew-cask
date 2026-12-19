@@ -2,13 +2,13 @@ cask "kate" do
   arch arm: "arm64", intel: "x86_64"
 
   sha256 arm:   "bcd0434a9b54654b17443ebb578fe905447e78bfd89429cd85a0a8a1013a445f",
-         intel: "1416cf32b5139a8ffc2af34122560342634ccf159e2b06d80a07ae40eeaf3dfa"
+         intel: "5b10f7827ad0f933921476884e5c69add9746d21bc2f41496cd74f0524a53a15"
 
   on_arm do
     version "26.12,13186"
   end
   on_intel do
-    version "26.12,13126"
+    version "26.12,13228"
   end
 
   url "https://cdn.kde.org/ci-builds/utilities/kate/release-#{version.csv.first}/macos-#{arch}/kate-release_#{version.csv.first}-#{version.csv.second}-macos-clang-#{arch}.dmg"
