@@ -2,14 +2,14 @@ cask "companion" do
   arch arm: "arm64", intel: "x64"
   livecheck_arch = on_arch_conditional arm: "arm", intel: "intel"
 
-  sha256 arm:   "127b4399ef865f87d4726f60d4a6dc94aa30c10486ddd3c584ef982b4be98c44",
-         intel: "e1d53bada2a9f77019354e22ff60ba6df4931c400e3413a0fc85dab7947a22e4"
+  sha256 arm:   "fc8b908a7add4fbfa8a8b1a594f0becb3187c191311df42799de63926e9871cd",
+         intel: "6949d438b52fc994ebfd720f6c2dfcca037a77802a57eafa0c4b0dc8fdfe9ca6"
 
   on_arm do
-    version "5.1.4,10065,6b1f1ee943"
+    version "5.1.5,10077,16804076de"
   end
   on_intel do
-    version "5.1.4,10065,6b1f1ee943"
+    version "5.1.5,10077,16804076de"
   end
 
   url "https://cf-pub.bitfocus.io/companion/companion/companion-mac-#{arch}-#{version.csv.first}-#{version.csv.second}-stable-#{version.csv.third}.dmg"
