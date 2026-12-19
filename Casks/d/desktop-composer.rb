@@ -1,6 +1,6 @@
 cask "desktop-composer" do
-  version "1.2"
-  sha256 "37d89553ec8e0ac129d8469a1a86e7614219e770543eb3a3eaaa06dee61192d4"
+  version "1.3"
+  sha256 "f22f0fcfa4a3738181d96db6ac7b42973f78d97bf760e6013cc49d1d6ca52360"
 
   url "https://www.apptorium.com/public/products/desktop-composer/releases/DesktopComposer-#{version}.zip"
   name "Desktop Composer"
