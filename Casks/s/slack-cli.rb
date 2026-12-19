@@ -2,10 +2,10 @@ cask "slack-cli" do
   arch arm: "arm64", intel: on_system_conditional(macos: "amd64", linux: "64-bit")
   os macos: "macOS", linux: "linux"
 
-  version "4.16.0"
-  sha256 arm:          "8042a77a7fe7a71621a426b11113c1db47d146f90a61525c653861797bfe9766",
-         intel:        "25c12bad391250e795660e6ca1e86393d595eb423b0f4361b301a8155b3f9c28",
-         x86_64_linux: "b18170ee1b76b3650f2640790965a5d5b8c5339a04dc6103c7666341d8dc050c"
+  version "4.17.0"
+  sha256 arm:          "c97fe66080a2e93c9b62a6cee0bd59139e943573bd1e4ba5b2fad685c266b7df",
+         intel:        "cba082a23995ff3d87b8b11a6b7b0eccd14df0f4a3c224de5bba48738873c45a",
+         x86_64_linux: "989e059911e5862a1c6587066788bea6bf4f745e5899356f49f25158bb43f078"
 
   on_linux do
     depends_on arch: :x86_64
