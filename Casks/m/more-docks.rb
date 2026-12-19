@@ -8,8 +8,8 @@ cask "more-docks" do
   homepage "https://moredocks.kitpear.com/"
 
   livecheck do
-    url :homepage
-    regex(/MoreDocks[._-]v?(\d+(?:\.\d+)+)[._-](\d+)[._-]arm64\.zip/i)
+    url "https://moredocks.kitpear.com/appcast.xml"
+    strategy :sparkle
   end
 
   auto_updates true
