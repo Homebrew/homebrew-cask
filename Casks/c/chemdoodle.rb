@@ -1,9 +1,9 @@
 cask "chemdoodle" do
   arch arm: "aarch64", intel: "x64"
 
-  version "13.0.0"
-  sha256 arm:   "e9ebadff0605f784554f3a7c3f64832d362971ff2da349f32e1646dbd36085ef",
-         intel: "9427a03c2d9266fce391c09831f9647acaa4f9b82be69f075ebed84ddda761ae"
+  version "13.0.1"
+  sha256 arm:   "38d1e7a5fcd8d4a4d3ff2a404f16a2b3a51778971db127ce69f0757dc078bdb4",
+         intel: "059fdb964c4e8d907d879359466d30f6350aa95743bfd29365aa69509eae87e4"
 
   url "https://www.ichemlabs.com/downloads/ChemDoodle-macos-#{arch}-#{version}.dmg"
   name "ChemDoodle"
