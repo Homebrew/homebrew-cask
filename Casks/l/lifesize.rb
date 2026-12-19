@@ -18,6 +18,7 @@ cask "lifesize" do
   app "Lifesize.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.lifesize.cloud.sfl*",
     "~/Library/Application Support/Lifesize",
     "~/Library/Caches/com.lifesize.cloud",
     "~/Library/Caches/com.lifesize.cloud.ShipIt",
