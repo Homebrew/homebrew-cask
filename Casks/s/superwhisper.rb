@@ -1,9 +1,9 @@
 cask "superwhisper" do
   arch intel: "-intel"
 
-  version "3.9.0"
-  sha256 arm:   "182fba51235d78810e297b8ce2e1b0cea0b5869994391767b3a9474250ab4fc9",
-         intel: "ef00f7525f61f9efc1c61e72419b638603b402b25c2377e90d80fedccdb46757"
+  version "3.9.1"
+  sha256 arm:   "203f3e8491146cedc85e5a6264a98d6c24d93cbd49a9a9a03d4243d0451e7559",
+         intel: "31fbdebe47aa53ec031d3966b13fc0ec68f9090f11d15fa7b464fdf861eb3418"
 
   url "https://builds.superwhisper.com/v#{version}/superwhisper#{arch}.zip"
   name "Superwhisper"
