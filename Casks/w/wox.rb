@@ -9,7 +9,7 @@ cask "wox" do
          x86_64_linux: "2696222b16bc4dcc8c797d03fe964112391ebea49aa697f0871274948478dc0b"
 
   on_macos do
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "Wox.app"
 
