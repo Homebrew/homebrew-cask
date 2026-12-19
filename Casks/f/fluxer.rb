@@ -4,11 +4,11 @@ cask "fluxer" do
   os macos: "darwin", linux: "linux"
   file_ext = on_system_conditional macos: "dmg", linux: "appimage"
 
-  version "2026.1213.22759"
-  sha256 arm:          "b5c2095e3b830e0d8e36d18ec137b59b721ca54f21eb8ef4c0fa187f9f099ea3",
-         intel:        "b5c2095e3b830e0d8e36d18ec137b59b721ca54f21eb8ef4c0fa187f9f099ea3",
-         arm64_linux:  "65eb2b1f526bf1f439ada4247f8b8b303af75132cbc17809a61753399deacf2f",
-         x86_64_linux: "d2616f795de0491fbd9a1b8b20c629081f3fd615ad1215441fe7ae5a6c616337"
+  version "2026.1219.40327"
+  sha256 arm:          "d144781da16e96396cba77b26d30e1ccbac71ca40e41804c4ad1b64869af7f34",
+         intel:        "d144781da16e96396cba77b26d30e1ccbac71ca40e41804c4ad1b64869af7f34",
+         arm64_linux:  "f22681a41948f918e493c9c099bff29abeb4a8eaabc334307aadf2e74f8afaf6",
+         x86_64_linux: "ff453eb79891d23d3c2b15ba030f6e6752e81e3d776f1c4ad7a119d59db1152a"
 
   on_macos do
     auto_updates true
