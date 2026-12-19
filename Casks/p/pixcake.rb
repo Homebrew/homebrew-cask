@@ -32,6 +32,7 @@ cask "pixcake" do
     "~/Library/Application Support/com.xiangtian.pixcakepc",
     "~/Library/Application Support/PixCake-qt_pro",
     "~/Library/Caches/com.xiangtian.pixcakepc",
+    "~/Library/HTTPStorages/com.xiangtian.pixcakepc",
     "~/Library/Logs/DiagnosticReports/pixcake",
     "~/Library/Preferences/com.xiangtian.pixcakepc.plist",
     "~/Library/Saved Application State/com.xiangtian.pixcakepc.savedState",
