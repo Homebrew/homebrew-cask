@@ -1,6 +1,6 @@
 cask "dcp-o-matic-disk-writer" do
-  version "2.19.3"
-  sha256 "2ad9eec153520c1753f68bde6339a11cdfef2adb4fc5e52246815d51da2df2a2"
+  version "2.19.4"
+  sha256 "6386b422469ed0f13d1bd67fdb5549b6c61d74860273a77bc804010a84bacb7d"
 
   url "https://download.dcpomatic.com/dl.php?id=osx-10.10-disk&version=#{version}"
   name "DCP-o-matic Disk Writer"
