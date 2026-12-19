@@ -1,6 +1,6 @@
 cask "altserver" do
-  version "1.8.6"
-  sha256 "eafecbb73073a0178c5069b5a59e193a2891b311b08e50acbd3358792dd87927"
+  version "1.8.7"
+  sha256 "6de92c06e30c499f812a149909080944dfd36b25f63827894164ab4c2f886fad"
 
   url "https://cdn.altstore.io/file/altstore/altserver/#{version.dots_to_underscores}.zip"
   name "AltServer"
