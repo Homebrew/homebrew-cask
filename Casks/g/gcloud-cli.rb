@@ -16,7 +16,8 @@ cask "gcloud-cli" do
     "--bash-completion", "false",
     "--path-update", "false",
     "--rc-path", "false",
-    "--update-installed-components"
+    "--update-installed-components",
+    "--additional-components", "gcloud-go"
   ]
 
   on_macos do
