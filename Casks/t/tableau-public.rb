@@ -1,9 +1,9 @@
 cask "tableau-public" do
   arch arm: "-arm64"
 
-  version "2026.3.2"
-  sha256 arm:   "e1534b9ff5ea69d2d3cd5fc705a58d0a1573addf9dc150862ca8897bc0aa869a",
-         intel: "3a46a6efb98875cc7f5fd008224554eb2c15e1b1d3c2d2578170c7d9268bb7e3"
+  version "2026.3.3"
+  sha256 arm:   "bbe23de47aff41af2e37ff0472ba7a0c1750663b36517e59bee80cdb1424916f",
+         intel: "5acba0a44185667111d3d965bb2cc87108baf59df7c0953176513a60e079123e"
 
   url "https://downloads.tableau.com/esdalt/#{version}/TableauPublic-#{version.dots_to_hyphens}#{arch}.pkg",
       user_agent: :curl
