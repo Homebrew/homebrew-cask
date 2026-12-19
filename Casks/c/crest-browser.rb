@@ -1,6 +1,6 @@
 cask "crest-browser" do
-  version "0.13.0"
-  sha256 "6d9f7058b8a9fa1e7735f90c4b04d03352471558e3a09155d33c8c3d5a3c4c7c"
+  version "0.13.8"
+  sha256 "f7d0d3d2e24f1d1c2067f22b23e67494b5cba73d16ada17118b11caf7181d199"
 
   url "https://github.com/crest-browser/Crest/releases/download/v#{version}/Installer-Crest-#{version}.dmg"
   name "Crest"
