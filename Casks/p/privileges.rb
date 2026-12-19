@@ -9,7 +9,7 @@ cask "privileges" do
 
   depends_on :macos
 
-  pkg "Privileges_#{version}.pkg"
+  pkg "SAPCorp_Privileges_#{version}.pkg"
   binary "#{appdir}/Privileges.app/Contents/MacOS/PrivilegesCLI"
 
   uninstall launchctl: [
