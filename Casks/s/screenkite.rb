@@ -1,6 +1,6 @@
 cask "screenkite" do
-  version "3.3.0,755"
-  sha256 "b9ea4fb37cb3496866e4676d86d6916b233395ca8d1768310d4dbef2cf120202"
+  version "3.3.1,756"
+  sha256 "6963af8b88b7cc10c8acae667940d6bcee7be1b4583d7c512b117401c2559074"
 
   url "https://downloads.screenkite.com/mac-releases/ScreenKite-#{version.csv.second}.zip"
   name "ScreenKite"
