@@ -1,9 +1,9 @@
 cask "znote" do
   arch arm: "-arm64"
 
-  version "4.14.0"
-  sha256 arm:   "414486b36ff594be24b56666c34b105bb359b63a1b850b8f35167ebc76cba24c",
-         intel: "82ea0e9d791aea6595fadb24b953440cf443edcd60900c33bbe499d48577c151"
+  version "4.15.0"
+  sha256 arm:   "7227c229827bf49c5f6e6c6269ef97ba3c3bffb4348aea953897a18e3d8d1d04",
+         intel: "8b65ef68cb49cb6dc4ef89d2b6bbd033e8c911443ca72fa115d3d9f0bf8c249c"
 
   url "https://github.com/alagrede/znote-app/releases/download/v#{version}/znote-#{version}#{arch}.dmg"
   name "Znote"
