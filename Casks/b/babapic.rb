@@ -1,10 +1,10 @@
 cask "babapic" do
-  version "1.1.1"
-  sha256 "d5539fdd9ca48fed8c28e3f4099e45c03ee4ba5854b423995a4a163bf01630a2"
+  version "1.1.3,24"
+  sha256 "95e599fd5d7d95e0fa6b13b0386a4c7e7d9ea517ebf1c44aad5dd3021823a4bc"
 
-  url "https://www.babapic.cc/downloads/BabaPic.dmg"
+  url "https://www.babapic.cc/downloads/BabaPic-#{version.csv.first}-#{version.csv.second}.dmg"
   name "BabaPic"
-  desc "Batch image compressor and converter for Mac"
+  desc "Batch image compressor and converter"
   homepage "https://www.babapic.cc/"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "babapic" do
     strategy :sparkle
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "BabaPic.app"
 end
