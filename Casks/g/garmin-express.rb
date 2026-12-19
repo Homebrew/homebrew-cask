@@ -30,6 +30,7 @@ cask "garmin-express" do
     "~/Library/Caches/com.garmin.renu.client",
     "~/Library/Caches/com.garmin.renu.service",
     "~/Library/Caches/com.garmin.renu.service.crashreporter",
+    "~/Library/HTTPStorages/com.garmin.renu.client",
     "~/Library/Preferences/com.garmin.renu*",
   ]
 end
