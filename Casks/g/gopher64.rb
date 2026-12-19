@@ -3,10 +3,10 @@ cask "gopher64" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: ".zip"
 
-  version "1.2.4"
-  sha256 arm:          "15ac6dcc135c4de5ed5160067d0dde1f9cdbb06ee6361fa66b9ef720bf6189c4",
-         arm64_linux:  "738390197d834093246d1055b578399c7935a873b855edf5a4a442c57012144b",
-         x86_64_linux: "d8d342936d5178ec9eccf7e9d793ae11b8fae57c9b98481d65cc3542901d9ab3"
+  version "1.2.6"
+  sha256 arm:          "5ccef5765580c52785df3d388d41a1f07aa805c18f1332ac7619c81077669074",
+         arm64_linux:  "05f5ae8c60e1f5ca228defa1f9df64d5374287ec945e8f12a4a451c1b0e963c2",
+         x86_64_linux: "e2664b91efaac4ea344a658426b7c84a4af35353b029b2d769679b6cd3318c85"
 
   on_macos do
     depends_on arch: :arm64
