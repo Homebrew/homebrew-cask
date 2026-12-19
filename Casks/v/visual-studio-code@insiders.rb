@@ -1,9 +1,9 @@
 cask "visual-studio-code@insiders" do
   arch arm: "-arm64"
 
-  version "1.152.0-insider,1797483861308,b0f8bd86f70cc8f5d3be4ccd232147f61a5a20b9"
-  sha256 arm:   "0fb77e2a014e778021dea9ebe006b16490998b07e002a41b22bccbeeb38df541",
-         intel: "4a76dfffeb0e517bc1284e5e4a2baa73492a96ee59c3a34fdc067c7ed83cda54"
+  version "1.152.0-insider,1797637087370,c8a9e84ff2ee7145a054e64601e1e08d43ac3951"
+  sha256 arm:   "58721b78ae5622dbad970fa753e636938e4bf6e9e39ec20fc10d0c7efdbb9981",
+         intel: "95086c9c5bb45de19baf659b91588a76bbb8b7071eb83f7b81d28c48ae153896"
 
   url "https://vscode.download.prss.microsoft.com/dbazure/download/insider/#{version.csv.third}/VSCode-darwin#{arch}.zip"
   name "Microsoft Visual Studio Code Insiders"
@@ -24,7 +24,7 @@ cask "visual-studio-code@insiders" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Visual Studio Code - Insiders.app"
   binary "#{appdir}/Visual Studio Code - Insiders.app/Contents/Resources/app/bin/code", target: "code-insiders"
