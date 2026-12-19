@@ -1,6 +1,6 @@
 cask "font-chiron-hei-hk" do
-  version "2.609"
-  sha256 "71345f99a832fe82fe8a6107a1ca3de33f5aa8021849cb04a70d79c8ba3acc8e"
+  version "2.610"
+  sha256 "d896a714d92e21f5960b17acd7477aa67c0522b345a1d83672749e4e3301b710"
 
   url "https://github.com/chiron-fonts/chiron-hei-hk/archive/refs/tags/v#{version}.tar.gz"
   name "Chiron Hei HK"
