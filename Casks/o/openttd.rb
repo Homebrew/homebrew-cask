@@ -1,6 +1,6 @@
 cask "openttd" do
-  version "15.3"
-  sha256 "c2ac22ab3ac9ac1e82a8d9029b7e4ab069e425904420076605d860e64460f579"
+  version "16.0"
+  sha256 "214bf240a501008261d76172aabfbadff2b766635a5b114ed5646d2309a02d40"
 
   url "https://cdn.openttd.org/openttd-releases/#{version}/openttd-#{version}-macos-universal.zip"
   name "OpenTTD"
