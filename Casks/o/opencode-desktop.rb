@@ -4,11 +4,11 @@ cask "opencode-desktop" do
                                    linux: on_arch_conditional(arm: "arm64", intel: "x86_64")
   url_ext = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.6.4"
-  sha256 arm:          "c78ddc0d21a18069bd50035165b42deb6e7e720f1671c1f8b90b49dce80d8caf",
-         intel:        "e7939b6e8ce21b4414a0f164d6696d07f1fbe231b9c5e301ce5e6b1a39752856",
-         arm64_linux:  "aed3d28e49ebb41a929487f981f7a2c09f11bb3ba7db2bd9e5d3c618a791f45c",
-         x86_64_linux: "d6b4f818d97206387fb30793ceb13790d2a53bb246ffa5afcfdd3f17636ef53a"
+  version "2.6.5"
+  sha256 arm:          "1a790eb7b5a2cbb5814edeb472296e6a45e827c03077b6d828db607d24fa46ca",
+         intel:        "8b6d93302def030d0ea03722955dddd8991dd8561ace4a9293e2264ea5d1dc7c",
+         arm64_linux:  "430b69e7d6125eb5d14fcb0b2dbae6ca35bf1f42318137d6cdcde6adad08a117",
+         x86_64_linux: "28544d0d18b3bc18c150c3e2d1e7bc145789f92769548f46f46ebcd8960f5c06"
 
   on_macos do
     depends_on macos: :ventura
