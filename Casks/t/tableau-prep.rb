@@ -1,9 +1,9 @@
 cask "tableau-prep" do
   arch arm: "-arm64"
 
-  version "2026.3.2"
-  sha256 arm:   "0502cc83c37568ec0993ce643aed90721396077acc5e00bbd9263814e01a848c",
-         intel: "5099f2dd413fbb0534a08c4f37ec6057ecdf22ada6f9588e2b0a13ddc59b9298"
+  version "2026.3.3"
+  sha256 arm:   "4fb14bb59d3c2bcace8dc7b640cc6bb029879d20d5a19b35b7786a17422c80ef",
+         intel: "ea8f2d8e1dd744afa8a7dd47f1da60aa5e2efe86f74f833cfab2b9e185bbbfde"
 
   url "https://downloads.tableau.com/esdalt/tableau_prep/#{version}/TableauPrep-#{version.dots_to_hyphens}#{arch}.dmg",
       user_agent: :curl
