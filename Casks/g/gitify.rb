@@ -1,10 +1,10 @@
 cask "gitify" do
   os macos: "-universal-mac.zip", linux: ".AppImage"
 
-  version "8.3.0"
-  sha256 arm:          "e6d6dd6cdbf09050a414e108658b067cdf42dfacaad774d9625599fb03e8aead",
-         intel:        "e6d6dd6cdbf09050a414e108658b067cdf42dfacaad774d9625599fb03e8aead",
-         x86_64_linux: "2429a74beca7f836b54efe080696e9f941a4d594ea0f4463ac41dd7a4e83a390"
+  version "8.4.0"
+  sha256 arm:          "8638d60eefc0e4a280cc7452adc83045d1b3155ad2fb37cd0226ea00dbae376d",
+         intel:        "8638d60eefc0e4a280cc7452adc83045d1b3155ad2fb37cd0226ea00dbae376d",
+         x86_64_linux: "5142bd14886b9476e5149ff347e49efc699340866a18fcb47f5bdaed159346a2"
 
   on_macos do
     depends_on macos: :ventura
