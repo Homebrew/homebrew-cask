@@ -1,9 +1,9 @@
 cask "appvolume" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.39"
-  sha256 arm:   "633de18d3b5453f07c88720a7d79b38f39ba2a9cd93bdb1a7d78ae9bad8b931a",
-         intel: "9fb6a0782b545dcddda8a42ac17e88e138e0965575e781d82cf07b83a2bce4a1"
+  version "0.1.40"
+  sha256 arm:   "0a2c99b6c57b38188ef3f4fbd5adf51f23406ec81997f1f932fdc0767ce798a9",
+         intel: "8403e84b7500347e38f20a31ca6f315ae54257802a1792eb33a02ad709f787a4"
 
   url "https://releases.appvolume.app/AppVolume-#{version}-#{arch}.pkg"
   name "AppVolume"
