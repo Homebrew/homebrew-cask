@@ -1,9 +1,9 @@
 cask "simplex" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "7.1.7"
-  sha256 arm:   "9fc0ec7d4bff02195cc8fa3221cdda6bfb79d662ef8822a85b67a02f19e0dbfa",
-         intel: "55cfcc7fd3494e689e46168fa75ba21f9bc4e252c78628f914a4277354966d62"
+  version "7.1.10"
+  sha256 arm:   "e17d3989c81a004439ffea7c47a6c93e0e94ddba791190b919201c3a78e86127",
+         intel: "3d7c60b29275bd2705f155beb809ffa602fc1fea7bf4ef6cc21211f8974b6345"
 
   url "https://github.com/simplex-chat/simplex-chat/releases/download/v#{version}/simplex-desktop-macos-#{arch}.dmg"
   name "SimpleX Chat"
