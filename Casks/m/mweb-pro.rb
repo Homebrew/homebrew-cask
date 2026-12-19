@@ -1,6 +1,6 @@
 cask "mweb-pro" do
-  version "4.8.6"
-  sha256 "c8c2caea81059174b26eac9d70a728bb987ba53eff2c1517213949ca1bd3dc51"
+  version "4.8.7"
+  sha256 "388c3750b072466d62e12613ebe0281b7cc67e44f30358d15dbae3f9c1115026"
 
   url "https://cdn.mwebapp.cn/MWebPro#{version.no_dots}.dmg"
   name "MWeb Pro"
