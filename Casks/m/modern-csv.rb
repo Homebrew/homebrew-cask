@@ -1,6 +1,6 @@
 cask "modern-csv" do
-  version "3.0.2"
-  sha256 "e278883ef90574b7054ea6c35b210e8ca03fd3648699469f189d5e4307ced58f"
+  version "3.0.3"
+  sha256 "8c97e9559b9601d1b0716f206acd4f9ea18e7349ae54e1ebaed5045092734c42"
 
   url "https://www.moderncsv.com/release/ModernCSV-Mac-v#{version}.dmg"
   name "Modern CSV"
