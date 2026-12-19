@@ -17,4 +17,12 @@ cask "more-docks" do
   depends_on macos: :sonoma
 
   app "More Docks.app"
+
+  zap trash: [
+    "~/Library/Application Support/MoreDocks",
+    "~/Library/Caches/app.moredocks.mac",
+    "~/Library/HTTPStorages/app.moredocks.mac",
+    "~/Library/HTTPStorages/app.moredocks.mac.binarycookies",
+    "~/Library/Preferences/app.moredocks.mac.plist",
+  ]
 end
