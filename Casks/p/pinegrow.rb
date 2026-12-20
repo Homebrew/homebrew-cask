@@ -21,8 +21,10 @@ cask "pinegrow" do
   app "Pinegrow.app"
 
   zap trash: [
+    "~/Library/Application Support/.pinegrow-data-locks",
     "~/Library/Application Support/Pinegrow",
     "~/Library/Caches/Pinegrow",
+    "~/Library/Preferences/com.pinegrow.pg.plist",
     "~/Library/Preferences/com.pinegrow.pinegrow.plist",
     "~/Library/Saved Application State/com.pinegrow.pinegrow.savedState",
   ]
