@@ -2,11 +2,11 @@ cask "deviceshelf" do
   arch arm: on_system_conditional(linux: "-arm64")
   os macos: "dmg", linux: "AppImage"
 
-  version "1.9.98"
-  sha256 arm:          "34cc94edef639136846ddaf8b6d5d77ab92ebb0d98f1ffef2295bb5d65124ca1",
-         intel:        "34cc94edef639136846ddaf8b6d5d77ab92ebb0d98f1ffef2295bb5d65124ca1",
-         arm64_linux:  "c140b789ab1a8efcbda833dd980ffb5fc30cbf80e7012cdafec150f3cf29f633",
-         x86_64_linux: "eee0d5d9b7c9a1f8771a9fb81a2e7d992d7b6948c0a953bdc2fc05c5bd850517"
+  version "1.10.0"
+  sha256 arm:          "ed3615aaa5929789d8715a7d0c90ea0c1e7ad44d7bac58a0569b9db5913c7abc",
+         intel:        "ed3615aaa5929789d8715a7d0c90ea0c1e7ad44d7bac58a0569b9db5913c7abc",
+         arm64_linux:  "f5a276558fb8c95e0b89719634ccab4bcf66ea5481d7d9e615831ecf1e56a1b8",
+         x86_64_linux: "3738b9e760b67c4e65aa4fc9ae2a50b6238681de4d571446a10092b9187fc8e8"
 
   on_macos do
     app "DeviceShelf.app"
