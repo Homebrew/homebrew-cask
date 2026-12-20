@@ -1,6 +1,6 @@
 cask "mi" do
-  version "3.10.1"
-  sha256 "26ca61a698e5f94c2f28b98792029e3aba64be3f42dd5322b6209175cb942a46"
+  version "3.10.2"
+  sha256 "512488d1dd4ff36f7173bc212234321e31ada92ec6705f2c45986ddf9ebc98e8"
 
   url "https://www.mimikaki.net/download/mi#{version}.dmg"
   name "mi"
