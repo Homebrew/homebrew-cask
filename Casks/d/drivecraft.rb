@@ -20,7 +20,7 @@ cask "drivecraft" do
   app "DriveCraft.app"
 
   uninstall launchctl: "io.github.fballiano.drivecraft",
-            delete:    "~/Library/LaunchAgents/io.github.fballiano.drivecraft.plist"
+            quit:      "io.github.fballiano.drivecraft"
 
   zap trash: [
     "~/Library/Application Support/drivecraft",
