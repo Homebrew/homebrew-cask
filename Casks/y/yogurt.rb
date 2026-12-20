@@ -1,6 +1,6 @@
 cask "yogurt" do
-  version "0.3.122"
-  sha256 "889e7c0fd3b5e9cd12ce354b49a33c31597aa8cbfdff30f3e566ba9a7fd9ca99"
+  version "0.3.123"
+  sha256 "14567c679af73cb5c8c10c4a9a8becfc0d77d613e492c591ce22e6c32dc66fa7"
 
   url "https://github.com/FrigadeHQ/yogurt/releases/download/v#{version}/Yogurt-mac-arm64.dmg"
   name "Yogurt"
