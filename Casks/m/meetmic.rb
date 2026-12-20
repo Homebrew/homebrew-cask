@@ -23,12 +23,11 @@ cask "meetmic" do
   binary "#{appdir}/MeetMic.app/Contents/MacOS/meetmic-cli", target: "meetmic"
 
   zap trash: [
-    "~/Library/Application Scripts/ltd.iwt.QuickWhisper",
-    "~/Library/Application Scripts/ltd.iwt.QuickWhisper.QuickWhisperWidget",
-    "~/Library/Application Scripts/ltd.iwt.QuickWhisper.Transcribe",
+    "~/Library/Application Scripts/ltd.iwt.QuickWhisper*",
+    "~/Library/Application Support/ltd.iwt.QuickWhisper",
     "~/Library/Caches/ltd.iwt.QuickWhisper",
-    "~/Library/Containers/ltd.iwt.QuickWhisper",
-    "~/Library/Containers/ltd.iwt.QuickWhisper.QuickWhisperWidget",
-    "~/Library/Containers/ltd.iwt.QuickWhisper.Transcribe",
+    "~/Library/Containers/ltd.iwt.QuickWhisper*",
+    "~/Library/HTTPStorages/ltd.iwt.QuickWhisper",
+    "~/Library/Preferences/ltd.iwt.QuickWhisper.plist",
   ]
 end
