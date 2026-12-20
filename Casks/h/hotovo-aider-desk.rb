@@ -1,9 +1,9 @@
 cask "hotovo-aider-desk" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.96.0"
-  sha256 arm:   "a65983339016bf4b17d2db8fb5ee6f63a631d9dabfc479ee95fd24888cf91605",
-         intel: "51440e646df0cb40c13714574cdbf2f3e84722a40b161b98d04b855356b741df"
+  version "0.97.0"
+  sha256 arm:   "4f1021e183c7c5da6d1f003c3e775e87a396b9024717343edc4611eb6469131e",
+         intel: "ce986713544aa506ea70c06cfff44d63b75a2982e570a5f7f6c6c723c95d8605"
 
   url "https://github.com/hotovo/aider-desk/releases/download/v#{version}/aider-desk-#{version}-macos-#{arch}.dmg"
   name "AiderDesk"
