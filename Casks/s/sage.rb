@@ -3,7 +3,7 @@ cask "sage" do
 
   version "10.9,10.9.1"
   sha256 arm:   "630c028d582626bb18fd74d5bd2499b944649caf6aeb4510d46920c4366e73ac",
-         intel: "d8424f0401df2d5efe94c6fc8d8b8aabd53034fc9a050cb442bda09cc10e12e6"
+         intel: "845f17a8d76c4dfdefe091f9f206537d9eb1bf355f733a326df85a52084bf7d2"
 
   url "https://github.com/3-manifolds/Sage_macOS/releases/download/v#{version.csv.second}/SageMath-#{version.csv.first}_#{arch}.dmg"
   name "Sage"
