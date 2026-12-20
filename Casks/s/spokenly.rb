@@ -1,6 +1,6 @@
 cask "spokenly" do
-  version "2.36.11"
-  sha256 "8920ba38a703ec4facdb310819a2c8d485d6466b7519370c0e890c2c6e1fc8cf"
+  version "2.36.12"
+  sha256 "a77483d065e246dcd5b72eaf96e8bab5d9beb0ef2af269206024dcaede412306"
 
   url "https://cdn.spokenly.app/releases/macos/Spokenly-#{version}.dmg"
   name "Spokenly"
