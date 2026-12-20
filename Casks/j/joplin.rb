@@ -2,10 +2,10 @@ cask "joplin" do
   arch arm: "-arm64"
   url_end = on_system_conditional macos: "#{arch}.DMG", linux: ".AppImage"
 
-  version "3.7.24"
-  sha256 arm:          "d95c2376035c7630dfb94f6eecca2f6edb3a27531626553a344f2b2308a5830e",
-         intel:        "62a567c1101d0dc9db64625987265026f36217ae163e851bfe7b687dca314d02",
-         x86_64_linux: "64d544b8c865b53d975d1cc9438300465be860dfd9b6c7d4bb6f66a9f3777584"
+  version "3.7.27"
+  sha256 arm:          "0691a898fe0e4642121136a147d58ac3269acc493cf332968726a88dc4cf16ee",
+         intel:        "fe03293923fbb1bac883e5977ce5103cf55af549fa33b1acdb6de0e4dc59f8d0",
+         x86_64_linux: "c015ff90600864ce4498b2a56166a86fbfef1afc5b4e7f0e294f1c9cefc89b57"
 
   on_macos do
     depends_on macos: :monterey
