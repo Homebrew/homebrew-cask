@@ -21,11 +21,13 @@ cask "workspaces" do
 
   zap trash: [
     "~/Library/Application Scripts/com.apptorium.Workspaces*",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.apptorium.workspaces*.sfl*",
     "~/Library/Application Support/com.apptorium.Workspaces*",
     "~/Library/Application Support/Workspaces",
     "~/Library/Caches/com.apptorium.Workspaces*",
-    "~/Library/Containers/com.apptorium.Workspaces-Helper",
+    "~/Library/Containers/com.apptorium.Workspaces*",
     "~/Library/Cookies/com.apptorium.Workspaces*.binarycookies",
+    "~/Library/HTTPStorages/com.apptorium.Workspaces*",
     "~/Library/Preferences/com.apptorium.Workspaces*.plist",
   ]
 end

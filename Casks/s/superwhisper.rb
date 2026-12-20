@@ -23,13 +23,14 @@ cask "superwhisper" do
   uninstall quit: "com.superduper.superwhisper"
 
   zap trash: [
-    "~/Documents/superwhisper",
-    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.superduper.superwhisper.sfl*",
-    "~/Library/Application Support/superwhisper",
-    "~/Library/Caches/com.superduper.superwhisper",
-    "~/Library/HTTPStorages/com.superduper.superwhisper",
-    "~/Library/Preferences/com.superduper.superwhisper.plist",
-    "~/Library/Saved Application State/com.superduper.superwhisper.savedState",
-    "~/Library/WebKit/com.superduper.superwhisper",
-  ]
+        "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.superduper.superwhisper.sfl*",
+        "~/Library/Application Support/com.superduper.superwhisper",
+        "~/Library/Application Support/superwhisper",
+        "~/Library/Caches/com.superduper.superwhisper",
+        "~/Library/HTTPStorages/com.superduper.superwhisper",
+        "~/Library/Preferences/com.superduper.superwhisper.plist",
+        "~/Library/Saved Application State/com.superduper.superwhisper.savedState",
+        "~/Library/WebKit/com.superduper.superwhisper",
+      ],
+      rmdir: "~/Documents/superwhisper"
 end

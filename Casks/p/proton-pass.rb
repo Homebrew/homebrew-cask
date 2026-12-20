@@ -26,10 +26,12 @@ cask "proton-pass" do
   uninstall launchctl: "me.proton.pass.electron.xpcservice"
 
   zap trash: [
+    "~/Library/Application Scripts/me.proton.pass.electron.xpcservice",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/me.proton.pass.electron.sfl*",
     "~/Library/Application Support/Proton Pass",
     "~/Library/Caches/me.proton.pass.electron",
     "~/Library/Caches/me.proton.pass.electron.ShipIt",
+    "~/Library/Containers/me.proton.pass.electron.xpcservice",
     "~/Library/HTTPStorages/me.proton.pass.electron",
     "~/Library/Logs/Proton Pass",
     "~/Library/Preferences/me.proton.pass.electron.plist",

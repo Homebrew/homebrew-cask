@@ -22,17 +22,22 @@ cask "cmux" do
             quit:      "com.cmuxterm.app"
 
   zap trash: [
+    "~/.cmux",
     "~/.cmuxterm",
     "~/.config/cmux",
+    "~/Library/Application Scripts/com.cmuxterm.app.share",
     "~/Library/Application Support/cmux",
     "~/Library/Application Support/com.cmuxterm.app",
     "~/Library/Caches/cmux",
+    "~/Library/Caches/cmux-home",
     "~/Library/Caches/com.cmuxterm.app",
     "~/Library/Caches/SentryCrash/cmux",
+    "~/Library/Containers/com.cmuxterm.app.share",
     "~/Library/HTTPStorages/com.cmuxterm.app",
     "~/Library/HTTPStorages/com.cmuxterm.app.binarycookies",
     "~/Library/Logs/cmux-focus.log",
     "~/Library/Logs/cmux-update.log",
+    "~/Library/Logs/com.cmuxterm.app",
     "~/Library/Preferences/com.cmuxterm.app.plist",
     "~/Library/WebKit/com.cmuxterm.app",
   ]

@@ -25,6 +25,7 @@ cask "ray" do
     "~/Library/Application Support/Ray",
     "~/Library/Caches/be.spatie.ray",
     "~/Library/Caches/be.spatie.ray.ShipIt",
+    "~/Library/HTTPStorages/be.spatie.ray",
     "~/Library/Logs/Ray",
     "~/Library/Preferences/be.spatie.ray.plist",
     "~/Library/Saved Application State/be.spatie.ray.savedState",

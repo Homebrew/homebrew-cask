@@ -14,6 +14,7 @@ cask "claude-devtools" do
 
     zap trash: [
       "~/Library/Application Support/claude-devtools",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.claudecode.context.sfl*",
       "~/Library/Caches/com.claudecode.context",
       "~/Library/Preferences/com.claudecode.context.plist",
     ]

@@ -15,9 +15,13 @@ cask "server-box" do
   app "Server Box.app"
 
   zap trash: [
+    "~/Library/Application Scripts/BA88US33G6.com.lollipopkit.toolbox",
+    "~/Library/Application Scripts/com.lollipopkit.toolbox.StatusWidget",
     "~/Library/Application Support/com.lollipopkit.toolbox",
     "~/Library/Application Support/ServerBox",
     "~/Library/Caches/com.lollipopkit.toolbox",
+    "~/Library/Containers/com.lollipopkit.toolbox.StatusWidget",
+    "~/Library/Group Containers/BA88US33G6.com.lollipopkit.toolbox",
     "~/Library/Preferences/com.lollipopkit.toolbox.plist",
   ]
 end
