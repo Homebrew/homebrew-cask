@@ -1,6 +1,6 @@
 cask "tana" do
-  version "1.542.76"
-  sha256 "e9b2029f6deea9cdbb988592f8a7a8c9564a1d872d0ed3d527bfb26039a483ce"
+  version "1.543.336"
+  sha256 "d9e442b1c5412b52598f358140a8b3545a1a4fb62a8426ca9f34cc8e2ca1173a"
 
   url "https://github.com/tanainc/tana-desktop-releases/releases/download/v#{version}/Tana.Outliner-#{version}-universal.dmg"
   name "Tana"
