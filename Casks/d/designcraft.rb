@@ -4,11 +4,11 @@ cask "designcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.22.0"
-  sha256 arm:          "46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443",
-         intel:        "46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443",
-         arm64_linux:  "edce6504ae81846c10c4a28533cde6539ff3484cf69fe767d011dad7835efbd9",
-         x86_64_linux: "f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4"
+  version "0.23.0"
+  sha256 arm:          "6a9480ac3f2366fb10fc6c6adfa3df12ffe99981cd3c44d817b0a47e52bd2a75",
+         intel:        "6a9480ac3f2366fb10fc6c6adfa3df12ffe99981cd3c44d817b0a47e52bd2a75",
+         arm64_linux:  "babe958b40677412472bba0bb2171d231bbc7d5ff4681c5d31032e666deadc48",
+         x86_64_linux: "b654d12d032decf5a33d5ed9a06dd8843bf966318c1c712d74fc5b55cbd80d26"
 
   on_macos do
     app "DesignCraft.app"
