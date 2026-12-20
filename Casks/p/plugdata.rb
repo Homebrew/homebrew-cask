@@ -1,6 +1,6 @@
 cask "plugdata" do
-  version "0.9.3"
-  sha256 "44344723ec6b975d59823725277e886b5513a04cb397dff0a5ce8ad8e042564b"
+  version "0.9.4"
+  sha256 "00b5127cbe56b479d49adf5039d1a0edac081c153635529749220723496034d9"
 
   url "https://github.com/plugdata-team/plugdata/releases/download/v#{version}/plugdata-macOS-Universal.pkg"
   name "PlugData"
