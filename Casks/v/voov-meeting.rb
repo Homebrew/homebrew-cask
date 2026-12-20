@@ -36,13 +36,16 @@ cask "voov-meeting" do
   uninstall quit: "com.tencent.tencentmeeting"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.tencent.tencentmeeting.services.wmexternal.sfl*",
     "~/Library/Application Support/com.tencent.bugly",
     "~/Library/Application Support/com.tencent.rqd/com.tencent.tencentmeeting",
+    "~/Library/Application Support/com.tencent.tencentmeeting",
     "~/Library/Caches/com.tencent.tencentmeeting",
+    "~/Library/com.tencent.tencentmeeting",
     "~/Library/Containers/com.tencent.tencentmeeting",
     "~/Library/HTTPStorages/com.tencent.tencentmeeting",
     "~/Library/HTTPStorages/com.tencent.tencentmeeting.binarycookies",
-    "~/Library/Preferences/com.tencent.tencentmeeting.plist",
+    "~/Library/Preferences/com.tencent.tencentmeeting*.plist",
     "~/Library/Saved Application State/com.tencent.tencentmeeting.savedState",
     "~/Library/WebKit/com.tencent.tencentmeeting",
   ]
