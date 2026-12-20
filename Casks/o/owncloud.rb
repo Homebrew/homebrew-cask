@@ -31,6 +31,7 @@ cask "owncloud" do
     "~/Library/Caches/com.owncloud.desktopclient",
     "~/Library/Containers/com.owncloud.desktopclient.FinderSyncExt",
     "~/Library/Group Containers/9B5WD74GWJ.com.owncloud.desktopclient",
+    "~/Library/Group Containers/com.owncloud.desktopclient",
     "~/Library/Preferences/com.owncloud.desktopclient.plist",
     "~/Library/Preferences/ownCloud",
   ]
