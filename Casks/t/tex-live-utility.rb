@@ -1,6 +1,6 @@
 cask "tex-live-utility" do
-  version "1.58"
-  sha256 "ddc70b940298ffcb919ce6f2c1467c5b17d2f54de62f143535441f93dd5a6e35"
+  version "1.61"
+  sha256 "e115514f5c2a6c152960c692f5cda8b68eb942a8373610e486f5fdff79248ad5"
 
   url "https://github.com/amaxwell/tlutility/releases/download/#{version}/TeX.Live.Utility.app-#{version}.zip"
   name "TeX Live Utility"
