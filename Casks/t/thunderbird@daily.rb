@@ -1,68 +1,68 @@
 cask "thunderbird@daily" do
-  version "164.0a1,2026-12-18-10-17-16"
+  version "164.0a1,2026-12-19-22-52-28"
 
   language "cs" do
-    sha256 "86e547ffbb71f08a74657cd80c58de77a95d79f1f3e4292fb9e2fccc6d650140"
+    sha256 "6007c560f689389bd8a7e53a6bffd537baa6227423eba1135d4da9bf2497a08c"
     "cs"
   end
   language "de" do
-    sha256 "4bab785f7d52b46e11fa89e4a6b64f94c95739c1bb006bef80b26fbb3ca9977f"
+    sha256 "4f7633d98a2d54b4f6917ce49279ada2d46036526b202ce1c8bbde78cb1117f9"
     "de"
   end
   language "en-GB" do
-    sha256 "9c74a4071fab9c60487a680e0add4d7c91f36853eb2cbdfc6f977641e0f201fc"
+    sha256 "23a7351b02b0de01cb9c5335b56d40e2b43091db2da43af9312c5618cbe4b243"
     "en-GB"
   end
   language "en", default: true do
-    sha256 "a5ac9fe90fe1106d105a81acdbb7c79217d99f0571dc12ac3b03eb8e210a7143"
+    sha256 "e64943b6768c2674eb640560b500dda24871a75f8dabc6c3412bd95437abefbf"
     "en-US"
   end
   language "fr" do
-    sha256 "544d07dd2071670501638e699bb46b31ed4f4279af04d9b55273d40baa3a3162"
+    sha256 "a0f6320b81dbf5dadfbaab5ec4fe4e2f2fc5ac1c257e176b0b02237ae4c2ea51"
     "fr"
   end
   language "gl" do
-    sha256 "fb08db383961014833e268b4b5db1479773d4cc68a201221a312d9a974d1c9d9"
+    sha256 "ab790a02ddf23d247bfda3e2caa50779fde085ec5a05b5657548e3f88982e239"
     "gl"
   end
   language "it" do
-    sha256 "f4d4b670f0624be035d925186030eeb2b878a4a230f5fa8ed0f3c593ba54f608"
+    sha256 "b80cbe878a7076defd17e50c9961b47434cc13eaeeb4c5a0f6be329b3811277d"
     "it"
   end
   language "ja" do
-    sha256 "a59f891ce5ceeb42923368639ab1e9053dbf7137bc6d5161811d2be5c01b1331"
+    sha256 "c87d77718521fb0348d789a3578546804a5ccac20f511bffc20c43de84a7583e"
     "ja-JP-mac"
   end
   language "nl" do
-    sha256 "cebf853a2810cc39d001780a3b3e5d88a4dd5c2d7f2a8b5a8132b440b91fb36c"
+    sha256 "ef16a310c77d7402e4e39e20a64a6c88759953a5735917dcd8701d3881b2d7ef"
     "nl"
   end
   language "pl" do
-    sha256 "bb141726618edf0177311f5d0617d8ad93ec1f8cd26f0cae1538448c935c6725"
+    sha256 "0e32c2638dfa5925ce43b3e17578ef4b790442ee16facb814b31341cfa046c39"
     "pl"
   end
   language "pt" do
-    sha256 "159d560bce1b876adb0b51f6e158a7e7dd4eb23e9f42971369c67a235075e82f"
+    sha256 "3c1bf51eaa28df0d6cd104a4a7d0bd0902b6dafa1be3a63c0101081d36e84ab0"
     "pt-PT"
   end
   language "pt-BR" do
-    sha256 "b639a2429e71af8f1a20eb87fe6d018f7b9e88cb58aefeb55e60cea0bbc5f942"
+    sha256 "72c3ebc21fe985ec83362f2ebd86860382e4a9f25373f7d3be2f5b43802685d5"
     "pt-BR"
   end
   language "ru" do
-    sha256 "7839c357e4c64c826dd45fbe1d504a5e34ff986c4c90d98bc3e9299b1f16c3d2"
+    sha256 "23c9a18f743d6588be697e6f12075c7dc10d2fd4fc5313fedc49ea29e837c5fc"
     "ru"
   end
   language "uk" do
-    sha256 "d50b9acef69624e02a99d74617b1075ba0132e3e707f5c068be92717626df79c"
+    sha256 "52d46132f73fed3c1a528b8bac2ef5a4fb66a2f28a93016a801a23163838b538"
     "uk"
   end
   language "zh-TW" do
-    sha256 "6d95ae29d69f41a3f1d7ce9c2313525094889f322e6e3fec7b9f72678de4bbc9"
+    sha256 "9df60723f2151f7adf08a5bb2b1f1b407cac844bfb9740ba24a1fe2d2707b858"
     "zh-TW"
   end
   language "zh" do
-    sha256 "93a5bdb6e469d7a6689fe42756bd1ca8cf0bb017f0ac0fe1fa5bdd4e4d6b637b"
+    sha256 "41f7c626428e957d71d5ce984af9ae9d90c52b6c21935c458c5ab4562d30cbbd"
     "zh-CN"
   end
 
