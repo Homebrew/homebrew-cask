@@ -1,6 +1,6 @@
 cask "notepadexe" do
-  version "1.6.11"
-  sha256 "f6b833c8d2dd5588ec34551f973bd0042a03f68aa4cdbf9b85352ec53f7fa663"
+  version "1.6.12"
+  sha256 "b9616f2ade6af6caa4610bfdfb936b15d0eafbb9c8663038283f1ceeee3ffdde"
 
   url "https://github.com/notepadhq/notepadexe-public/releases/download/#{version}/Notepad.zip"
   name "Notepad.exe"
