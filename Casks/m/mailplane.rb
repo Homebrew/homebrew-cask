@@ -1,6 +1,6 @@
 cask "mailplane" do
-  version "4.3.16,4967"
-  sha256 "093d9b8696e53655bc5f9bf3b3a5e439a630be72533dc73044586113977f16fc"
+  version "4.3.17,4968"
+  sha256 "10e1667bdf00b8ae19c1f2e8717af3b1bd6e0f61ac547c104cefc343efd7b74b"
 
   url "https://builds.mailplaneapp.com/Mailplane_#{version.major}_#{version.csv.second}.tbz"
   name "Mailplane"
