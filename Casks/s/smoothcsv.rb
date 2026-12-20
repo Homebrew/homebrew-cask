@@ -3,11 +3,11 @@ cask "smoothcsv" do
        intel: on_system_conditional(macos: "universal", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  version "3.27.1"
-  sha256 arm:          "86b628dab1695b54bb5b8d5b77088cfbd7f92e3886272b6817abb682ba043617",
-         intel:        "86b628dab1695b54bb5b8d5b77088cfbd7f92e3886272b6817abb682ba043617",
-         arm64_linux:  "c158727bca9064db126cd230f14d54795f101f987276562964844c0c34c23f72",
-         x86_64_linux: "1c996f5419447f493cccb69a4864d324e68fb008e95962bab98a0326d958906c"
+  version "3.27.2"
+  sha256 arm:          "e7f7c2beb498255e1c930ebfc4eb7b9ecd43aa048bcd65c8455c645f9ed960a2",
+         intel:        "e7f7c2beb498255e1c930ebfc4eb7b9ecd43aa048bcd65c8455c645f9ed960a2",
+         arm64_linux:  "798a73e4ac67a03ba845c3d058b8202eddf00db50bca3aa0d8b1c88b25c27544",
+         x86_64_linux: "d776b47ab9cab183f35fd354f0e419f832249068e76c3c75844076b3b53bd5f9"
 
   on_macos do
     depends_on macos: :ventura
