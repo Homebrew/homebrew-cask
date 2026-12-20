@@ -4,13 +4,13 @@ cask "darkline" do
 
   url "https://github.com/anomalyco/darkline/releases/download/v#{version}/Darkline-#{version}-macos-universal.dmg"
   name "Darkline"
-  desc "Native PDF reader and editor"
-  homepage "https://anoma.ly/darkline"
+  desc "PDF reader and editor"
+  homepage "https://anoma.ly/darkline/"
 
   livecheck do
     url "https://anoma.ly/release/darkline/desktop/stable.json"
     strategy :json do |json|
-      json["release"]["version"]
+      json.dig("release", "version")
     end
   end
 
@@ -22,7 +22,7 @@ cask "darkline" do
   uninstall quit: "anomaly.darkline"
 
   zap trash: [
-    "/Applications/.Darkline-update-*",
+    "#{appdir}/.Darkline-update-*",
     "~/Library/Application Support/anomaly.darkline",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/anomaly.darkline.sfl*",
     "~/Library/Caches/anomaly.darkline",
