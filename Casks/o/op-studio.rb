@@ -25,6 +25,7 @@ cask "op-studio" do
     "~/.openpencil/agents.json",
     "~/.openpencil/ui.json",
     "~/Library/Application Support/openpencil/settings.json",
+    "~/Library/Application Support/openpencil/settings.json.corrupt-*",
     "~/Library/Caches/openpencil",
     "~/Library/Preferences/com.zseven-w.openpencil.plist",
   ]
