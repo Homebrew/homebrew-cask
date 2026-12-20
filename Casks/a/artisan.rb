@@ -5,7 +5,7 @@ cask "artisan" do
 
   version "5.0.0"
   sha256 arm:          "ea491952b75a3e87de47a29d4b3a131d0105aa89c6e0dd46bc81733b9a4fcb4c",
-         intel:        "a936efaed6fe4cf93fbdea1f06a85b722294eff8d8996767521deb49d76a6bdc",
+         intel:        "2d9765a3d529eb946879b95865115c5c36ddbbb63c30e9eb3f150cc14aa74f5a",
          x86_64_linux: "9a09ef896a491b47f719e4531a71cd8cfa1d7582fb55a29b62e1f1cef30f1227"
 
   on_macos do
