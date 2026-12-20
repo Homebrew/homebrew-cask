@@ -1,9 +1,9 @@
 cask "baidunetdisk" do
   arch arm: "_arm64", intel: "_x64"
 
-  version "8.11.2"
-  sha256 arm:   "f5afab25f3094bebf6aae0d6d67e044ccae806dd175288ae76e8113c22c69246",
-         intel: "dfbe6595c5e0edef883f3adb2ddde1f4e87b1c18ad44b063d3c1da5d145fd83a"
+  version "8.11.7"
+  sha256 arm:   "406d5e0bda70b6b2e9e91dc328af15f4b7b8b9739144935d427568c07b24b727",
+         intel: "5a429a1c948ea250236583654a5b047b5da2aee03940df3791ad5626e9574f72"
 
   url "https://pkg-ant.baidu.com/issue/netdisk/MACguanjia/#{version}/BaiduNetdisk_mac_#{version}#{arch}.dmg"
   name "Baidu NetDisk"
