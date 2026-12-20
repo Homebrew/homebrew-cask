@@ -36,9 +36,9 @@ cask "zotero" do
     artifact "Zotero_linux-#{arch}/zotero.desktop", target: "~/.local/share/applications/zotero.desktop"
 
     preflight_steps do
-      inreplace "Zotero_linux-#{arch}/zotero.desktop", /^Exec=.+$/,
+      inreplace "Zotero_linux-{{arch}}/zotero.desktop", /^Exec=.+$/,
                 "Exec={{staged_path}}/Zotero_linux-{{arch}}/zotero -url %U"
-      inreplace "Zotero_linux-#{arch}/zotero.desktop", /^Icon=.+$/,
+      inreplace "Zotero_linux-{{arch}}/zotero.desktop", /^Icon=.+$/,
                 "Icon={{staged_path}}/Zotero_linux-{{arch}}/icons/icon128.png"
     end
 
