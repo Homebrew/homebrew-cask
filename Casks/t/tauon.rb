@@ -10,7 +10,6 @@ cask "tauon" do
     url :url
     regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
-  end
 
   depends_on arch: :arm64
   depends_on macos: :ventura
