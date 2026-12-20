@@ -2,11 +2,11 @@ cask "oleafly" do
   arch arm: "aarch64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.4.15"
-  sha256 arm:          "8069484303e0da800e5ecb7edcd06dd5022777b606412964f4be977556c5723c",
-         intel:        "5c3d54c0fe4d57120ffbf7527883234ee27ddff97b130e22752ac1d3b336a7a7",
-         arm64_linux:  "eeb650fbc9567571b3f0188688ea0e6455c565e5f39038fd30a0d5af7c122c3a",
-         x86_64_linux: "4de46e12deb840f3f2688e7b58ee69dd9723103bb10fc48654c7abb5325ba30b"
+  version "0.5.0"
+  sha256 arm:          "c5f927fc4b83b52064bb89053f814f941b57534115425de9e2603e9bdf2d427e",
+         intel:        "7c9d0129486243673eabacf0e795c2481fe73e6481ca76c4ab84e6e3faf4908a",
+         arm64_linux:  "fe83aa8d60a67085b7cbf431341e02d7da099999bcfd1d853994fe3a4a44bc2f",
+         x86_64_linux: "ef6a5c7f15cf20bcbc735e71528970401217ede3763e2b08f6b72802ee3ae150"
 
   on_macos do
     app "Oleafly.app"
