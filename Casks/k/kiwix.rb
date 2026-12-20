@@ -1,6 +1,6 @@
 cask "kiwix" do
-  version "3.19.0"
-  sha256 "5080cf2a25f9c13e4820e2775256d16feb02221152ea5c48e31e497a525b9b67"
+  version "3.20.0"
+  sha256 "23d8edac80086c0b98a67c0b90e904c507358411217aacfe6abcb0ef8bbe1ff2"
 
   url "https://download.kiwix.org/release/kiwix-macos/kiwix-macos_#{version}.dmg"
   name "Kiwix"
