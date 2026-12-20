@@ -26,7 +26,6 @@ cask "caldigit-thunderbolt-charging" do
   zap :not_required
 
   caveats do
-    requires_rosetta
     reboot
   end
 end
