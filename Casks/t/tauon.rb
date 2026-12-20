@@ -6,6 +6,7 @@ cask "tauon" do
   name "Tauon"
   desc "Music player"
   homepage "https://tauonmusicbox.rocks/"
+
   livecheck do
     url :url
     regex(/^v?(\d+(?:\.\d+)+)$/i)
