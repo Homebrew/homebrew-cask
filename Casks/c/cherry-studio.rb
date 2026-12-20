@@ -3,11 +3,11 @@ cask "cherry-studio" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.2.8"
-  sha256 arm:          "8f81a7be3f9d8ad1f5d9154199c43b3d54807fa7c6b93dd2bba2a12190f9bd2b",
-         intel:        "df732242f00f5e37eee74c007d40aa397f61cb55a149b978a51f799f545bbc55",
-         arm64_linux:  "df1155be6f5fe88aa4c23f6d00d1d48cd833ac0d49bfc6bbf0a9436d25faabb6",
-         x86_64_linux: "d7763a11cf545be8246c747a5990416b233bde05679002c2e308621adcd4356a"
+  version "2.2.9"
+  sha256 arm:          "71ebc01f9ca1f8c07cecc1af6eff1b6569acd739244c041900337a3c36b23be2",
+         intel:        "6def7b360f660b6c5eeea2efae11885367b7855d374497dc668cfe95e4e5b371",
+         arm64_linux:  "ae199ae90b21eb25d4e7bab2df1fd2b154069cef787e095a2d59d5490b4becda",
+         x86_64_linux: "25c5091554a3a617e69c21cdcbcb0b9157ccd7387bd51e9a2f8178575907f78c"
 
   on_macos do
     depends_on macos: :ventura
