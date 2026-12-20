@@ -1,6 +1,6 @@
 cask "netnewswire@beta" do
-  version "7.4.1b1"
-  sha256 "2cd4b9fbfcdfd3e9811ba2440af20cc449dc590165d8397ecc3a36ba1f254c9f"
+  version "7.4.1b2"
+  sha256 "c4cc7db9156542597b83a73c8945b8580e307c7c581464bfa168ee6459115637"
 
   url "https://github.com/brentsimmons/NetNewsWire/releases/download/mac-#{version}/NetNewsWire#{version}.zip"
   name "NetNewsWire"
