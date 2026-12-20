@@ -28,7 +28,10 @@ cask "routine" do
     "~/Library/Caches/co.routine.desktop",
     "~/Library/Caches/co.routine.desktop.ShipIt",
     "~/Library/HTTPStorages/co.routine.desktop",
+    "~/Library/HTTPStorages/co.routine.desktop.binarycookies",
+    "~/Library/Preferences/ByHost/co.routine.desktop.ShipIt.*.plist",
     "~/Library/Preferences/co.routine.desktop.plist",
     "~/Library/Saved Application State/co.routine.desktop.savedState",
+    "~/Library/Saved Application State/Routine.savedState",
   ]
 end
