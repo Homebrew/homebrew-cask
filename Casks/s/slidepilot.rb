@@ -1,25 +1,13 @@
 cask "slidepilot" do
-  version "1.8.0"
-  sha256 "bc8bf077a504cdb2d09d7adee313e408d40063e66e2c0d8722c6678e4ee5cc20"
+  version "2.2"
+  sha256 "2f3a2641fbdde87f474fdb98ada5e96afddd352b4de2fc01969d305921b28c9c"
 
-  url "https://slidepilotapp.com/updates/SlidePilot-#{version}.zip"
+  url "https://github.com/SlidePilot/SlidePilot-Universal/releases/download/#{version}/SlidePilot-#{version}-macOS.zip"
   name "SlidePilot"
   desc "PDF presentation tool"
-  homepage "https://slidepilotapp.com/en"
+  homepage "https://slidepilotapp.com/"
 
-  # The Sparkle feed contains `pubDate` values that are in German (e.g.
-  # Fr., 05 März 2021 10:29:18 +0100), so the `Sparkle` strategy doesn't
-  # accurately sort the items by date. We have to work with all the feed items
-  # in the `strategy` block, as a way of avoiding the sorting issues.
-  livecheck do
-    url "https://slidepilotapp.com/updates/versions.xml"
-    strategy :sparkle do |items|
-      items.map(&:short_version)
-    end
-  end
-
-  auto_updates true
-  depends_on :macos
+  depends_on macos: :tahoe
 
   app "SlidePilot.app"
 
