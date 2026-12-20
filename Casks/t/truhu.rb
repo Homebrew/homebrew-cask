@@ -1,6 +1,6 @@
 cask "truhu" do
-  version "413"
-  sha256 "a565de88ce2c58a97006b544c6cc3a2fbc2b74298c6da290df01930ffdece7da"
+  version "414"
+  sha256 "5702fc84164924a8426f78315c37d2673a3714301e0c87b1d255578b269e8ff8"
 
   url "https://truhu-mobile-builds.s3.amazonaws.com/TruHu+Desktop+#{version}.dmg"
   name "TruHu"
