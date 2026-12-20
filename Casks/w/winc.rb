@@ -1,9 +1,9 @@
 cask "winc" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.798"
-  sha256 arm:   "be583a1e6e9d446d0fcfea91668197f43f55e24690306c452a1a3bf0ddfe6e09",
-         intel: "7d550b5eb45fc83f21c521bb1cf86215b520529d9bca5b36438835d23db637f9"
+  version "0.3.978"
+  sha256 arm:   "8b30ba5c13c47a6b75e1e265bba574e30e8e88a1bbf92bbe4e8af36f3492ae76",
+         intel: "f632b5cffd42efa38af228ea98e3744e7cea0c419b3d3d67d35c3c6854f2e0af"
 
   url "https://github.com/DEEIX-AI/Winc/releases/download/v#{version}/Winc-#{version}-macos-#{arch}.dmg"
   name "Winc"
