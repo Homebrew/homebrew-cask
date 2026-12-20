@@ -1,9 +1,9 @@
 cask "dbeaver-community" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "26.3.0"
-  sha256 arm:   "039e17ab96283211c8a649da4612036f305fe51978c84e4f7bf171cc95ec7eda",
-         intel: "50482819bc13f917c248f415d63c0a9731e85bff05c5e10b48803ff9149dc5dc"
+  version "26.3.1"
+  sha256 arm:   "e05a8c547893919976edf3b0db167d7d977befbf9af9a352cdb24ba4721e5552",
+         intel: "8f0b31d62b63ab481957ee129463b922e45e817effad256722a4a26aec0c24eb"
 
   url "https://dbeaver.io/files/#{version}/dbeaver-ce-#{version}-macos-#{arch}.dmg"
   name "DBeaver Community Edition"
