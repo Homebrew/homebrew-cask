@@ -24,9 +24,10 @@ cask "yab" do
                   env:        { "YAB_CLI" => "1" }
 
   uninstall launchctl: [
-    "dev.serafim.fast.mail-later",
-    "dev.serafim.fast.updater",
-  ]
+              "dev.serafim.fast.mail-later",
+              "dev.serafim.fast.updater",
+            ],
+            quit:      "dev.serafim.fast"
 
   zap trash: [
     "~/Library/Application Support/Yab",
