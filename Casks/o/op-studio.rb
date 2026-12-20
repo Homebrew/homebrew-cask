@@ -8,11 +8,24 @@ cask "op-studio" do
   url "https://github.com/ZSeven-W/op-studio/releases/download/v#{version}/OpenPencil-#{version}-#{arch}-mac.dmg"
   name "OP Studio"
   desc "Vector design, prototyping and 3D modelling tool"
-  homepage "https://github.com/ZSeven-W/op-studio"
+  homepage "https://op.zseven.tech/"
+
+  # This repository also tags agent plugins, such as codex-v0.3.14.
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 
   depends_on :macos
 
   app "OP Studio.app"
 
-  zap trash: "~/Library/Preferences/com.zseven-w.openpencil.plist"
+  # Preserve user-created templates and UI kits stored alongside these settings.
+  zap trash: [
+    "~/.openpencil/agents.json",
+    "~/.openpencil/ui.json",
+    "~/Library/Application Support/openpencil/settings.json",
+    "~/Library/Caches/openpencil",
+    "~/Library/Preferences/com.zseven-w.openpencil.plist",
+  ]
 end
