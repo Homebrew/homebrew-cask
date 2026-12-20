@@ -1,6 +1,6 @@
 cask "thelowtechguys-cling" do
-  version "3.7.5"
-  sha256 "09ebe8b906ceb8788d98aeb5339071aa8958102f3fbd3cda2140d92796304e61"
+  version "3.7.6"
+  sha256 "39d00946022920f51c9410067ce09dc7ba318fb7ab69ecf1c2ffa362b5feedd1"
 
   url "https://files.lowtechguys.com/releases/Cling-#{version}.dmg"
   name "The low-tech guys Cling"
