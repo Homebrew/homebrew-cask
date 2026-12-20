@@ -1,6 +1,6 @@
 cask "microsoft-copilot" do
-  version "159.0.4402.55,a2ed5996-22a2-4652-9598-5fa86c4dd25c"
-  sha256 "b5e5bdbaf199771633b338c68f57bce25ccbed532f67dffbcdbf7ee38ec2aa08"
+  version "159.0.4402.72,d8854026-873c-47bf-82bd-966a20710c9e"
+  sha256 "60152f5287fc97955fe77d769dee611417b75fe74cb88861b1a3f30a7603b973"
 
   url "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/#{version.csv.second}/Copilot-#{version.csv.first}.pkg"
   name "Microsoft Copilot"
