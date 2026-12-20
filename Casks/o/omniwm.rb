@@ -1,6 +1,6 @@
 cask "omniwm" do
-  version "0.9.5"
-  sha256 "7fb1dbc89e8184593eeaeed463661953bb9a4361aafcabeafbd0778b9219242e"
+  version "0.9.6"
+  sha256 "316f7ce0334c4ddf25f47506f17a60e32f52416621e9cbe86093875352e2bb25"
 
   url "https://github.com/OmniNull/OmniWM/releases/download/v#{version}/OmniWM-v#{version}.zip"
   name "OmniWM"
