@@ -32,5 +32,6 @@ cask "betterzip" do
     "~/Library/HTTPStorages/com.macitbetter.betterzip",
     "~/Library/Preferences/com.macitbetter.betterzip.plist",
     "~/Library/Saved Application State/com.macitbetter.betterzip.savedState",
+    "~/Library/WebKit/com.macitbetter.betterzip",
   ]
 end
