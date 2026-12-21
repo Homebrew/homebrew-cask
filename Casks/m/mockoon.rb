@@ -3,11 +3,11 @@ cask "mockoon" do
   os macos: "dmg", linux: "AppImage"
   name_start = on_system_conditional macos: "mockoon.setup.", linux: "mockoon-"
 
-  version "9.11.0"
-  sha256 arm:          "0f1a41b56d7b67474854c2f65fed638f6975a84535db469225da84aa3dadad8f",
-         intel:        "affa5fa2ff309d499d0ef684ca404d81fe64dca07afda597dec1ae3a3c392312",
-         arm64_linux:  "c2e561ebb25fed943e053dd3eadfd6f616fdf21f2c6fab26df3eab4a569caf35",
-         x86_64_linux: "aca589c1661d9e7aaee0aa16a2a1588ecbe135a07dd9418cb2334119e69aae5b"
+  version "9.12.0"
+  sha256 arm:          "86d8f3a46bbd9ab101161a500646c695f834d5fc0eb1bbaae6254cb2e5836a5e",
+         intel:        "1e23e8a52c06d3b408d984b3a9f723dacedaa13bc384050e197e3d5edeac73ba",
+         arm64_linux:  "cddebd6eae05ebfbb54f2f8a6568dfe1e164b0450695224792114aa4c049c2d5",
+         x86_64_linux: "e82a2e2d596cb834a3103dc836ca1f185e09544ba4d2e6c06f84d65052e6927e"
 
   on_macos do
     depends_on macos: :ventura
