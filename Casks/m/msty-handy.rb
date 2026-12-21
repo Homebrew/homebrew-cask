@@ -1,6 +1,6 @@
 cask "msty-handy" do
-  version "1.1.0,303"
-  sha256 "752bb62da6a97afeaf0cd07e3e7e125e89dfad4456472f4e54d4880906db8f9b"
+  version "1.1.1,307"
+  sha256 "067a02d6225ea1ae753b784f8af848b3e7b7eddb9d1e8ccbcaf2765336b48a04"
 
   url "https://handy-assets.msty.ai/app/releases/#{version.csv.first}-#{version.csv.second}/MstyHandy-#{version.csv.first}.dmg"
   name "Msty Handy"
