@@ -1,6 +1,6 @@
 cask "squash" do
-  version "4.0.9,1135"
-  sha256 "ec429cd68e52af265c4d0dbd786253156c7bce92d49a46d66bfe1b3140bf51fc"
+  version "4.0.10,1140"
+  sha256 "c90042eece79cfcea119ff797065d18b0d798b1c776c2767b841ee05d39ec6e8"
 
   url "https://dl.devant-cdn.io/v1/app/4ad73d1f-7ab7-4f7f-b9df-8d2d906ef718/Squash-#{version.csv.second}.zip/Squash.zip"
   name "squash"
