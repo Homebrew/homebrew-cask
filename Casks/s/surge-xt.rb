@@ -1,11 +1,16 @@
 cask "surge-xt" do
-  version "1.3.4"
-  sha256 "b56e8d51a8dc2382ae668c9ff4e96bae38dbd452af4e584d5a5ef50ab2d09b07"
+  version "1.4.0"
+  sha256 "b6271862412ec1b6bd618d43f51fdab2a3acaec289334f810d0ef33bbf78db0a"
 
-  url "https://github.com/surge-synthesizer/releases-xt/releases/download/#{version}/surge-xt-macOS-#{version}.dmg"
+  url "https://github.com/surge-synthesizer/surge/releases/download/v#{version}/surge-xt-macOS-#{version}.dmg"
   name "Surge XT"
   desc "Hybrid synthesiser"
-  homepage "https://surge-synthesizer.github.io/"
+  homepage "https://surge-synth-team.org/surge-xt/"
+
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
 
   depends_on :macos
 
