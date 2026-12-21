@@ -2,11 +2,11 @@ cask "vercel" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "69.5.1"
-  sha256 arm:          "c7eb07074612e995ba5c1e05aacdb8bc6058b6afdb86b7411e4aa2212a3d52de",
-         intel:        "67a7dc6d845da5c7af6c9343cf34aee86252a07b79a686581df83721256229f1",
-         arm64_linux:  "748de04b563eee3da029343376964557095188056fc37899cba7b8f4adb590ec",
-         x86_64_linux: "17b984e7c6fd7e421c80eb5e06147a0fc25260e872ee116878a122bcc361137f"
+  version "69.6.1"
+  sha256 arm:          "2ac443bfe96c5e8272283ec43891854d5c5fdfaeb7865de350e5ac11bafb9096",
+         intel:        "c481c8c77bf369fed4d195fb2034d6a61cb5a98e6ed5b1a1e95de5cddb76192a",
+         arm64_linux:  "23974ff728f3657dfdf53ebeec6fbd435220d509eb5cdcdf3531513d148d854e",
+         x86_64_linux: "299f49e67dc645a3fbd8c5e325de73fc4751fa5f605faf1f0e14f030e9947241"
 
   on_macos do
     depends_on macos: :ventura
