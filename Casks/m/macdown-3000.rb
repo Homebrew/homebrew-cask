@@ -1,6 +1,6 @@
 cask "macdown-3000" do
-  version "3000.0.8"
-  sha256 "9d24f5d9e84319893854819c8ff148a8933015fba1ab69a2e3b0480a5bff65b7"
+  version "3000.0.9"
+  sha256 "49adf742fa2015ee7c8484d35a6de612a21d919d84d510a031cd441c82cfb555"
 
   url "https://github.com/schuyler/macdown3000/releases/download/v#{version}/MacDown-#{version}.dmg"
   name "MacDown 3000"
