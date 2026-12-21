@@ -2,10 +2,10 @@ cask "hoptodesk" do
   os macos: "HopToDesk", linux: "hoptodesk"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.46.98"
-  sha256 arm:          "d1c34c9a2d1580e9232f5ee83e473b3991922b7de3747a20cdd174d9a922aaab",
-         intel:        "d1c34c9a2d1580e9232f5ee83e473b3991922b7de3747a20cdd174d9a922aaab",
-         x86_64_linux: "88b60fe1dd7ae11a477df735013dd52aca394b9573ece307c95af96f1d271d7f"
+  version "1.46.99"
+  sha256 arm:          "fbf2a4c4338f3f3596f2ac0d346eae8fcb4a521cc2109d0e0fe07f824f9f6f79",
+         intel:        "fbf2a4c4338f3f3596f2ac0d346eae8fcb4a521cc2109d0e0fe07f824f9f6f79",
+         x86_64_linux: "27b2b8baf39cbceabde641cfe92f786d206a9918d39e59578b96ac11ec99560f"
 
   on_macos do
     app "HopToDesk.app"
