@@ -2,11 +2,11 @@ cask "super" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "0.5.0"
-  sha256 arm:          "31c785d8ccdaca9a403ad3d527be62adcf17814b2d78e2981d2ed5e8afc1c8fb",
-         intel:        "cdaa8cda0c3faabced28ab8569a4ffbb594ced62668123c9e73518f859b84016",
-         arm64_linux:  "0acb796edce545316fb819c3dce7fe3b7e2f164ae54bd7ac6f2aca7710aa6255",
-         x86_64_linux: "daf4d9261e1d58553cbf5687ce098b64ff6579a7e6c0b23b1dbbb4584d5f0f58"
+  version "0.6.0"
+  sha256 arm:          "8ca3419baac311f5d0d8197b418766a0cd4466ce24e654aca0e8285fe3de0b97",
+         intel:        "03c287ed0b8192cfae74ce4d2e77b4d3f1ca678798f95a11eff256877beb51a9",
+         arm64_linux:  "0b256a11b21a69ecb46cf6075874d3e5bd7adf5e148d1ddc069d23ebc0ff1714",
+         x86_64_linux: "67d0ffae51a095d0c85bf3cd70ea06cd5656b296463d319df4106c4291b63044"
 
   url "https://github.com/superdb/super/releases/download/v#{version}/super-v#{version}.#{os}-#{arch}.tar.gz"
   name "SuperDB"
