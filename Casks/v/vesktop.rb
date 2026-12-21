@@ -2,11 +2,11 @@ cask "vesktop" do
   arch arm: on_system_conditional(linux: "-arm64")
   os macos: "-universal.dmg", linux: ".AppImage"
 
-  version "1.7.2"
-  sha256 arm:          "a98c4f5f9d5ad5387558c27355ad684e9c4a221ec0e8068a62f782b11a3f0a06",
-         intel:        "a98c4f5f9d5ad5387558c27355ad684e9c4a221ec0e8068a62f782b11a3f0a06",
-         arm64_linux:  "5387652b90742cb444a24d88fd1fc440298b5c6c14fbaffa0ca32f9968b3ba68",
-         x86_64_linux: "7a5bbe126e858c325f4f24356714db1a98cb79240505665ab3ea454bd8f9ff42"
+  version "1.7.3"
+  sha256 arm:          "952dd6cc9ca5c5bfe12e9ecaf5bd83677a0ec3183aa3a3b0c70f51bed58643ca",
+         intel:        "952dd6cc9ca5c5bfe12e9ecaf5bd83677a0ec3183aa3a3b0c70f51bed58643ca",
+         arm64_linux:  "1184740241d55dc9475c6ac281695270fe74dd730b9b9172e217e967511af53f",
+         x86_64_linux: "274b0d9bd1a4408aec5579f0ba577c4efa14610cab086943b2660cc937d7efe3"
 
   on_macos do
     depends_on macos: :ventura
