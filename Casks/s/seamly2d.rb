@@ -1,6 +1,6 @@
 cask "seamly2d" do
-  version "2026.12.21.133"
-  sha256 "5cae48e01a368a684f56c5006716ee3be80263671427a1894608a5b5f05c417b"
+  version "2026.12.21.434"
+  sha256 "59d3be5b29a4ff3a895b29e8438d7a2e6a4e74e675112a01e76b7b7f5074f922"
 
   url "https://github.com/FashionFreedom/Seamly2D/releases/download/v#{version}/Seamly2D-macos.zip"
   name "Seamly2D"
