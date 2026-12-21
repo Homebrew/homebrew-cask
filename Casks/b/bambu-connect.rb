@@ -15,7 +15,7 @@ cask "bambu-connect" do
     strategy :electron_builder
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Bambu Connect.app"
 
