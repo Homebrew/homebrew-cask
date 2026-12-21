@@ -12,8 +12,11 @@ cask "slidepilot" do
   app "SlidePilot.app"
 
   zap trash: [
+    "~/Library/Application Scripts/de.pascalbraband.SlidePilot.FreeDownload",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/de.pascalbraband.slidepilot.freedownload.sfl*",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/de.pascalbraband.slidepilot.sfl*",
     "~/Library/Caches/de.pascalbraband.SlidePilot",
+    "~/Library/Containers/de.pascalbraband.SlidePilot.FreeDownload",
     "~/Library/Preferences/de.pascalbraband.SlidePilot.document-configuration.plist",
     "~/Library/Preferences/de.pascalbraband.SlidePilot.plist",
   ]
