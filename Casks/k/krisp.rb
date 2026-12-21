@@ -2,9 +2,9 @@ cask "krisp" do
   arch arm: "arm64", intel: "x64"
   livecheck_arch = on_arch_conditional arm: "arm", intel: "64"
 
-  version "3.20.9"
-  sha256 arm:   "2232e6b2455ef93e2c0ae6e024b69b1c44230c457e5cdb17e0e1874f6d70ca88",
-         intel: "04d3f9fba4e8105bf311e5571ed21e1e2d286a6809173bc4ad80fc990cf2797a"
+  version "3.21.4"
+  sha256 arm:   "d48f1547e153daffc866f719111ef3a0a5b30c547cdb45da219e989fb88392d3",
+         intel: "3bb43891b15d6bd49123adad28259469e742e1997805413e04a7ea6bd3efa996"
 
   url "https://cdn.krisp.ai/mp/mn/#{version.major_minor}/mac/Krisp_#{version}_#{arch}.pkg"
   name "Krisp"
