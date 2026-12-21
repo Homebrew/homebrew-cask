@@ -2,7 +2,7 @@ cask "orange" do
   arch arm: "arm64", intel: "x86_64"
 
   version "3.41.0"
-  sha256 arm:   "5aaed153d297369748ad12acfcab892809bc611003e8a5fde6662b9bb5c30df9",
+  sha256 arm:   "eaac1cd43b3d3341a3efa0035929652669aabc8a0f76410a9184275ecd869d0c",
          intel: "1594b4c043c7af0e25a3e13b9e5ac61fe1db48192f5e2e8552b602a2cbc9e5bf"
 
   on_arm do
