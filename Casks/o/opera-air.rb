@@ -1,6 +1,6 @@
 cask "opera-air" do
-  version "142.0.6098.38"
-  sha256 "5db7f341663f2d56f4c5192af885cc0084ecc5e6c43e381c59f576f79d4f27f9"
+  version "142.0.6098.64"
+  sha256 "bcb6c24293c585a3fea8cd3816f8b85d90fd52454d1aaa7ce7eb3ce16a7a49c9"
 
   url "https://get.geo.opera.com/pub/opera_air/#{version}/mac/Opera_Air_#{version}_Setup.dmg"
   name "Opera Air"
@@ -16,6 +16,8 @@ cask "opera-air" do
   depends_on macos: :ventura
 
   app "Opera Air.app"
+
+  uninstall quit: "com.operasoftware.OperaAir"
 
   zap trash: [
     "~/Library/Application Support/com.operasoftware.OperaAir",
