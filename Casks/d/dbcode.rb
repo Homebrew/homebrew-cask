@@ -2,7 +2,7 @@ cask "dbcode" do
   version "1.41.0"
   sha256 "29fd6bbe5140e42fa3c02263a6e751bbec04d52f4d4608c7d2167074615314c8"
 
-  url "https://dbcode.io/download/homebrew/#{version}"
+  url "https://github.com/dbcodeio/public/releases/download/v#{version}/DBCode-#{version}-arm64.dmg"
   name "DBCode"
   desc "Database client for SQL and NoSQL databases"
   homepage "https://dbcode.io/"
