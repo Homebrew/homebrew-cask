@@ -1,6 +1,6 @@
 cask "powerpanel" do
-  version "2.7.2"
-  sha256 "87ca61bd45f8961f63e27b2953658fc503d652588b85f793e7f7a93a37cc685a"
+  version "2.7.3"
+  sha256 "14f7e2c2f9bfc901f210e6230eed5fa8f93756345ca15bc7ae873b02b386d625"
 
   url "https://dl4jz3rbrsfum.cloudfront.net/software/PPP_Mac_v#{version}.pkg"
   name "CyberPower PowerPanel Personal"
@@ -27,12 +27,12 @@ cask "powerpanel" do
               "com.cpsww.ppupsd",
               "com.cyberpower.powerpanelpersonal.ppp",
             ],
-            delete:    "/Applications/PowerPanel Personal.app"
+            delete:    [
+              "/Applications/PowerPanel Personal.app",
+              "/Library/LaunchAgents/com.cyberpower.powerpanel-personal.client.plist",
+            ]
 
-  zap delete: [
-        "/Library/LaunchAgents/com.cyberpower.powerpanel-personal.client.plist",
-        "/Library/LaunchDaemons/com.cyberpower.powerpanel-personal.daemon.plist",
-      ],
+  zap delete: "/Library/LaunchDaemons/com.cyberpower.powerpanel-personal.daemon.plist",
       trash:  [
         "~/Library/Preferences/PowerPanel Personal.plist",
         "~/Library/Saved Application State/PowerPanel Personal.savedState",
