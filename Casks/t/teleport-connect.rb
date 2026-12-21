@@ -1,6 +1,6 @@
 cask "teleport-connect" do
-  version "19.0.3"
-  sha256 "238f013f981be7b562638d73ff4ccb0989b90c4706b9f841000e8c00b519c3d1"
+  version "19.1.0"
+  sha256 "1514d9fb751c2cbc5e86307d780d469d9b39f82d27f0c16f892b3d30cf594b7e"
 
   url "https://cdn.teleport.dev/Teleport%20Connect-#{version}.dmg"
   name "Teleport Connect"
