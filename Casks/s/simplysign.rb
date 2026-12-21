@@ -1,6 +1,6 @@
 cask "simplysign" do
-  version "2.10.24-9.4.5.0,2.10.24-9.4.5"
-  sha256 "25be8d138d7c17ed3d58ec4479274d27d35dd79784107cc2ec1561ae82b34ccb"
+  version "2.10.26-9.4.7.0,2.10.26-9.4.7"
+  sha256 "018c4c6fbe3e81fcad59344a6d8110b7b2bdfc57d7b18df85513d32b17557bbe"
 
   release_version = version.csv.second || version.csv.first
   url "https://files.certum.eu/software/SimplySignDesktop/OSX/#{version.csv.first}/SimplySignDesktop-#{release_version}_prod.dmg"
