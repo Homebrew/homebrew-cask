@@ -1,6 +1,6 @@
 cask "lyn" do
-  version "2.4.11"
-  sha256 "b43088a4ed02b033d02dcc4aec9c8f0774302a2bc84c99e4db574ba54b7a8e68"
+  version "2.4.12"
+  sha256 "214688e5314e4a4f401a4aebbda2651726f8f54b75beb5975979357437d1b44e"
 
   url "https://www.lynapp.com/downloads/Lyn-#{version}.dmg"
   name "Lyn"
