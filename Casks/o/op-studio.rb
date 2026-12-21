@@ -20,13 +20,12 @@ cask "op-studio" do
 
   app "OP Studio.app"
 
-  # Preserve user-created templates and UI kits stored alongside these settings.
   zap trash: [
-    "~/.openpencil/agents.json",
-    "~/.openpencil/ui.json",
-    "~/Library/Application Support/openpencil/settings.json",
-    "~/Library/Application Support/openpencil/settings.json.corrupt-*",
-    "~/Library/Caches/openpencil",
-    "~/Library/Preferences/com.zseven-w.openpencil.plist",
-  ]
+        "~/.openpencil/agents.json",
+        "~/.openpencil/ui.json",
+        "~/Library/Application Support/openpencil/{settings,window}.json*",
+        "~/Library/Caches/openpencil",
+        "~/Library/Preferences/com.zseven-w.openpencil.plist",
+      ],
+      rmdir: "~/Library/Application Support/openpencil"
 end
