@@ -1,6 +1,6 @@
 cask "ltx-desktop" do
-  version "1.3.3"
-  sha256 "62f1d5f21027f93aa7a5500b0fcd8b4747a00280d9dd872c666be3fce3b1f972"
+  version "1.3.4"
+  sha256 "bbe7ae91c6f9fd7ef42429f92f65052b1f369126cb00e8034f499f1963154cf0"
 
   url "https://github.com/Lightricks/LTX-Desktop/releases/download/v#{version}/LTX-Desktop-arm64.dmg"
   name "LTX Desktop"
