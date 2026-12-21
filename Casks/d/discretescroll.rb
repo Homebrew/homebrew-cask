@@ -1,15 +1,13 @@
 cask "discretescroll" do
   version "1.2.1"
-  sha256 "f2cc275e4537811bf35b2cec2128c086eefbe613c3b79b08819f4f966f1f7a60"
+  sha256 "7879bc9baa9353082654e570621949017d784171ed1d7891e4661764b3ea0b25"
 
-  url "https://github.com/emreyolcu/discrete-scroll/releases/download/v#{version}/DiscreteScroll.zip"
+  url "https://github.com/judge2020/homebrew-discretescroll/releases/download/v#{version}/DiscreteScroll-#{version}.zip"
   name "DiscreteScroll"
   desc "Utility to fix a common scroll wheel problem"
   homepage "https://github.com/emreyolcu/discrete-scroll"
 
-  disable! date: "2026-09-01", because: :fails_gatekeeper_check
-
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "DiscreteScroll.app"
 
