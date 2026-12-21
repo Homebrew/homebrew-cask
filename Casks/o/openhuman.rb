@@ -11,6 +11,7 @@ cask "openhuman" do
 
   on_macos do
     auto_updates true
+    depends_on macos: :monterey
 
     app "OpenHuman.app"
 
@@ -23,6 +24,11 @@ cask "openhuman" do
   end
   on_linux do
     app_image "OpenHuman_#{version}_#{arch}.AppImage", target: "OpenHuman.AppImage"
+
+    zap trash: [
+      "~/.local/share/com.openhuman.app",
+      "~/.openhuman",
+    ]
   end
 
   url "https://github.com/tinyhumansai/openhuman/releases/download/v#{version}/OpenHuman_#{version}_#{arch}.#{url_end}"
@@ -34,6 +40,4 @@ cask "openhuman" do
     url :url
     strategy :github_latest
   end
-
-  depends_on macos: :monterey
 end
