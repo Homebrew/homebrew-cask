@@ -2,12 +2,12 @@ cask "yandex" do
   arch arm: "Arm64"
 
   on_arm do
-    version "26.11.3.963,124577"
-    sha256 "465732dc1105329dfe81c54e752b950dac36ce9a69e5a1b92b62122376049715"
+    version "26.12.1.2491,124973"
+    sha256 "f54d3f134ab3b9b5447b9c1be705b8a16619cf3cda376197ad3aa6248d2dbdb6"
   end
   on_intel do
-    version "26.11.3.958,124513"
-    sha256 "a48ef9924f8a07d1320555e25e25f97a8110d919a19a3805e7691f193f20238f"
+    version "26.12.1.2502,124989"
+    sha256 "6e456d0d1860c705ac43ea05276974816a575ab10b111c51dc4f0ba200dcfcd8"
   end
 
   url "https://download.cdn.yandex.net/browser/update/#{version.csv.first.dots_to_underscores}_#{version.csv.second}_m_s_r/yandex.dmg"
