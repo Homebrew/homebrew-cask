@@ -1,9 +1,9 @@
 cask "beatunes" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "6.0.3"
-  sha256 arm:   "477edced2e79780c6b9d5ccebf6838df8d9858be039193c0983aac726b4c9df6",
-         intel: "dc226214820a4cbae283e6ac6e06f67407de55b27a9bcb481ded6668f9bd8b75"
+  version "6.0.4"
+  sha256 arm:   "f8fe5128306e11fb5f8e6720f8d9fb016b5cec99086bb08da2fe256f7d984221",
+         intel: "f8efb69e316ca844bc59a4b7d5c469728947de4e676f9e07a7c54d853770654b"
 
   url "https://coxy.beatunes.com/download/beaTunes-#{version.dots_to_hyphens}-#{arch}.dmg"
   name "beaTunes"
