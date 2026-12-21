@@ -17,12 +17,14 @@ cask "sitala" do
   pkg "Install Sitala.pkg"
 
   uninstall pkgutil: [
-    "de.decomposer.Sitala.aax",
-    "de.decomposer.Sitala.app",
-    "de.decomposer.Sitala.au",
-    "de.decomposer.Sitala.vst",
-    "de.decomposer.Sitala.vst3",
-  ]
+              "de.decomposer.Sitala.aax",
+              "de.decomposer.Sitala.app",
+              "de.decomposer.Sitala.au",
+              "de.decomposer.Sitala.kits",
+              "de.decomposer.Sitala.vst",
+              "de.decomposer.Sitala.vst3",
+            ],
+            rmdir:   "/Library/Application Support/Sitala"
 
   zap trash: [
     "~/Library/Application Support/Sitala",
