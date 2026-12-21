@@ -1,10 +1,10 @@
 cask "fenn" do
-  version "1.3.9"
-  sha256 "8e4dc724c377675bf4baf13cd317b5073f641c125e810a9aefd8282413fe493c"
+  version "1.4.1"
+  sha256 "f7061239a3768192af826dac502e517bf8e254d8e3d8c9e1f6708c8ac2d211d3"
 
   url "https://releases.usefenn.com/Fenn-#{version}-arm64.dmg"
   name "Fenn"
-  desc "File manager with on-device AI search and organisation"
+  desc "File manager"
   homepage "https://www.usefenn.com/"
 
   livecheck do
@@ -20,6 +20,7 @@ cask "fenn" do
   app "Fenn.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.fenn.app.sfl*",
     "~/Library/Application Support/Fenn",
     "~/Library/Preferences/com.fenn.app.plist",
   ]
