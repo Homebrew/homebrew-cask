@@ -1,5 +1,5 @@
 cask "cisdem-duplicate-finder" do
-  version "7.0.0"
+  version "7.0.1"
   sha256 :no_check
 
   url "https://download.cisdem.com/cisdem-duplicatefinder.dmg",
