@@ -1,6 +1,6 @@
 cask "tinycast@beta" do
-  version "0.22.0-beta.157"
-  sha256 "afb00b555db7526d6135d05065e77cb6c771b808930d9458b18f7068aa93e848"
+  version "0.23.0-beta.159"
+  sha256 "8b2480d9e7206711242f75f5c151d71d8080f172ffe5d3b7a0a47578b1f8327b"
 
   url "https://github.com/abue-ammar/tinycast/releases/download/v#{version}/Tinycast-#{version}.dmg"
   name "Tinycast Beta"
