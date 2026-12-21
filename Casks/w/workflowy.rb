@@ -34,7 +34,7 @@ cask "workflowy" do
   url "https://github.com/workflowy/desktop/releases/download/v#{version}/WorkFlowy#{url_end}"
   name "WorkFlowy"
   desc "Notetaking tool"
-  homepage "https://workflowy.com/download/"
+  homepage "https://workflowy.com/download/", browsed: "2026-12-21"
 
   livecheck do
     url :url
