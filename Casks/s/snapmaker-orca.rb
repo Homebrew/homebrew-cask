@@ -1,6 +1,6 @@
 cask "snapmaker-orca" do
-  version "2.4.2"
-  sha256 "4fcac3352090892a7f7c497483843dd60675bfdd9d51a04371ece1ef60d79549"
+  version "2.4.3"
+  sha256 "f1d2a6be2cd5645473431ad30af0d1c4129621fc7f2e954dd9eb6c153012cd08"
 
   url "https://github.com/snapmaker/orcaslicer/releases/download/v#{version}/Snapmaker_Orca_Mac_universal_V#{version}.dmg"
   name "Snapmaker Orca"
