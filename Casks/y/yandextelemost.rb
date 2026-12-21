@@ -1,5 +1,5 @@
 cask "yandextelemost" do
-  version "3.10.2,10858"
+  version "3.11.1,10942"
   sha256 :no_check
 
   url "https://telemost.yandex.com/download-desktop"
