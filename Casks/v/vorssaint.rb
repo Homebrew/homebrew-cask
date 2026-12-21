@@ -1,6 +1,6 @@
 cask "vorssaint" do
-  version "3.4.6"
-  sha256 "38adcdfd768502cf14b926eff73c5be1b8c41b5c008ef9f0ce086204f86169de"
+  version "3.4.7"
+  sha256 "dbc8bbc2d9bad40aea49432e87625a22b9d82348b77c3365eaa1e41271990523"
 
   url "https://github.com/vorssaint/vorssaint-utils/releases/download/v#{version}/Vorssaint-#{version}.dmg"
   name "Vorssaint"
