@@ -3,13 +3,13 @@ cask "craft-agents" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  sha256 arm:          "f83379b794f5930c5e861e7827261d3fb319010788f7c8b3b94c76f447ca9a89",
+  sha256 arm:          "ab829b665ede1dd333c1c4cbb64d1745c4d2a3e09775df84ef111e3f9302beb0",
          intel:        "9ac17ef80625df3957f5b0ecddee5a707038fad4a5c86f508f19dfe9c4405b00",
-         x86_64_linux: "f77dcd197d035512ca1639eb68b4f7d5da7867322e682ceceee05be933486361"
+         x86_64_linux: "b8aa691648f8e3237eb2377f3fe8814b0e124f7b99203789bc395448f3e2fa78"
 
   on_macos do
     on_arm do
-      version "0.16.4"
+      version "0.16.5"
     end
     on_intel do
       version "0.10.1"
@@ -34,7 +34,7 @@ cask "craft-agents" do
     ]
   end
   on_linux do
-    version "0.16.4"
+    version "0.16.5"
 
     depends_on arch: :x86_64
 
