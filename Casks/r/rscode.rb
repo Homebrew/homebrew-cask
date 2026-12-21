@@ -3,11 +3,11 @@ cask "rscode" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "1.151.0.4"
-  sha256 arm:          "7f093ca55309f7a580dd183bdca15a8efb918dfe1631d8b0366bcb8299950ea3",
-         intel:        "1d4932d29a0447a3098ff0a167890a2b1a761efb52d25ed26ddfa813cc4ac629",
-         arm64_linux:  "622eecc76f1b11bbd83ee5e84290fd26fba16278209bc82ca86780e7efb930d1",
-         x86_64_linux: "c298cf81906f7c4c907bb4aedf2968ce4a36f87d8739385dc934b36fa6204912"
+  version "1.151.0.5"
+  sha256 arm:          "5ca6c4f791cfd3e8e1f9e1ed0463c2b95e01f5b8c295b16280d05745202a75eb",
+         intel:        "06f7ac94354d9c9070d7cc38bb0c19061d248490dcc3b262872419978c752606",
+         arm64_linux:  "4fc67973a6114f077f1b3cf32b1cb12c54f14965f2b9a708c83f08d06e6897e4",
+         x86_64_linux: "46352b7d64ce76f51aa440b63f0939beaa261c13e494bba3c72a0ec94e3a9cdc"
 
   on_macos do
     auto_updates true
