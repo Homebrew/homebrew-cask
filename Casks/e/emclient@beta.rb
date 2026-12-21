@@ -1,6 +1,6 @@
 cask "emclient@beta" do
-  version "11.1.284"
-  sha256 "00db5e67317f93c61615aca9e88260cb1d610dc503845806550322108415f524"
+  version "11.1.469"
+  sha256 "9573c79b1470ed861afbb73a32608654295b63d250d40c4f7021f0350fc06617"
 
   url "https://cdn-dist.emclient.com/dist/v#{version}_Mac/setup.pkg"
   name "eM Client"
