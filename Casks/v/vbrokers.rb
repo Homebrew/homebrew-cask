@@ -1,6 +1,6 @@
 cask "vbrokers" do
-  version "2.9.103,1110127,1792549575"
-  sha256 "32c47d3c8e61d9fb3166f7fbd86e6c7f604c79f38ffcfc10cf5fb42a84f22f5a"
+  version "2.9.208,1110127,1797846789"
+  sha256 "3aeaf64d411078687426142cfc449335d56ccb2315b8968c74e393bd82bcf521"
 
   url "https://r.hstong.com/public/app/Mac/HSTONG_Mac_#{version.csv.second}_#{version.csv.first}_#{version.csv.third}.dmg"
   name "VBrokers"
