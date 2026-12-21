@@ -26,5 +26,6 @@ cask "ssh-config-editor" do
     "~/Library/HTTPStorages/org.hejki.osx.sshce*",
     "~/Library/Preferences/org.hejki.osx.sshce.plist",
     "~/Library/Saved Application State/org.hejki.osx.sshce.savedState",
+    "~/Library/WebKit/org.hejki.osx.sshce",
   ]
 end
