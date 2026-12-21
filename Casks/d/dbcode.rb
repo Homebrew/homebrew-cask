@@ -21,11 +21,14 @@ cask "dbcode" do
   app "DBCode.app"
 
   zap trash: [
-    "~/.dbcode/app",
-    "~/Library/Application Support/io.dbcode.desktop",
-    "~/Library/Caches/io.dbcode.desktop",
-    "~/Library/Logs/DBCode",
-    "~/Library/Preferences/io.dbcode.desktop.plist",
-    "~/Library/WebKit/io.dbcode.desktop",
-  ]
+        "~/.dbcode/app/",
+        "~/.dbcode/secrets.json",
+        "~/.dbcode/settings.json",
+        "~/Library/Application Support/io.dbcode.desktop",
+        "~/Library/Caches/io.dbcode.desktop",
+        "~/Library/Logs/DBCode",
+        "~/Library/Preferences/io.dbcode.desktop.plist",
+        "~/Library/WebKit/io.dbcode.desktop",
+      ],
+      rmdir: "~/.dbcode"
 end
