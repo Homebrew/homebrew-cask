@@ -1,9 +1,9 @@
 cask "sourcegit" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026.25"
-  sha256 arm:   "173224fe1fc60c5c3cb983b987dd38d2a191779107bbb6f5ba7417d8b9cb5fd9",
-         intel: "a8ae23df355cc25acd732882fe21e5c5a42b3c8bed8f8fd93da3014848523ee6"
+  version "2026.26"
+  sha256 arm:   "d3b829cc25637ebd542df9b98461577516d835e6ed065a0e3a3af479d7e626b0",
+         intel: "d5020a823a862dfa28ec23b6777169f93df317df21a925f47a45be8559418807"
 
   url "https://github.com/ybeapps/homebrew-sourcegit/releases/download/v#{version}-signed/SourceGit-v#{version}-#{arch}-signed.dmg"
   name "SourceGit"
