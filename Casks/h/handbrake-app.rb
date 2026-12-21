@@ -22,9 +22,11 @@ cask "handbrake-app" do
   app "HandBrake.app"
 
   zap trash: [
+    "~/Library/Application Scripts/fr.handbrake.HandBrake",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/fr.handbrake.handbrake.sfl*",
     "~/Library/Application Support/HandBrake",
     "~/Library/Caches/fr.handbrake.HandBrake",
+    "~/Library/Containers/fr.handbrake.HandBrake",
     "~/Library/Preferences/fr.handbrake.HandBrake.plist",
     "~/Library/Saved Application State/fr.handbrake.HandBrake.savedState",
   ]
