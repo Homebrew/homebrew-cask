@@ -7,15 +7,17 @@ cask "little-snitch" do
   desc "Host-based application firewall"
   homepage "https://www.obdev.at/products/littlesnitch/index.html"
 
+  # The app checks for updates using a POST request that includes the installed
+  # build number, so we send `0` to always receive the newest version.
   livecheck do
-    url "https://sw-update.obdev.at/update-feeds/littlesnitch#{version.major}.plist"
+    url "https://sw-update.obdev.at/update-feeds/software-update.php", post_json: {
+      productIdentifier: 3,
+      bundleVersion:     0,
+    }
     regex(/LittleSnitch[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
-    strategy :xml do |xml, regex|
-      xml.get_elements("//key[text()='DownloadURL']").map do |item|
-        match = item.next_element&.text&.match(regex)
-        next if match.blank?
-
-        match[1]
+    strategy :json do |json, regex|
+      json.dig("announcement", "buttons")&.filter_map do |button|
+        button["parameter"]&.[](regex, 1)
       end
     end
   end
