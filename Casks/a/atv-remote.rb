@@ -1,9 +1,9 @@
 cask "atv-remote" do
   arch arm: "-arm64"
 
-  version "2.2.1"
-  sha256 arm:   "0f3cfca6a7cc68261ff302f7b5163cfd9b8b6cc6c30417580c0d537a35c84629",
-         intel: "20092f59e500298c17d83c6aec03998455362a1e61c0f97116537d4e46e442bf"
+  version "2.3.1"
+  sha256 arm:   "a34a645f8d40b0fea0940999015a542efca4962ac3e29ec6b3d3c99b14929aec",
+         intel: "76fd0dff3a8f815747ccea4f571047dcb67c6e15ba2cedb3c6690794651ea87b"
 
   url "https://github.com/bsharper/atv-desktop-remote/releases/download/v#{version}/ATV.Remote-#{version}#{arch}.dmg"
   name "ATV Remote"
