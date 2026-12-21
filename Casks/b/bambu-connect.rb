@@ -1,9 +1,9 @@
 cask "bambu-connect" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.6.0-beta.0"
-  sha256 arm:   "1225e0b0d9411bc0830d98375269832ef78c1e522cbe5ff596430e8c4a464593",
-         intel: "440a417954c668a3fa3962a5cde53baaffb064685d9d2adad72407e4d8c77631"
+  version "2.7.1-beta.12"
+  sha256 arm:   "159c2bf702ef28efb09e3d63f404864e3b7ceed44f425d41cd0bb6f360871425",
+         intel: "92a2aba7c86b43777269bd01712282c9086242be5bbf17b8bd1e5991d361ea53"
 
   url "https://public-cdn.bblmw.com/upgrade/bambu-connect/updates/versions/#{version}/bambu-connect-v#{version}-darwin-#{arch}.dmg"
   name "Bambu Connect"
@@ -15,7 +15,7 @@ cask "bambu-connect" do
     strategy :electron_builder
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Bambu Connect.app"
 
