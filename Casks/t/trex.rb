@@ -18,8 +18,12 @@ cask "trex" do
 
   zap trash: [
     "~/Library/Application Scripts/com.ameba.TRex-LaunchAtLoginHelper",
+    "~/Library/Application Scripts/X93LWC49WV.TRex.preferences",
+    "~/Library/Application Support/TRex",
     "~/Library/Caches/com.ameba.TRex",
     "~/Library/Containers/com.ameba.TRex-LaunchAtLoginHelper",
+    "~/Library/Group Containers/X93LWC49WV.TRex.preferences",
+    "~/Library/HTTPStorages/com.ameba.TRex",
     "~/Library/Preferences/com.ameba.TRex.plist",
   ]
 end
