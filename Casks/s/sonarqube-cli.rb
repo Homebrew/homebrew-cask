@@ -2,10 +2,10 @@ cask "sonarqube-cli" do
   arch arm: "arm64", intel: "x86-64"
   os macos: "macos", linux: "linux"
 
-  version "1.14.0.18819"
-  sha256 arm:          "f00425124606f6b4e8244d536e070f0bbcec1ec34c4c8660c7d29d1f3c2e627b",
-         arm64_linux:  "391b534b78fd935b793079adef874ce430b44cf7f9474eadc70c967196331ad0",
-         x86_64_linux: "c53b6db72af2386554a670f4f6dcf84b44a7e797c16bad1684bf25445e6458cd"
+  version "1.15.0.19232"
+  sha256 arm:          "3cf43359725533fa4691f3af853db96206348253b1db488f03bdc2e7a7da4fa2",
+         arm64_linux:  "ab7c58f4a089d3b3e5ac1ee830dcb173598aa7a92f0f30407088a99b4a7389ff",
+         x86_64_linux: "7cebae73d428e0cb6d6370e49d6cfb3be4a38c41fb8d1c5ddb3da1ccf3b3c08a"
 
   on_macos do
     depends_on arch: :arm64
