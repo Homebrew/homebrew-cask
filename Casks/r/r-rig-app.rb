@@ -1,9 +1,9 @@
 cask "r-rig-app" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.12.0"
-  sha256 arm:   "70c89d72eac97371a80ea390b01fd65fadaf59d2810de5aa45f3f64242f2c125",
-         intel: "f2f2a66697eacb91e51134f4acbb060e8e0d6250ebe52a0ca3774f52bdcbee98"
+  version "0.12.1"
+  sha256 arm:   "fd13b31e2d09fd6dc5dc16f1f9deaabdce1293f05faa3c02b96c62eff1de15b4",
+         intel: "67bf588585dc167d7c0ef4fd4bb91f1f5409ea4b290e48f414ed8cef47ff5a3b"
 
   url "https://github.com/r-lib/rig/releases/download/v#{version}/rig-#{version}-macOS-#{arch}.pkg"
   name "r-rig-app"
