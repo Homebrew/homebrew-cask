@@ -1,6 +1,6 @@
 cask "hagimimonitordirect" do
-  version "1.8.6"
-  sha256 "54bf952b8ff114aed50fe83ebf0828877e7cc16706535df3deb3de8726b37255"
+  version "1.8.7"
+  sha256 "9823e7e992c0007462f81ee6e318e2efb4fc43deeaeb27c3f2ea3b7f63fd9509"
 
   url "https://github.com/Acerola-1/hagimi-monitor/releases/download/v#{version}/HagimiMonitor.dmg"
   name "Hagimi Monitor"
