@@ -1,9 +1,9 @@
 cask "filebot" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.3.0"
-  sha256 arm:   "165ad8a6938197f0903637d35d1d09ad6f251d76c1c39ac25f621ba346e75768",
-         intel: "0c1ad4ea62594d1acb50c93f71328b93297e4c2163b5f8a89db97b499ed97b0a"
+  version "5.3.1"
+  sha256 arm:   "ad9fa43a0f21b4616e3614b5fd769626eb8df1a3d2787bf7b931e826ca2b5dec",
+         intel: "0b53abc6c89c7a24e5fc767f2d4d880d9bf2ad4a6ed6733ca5a611d35061a08a"
 
   url "https://get.filebot.net/filebot/FileBot_#{version}/FileBot_#{version}_#{arch}.pkg"
   name "FileBot"
