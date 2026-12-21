@@ -1,9 +1,9 @@
 cask "mixxx" do
   arch arm: "arm", intel: "intel"
 
-  version "2.5.7"
-  sha256 arm:   "1b29d72d7cce0848c39291ecd492e26a24dbeabe658d7e04caabdad2aef8fd59",
-         intel: "346cb801278c51608ac53f379ca5decb3dd3422db03e24077e03809322bcd6d0"
+  version "2.6.0"
+  sha256 arm:   "3ee51a63310277cf73249a4df990ea04725db80822560a6f5b6b28d381bd307c",
+         intel: "c2a68d37157eb2ef1e0f065088dc6f9cee080b7aa119224ab236886ac00a22f8"
 
   url "https://downloads.mixxx.org/releases/#{version}/mixxx-#{version}-macos#{arch}.dmg"
   name "Mixxx"
