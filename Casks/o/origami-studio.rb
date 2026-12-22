@@ -1,5 +1,5 @@
 cask "origami-studio" do
-  version "234.0.0.0.0"
+  version "235.0.0.0.0"
   sha256 :no_check
 
   url "https://facebook.com/designtools/origami/"
