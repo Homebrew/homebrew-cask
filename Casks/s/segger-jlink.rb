@@ -1,6 +1,6 @@
 cask "segger-jlink" do
-  version "10.14"
-  sha256 "d06264135641a60ee5ab981b502a26805669510eb1579e1c82a6a2d24cc663e8"
+  version "10.16"
+  sha256 "1297f3370c76b50ed004374798701604a80312582738b3d29a90dc1c498c6363"
 
   url "https://www.segger.com/downloads/jlink/JLink_MacOSX_V#{version.no_dots}_universal.pkg",
       using: :post,
