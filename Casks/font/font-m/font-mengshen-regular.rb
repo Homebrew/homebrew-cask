@@ -1,8 +1,8 @@
 cask "font-mengshen-regular" do
-  version "2.0.2"
-  sha256 "449c8358a205a3883ff98e832512e5f0a2db516d53cf61e1e355eff0279932c2"
+  version "3.1.0"
+  sha256 "0c1f8bb19a102be3c5ee6e24f6785532cc981c1e189c42d26c141738a72c14dd"
 
-  url "https://github.com/MaruTama/Mengshen-pinyin-font/releases/download/v#{version}/Mengshen-HanSerif.ttf"
+  url "https://github.com/MaruTama/Mengshen-pinyin-font/releases/download/v#{version}/Mengshen-Serif.ttf"
   name "Mengshen Pinyin"
   name "萌神拼音"
   desc "Chinese typeface with pinyin pronunciation guides"
@@ -13,7 +13,7 @@ cask "font-mengshen-regular" do
     regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
-  font "Mengshen-HanSerif.ttf"
+  font "Mengshen-Serif.ttf"
 
   zap :not_required
 end
