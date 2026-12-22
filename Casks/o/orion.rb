@@ -1,7 +1,7 @@
 cask "orion" do
   on_big_sur :or_older do
-    version "1.1.5,154"
-    sha256 "1600d357a3139f1bcd3dba984875cb9c55b395e727b3d145c13945f5313bd9f7"
+    version "1.1.6,155"
+    sha256 "be1232874b75b79e2a080b33b2cf493ad74f541e4174dacac6bda627bd06621f"
 
     url "https://cdn.kagi.com/updates/11_0/#{version.csv.second}.zip"
 
@@ -11,8 +11,8 @@ cask "orion" do
     end
   end
   on_monterey do
-    version "1.1.5,154"
-    sha256 "c1b0f1ea773b51e0a8e0e6f153d4d4a915df3247d4f396f29ca5b2d69109b3fe"
+    version "1.1.6,155"
+    sha256 "c88b6d016bffb068e815ebff7d53a7c790c13b04cfd3d0d5d45694fb5f2c6857"
 
     url "https://cdn.kagi.com/updates/12_0/#{version.csv.second}.zip"
 
@@ -22,8 +22,8 @@ cask "orion" do
     end
   end
   on_ventura do
-    version "1.1.5,154"
-    sha256 "43f1f449af7f688cc16ef5bc1fe173a097105b2fea3bd9b66bc8ff2e1c99f4b8"
+    version "1.1.6,155"
+    sha256 "ae51af69ed38b0d2b6d30e31e13d71327df2eff548bb27f07b9d61ce94039391"
 
     url "https://cdn.kagi.com/updates/13_0/#{version.csv.second}.zip"
 
@@ -33,8 +33,8 @@ cask "orion" do
     end
   end
   on_sonoma do
-    version "1.1.5,154"
-    sha256 "45f684c1f098129793d0ea24f97cb285df445c12c908e19cc9ef093fc5d9467d"
+    version "1.1.6,155"
+    sha256 "23aafeee0edb34a34fd67753211d3ceaa9f7e5f539f2af289902189b4d8fa13b"
 
     url "https://cdn.kagi.com/updates/14_0/#{version.csv.second}.zip"
 
@@ -44,8 +44,8 @@ cask "orion" do
     end
   end
   on_sequoia do
-    version "1.1.5,154"
-    sha256 "422743091d4e6c9ab5136574068faf18672c9080cccb95249bc464cc2b962468"
+    version "1.1.6,155"
+    sha256 "4bca4d6c7c3d393fac002e5506b0e9ca0b60dee54a7f2d17c03470e9742ae64e"
 
     url "https://cdn.kagi.com/updates/15_0/#{version.csv.second}.zip"
 
@@ -55,8 +55,8 @@ cask "orion" do
     end
   end
   on_tahoe :or_newer do
-    version "1.1.5,154"
-    sha256 "c81e81386e8fc7c6a96c911c59d01a2de68ea36c1a80f4ea6d4be795aecc441f"
+    version "1.1.6,155"
+    sha256 "560d0a1c00710d020d00722519ba58cbcf663dbf447d4f250185404181ad4753"
 
     url "https://cdn.kagi.com/updates/26_0/#{version.csv.second}.zip"
 
