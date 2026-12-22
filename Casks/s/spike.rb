@@ -1,6 +1,6 @@
 cask "spike" do
-  version "3.6.1"
-  sha256 "3ada0f885232dd5bf1255f1a7fa64d196bfbc5638fbb2b328b80fa5d82205f9e"
+  version "3.6.2"
+  sha256 "cf520d0cb3af2c8189b92f64c2afbb21c5c9790723af0a0c8d2ee87ed8608e08"
 
   url "https://education.lego.com/_/downloads/SPIKE_APP_#{version.major}_macOS__#{version}_Global.dmg"
   name "Lego SPIKE"
@@ -14,7 +14,9 @@ cask "spike" do
 
   depends_on :macos
 
-  app "Spike.app"
+  app "SPIKE.app"
+
+  uninstall quit: "com.lego.education.spikenext"
 
   zap trash: [
     "~/Library/Application Scripts/com.lego.education.spikenext",
