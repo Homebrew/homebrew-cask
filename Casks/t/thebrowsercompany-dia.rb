@@ -1,6 +1,6 @@
 cask "thebrowsercompany-dia" do
-  version "1.62.2,93918"
-  sha256 "5571f287963588eb3d67099422c11de9dbb9e187276061ba07bbf86720c9c2ed"
+  version "1.63.0,94068"
+  sha256 "d14f42df9d4ec06001807d595ab797c9fafd251234096b0d3aa06b8b76997f65"
 
   url "https://releases.diabrowser.com/release/Dia-#{version.tr(",", "-")}.zip"
   name "Dia"
