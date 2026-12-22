@@ -1,6 +1,6 @@
 cask "puremac" do
-  version "3.5.0"
-  sha256 "9e8f6b7cb48a77b23f5057aff54710f033dc79ee06a1c401be99b583c34872b2"
+  version "3.6.0"
+  sha256 "3998545c0a17f64d1a57b94dec82df8f949586eed7342efbbb7824ce12b10165"
 
   url "https://github.com/momenbasel/PureMac/releases/download/v#{version}/PureMac-#{version}.zip"
   name "PureMac"
