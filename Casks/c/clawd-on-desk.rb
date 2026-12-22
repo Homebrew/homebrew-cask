@@ -2,10 +2,10 @@ cask "clawd-on-desk" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "dmg", linux: "AppImage"
 
-  version "1.7.0"
-  sha256 arm:          "52260c3eb0788aca953d9fc17ce2c65b04bc6d24ec59e3c6738d49fd90dce959",
-         intel:        "93d24ed97b9a8444ba84c16bf444f29b951a91db2001c5f83e50a025ac3c038d",
-         x86_64_linux: "3520477fd509966d6cda3ed020cce2efa3d0a38ada42586c3df7990358e42183"
+  version "1.8.0"
+  sha256 arm:          "98331f2817896b1515f3fa4bb1df9f14d4549951891158719c700813ebfffc59",
+         intel:        "daa33bf7d03c85b96e3c89a53bb72a5f8d03cac43161a9f7ab28271b0f6e861d",
+         x86_64_linux: "d993926cac6890f889bed2db136931031d849bc47ad8804f19a8ec9784745f0a"
 
   on_macos do
     depends_on macos: :monterey
