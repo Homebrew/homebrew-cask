@@ -1,6 +1,6 @@
 cask "maestri" do
-  version "0.66.6"
-  sha256 "9dc0f68640404f3e6c175334be8d7629b890f2e08d83bc3a02238642440698f8"
+  version "0.66.7"
+  sha256 "6a0ccb687459ce7e5ce951b854c354a0ea32eb3a7c2026d0211402b0dd96e3c6"
 
   url "https://pub-84eb0b1f3fb3420bbe57a88de7443b71.r2.dev/downloads/Maestri-#{version}.zip"
   name "Maestri"
