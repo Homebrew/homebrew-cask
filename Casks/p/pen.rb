@@ -1,9 +1,9 @@
 cask "pen" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.5"
-  sha256 arm:   "5b1a833b2dd3f90895f33a95a95db431252c3aaf9035ef073cc6b31614ebc090",
-         intel: "e1f54aef0b64d86ac6313860cd80b94d62f12e46da0fb683a265e1242190c2b6"
+  version "2.0.6"
+  sha256 arm:   "29973fe26af2c28088cada9320420f973b8ba71df178a548d25cf97c8cb387f6",
+         intel: "53ff836f9a70ee6aaffd8ce11d76089a68f7bf41f981b74fbcc759d532848145"
 
   url "https://github.com/highagency/pen-desktop-releases/releases/download/v#{version}/Pen-#{version}-mac-#{arch}.dmg"
   name "Pen"
