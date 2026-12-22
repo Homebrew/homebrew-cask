@@ -2,14 +2,14 @@ cask "obsidian" do
   arch arm: on_system_conditional(linux: "-arm64")
   os macos: "dmg", linux: "AppImage"
 
-  version "1.15.1"
-  sha256 arm:          "e05c7e3e2262b14c965bb246dcb74a30fc9098bd669e42957c4d9f788d04fdf4",
-         intel:        "e05c7e3e2262b14c965bb246dcb74a30fc9098bd669e42957c4d9f788d04fdf4",
-         arm64_linux:  "2a0c0cae8329c708035c8aff905ba6bdec4153be300657cccb5a94ff0bbba898",
-         x86_64_linux: "515ff49bb263d08841069adc46002dae94562e5041fb7762b3a1dcb7be10a51a"
+  version "1.16.2"
+  sha256 arm:          "fbe15c03e21526a54c8a770de4abbb3fa8b9771bdb8db5a6084c6b0ec50ec81c",
+         intel:        "fbe15c03e21526a54c8a770de4abbb3fa8b9771bdb8db5a6084c6b0ec50ec81c",
+         arm64_linux:  "c51b0cc379c66987be663c8fd0e6bb6a7555cabe9051f290dc7a6b2e2cf5975d",
+         x86_64_linux: "f864abc0c82497b1487ba764f1b5332beb1673cd37ceb76c948f4d71fc73b8b5"
 
   on_macos do
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "Obsidian.app"
     binary "#{appdir}/Obsidian.app/Contents/MacOS/obsidian-cli", target: "obsidian"
