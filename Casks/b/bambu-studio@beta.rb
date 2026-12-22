@@ -1,6 +1,5 @@
 cask "bambu-studio@beta" do
-  os macos: "mac", linux: "ubu24"
-  name_start = on_system_conditional macos: "Bambu_Studio", linux: "BambuStudio"
+  asset_prefix = on_system_conditional macos: "Bambu_Studio_v", linux: "BambuStudio_ubuntu24.04-v"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
   livecheck_regex = on_system_conditional(
     macos: %r{
@@ -10,14 +9,14 @@ cask "bambu-studio@beta" do
     }ix,
     linux: %r{
       /\D*(\d+(?:\.\d+)+[^/]*?)/
-      Bambu[._-]?Studio[._-](?:ubu(?:ntu)?[._-]?(?:\d+(?:\.\d+)*))[._-]
+      Bambu[._-]?Studio[._-]ubu(?:ntu)?[._-]?24(?:\.04)?[._-]
       v?(\d+(?:\.\d+)+)[._-](\d+)\.AppImage
     }ix,
   )
 
   on_macos do
-    version "02.09.02.62,20261124164959"
-    sha256 "bcd8bbec4b95e673badb156de56fe6a9d86987425a7cf7d89807771373a20213"
+    version "02.09.02.65,20261207204539"
+    sha256 "9e7b79a3f78fa1513fc9521db5f8d38b8d96140660b318cdfe978df53e02f1c8"
 
     app "BambuStudio.app"
 
@@ -33,19 +32,19 @@ cask "bambu-studio@beta" do
     ]
   end
   on_linux do
-    version "02.09.02.62,20261124164959"
-    sha256 "01a9d25179df6495ecb3d402628232b31a10cff1f8991f052988383adf680eea"
+    version "02.09.02.65,20261208142859"
+    sha256 "7a94fed5e851157dd6ec18877a7657dd6d6407284c592736d3144555ed5bc04c"
 
     depends_on arch: :x86_64
 
-    app_image "#{name_start}_#{os}-v#{version.csv.first}-#{version.csv.second}.#{url_end}",
+    app_image "#{asset_prefix}#{version.csv.first}-#{version.csv.second}.#{url_end}",
               target: "BambuStudio.AppImage"
 
     zap trash: "~/.config/BambuStudio"
   end
 
   release_version = version.csv.third || version.csv.first
-  url "https://github.com/bambulab/BambuStudio/releases/download/v#{release_version}/#{name_start}_#{os}-v#{version.csv.first}-#{version.csv.second}.#{url_end}"
+  url "https://github.com/bambulab/BambuStudio/releases/download/v#{release_version}/#{asset_prefix}#{version.csv.first}-#{version.csv.second}.#{url_end}"
   name "Bambu Studio Beta"
   desc "3D model slicing software for 3D printers, maintained by Bambu Lab"
   homepage "https://bambulab.com/en/download/studio"
