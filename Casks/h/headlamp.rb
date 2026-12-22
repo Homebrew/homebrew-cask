@@ -17,9 +17,11 @@ cask "headlamp" do
     uninstall quit: "com.kinvolk.headlamp"
 
     zap trash: [
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.microsoft.headlamp.sfl*",
       "~/Library/Application Support/Headlamp",
       "~/Library/Logs/Headlamp",
       "~/Library/Preferences/com.kinvolk.headlamp.plist",
+      "~/Library/Preferences/com.microsoft.Headlamp.plist",
     ]
   end
   on_linux do
