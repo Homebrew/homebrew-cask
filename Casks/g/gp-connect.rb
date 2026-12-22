@@ -21,6 +21,8 @@ cask "gp-connect" do
   app "GP Connect.app"
   binary "#{appdir}/GP Connect.app/Contents/Helpers/gpclient"
 
+  uninstall quit: "com.yuezk.gpgui"
+
   zap trash: [
     "~/.config/gpclient",
     "~/Library/Application Support/gpgui",
