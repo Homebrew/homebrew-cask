@@ -1,6 +1,6 @@
 cask "raycast-agents" do
-  version "0.12.2.0,32c11160e3f"
-  sha256 "f61adb43984909da72d774930dc855990178d77c85eacea79142cab66e3c225d"
+  version "0.13.0.0,0752c42c32a"
+  sha256 "9658eb59c985dc2b2e5e94b956c7563d9a2e26410ea549ac3c979374e8b4718f"
 
   url "https://agents-r2.raycast-releases.com/RaycastAgents_#{version.csv.first}_#{version.csv.second}_arm64.dmg"
   name "Raycast Agents"
