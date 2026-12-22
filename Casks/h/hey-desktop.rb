@@ -1,9 +1,9 @@
 cask "hey-desktop" do
   arch arm: "-arm64"
 
-  version "1.3.10"
-  sha256 arm:   "63aab4bd632d837697e29b2a0d4278a1b73a02c8710867b22db4b788a276e754",
-         intel: "4d9e1f55b7f346e8d02556808737402d2ce4f9e7cc6a3504b394c2262ab1ebdf"
+  version "1.3.11"
+  sha256 arm:   "1d9e557fcc38d24ce1b8d161ae188e8dc963098437f719f7e7f146ebd433d721",
+         intel: "e595410578873324e664640b4932b9baa1bf25ffc11f18418703e7ebc4657f3d"
 
   url "https://hey.com/desktop/HEY-#{version}#{arch}-mac.zip"
   name "HEY"
