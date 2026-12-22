@@ -2,11 +2,11 @@ cask "dbx" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  version "0.6.83"
-  sha256 arm:          "470003a11975ee912b915951accae223f7ea374014e2b877196041a3929185ee",
-         intel:        "500a0ba7879cacaa5467b1fe3b241253043ebefdac8eb3cad872475559650ab1",
-         arm64_linux:  "7313417d11380139d9642d581d45422ba2bc724ce7165baf705e384a6402d6a7",
-         x86_64_linux: "b9ef1cba2e1c09df6857919768764b85abb961c748d5ae1a675f5cf139a82470"
+  version "0.6.84"
+  sha256 arm:          "1c9242b0a2c9f98c34933b1c57216f9efb44a56c5da5e0424f564b0c1774ff62",
+         intel:        "847f8553d2b2a548d4e5fd5935800a39100cab5a9c8fcafbdff8d3d8d525e3f3",
+         arm64_linux:  "2296caefda981f29e33146c0df4dadae4c00e987255d898d39ddb320fdfed248",
+         x86_64_linux: "5d279329ed3a8637fb091d098e6099706b06dfe8adec39f318a7ce1bfb413842"
 
   on_macos do
     auto_updates true
