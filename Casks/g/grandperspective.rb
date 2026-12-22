@@ -1,6 +1,6 @@
 cask "grandperspective" do
-  version "3.8.2"
-  sha256 "e941bb109266cd91864259cdd0d746bb3a68c713160040b960e6e66f3ea71585"
+  version "3.8.3"
+  sha256 "a61d6006e780392a251a3b548321a0b76e07c6e2bee504f22bef183a4df1cc92"
 
   url "https://downloads.sourceforge.net/grandperspectiv/grandperspective/#{version}/GrandPerspective-#{version.dots_to_underscores}.dmg"
   name "GrandPerspective"
