@@ -1,6 +1,6 @@
 cask "vibe-island" do
-  version "1.0.60"
-  sha256 "8b70c6aa1d2d970d96e01fa89ce18e523a66867c136440887f1570b334fc26b9"
+  version "1.0.61"
+  sha256 "bb8163166cd3a55e877c7185f0f98030665fdf4a0d2f4dafec288b63dc98f0f2"
 
   url "https://dl.vibeisland.app/VibeIsland-#{version}.dmg"
   name "Vibe Island"
