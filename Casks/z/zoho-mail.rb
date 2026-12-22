@@ -3,10 +3,10 @@ cask "zoho-mail" do
   os macos: "mac", linux: "linux"
   livecheck_ext = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.10.6"
-  sha256 arm:          "511316093fbe016a979b6cac139ed137fab70aa83d3420127dbfd9eca9515d70",
-         intel:        "e6c9aa29375678f34a59b454238ff043c68dff44e2bdf9ddbc0a19b7fd59008a",
-         x86_64_linux: "386d56987c42f563f0af83be8832ee9e934167f50bba70516d8739d072ae0cbe"
+  version "1.10.7"
+  sha256 arm:          "cc1299e345144497b7d4ca0376067bab41300ef14a7ad9bf668b8e135c448087",
+         intel:        "b93b248fedb276e255251bd51398440cff2c4fd680afa2f2dbc1dd885c7c38af",
+         x86_64_linux: "ecf8edff7f3025e85be2d43281958a4d04dcaf711a0b6ea2e89d26cfff52e17c"
 
   on_macos do
     arch arm: "arm64-"
@@ -34,6 +34,11 @@ cask "zoho-mail" do
     depends_on arch: :x86_64
 
     app_image "zoho-mail-desktop-lite-x64-v#{version}.AppImage", target: "Zoho Mail.AppImage"
+
+    zap trash: [
+      "~/.cache/zoho-mail-desktop-updater",
+      "~/.config/Zoho Mail - Desktop",
+    ]
   end
 
   name "Zoho Mail"
