@@ -37,6 +37,7 @@ cask "simplysign" do
   zap trash: [
     "~/Library/LaunchAgents/pl.ads.SimplySignDesktop.plist",
     "~/Library/Preferences/pl.ads.SimplySign-Desktop.plist",
+    "~/Library/Preferences/pl.unizeto.pcja.SmartSign.plist",
     "~/SimplySignDesktop.xml",
   ]
 
