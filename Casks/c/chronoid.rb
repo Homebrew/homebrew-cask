@@ -1,6 +1,6 @@
 cask "chronoid" do
-  version "1.0.111"
-  sha256 "bf3167a03df0c8a22569f978d85188c56ab185eacf5270eee129448295f3b5f3"
+  version "1.0.112"
+  sha256 "cb2120097712a2dc973ee79ee625e3ebd96412075aeef311a6c766691b143512"
 
   url "https://download.chronoid.app/Chronoid-#{version}.dmg"
   name "Chronoid"
