@@ -2,12 +2,12 @@ cask "crypt" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "0.2.7,71e5c80c5df65a6b8d9f6fa5dcd2e71a4c2d798341fdd8b098a5724b6bd89b1b"
-    sha256 "71e5c80c5df65a6b8d9f6fa5dcd2e71a4c2d798341fdd8b098a5724b6bd89b1b"
+    version "0.3.1,19c20bea94b01ba7c1717c19db013d8049dcd2208b2e196131bee1cf37e10fe1"
+    sha256 "19c20bea94b01ba7c1717c19db013d8049dcd2208b2e196131bee1cf37e10fe1"
   end
   on_intel do
-    version "0.2.7,d15f6a9aedf1bd99e4e65af80a6250e41838be41964503c8580bd635aaa3d320"
-    sha256 "d15f6a9aedf1bd99e4e65af80a6250e41838be41964503c8580bd635aaa3d320"
+    version "0.3.1,acdd0f281479b71b106cc3d773523d8b56db993e201dda19fedd3c64013c681c"
+    sha256 "acdd0f281479b71b106cc3d773523d8b56db993e201dda19fedd3c64013c681c"
   end
 
   url "https://anoma.ly/release/crypt/files/#{version.csv.second}/Crypt-macos-#{arch}.dmg"
@@ -41,6 +41,7 @@ cask "crypt" do
 
   zap trash: [
     "~/Library/Application Support/ly.anoma.inbox",
+    "~/Library/Logs/Crypt",
     "~/Library/Preferences/ly.anoma.inbox.plist",
   ]
 end
