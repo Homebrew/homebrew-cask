@@ -1,6 +1,6 @@
 cask "liquibase-secure" do
-  version "6.0.3"
-  sha256 "dca5e957abb730660561c0debf3e23565fd161b584cfe02ad64c492a2a85fa5d"
+  version "6.0.4"
+  sha256 "d579465ed593c28c417aa9a5bf63d673bb7178865946371759ea4309875c9733"
 
   url "https://package.liquibase.com/downloads/secure/homebrew/liquibase-secure-#{version}.tar.gz"
   name "Liquibase Secure"
