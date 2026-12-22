@@ -1,9 +1,9 @@
 cask "qobuz" do
   arch arm: "arm64/bigsur", intel: "x64/elCapitan_sierra"
 
-  version "8.4.0,027"
-  sha256 arm:   "91c2bd2ba86a1b92abfd295f63919bb5b09790cc261ee0bb19fc9f5d4c3d4dba",
-         intel: "06a55405afce6af0f2283e40c1e62722d75d658c91dfe1ac28cffc5d4ec6bd3f"
+  version "8.4.1,001"
+  sha256 arm:   "21185ee0afcc9d0168e63602b1d007b69631dbc284f409b398cb2a1ae3b7646e",
+         intel: "aa7bccdfae919c0c526a81095dee57756d77e3a2d361c87e4dec01e64f044e38"
 
   url "https://desktop.qobuz.com/releases/darwin/#{arch}/#{version.csv.first}-b#{version.csv.second}/Qobuz.dmg"
   name "Qobuz"
