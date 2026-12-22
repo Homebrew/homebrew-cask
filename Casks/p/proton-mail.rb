@@ -1,6 +1,6 @@
 cask "proton-mail" do
-  version "1.16.1"
-  sha256 "9e6926d6dc6c6caa5404fb4b4e98d94a12ba32b2201b33e938ef46f8bb40bee9"
+  version "1.17.0"
+  sha256 "42d2f561fe89e5a0280ad8c28019d718fac4ac85b193e99f9681ab02e83877da"
 
   url "https://proton.me/download/mail/macos/#{version}/ProtonMail-desktop.dmg"
   name "Proton Mail"
