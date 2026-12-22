@@ -1,6 +1,6 @@
 cask "qgis" do
-  version "4.4.0"
-  sha256 "0c87c163ab6d797479fc13957b0ecc80a3a5f78da99da2bd1219368f480a51cb"
+  version "4.4.1"
+  sha256 "f975372b6330fa7449f7aa7661865ff55c8e59209a319e7ad64baa62d5a4d94b"
 
   archive_version = version.dots_to_underscores.csv.join("_")
   url "https://download.qgis.org/downloads/macos/pr/qgis_pr_final-#{archive_version}.dmg"
