@@ -1,6 +1,6 @@
 cask "dbcode" do
-  version "1.41.0"
-  sha256 "29fd6bbe5140e42fa3c02263a6e751bbec04d52f4d4608c7d2167074615314c8"
+  version "1.41.1"
+  sha256 "6ae46493a29cc1696ff5b23521abf9a7a28ae0f750d95df14ecdc26a793f1458"
 
   url "https://github.com/dbcodeio/public/releases/download/v#{version}/DBCode-#{version}-arm64.dmg"
   name "DBCode"
