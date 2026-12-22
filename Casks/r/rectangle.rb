@@ -1,6 +1,6 @@
 cask "rectangle" do
-  version "2.0.6"
-  sha256 "139cf4dc8ad8602ec942b72a10d0758b24619196246546bd3fb96f0299d6b8af"
+  version "2.0.7"
+  sha256 "b01cbc6308cbaa9130c80dd51e326abe404eda78e1485c5f090167270173827a"
 
   url "https://github.com/rxhanson/Rectangle/releases/download/v#{version}/Rectangle#{version}.dmg"
   name "Rectangle"
