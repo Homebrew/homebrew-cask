@@ -1,5 +1,5 @@
 cask "firealpaca" do
-  version "2.16.5"
+  version "2.16.6"
   sha256 :no_check
 
   url "https://firealpaca.com/download/mac",
