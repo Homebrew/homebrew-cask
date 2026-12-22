@@ -22,7 +22,9 @@ cask "vbrokers" do
   app "HSTong.app", target: "VBrokers.app"
 
   zap trash: [
+    "~/Library/Application Scripts/com.hszb.hstongMac",
     "~/Library/Application Scripts/com.hszq.HSSecuritiesForMac",
+    "~/Library/Containers/com.hszb.hstongMac",
     "~/Library/Containers/com.hszq.HSSecuritiesForMac",
   ]
 end
