@@ -1,7 +1,7 @@
 cask "browserstacklocal" do
   arch arm: "mac-arm64/"
 
-  version "3.7.8"
+  version "3.7.9"
   sha256 :no_check
 
   url "https://local-downloads.browserstack.com/native-app/release/#{arch}BrowserStackLocal.tar.gz"
