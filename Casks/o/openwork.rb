@@ -3,11 +3,11 @@ cask "openwork" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.18.81"
-  sha256 arm:          "80966586d433f6f5c65f025b10ddf28b545fd8363e48ecdcf6605f6db91c4f19",
-         intel:        "54c38df89303424b3d0659f4c633ca58d050f0b830a0eb21e2b840eac80280fe",
-         arm64_linux:  "59fec03ef45f8453b9ec387be9551e3b88067f4890c23946c22e14f07e154868",
-         x86_64_linux: "7d866ca5d66b3f248aef91a6c7e8ac07fde2f36809b0329bdebf88af78c5c726"
+  version "0.18.82"
+  sha256 arm:          "01b7f4f7dfaf2cb82b66b2092af09be9c3d011ca5a52c9a41cf42121a8b7bc9e",
+         intel:        "f3d2d8df36ead115d52aaf959043e35ce75983967e88cd1022f4023ca0f88027",
+         arm64_linux:  "1ead0b2e6587209ca3da7c649341196d64e35ded5de888b07805a175edab254c",
+         x86_64_linux: "a3c19f7f8c4d899f05c990f4ae91a6bece70ecd9905b9f2a2f6b77400f451320"
 
   on_macos do
     auto_updates true
