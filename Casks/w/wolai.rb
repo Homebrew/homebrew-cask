@@ -1,9 +1,9 @@
 cask "wolai" do
   arch arm: "-arm64"
 
-  version "1.3.7"
-  sha256 arm:   "0cc7544e133faf9b0e97111d231202e566442374c043563b707345b24db8c403",
-         intel: "97613e419b8d969567c2608aec2c8db83c29854f55a2a268f8b2ce258896123b"
+  version "2.0.10"
+  sha256 arm:   "1d070602ba0c973294ffc97c5af00f7279a280187041f75fa8e2c3e1153465d7",
+         intel: "d77a414f690733f3207ad14d0bac19807ad47e1bc9ddcba592652e38f930780e"
 
   url "https://cdn.wostatic.cn/dist/installers/wolai-#{version}#{arch}.dmg"
   name "wolai for mac"
@@ -16,7 +16,7 @@ cask "wolai" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "wolai.app"
 
