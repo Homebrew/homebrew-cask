@@ -1,9 +1,9 @@
 cask "nebius" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.12.322"
-  sha256 arm:   "5e47d205b4708251b420e91d03a5f5fbb0515111fd5272f3fe2eef741a55742e",
-         intel: "0d1eacafe1271796b7cb8ec58137ae3b7aae1b52dd0611dc7ffff555e13bbf83"
+  version "0.12.323"
+  sha256 arm:   "904dfdf7e26c623bac4e785a62dc99c8b1db5fb8dc5a7ea7d151968a54e68046",
+         intel: "8ac813fddf8e8944b81d036db061772efa53fae92a82aafc35b0989df8614478"
 
   url "https://artifacts.nebius.cloud/cli/release/#{version}/darwin/#{arch}/nebius.zip"
   name "Nebius CLI"
