@@ -1,9 +1,9 @@
 cask "rayon" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.17.0"
-  sha256 arm:   "bede59483e7dc5c3b51d232b6286a9df37ac8dcef6fd13625ae7604c9f9d6802",
-         intel: "c30c659247cfd9825dd8dcb617d27e39008ad45d061dc8569fafea4632f3df2a"
+  version "2.18.0"
+  sha256 arm:   "51118eec8d5d7994f9a466e177c5d8b5bc4e6c00a59fbd128e0b279de8f58e11",
+         intel: "ba428f2d18617690fea30d1c4ba9e807a4fbb12ac15f9c5ced94ccd554cb478d"
 
   url "https://rayon-electron.s3.eu-west-3.amazonaws.com/rayon-electron/rayon-electron/rayon-electron-#{version}-#{arch}.dmg"
   name "Rayon"
@@ -16,7 +16,7 @@ cask "rayon" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Rayon.app"
 
