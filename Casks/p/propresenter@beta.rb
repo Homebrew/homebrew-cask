@@ -51,8 +51,8 @@ cask "propresenter@beta" do
     end
   end
   on_sonoma :or_newer do
-    version "22.2,369229860"
-    sha256 "137613fc71eca5cdf3f50c5f7193b5fa062dcffa893063ccbfdc18524c08b512"
+    version "22.2,369229861"
+    sha256 "3a972a1a0fa4b40b3f1e119021324b557565b43fad593a9e78ca0c1aaaf25974"
 
     url "https://renewedvision.com/downloads//propresenter/mac/ProPresenter_#{version.csv.first}_#{version.csv.second}.zip"
 
