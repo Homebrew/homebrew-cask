@@ -8,7 +8,7 @@ cask "sourcegit" do
   url "https://github.com/ybeapps/homebrew-sourcegit/releases/download/v#{version}-signed/SourceGit-v#{version}-#{arch}-signed.dmg"
   name "SourceGit"
   desc "Git GUI client"
-  homepage "https://github.com/sourcegit-scm/sourcegit"
+  homepage "https://github.com/sourcegit-org/sourcegit"
 
   livecheck do
     url :homepage
