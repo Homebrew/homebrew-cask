@@ -2,11 +2,11 @@ cask "polypane" do
   arch arm: "-arm64"
   file_ext = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "32.1.0"
-  sha256 arm:          "293415e071f16a35c40aa6814960deededab5ef649d014d183e56eca90c45dbf",
-         intel:        "2ccdd40aa2e156722584ee8a62beab39243b26de5cbf75d4b6a57e7b93fb003d",
-         arm64_linux:  "73d7a87a60d81b2e017a2930e81386841c8b8b05f88f680f45edecaa9f60a592",
-         x86_64_linux: "6065d0da52bfde341767e0528a1226d6d3d35b44541199659a8cfd5a3126f816"
+  version "32.1.1"
+  sha256 arm:          "747a64321220c9d284dda9027f1ea2c3ae2b82eedf3870d881234bf66656f29e",
+         intel:        "4516bda7c15304b49557506eb48a172b5911159992a6f5ea8995b9a3a2ad36d1",
+         arm64_linux:  "87d847dcff34cb6ce94b7340cfd2b90fb819fcf063233a4bfc584d3d37c178a9",
+         x86_64_linux: "066481a2d6dd929a2cc63c2b61bf7f8ea629ea4e02c6d371191427cdb8689768"
 
   on_macos do
     depends_on macos: :ventura
