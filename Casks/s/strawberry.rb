@@ -1,9 +1,9 @@
 cask "strawberry" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.7"
-  sha256 arm:   "399fb14dbfef2f12ea5c605f2071534206138d2341f10dc0de75c8d25b9af4a5",
-         intel: "58f6529246375597ff2db246b8ce5289a236a65d8ff7ccd30f20ca7659df27a3"
+  version "1.1.8"
+  sha256 arm:   "e3dbd031464db3e5f75ac0ce5be8ff565a7174a49be59e798c6869cec0c798ce",
+         intel: "0d10f586ef1d6ac6e360da4c4c39af9e75f9bd4c047a588f7bc0e98d7b110f7a"
 
   url "https://strawberrybucket.com/strawberry-#{version}-#{arch}.dmg"
   name "Strawberry"
