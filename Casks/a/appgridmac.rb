@@ -1,6 +1,6 @@
 cask "appgridmac" do
-  version "1.2.18"
-  sha256 "5b69893897153e06b02a466bc2e5b222a5b38d4f6db311c539d58cfc51776296"
+  version "1.2.19"
+  sha256 "69ae1d2c5142c390cb63b730b76318a6c0fd96cd663b0afee829f154c0bc45a5"
 
   url "https://zekalogic.com/appgrid/app/AppGridMac-#{version}.zip"
   name "AppGridMac"
