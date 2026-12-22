@@ -312,7 +312,7 @@ jobs:
           HOMEBREW_NO_INSTALL_FROM_API: ""
         shell: bash
         run: xargs -t brew test-bot --verbose "$CASK" <<<"$TEST_BOT_CASKS_ARGS"
-        timeout-minutes: 120
+        timeout-minutes: 30
 
   conclusion:
     name: conclusion
