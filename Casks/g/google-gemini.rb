@@ -1,5 +1,5 @@
 cask "google-gemini" do
-  version "1.159.4.1815"
+  version "1.159.5.1849"
   sha256 :no_check
 
   url "https://dl.google.com/release2/j33ro/release/Gemini.dmg"
