@@ -1,6 +1,6 @@
 cask "picmal" do
-  version "2.4.1"
-  sha256 "f90b5c63aae24b38ca6ced0d2ff57bc0d7aaa5cd5a0ddca2a05e402d9bd0c203"
+  version "2.4.2"
+  sha256 "c79d17d30ab857d35413babddcc7cb8b19f56b464eedf9c65d64a344ce689f19"
 
   url "https://picmal.app/downloads/Picmal-#{version}.dmg"
   name "Picmal"
