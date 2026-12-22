@@ -4,12 +4,12 @@ cask "zoom" do
   url_file = on_system_conditional macos: "#{arch}zoomusInstallerFull.pkg",
                                    linux: "zoom_x86_64.tar.xz"
 
-  sha256 arm:          "4c26ebed8bd29ce258ac9dbe0f2b327fad0a0734246ea588339a2cc5fd10533e",
-         intel:        "1750c316d15ed69d8fc8bfd3720b2c366291bd29144d6cb7c0032cd9b92114cb",
-         x86_64_linux: "257ba8c65a92b12fd82a90a73da7859e48c3365ef71f74abb84361f087525f30"
+  sha256 arm:          "af3b334d0c3f31c2d9eae9cf146ca1ec638257ab336eb17be359e5d67d09459e",
+         intel:        "31c88d5410c62a51c406501b9d74f72ff2071d3adbf7ca8194fa9daf686be1d9",
+         x86_64_linux: "00f7f0ee768f5e414f013f0c677f34b0004062be90ca7bf155861c666cbf3a6c"
 
   on_macos do
-    version "7.2.5.90525"
+    version "7.3.0.93366"
 
     livecheck do
       url "https://www.zoom.us/client/latest/zoomusInstallerFull.pkg#{livecheck_folder}"
@@ -80,7 +80,7 @@ cask "zoom" do
         ]
   end
   on_linux do
-    version "7.2.5.6661"
+    version "7.3.0.7663"
 
     livecheck do
       url "https://www.zoom.us/client/latest/zoom_x86_64.tar.xz"
