@@ -1,6 +1,6 @@
 cask "reverso" do
-  version "2.18.0,722"
-  sha256 "7f702ab3b79faa4b7427e8779de16933252c13000b931933d4b567d53af54a5b"
+  version "2.18.2,729"
+  sha256 "f2fba84ced95d2843d03d66249bf184cf47d1caa4830805a117a5e1d96598e6b"
 
   url "https://cdn.reverso.net/download/reverso/desktop/macos/distrib/Reverso_#{version.csv.first}.#{version.csv.second}.zip"
   name "Reverso"
