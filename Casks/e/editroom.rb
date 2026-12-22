@@ -1,6 +1,6 @@
 cask "editroom" do
-  version "1.5"
-  sha256 "aa3b37206920626cbfb512afa5e86ae65f93d64d20bb0ae7b4f8519e32379403"
+  version "1.5.1"
+  sha256 "b07d5df68e7e65153f7157fbad48cfb01243302b41ddae7e48c21281137f7916"
 
   url "https://github.com/robbietilton/Editroom/releases/download/v#{version}/Editroom.dmg"
   name "Editroom"
