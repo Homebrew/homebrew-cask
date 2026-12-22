@@ -1,6 +1,6 @@
 cask "tella" do
-  version "2.45,266"
-  sha256 "eb2421ff421dc3f960bcf95a76fda79e2b01c12a784625828dd4ee67e8be45f4"
+  version "2.46,267"
+  sha256 "d19d895979b14fcd228ab42e72efbad6807099bcb0a00d726511311dea88c646"
 
   url "https://mac.tella.tv/Tella-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Tella"
