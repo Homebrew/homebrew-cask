@@ -3,11 +3,11 @@ cask "trae-cn" do
   os macos: "darwin", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "tar.gz"
 
-  version "2.3.119685"
-  sha256 arm:          "0177ccd849a70f3446969429f14b9719262fc5e53e08f6de0ac3a8b2f89bd643",
-         intel:        "43b79c5d0d7d555c2e1536657ec902d587e5ebfd77671ca52748bc7a6d252779",
-         arm64_linux:  "dde5113aa558d6aabc76aea39330163f57552413b42643f2b144d97f39e8e919",
-         x86_64_linux: "c9e179de90472028004cc6eac86224e39cb9c80b885710f31e5b58262608983b"
+  version "2.3.122315"
+  sha256 arm:          "5f898101044a96fddd5ebfb288f22447dae7fb9204e6db60a1f00fa9aefb75fd",
+         intel:        "5e562c03314083e409d87b7d31548d5145036ec4da56dea106dde7eac66c29c6",
+         arm64_linux:  "d279b18f7e6d1a013f38ab51ff04e3aea3ed4134fdf352649b75e2cc1eb0ded3",
+         x86_64_linux: "f99ecc5d1c122e69128c47bb4ce3cc76a212d560074a67fd041665d5a55c89a2"
 
   on_macos do
     depends_on macos: :monterey
