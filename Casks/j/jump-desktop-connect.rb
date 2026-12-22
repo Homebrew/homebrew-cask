@@ -1,6 +1,6 @@
 cask "jump-desktop-connect" do
-  version "10.15.28"
-  sha256 "7315a86963e8e2484f7d38f27f05685479bf12493918f0fc2eead402357d746d"
+  version "10.17.26"
+  sha256 "4f24a8c3b45d8947b5ec1d662543c8f76f89e716eb0012cb5626e49fb91c6144"
 
   url "https://mirror.jumpdesktop.com/downloads/connect/JumpDesktopConnect-#{version}.dmg"
   name "Jump Desktop Connect"
@@ -8,7 +8,7 @@ cask "jump-desktop-connect" do
   homepage "https://jumpdesktop.com/connect/"
 
   livecheck do
-    url "https://mirror.jumpdesktop.com/downloads/connect/connect-mac.xml"
+    url "https://mirror.jumpdesktop.com/downloads/connect/connect-mac-prod-relmgr.xml?m=1"
     strategy :sparkle, &:short_version
   end
 
