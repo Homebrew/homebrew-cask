@@ -1,9 +1,9 @@
 cask "inkdrop" do
   arch arm: "arm64", intel: "x64"
 
-  version "6.4.0"
-  sha256 arm:   "76f035e1243d0c18babad43b4379f73324e9c4fd12e2b79300562b0b88ff9137",
-         intel: "540b7f2b4de8fda90bc4573be60a91027fd857d130b8e57a2c028a3d3955e8e5"
+  version "6.5.0"
+  sha256 arm:   "22a91fb3e514e21b597319220414f01082e81e55477cc6e7f712f187f6232fbc",
+         intel: "738506dd9b906d98dd8ca05031a31b767606bd440d8b70535d2103850bf2e623"
 
   url "https://dist.inkdrop.app/releases/inkdrop-#{version}-#{arch}-mac.zip"
   name "Inkdrop"
