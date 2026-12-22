@@ -2,11 +2,11 @@ cask "responsively" do
   arch arm: "-arm64"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.0.0"
-  sha256 arm:          "1c8b3d6a423effbb2a2eb0e2a342da5bad9f309632df40c46e557c76933fab1e",
-         intel:        "a8391bebede07f79f33529e3830ca847b5b6affcb6f15511ec889ce17a85601b",
-         arm64_linux:  "3fdb6bd2cb0065ac330ad651bb97fd11e81b46c40386f3650aeedcf1f94c4210",
-         x86_64_linux: "69a99499a3892f795c90ee1fb9e660f3d7c9c0381177c7cb612cf7e7ff6d156f"
+  version "2.0.1"
+  sha256 arm:          "fb0740a127c1682f8b11d077dabf77dfe221490356a080583432f2fa880988f4",
+         intel:        "29cf8baf446224154ecc6918273040901b74ccca963e56566b9843f9adeae4e9",
+         arm64_linux:  "6c78bc9c9957964ecfa587a9fd8723f1fea44b2fcca7fa6e8a58f3710e84dfa8",
+         x86_64_linux: "a47da83d0ec07ddbf49e12a9fd5c2cbb8b365ea6b00e272565f76f80e8151f50"
 
   on_macos do
     depends_on macos: :ventura
