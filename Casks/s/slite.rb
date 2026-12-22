@@ -1,9 +1,9 @@
 cask "slite" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.3,261117sr7osgrin"
-  sha256 arm:   "ffff0089477de66d918c7936ec6450ffd3b34cb5a67c2e5446898e469a1f18c9",
-         intel: "42a31b62c2d5bff7cc2e72f77c78ea24ca52c1af954d89de338368f8049be042"
+  version "1.6.4,26122165mdmkitf"
+  sha256 arm:   "90ac9f30625ab139d1f66effff8309d5a087eb3e246f60f33a37ec6ced5565f6",
+         intel: "9d6a3d9e87e2b37e3108fdf8d7346fcdd670fbd7198db83516fbf0323ac28650"
 
   url "https://download.todesktop.com/20062929x31pwfi/Slite%20#{version.csv.first}%20-%20Build%20#{version.csv.second}-#{arch}-mac.zip"
   name "Slite"
