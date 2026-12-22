@@ -15,6 +15,7 @@ cask "mockoon" do
     app "Mockoon.app"
 
     zap trash: [
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.mockoon.app.sfl*",
       "~/Library/Application Support/mockoon",
       "~/Library/Logs/Mockoon",
       "~/Library/Preferences/com.mockoon.app.plist",
