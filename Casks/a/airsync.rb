@@ -1,6 +1,6 @@
 cask "airsync" do
-  version "4.2.0"
-  sha256 "2cd6d587ce39a590b571c1baa2ee2dec28578d637666306011571521b5171da2"
+  version "4.3.0"
+  sha256 "8a5299dc5d9fb43a154b6c60600989f06b389a39e8d1bac4184c654171c17e31"
 
   url "https://github.com/sameerasw/airsync-mac/releases/download/v#{version}/AirSync.dmg"
   name "AirSync"
