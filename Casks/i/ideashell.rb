@@ -1,8 +1,8 @@
 cask "ideashell" do
-  version "0.9.41"
-  sha256 "47a7aa3ea298bbb857105f756a32b4c5f3da411fd8b01029a21a3bce625de2c5"
+  version "2026.1216.2"
+  sha256 "fd1d1b124190c99305e24957039a96950f2b85b91f5bba737b130571754443e2"
 
-  url "https://static.ideashell.com/desktop/artifacts/stable/darwin/arm64/#{version}/ideaShell-global-darwin-arm64-#{version}.zip"
+  url "https://static.ideashell.com/desktop/artifacts/stable/darwin/arm64/#{version}/us/ideaShell-global-darwin-arm64-#{version}.zip"
   name "ideaShell"
   desc "AI partner for notes, voice, and to-dos"
   homepage "https://ideashell.com/"
