@@ -1,20 +1,24 @@
 cask "tnefs-enough" do
-  version "3.8"
-  sha256 "9b067dc9f8397f3128b6b35b56bca93ce79f0daf677d7c786ae85f9050a12909"
+  version "3.9"
+  sha256 "804446dc55bfecf014b54562f193850aff922dfcf51bcb4b58ee12e133aad3cc"
 
   url "https://www.joshjacob.com/mac-development/TNEF#{version}.dmg"
   name "TNEF's Enough"
   desc "Read and extract files from Microsoft TNEF files"
   homepage "https://www.joshjacob.com/mac-development/tnef.php"
 
-  deprecate! date: "2025-03-02", because: :unmaintained
-  disable! date: "2026-03-02", because: :unmaintained
+  livecheck do
+    url :homepage
+    regex(%r{href=.*?/TNEF(\d+(?:\.\d+)+)\.dmg}i)
+  end
 
   depends_on :macos
 
   app "TNEF's Enough.app"
 
-  caveats do
-    requires_rosetta
-  end
+  zap trash: [
+    "~/Library/Application Scripts/com.joshjacob.TNEFsEnough",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.joshjacob.tnefsenough.sfl*",
+    "~/Library/Containers/com.joshjacob.TNEFsEnough",
+  ]
 end
