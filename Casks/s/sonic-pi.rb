@@ -14,7 +14,7 @@ cask "sonic-pi" do
   end
   on_sonoma :or_newer do
     version "5.1.0"
-    sha256 arm:   "8a5bf6f19d3eb8465308446787f968158be65cd30b4f534b58184ea97633e1fb",
+    sha256 arm:   "bad44de520451709cc7c60651d35d6e1c69ffcf010c6073bc05678067a9bb7c2",
            intel: "fdfc51a69855d657d78c631904c788ee559a160b5121b3b7699c29b7e1722ebd"
 
     url "https://sonic-pi.net/files/releases/v#{version}/Sonic-Pi-for-#{arch}-v#{version}.dmg"
