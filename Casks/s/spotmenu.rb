@@ -1,6 +1,6 @@
 cask "spotmenu" do
-  version "2.4.1"
-  sha256 "99d2018bcde3cf812234734fef7988b91ff0e7dc2d9c4ae575a290964af02c44"
+  version "2.4.3"
+  sha256 "baa7413ec11baaddefc940f0cf988df9a8b6620945de7e16870d07b00ad2eb45"
 
   url "https://github.com/kmikiy/SpotMenu/releases/download/v#{version}/SpotMenu.app.zip"
   name "SpotMenu"
