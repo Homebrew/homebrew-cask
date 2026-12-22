@@ -1,6 +1,6 @@
 cask "pale-moon" do
-  version "35.1.0"
-  sha256 "f658034aee97fe1a6e8fe7578a90f746b5dd97a060c567054028d17ca3db5922"
+  version "35.1.1"
+  sha256 "e334bb174a93fb9abd16d04225504c0da785075fee18d49acf8ad9869c7912e7"
 
   url "https://rm-us.palemoon.org/release/palemoon-#{version}.arm64.dmg"
   name "Pale Moon"
