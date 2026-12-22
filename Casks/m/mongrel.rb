@@ -1,6 +1,6 @@
 cask "mongrel" do
-  version "5.78.5,d0256841-5730-466f-af0c-b39a0646597b"
-  sha256 "5b6ce038ff83ebebe94f8473c2118c8f173d2797525d123cc029a27175bfe1e0"
+  version "5.78.6,b29164a0-6016-42b7-b301-1312b0b4d09d"
+  sha256 "d2d6ee4ee841ce4fb5b34aee91dcadf6d81d827b84220d0da586e5c450c7c81e"
 
   url "https://www.visorcraft.com/api/downloads/mongrel/#{version.csv.second}"
   name "Mongrel"
