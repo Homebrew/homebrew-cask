@@ -15,7 +15,7 @@ cask "mcpsafari" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "MCPSafari.app"
   binary "#{appdir}/MCPSafari.app/Contents/Helpers/mcp-safari"
