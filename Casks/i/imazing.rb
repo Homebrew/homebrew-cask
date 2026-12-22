@@ -1,6 +1,6 @@
 cask "imazing" do
-  version "3.7.0,25729"
-  sha256 "c5cbfca9e77c6b639468210cbaa2382bf1c030f15208f92f6fa8cb0e531642e0"
+  version "3.7.2,25748"
+  sha256 "2b106f7f5d27689977882cfedf0d49564ef152f41718841cabdfe78a05f8357e"
 
   url "https://downloads.imazing.com/mac/iMazing/#{version.csv.first}.#{version.csv.second}/iMazing_#{version.csv.first}.#{version.csv.second}.dmg"
   name "iMazing"
