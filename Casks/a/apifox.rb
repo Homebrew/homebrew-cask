@@ -2,9 +2,9 @@ cask "apifox" do
   arch arm: "-macOS-arm64"
   livecheck_arch = on_arch_conditional arm: "-arm64"
 
-  version "2.8.58"
-  sha256 arm:   "8efc9109ecf502619010fabd17b44f3fc049fbcd9c6015183f435e5c67669ee9",
-         intel: "a77cc288d84b20a6b35c42424281e3dac8e34de897cc3b4daba053c4a64bfe71"
+  version "2.8.59"
+  sha256 arm:   "f11791688b8984f63b0b34383b592900e85bed9854ba0a2d7179a8526b0ba8eb",
+         intel: "fa918a290e8a4039dc4755f9f48ba026f1d9a407fc27ca84220a382f8aed2256"
 
   url "https://file-assets.apifox.com/download/#{version}/Apifox#{arch}-#{version}.dmg"
   name "Apifox"
