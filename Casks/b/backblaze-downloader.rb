@@ -1,5 +1,5 @@
 cask "backblaze-downloader" do
-  version "9.2.2.878"
+  version "10.0.4.1082"
   sha256 :no_check
 
   url "https://secure.backblaze.com/mac_restore_downloader"
@@ -8,8 +8,10 @@ cask "backblaze-downloader" do
   homepage "https://www.backblaze.com/"
 
   livecheck do
-    url "https://www.backblaze.com/computer-backup/docs/downloader-app-release-notes-mac"
-    regex(/Version\s+v?(\d+(?:\.\d+)+)/i)
+    url :url
+    strategy :extract_plist do |items|
+      items["com.backblaze.BackblazeDownloader"]&.short_version
+    end
   end
 
   depends_on :macos
