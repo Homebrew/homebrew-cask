@@ -1,9 +1,9 @@
 cask "lazycat" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.1.3"
-  sha256 arm:   "117f7e1c2634a515e65b0e3471c951b521eee7b32b15d1f6a56f1f0c80586075",
-         intel: "db0e20374994b1dfd423858569751fd4867945379de635785d6a92fd8e629647"
+  version "2.1.4"
+  sha256 arm:   "40e29fa068b576e67a500a48208b28181da9545ca0e8007b416331385bc28ba8",
+         intel: "39d3e18547bb560a46731e5de2018d277c333cef85f25205c84f408d13a01e14"
 
   url "https://dl.lazycatmicroserver.com/client/desktop/stable/lzc-client-desktop_v#{version}_#{arch}.dmg"
   name "LazyCat"
