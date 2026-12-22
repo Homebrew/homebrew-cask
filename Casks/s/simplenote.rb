@@ -1,6 +1,6 @@
 cask "simplenote" do
-  version "2.27.2"
-  sha256 "0080503aed133ed392533df17c2cd42bbe4709ff7500c520ed55e77b9323e179"
+  version "2.27.3"
+  sha256 "d8d54c6a1b89eba8a7ff7c0ea2bafaff9d77c5bb49ac189b575c1d1f2337b8e0"
 
   url "https://github.com/Automattic/simplenote-electron/releases/download/v#{version}/Simplenote-macOS-#{version}.dmg"
   name "Simplenote"
