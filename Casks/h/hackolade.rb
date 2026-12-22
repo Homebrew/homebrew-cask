@@ -11,19 +11,18 @@ cask "hackolade" do
   homepage "https://hackolade.com/"
 
   livecheck do
-    url "https://hackolade.s3.amazonaws.com/?prefix=previous/&marker=previous/v#{version.major}"
-    regex(%r{previous/v?(\d+(?:\.\d+)+)/Hackolade[._-]mac#{arch}[._-]setup[._-]signed\.pkg}i)
-    strategy :xml do |xml, regex|
-      xml.get_elements("//Contents/Key").map do |item|
-        match = item.text&.strip&.match(regex)
-        next if match.blank?
+    url "https://hackolade.com/versionInfo/versioninfo.json"
+    strategy :json do |json|
+      json["versions"]&.values&.filter_map do |items|
+        version = items.find { |item| item["os"] == "macintosh" }&.dig("version")
+        next if version.blank?
 
-        match[1]
+        "#{version["major"]}.#{version["minor"]}.#{version["revisionNumber"]}"
       end
     end
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   pkg "Hackolade-mac#{arch}-setup-signed.pkg"
 
