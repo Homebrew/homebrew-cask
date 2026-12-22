@@ -1,5 +1,5 @@
 cask "tab-finder" do
-  version "2.1.21"
+  version "2.2.0"
   sha256 :no_check
 
   url "https://macplus-software.com/downloads/Tab%20Finder.zip"
