@@ -1,9 +1,9 @@
 cask "miniforge" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "26.9.4-2"
-  sha256 arm:   "fb567612b76f4ef46de326f04425dbe381b6afc6a66c545f5043255a5ef34258",
-         intel: "30e82ce68875fc50b917a3a541ea0516272866584187f7ea980ce8eaf715807d"
+  version "26.11.0-0"
+  sha256 arm:   "f509ae502e54439ac040dc2bd16fe4fb6e94fcc69d268bc3ed4043e055bbcf73",
+         intel: "2852b36316bea41257e46078fb2c0562fa0fd05d9f0d3f5fb242abe449edea7e"
 
   url "https://github.com/conda-forge/miniforge/releases/download/#{version}/Miniforge3-#{version}-MacOSX-#{arch}.sh"
   name "miniforge"
