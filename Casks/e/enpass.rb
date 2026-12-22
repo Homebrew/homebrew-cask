@@ -1,6 +1,6 @@
 cask "enpass" do
-  version "6.12.8.2837"
-  sha256 "b3f4f96a925bf874132135b517a160db6d2281ea53fb2f8af95a7aeb86597d92"
+  version "6.14.0.2915"
+  sha256 "93f0d9fc7646d1a35c299c2ca8c8c05ec83327f642d4e9e5eec6f5d0a7e63f45"
 
   url "https://dl.enpass.io/stable/mac/package/#{version}/Enpass.pkg"
   name "Enpass"
