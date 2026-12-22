@@ -1,6 +1,6 @@
 cask "yuzeguitarist-deck" do
-  version "1.4.8"
-  sha256 "583f248853f0e3c9402f26f0ed526b7aa17d0f6004df7ca2ed6f923d79bf0cba"
+  version "1.4.9"
+  sha256 "5880a518652d750b5779962cc9f7817e9d404468a98eb861d22a2d022063a7a4"
 
   url "https://github.com/yuzeguitarist/Deck/releases/download/v#{version}/Deck.dmg"
   name "Deck"
