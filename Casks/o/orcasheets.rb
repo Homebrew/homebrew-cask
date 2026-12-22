@@ -1,9 +1,9 @@
 cask "orcasheets" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "27.1.2"
-  sha256 arm:   "02f450726c2d7363a0c111bdd215963798909bef1dba5081c62d1de548ac7870",
-         intel: "9ab44c20d0d7ecd467b5c1839c8ef4af251042573ad156a9867d0436ab84d85b"
+  version "27.1.3"
+  sha256 arm:   "af0f74d611368a73e35369b0e9387f168b2aeaf9d7c492b78adefcf5bb43f67d",
+         intel: "5f234dc8f6f72ee42b46dae72ed888e9c0ad1823bf907ffa986107290e33ed0b"
 
   url "https://github.com/dataorchestration/homebrew-orcasheets/releases/download/#{version}/orcasheets_#{version}_#{arch}.dmg"
   name "OrcaSheets"
