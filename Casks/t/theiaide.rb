@@ -1,9 +1,9 @@
 cask "theiaide" do
   arch arm: "-arm"
 
-  version "1.77.0"
-  sha256 arm:   "7407e3f6370198355a71c479d988baf2b66df584adaea390f2947a00c03951a9",
-         intel: "9d583df9e8f093dacc129c633e4ef8eabd322a2cb5228fc8a5c86bad44a3b239"
+  version "1.78.100"
+  sha256 arm:   "a29c25ddbfa8efc16424d4386be08c2318d73df4398a781f3f2cd8fbea14ac65",
+         intel: "b14205f69e3eb2744aa1d4c0a36b07f4fff560d02d205258622cc9fefd39ad73"
 
   url "https://download.eclipse.org/theia/ide/#{version}/macos#{arch}/TheiaIDE.dmg"
   name "TheiaIDE"
