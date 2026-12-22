@@ -2,9 +2,9 @@ cask "oxideterm" do
   arch arm: "arm64", intel: "x64"
   cli_arch = on_arch_conditional arm: "aarch64", intel: "x86_64"
 
-  version "2.5.6"
-  sha256 arm:   "0096c84cba46979375bcd3c9f72dded0b89f91be8dc20fe6138c79a71f73b0c6",
-         intel: "e3d0fe0cbd5110460150bf19ff6522e66529d2e0ed6c58a784f4f118eef14f96"
+  version "2.5.7"
+  sha256 arm:   "b562d398c371e6afe56aba0618296ab7359d6660d7b7d7297f8ba2a9c8c2885c",
+         intel: "eaae94ee68c5a1b9873a2afa64507d8cf18445054d48f9982e938205d757e3e1"
 
   url "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v#{version}/OxideTerm_#{version}_macos_#{arch}.dmg"
   name "OxideTerm"
