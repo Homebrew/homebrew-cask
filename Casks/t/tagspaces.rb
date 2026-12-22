@@ -3,11 +3,11 @@ cask "tagspaces" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "6.15.1"
-  sha256 arm:          "dbff1fe428fa0a838b3f2c72b24722b853e8a7b0472194d92cb22ba9225d573d",
-         intel:        "21df56d1e0eb2b1944ff8079b98a54d544be82209cd899e832338811690c598d",
-         arm64_linux:  "7ad786675cbd70772dd74d7ccb152f1eca4a0d8b9e4c6c75f49976cbe1f01c8d",
-         x86_64_linux: "a2ca0b2f33049e24fb61325265171256c37eb5746a301f5a79db67c257b5cf09"
+  version "6.15.2"
+  sha256 arm:          "f653689e646f2bad8264a1f2a908184c9f0847beea857673f13e3102fa3ad184",
+         intel:        "94e3c31ace2a3215efacb2e6a2b561af4f41ede6fa0f0d5d31125f1a30329c56",
+         arm64_linux:  "b9a0ba2b86b240f425cf23c582d07d332e51637f00c617b3288f3477adb00656",
+         x86_64_linux: "3e230bd2ef591843fae962f92dadab75d501f99ebb4dcbc4e02be94df7e42222"
 
   on_macos do
     depends_on macos: :ventura
