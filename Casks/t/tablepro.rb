@@ -1,9 +1,9 @@
 cask "tablepro" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.91.1"
-  sha256 arm:   "547cc2423f32a9c897bc807b8a78cfbaf7fe16dde0b506a66d51283deca27c95",
-         intel: "23cadaf2650e94d18e356e8d7b31862efe351c493c1144e426b00b145c48e7d7"
+  version "0.92.0"
+  sha256 arm:   "144f9ef51d0efb2ce94402ccbab514bca5a3fee3dd66ed8e99fe5890a4f574b4",
+         intel: "1a40e602168f8f3277ac8c6e81609dd3f62b6abd4a871e9b0419812b704569bc"
 
   url "https://github.com/TableProApp/TablePro/releases/download/v#{version}/TablePro-#{version}-#{arch}.dmg"
   name "TablePro"
