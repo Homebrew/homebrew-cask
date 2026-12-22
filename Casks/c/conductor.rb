@@ -2,12 +2,12 @@ cask "conductor" do
   arch arm: "aarch64", intel: "x86_64"
 
   on_arm do
-    version "0.107.0,01MA5HZPTFDZ9T29C0XPG5PCZT"
-    sha256 "fd9db9da6cf45eca3a4bf17d4e2ebd99a326025e59b7193dfd97ae6749b2cca0"
+    version "0.107.1,01MAD69XV4ZGVFNRETD4JCBGN0"
+    sha256 "a866f8bad739e5dea5ab301cc861ed4e34b2865d9c9ee15587b26823f6221997"
   end
   on_intel do
-    version "0.107.0,01MA5J09WA3EWBMSEDRTJCCMZB"
-    sha256 "4eda7cdcc23276f7c103ca141d394a09c4f66a457465325d145d158076152251"
+    version "0.107.1,01MAD69CZEE8VEDASMNEMZY5NQ"
+    sha256 "5f677c328d9c6e84fd0ef5373fc504dab56a3d0422b4cd1bf3af2bc1ae9844d3"
   end
 
   url "https://cdn.crabnebula.app/asset/#{version.csv.second}"
