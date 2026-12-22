@@ -1,6 +1,6 @@
 cask "canva" do
-  version "1.130.0"
-  sha256 "b2e04598ca333c22f1274861e31686e1e56ba0de3ba5f90ba77f1074cfaf8ec2"
+  version "1.130.1"
+  sha256 "7ac5cda81aed3620b2d268be615fa36e746b93b1d69f62838a2b6024cdbcf780"
 
   url "https://desktop-release.canva.com/Canva-#{version}-universal.dmg"
   name "Canva"
