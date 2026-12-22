@@ -1,5 +1,5 @@
 cask "steamcmd" do
-  version "1797452023"
+  version "1797911874"
   sha256 :no_check
 
   url "https://steamcdn-a.akamaihd.net/client/installer/steamcmd_osx.tar.gz"
