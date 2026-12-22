@@ -1,9 +1,9 @@
 cask "picview" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.3.0"
-  sha256 arm:   "ba23c8b222a69622fc70f4e6d8f6c82e1a13fb5f643bb93dfddcfa798eb16e90",
-         intel: "bf787b1a65daff17e67dae60ad4dea147eb048e672734cfdfcb6794011e1b8af"
+  version "5.3.1"
+  sha256 arm:   "9d01b74a6ec4e8cb3903f0b6a0a83226aad9533926bda171c256451f7a659c06",
+         intel: "d637fa34f73722348523572008aefaa887de4d38e658a484f64157daba045e69"
 
   url "https://github.com/Ruben2776/PicView/releases/download/#{version}/PicView-#{version}-macOS-#{arch}.dmg"
   name "PicView"
