@@ -1,6 +1,6 @@
 cask "dot" do
-  version "2.4.3"
-  sha256 "ad7577a6ffdc57e0ae8cf82260dc360f53ec0a4e92393b22490a510218bffa89"
+  version "2.4.4"
+  sha256 "a2f3ff87b03ae113b1741b14db8461bda80c126bf19cc3b8a797dfc8e85d963f"
 
   url "https://github.com/prateekkeshari/dot-releases/releases/download/v#{version}/Dot-#{version}.dmg"
   name "Dot"
