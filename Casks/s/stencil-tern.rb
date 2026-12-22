@@ -1,9 +1,9 @@
 cask "stencil-tern" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.1,20261220-234644-5803524"
-  sha256 arm:   "ce92d920a8ad2b68d91c1faa231eeb805fcf8d3c50da1dfa2988269df9cca463",
-         intel: "4ce8a9cb10565068e0cf0f9c6cb4b167768e03d3f3e84f6bd0e37c908219aace"
+  version "1.0.2,20261222-113618-2d7f515"
+  sha256 arm:   "3c23146776f12acce270fb23cbd5682db79f8d02a2c047b0426b73d581b793d5",
+         intel: "50a7ce7b1da23d7e90dd8d5f286d5283b89b55fd3689eded0d55b27b7333074a"
 
   url "https://build.stencil.so/d/tern/#{version.csv.second}/Tern-#{version.csv.first}-macos-#{arch}.zip"
   name "Tern"
