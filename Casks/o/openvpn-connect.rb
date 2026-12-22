@@ -1,9 +1,9 @@
 cask "openvpn-connect" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.9.1,6051"
-  sha256 arm:   "b10a33cb868d0ad5ff62460928a1c77f740d23450289c92c86358133b20baee7",
-         intel: "256389440844ad408ab8da380118ccee6fbf1dee744fd1bad842089c22891ea3"
+  version "3.9.2,6318"
+  sha256 arm:   "eb00a673e85fb4b2033148e49a7d37ace297d52884cb9b4725363b802785cbc6",
+         intel: "f6dee3fbb4427086be6278189233411f46ad1f827835e59dc3348105ad4a5ed7"
 
   url "https://packages.openvpn.net/connect/v#{version.major}/OpenVPN_Connect_#{version.csv.first.dots_to_underscores}(#{version.csv.second})_#{arch}_Installer_signed.pkg"
   name "OpenVPN Connect client"
