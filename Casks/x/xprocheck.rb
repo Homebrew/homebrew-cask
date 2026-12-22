@@ -1,8 +1,8 @@
 cask "xprocheck" do
-  version "1.7,2025.06"
-  sha256 "72178e9e80b36f84e4213926a9d26c9f909f81540efc5077bd8cdd82ac8ffe3f"
+  version "2.0,2026.12"
+  sha256 "96625418fe70adaece13fd523017b7f879f00d01b5f42aa2931943bf8d1a8d85"
 
-  url "https://eclecticlight.co/wp-content/uploads/#{version.csv.second.major}/#{version.csv.second.minor}/xprocheck#{version.csv.first.no_dots}.zip"
+  url "https://eclecticlight.co/wp-content/uploads/#{version.csv.second.major}/#{version.csv.second.minor}/xprocheck#{version.major}.zip"
   name "XProCheck"
   desc "Anti-malware scan logging tool"
   homepage "https://eclecticlight.co/consolation-t2m2-and-log-utilities/"
@@ -23,9 +23,9 @@ cask "xprocheck" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :sonoma
 
-  app "xprocheck#{version.csv.first.no_dots}/XProCheck.app"
+  app "xprocheck#{version.major}/XProCheck.app"
 
   zap trash: [
     "~/Library/Caches/co.eclecticlight.XProCheck",
