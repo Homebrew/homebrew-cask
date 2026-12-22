@@ -20,6 +20,8 @@ cask "betterwispr" do
 
   app "BetterWispr.app"
 
+  uninstall quit: "org.betterwispr.app"
+
   zap trash: [
     "~/Library/Application Support/BetterWispr",
     "~/Library/Caches/org.betterwispr.app",
