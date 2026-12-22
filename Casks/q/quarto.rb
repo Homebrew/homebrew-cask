@@ -3,13 +3,15 @@ cask "quarto" do
   os macos: "macos", linux: "linux-#{arch}"
   url_end = on_system_conditional macos: "pkg", linux: "tar.gz"
 
-  version "1.11.9"
-  sha256 arm:          "35ad09e472235dc91638339d19891088531f9e2e77549dda2f7c210610e1b4d2",
-         intel:        "35ad09e472235dc91638339d19891088531f9e2e77549dda2f7c210610e1b4d2",
-         arm64_linux:  "8a96da89026c8cba0fc2607f62d99836eae8c5b65465b5d476af16f54c10d191",
-         x86_64_linux: "9d037baa3b38ffac7217edca1d2e53760b0fab4d5749220740a32056e03a1530"
+  version "1.11.10"
+  sha256 arm:          "08cd08d86961d0d3af0adfa673b54924f1be9fa90d7ee2a0dbbaebe2b3857569",
+         intel:        "08cd08d86961d0d3af0adfa673b54924f1be9fa90d7ee2a0dbbaebe2b3857569",
+         arm64_linux:  "aec481379d209d2f26278caabebf099cd5d54ee571fe49038fe5481a79b94e45",
+         x86_64_linux: "23e95cb200c729f2b3b73269da21cc6e01e8c267c072bb5a19c1977b87bf591c"
 
   on_macos do
+    depends_on macos: :monterey
+
     pkg "quarto-#{version}-macos.pkg"
 
     uninstall pkgutil: "org.rstudio.quarto"
