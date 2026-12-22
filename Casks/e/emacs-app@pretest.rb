@@ -1,8 +1,8 @@
 cask "emacs-app@pretest" do
   arch arm: "arm64-11", intel: "x86_64-11"
 
-  version "31.2-rc1"
-  sha256 "2b4984bfd535f8df972ea30f50b380721e1402c8237992bab1d5320ac1a0bc1b"
+  version "31.2-rc2"
+  sha256 "99b0e47004db03d6452a35d73debd5e1dfaa2827437a0f209a5afb9455f4e258"
 
   url "https://emacsformacosx.com/emacs-builds/Emacs-pretest-#{version}-universal.dmg"
   name "Emacs"
