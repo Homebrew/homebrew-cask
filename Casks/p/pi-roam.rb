@@ -4,7 +4,7 @@ cask "pi-roam" do
 
   url "https://dl.earendil.com/pi-roam-mac/stable/files/Pi-Roam-#{version.csv.second}.dmg"
   name "Pi Roam"
-  desc "Desktop client for the Pi Roam agent workspace"
+  desc "Shared workspace for AI agents"
   homepage "https://pi.dev/roam"
 
   livecheck do
@@ -18,5 +18,21 @@ cask "pi-roam" do
 
   app "Pi Roam.app"
 
-  zap trash: "~/Library/Application Support/Pi/runtime"
+  uninstall quit: "com.earendil.pi-roam"
+
+  zap trash: [
+        "~/Library/Application Support/Pi/pis",
+        "~/Library/Application Support/Pi/runtime",
+        "~/Library/Application Support/Pi/uploads",
+        "~/Library/Caches/com.earendil.pi-roam",
+        "~/Library/Caches/Pi",
+        "~/Library/HTTPStorages/com.earendil.pi-roam",
+        "~/Library/Logs/Pi/pis",
+        "~/Library/Preferences/com.earendil.pi-roam.plist",
+        "~/Library/WebKit/com.earendil.pi-roam",
+      ],
+      rmdir: [
+        "~/Library/Application Support/Pi",
+        "~/Library/Logs/Pi",
+      ]
 end
