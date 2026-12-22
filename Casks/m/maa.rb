@@ -1,6 +1,6 @@
 cask "maa" do
-  version "6.23.4"
-  sha256 "6b48e1ef54b4c831d02889f62d8da95d856a43bbe5db58c243a607021b9df57a"
+  version "6.23.5"
+  sha256 "a3c236f042f4359fabac07726b86825772bae288ca8a760dbe82e0cb9d576f02"
 
   url "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v#{version}/MAA-v#{version}-macos-universal.dmg"
   name "MAA"
@@ -8,7 +8,7 @@ cask "maa" do
   homepage "https://github.com/MaaAssistantArknights/MaaAssistantArknights"
 
   livecheck do
-    url "https://maa-release.hguandl.com/macos/appcast.xml"
+    url "https://github.com/MaaAssistantArknights/MaaRelease/releases/latest/download/appcast.xml"
     regex(/^v?(\d+(?:\.\d+)+)$/i)
     strategy :sparkle do |items, regex|
       items.map do |item|
