@@ -31,5 +31,10 @@ cask "ivpn" do
               "/Library/PrivilegedHelperTools/net.ivpn.client.Helper",
             ]
 
-  zap trash: "~/Library/Preferences/net.ivpn.client.IVPN.plist"
+  zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.ivpn-ui.sfl*",
+    "~/Library/Application Support/IVPN",
+    "~/Library/Preferences/com.electron.ivpn-ui.plist",
+    "~/Library/Preferences/net.ivpn.client.IVPN.plist",
+  ]
 end
