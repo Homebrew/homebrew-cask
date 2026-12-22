@@ -1,6 +1,6 @@
 cask "cloudflare-warp@beta" do
-  version "2026.9.2663.1"
-  sha256 "218b02591ea1eef7b43fc8333adbd8948c8e46bc787a1fd9326e4e202e331871"
+  version "2026.10.2792.1"
+  sha256 "edfdfba29e1e2f945a6595db9847c2298d952940deaf57e6b591fad048e1ce28"
 
   url "https://downloads.cloudflareclient.com/v1/download/macos/version/#{version}"
   name "Cloudflare WARP"
