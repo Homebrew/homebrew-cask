@@ -1,6 +1,6 @@
 cask "swi-prolog-app" do
-  version "11.0.3-1"
-  sha256 "31cd98e5dca30c55144ef5c986c9ee6b1b6ca7871c52a2f87db6ae35e2bc87cf"
+  version "11.0.4-1"
+  sha256 "40f88c3517582679accabd9a2024ae0d322d7206fd34247e766e2c046a91d169"
 
   url "https://www.swi-prolog.org/download/stable/bin/swipl-#{version}.fat.pkg"
   name "SWI-Prolog"
