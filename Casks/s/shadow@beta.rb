@@ -1,9 +1,9 @@
 cask "shadow@beta" do
   arch arm: "arm64", intel: "x64"
 
-  version "9.9.10494"
-  sha256 arm:   "a5e66c170b23a00b80d4fe7122d06fa380d20d3f4dfe814472d3c1b903415d0a",
-         intel: "e33cfff09ea867e5ae54660f8e05afc94d4e5655984ec80e893ec3726195f69f"
+  version "9.9.10503"
+  sha256 arm:   "de072f69c667a1e031d972c1c1c45c57e96d246774b728e39c07ad932f97e7ba",
+         intel: "e43cfcd51ff12235de8166094501a260ece0687f0243dff160447431087d7463"
 
   url "https://update.shadow.tech/launcher/preprod/mac/#{arch}/ShadowPCBeta-#{version}.dmg"
   name "Shadow PC Beta"
