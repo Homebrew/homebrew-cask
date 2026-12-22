@@ -20,6 +20,7 @@ cask "macawake" do
 
   zap login_item: "com.macawake.app",
       trash:      [
+        "~/Library/Application Support/com.macawake.app",
         "~/Library/Application Support/MacAwake",
         "~/Library/Preferences/com.macawake.app.plist",
         "~/Library/Saved Application State/com.macawake.app.savedState",
