@@ -1,6 +1,6 @@
 cask "trimmy" do
-  version "0.11.7"
-  sha256 "c619a731cfc2113951a7fbe11c9432dadafec1f2b3e8ab15a37284e23bf93212"
+  version "0.12.0"
+  sha256 "d685905fc40554810780872b0cff767d740355e7f4df8678aadace1160586fdc"
 
   url "https://github.com/steipete/Trimmy/releases/download/v#{version}/Trimmy-#{version}.zip"
   name "Trimmy"
