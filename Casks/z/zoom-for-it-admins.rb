@@ -1,6 +1,6 @@
 cask "zoom-for-it-admins" do
-  version "7.2.5.90525"
-  sha256 "f880af3051cdc08a89d94575227570fe2d7d7a155ca7632be7fe66598de8a089"
+  version "7.3.0.93366"
+  sha256 "546eb348f5db77157db22be5e6e3070cc1403e846bb112388e7376bc6c87de2b"
 
   url "https://cdn.zoom.us/prod/#{version}/ZoomInstallerIT.pkg"
   name "Zoom for IT Admins"
