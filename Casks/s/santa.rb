@@ -1,6 +1,6 @@
 cask "santa" do
-  version "2026.10"
-  sha256 "09903292ec9b61942ce8c610da203bf64a6eb84692ec3030b6138f310ac5272a"
+  version "2026.11"
+  sha256 "e9fc721ca9c3ec2272d909520ca78ef12233426aa2728f1e71a91703e6a8b157"
 
   url "https://github.com/northpolesec/santa/releases/download/#{version}/santa-#{version}.dmg"
   name "Santa"
