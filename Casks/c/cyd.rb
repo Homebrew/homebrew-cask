@@ -1,6 +1,6 @@
 cask "cyd" do
-  version "1.2.4"
-  sha256 "f820724a2bbb5fea24d4e34f1c66eabb976dda60ab7f1c64ecf99b80e801630f"
+  version "1.2.5"
+  sha256 "9433c503dc29a75caa947c9e26122e83d3a67831305a962d9791d4e822e2708b"
 
   url "https://releases.lockdown.systems/cyd/prod/macos/universal/Cyd%20#{version}.dmg"
   name "Cyd"
