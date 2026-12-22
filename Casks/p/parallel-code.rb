@@ -1,10 +1,10 @@
 cask "parallel-code" do
   url_end = on_system_conditional macos: "-universal.dmg", linux: ".AppImage"
 
-  version "6.0.1"
-  sha256 arm:          "9bf57b4bd8c9dc39ed27806c204e70271186f409c897c15c90a73edde65f0abb",
-         intel:        "9bf57b4bd8c9dc39ed27806c204e70271186f409c897c15c90a73edde65f0abb",
-         x86_64_linux: "61fecbf8df8ed864008322a1880e06f7f84f3c17b342ffd4dd85db3ad5ece5cb"
+  version "7.0.0"
+  sha256 arm:          "db7ab8ce44f7cfdfc401b704d00372523d19fddbab804addbd49e059dbcf67f6",
+         intel:        "db7ab8ce44f7cfdfc401b704d00372523d19fddbab804addbd49e059dbcf67f6",
+         x86_64_linux: "d356fab019ca63bb7c09ec163f759be775065fe6262a7793bb0561251f924eee"
 
   on_macos do
     depends_on macos: :ventura
