@@ -10,6 +10,11 @@ cask "winc" do
   desc "Code editor"
   homepage "https://winc.si/"
 
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   auto_updates true
   depends_on :macos
 
