@@ -4,15 +4,15 @@ cask "glidepath" do
 
   url "https://github.com/Treamz/glidepath/releases/download/v#{version}/Glidepath-#{version}.zip"
   name "Glidepath"
-  desc "Open-source computer-use agent that drives your Mac"
+  desc "Open-source computer-use agent that drives your desktop"
   homepage "https://treamz.me/blog/glidepath-computer-use-agent"
-
-  depends_on macos: ">= :tahoe"
-
-  app "Glidepath.app"
 
   livecheck do
     url :url
     strategy :github_latest
   end
+
+  depends_on macos: :tahoe
+
+  app "Glidepath.app"
 end
