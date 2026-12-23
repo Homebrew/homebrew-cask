@@ -7,12 +7,8 @@ cask "icollections" do
   desc "App to help keep the desktop organised"
   homepage "https://naarakstudio.com/icollections/"
 
-  livecheck do
-    url "https://naarakstudio.com/download/icollections/update.ver"
-    strategy :page_match do |page|
-      page.split(":").first[0..2].chars.join(".")
-    end
-  end
+  # Download url is unreachable due to Cloudflare protections
+  disable! date: "2026-12-23", because: :unreachable
 
   depends_on :macos
 
