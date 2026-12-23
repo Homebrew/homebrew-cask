@@ -1,28 +1,25 @@
 cask "itk-snap" do
-  arch arm: "arm64", intel: "x86_64"
+  arch arm: "arm64", intel: "x64"
 
-  version "4.4.0,20250909"
-  sha256 arm:   "9d12dc5a437e3d0979ce62ad0550fe5c150337160e5417d80bf6396f2f716ee8",
-         intel: "96c56c64bfe7a89adfe3b71d55c74e4711c73cb88dd85262d3a877443cfdea8b"
+  version "4.6.0"
+  sha256 arm:   "a00fc1fd5d25ca6042fbd22f28822893ce2c7538dc82130ac72f628415274c5e",
+         intel: "8c22880c5626d8d794f30c8acfc7d8edca43dcf9ffb5dceae7f77dd28ccf4251"
 
-  url "https://downloads.sourceforge.net/itk-snap/itksnap-#{version.csv.first}-#{version.csv.second}-Darwin-#{arch}.dmg"
+  url "https://downloads.sourceforge.net/itk-snap/itksnap-#{version}-macos-#{arch}.dmg"
   name "ITK-SNAP"
   desc "Segment structures in 3D medical images"
   homepage "https://www.itksnap.org/pmwiki/pmwiki.php"
 
   livecheck do
     url "https://sourceforge.net/projects/itk-snap/rss?path=/itk-snap"
-    regex(%r{url=.*?/itksnap[._-]v?(\d+(?:\.\d+)+)(?:-(\d+(?:\.\d+)*))?[._-]Darwin[._-]#{arch}\.dmg}i)
-    strategy :sourceforge do |page, regex|
-      page.scan(regex).map do |match|
-        match.values_at(0, 1).compact_blank.join(",")
-      end
-    end
+    regex(%r{url=.*?/itksnap[._-]v?(\d+(?:\.\d+)+)[._-]macos[._-]#{arch}\.dmg}i)
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :sonoma
 
   app "ITK-SNAP.app"
+
+  uninstall quit: "org.itksnap"
 
   zap trash: [
     "~/Library/Application Support/itksnap.org",
