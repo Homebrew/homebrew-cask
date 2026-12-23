@@ -7,6 +7,8 @@ cask "elephicon" do
   desc "Create icns and ico files from png"
   homepage "https://github.com/sprout2000/elephicon/"
 
+  disable! date: "2026-12-23", because: :no_longer_available
+
   auto_updates true
   depends_on macos: :ventura
 
