@@ -1,6 +1,6 @@
 cask "snowhush" do
-  version "0.15.0"
-  sha256 "5bbdfd43fa1ac75d52091922b0e4616f86f67cc125859485c7eb6419a48a1062"
+  version "0.16.0"
+  sha256 "f590020d88489a1102143a02e2a8a94469ad8724baea391def0ac985b79ae65d"
 
   url "https://github.com/mbezruchko/Snowhush/releases/download/v#{version}/Snowhush.dmg"
   name "Snowhush"
