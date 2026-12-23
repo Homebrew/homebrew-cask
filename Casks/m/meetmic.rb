@@ -1,0 +1,33 @@
+cask "meetmic" do
+  version "1.40.698"
+  sha256 "98b2dd33e713abe42a4cfad0efa8a3cc8f09dff283a53f022aa33e81b7d989ac"
+
+  url "https://meetmicapp.s3.us-west-002.backblazeb2.com/MeetMic-#{version}.zip"
+  name "MeetMic"
+  desc "Audio transcription tool"
+  homepage "https://meetmic.app/"
+
+  livecheck do
+    url "https://f002.backblazeb2.com/file/meetmicapp/appcast.xml"
+    regex(/MeetMic[._-]v?(\d+(?:\.\d+)+)\.zip/i)
+    strategy :sparkle do |items, regex|
+      items.find { |item| item.channel.nil? }&.url&.[](regex, 1)
+    end
+  end
+
+  auto_updates true
+  depends_on arch: :arm64
+  depends_on macos: :sequoia
+
+  app "MeetMic.app"
+  binary "#{appdir}/MeetMic.app/Contents/MacOS/meetmic-cli", target: "meetmic"
+
+  zap trash: [
+    "~/Library/Application Scripts/ltd.iwt.QuickWhisper*",
+    "~/Library/Application Support/ltd.iwt.QuickWhisper",
+    "~/Library/Caches/ltd.iwt.QuickWhisper",
+    "~/Library/Containers/ltd.iwt.QuickWhisper*",
+    "~/Library/HTTPStorages/ltd.iwt.QuickWhisper",
+    "~/Library/Preferences/ltd.iwt.QuickWhisper.plist",
+  ]
+end

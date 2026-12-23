@@ -1,0 +1,36 @@
+cask "xprocheck" do
+  version "2.0,2026.12"
+  sha256 "96625418fe70adaece13fd523017b7f879f00d01b5f42aa2931943bf8d1a8d85"
+
+  url "https://eclecticlight.co/wp-content/uploads/#{version.csv.second.major}/#{version.csv.second.minor}/xprocheck#{version.major}.zip"
+  name "XProCheck"
+  desc "Anti-malware scan logging tool"
+  homepage "https://eclecticlight.co/consolation-t2m2-and-log-utilities/"
+
+  livecheck do
+    url "https://raw.githubusercontent.com/hoakleyelc/updates/master/eclecticapps.plist"
+    regex(%r{/(\d+)/(\d+)/[^/]+?$}i)
+    strategy :xml do |xml, regex|
+      item = xml.elements["//dict[key[text()='AppName']/following-sibling::*[1][text()='XProCheck']]"]
+      next unless item
+
+      version = item.elements["key[text()='Version']"]&.next_element&.text
+      url = item.elements["key[text()='URL']"]&.next_element&.text
+      match = url.strip.match(regex) if url
+      next if version.blank? || match.blank?
+
+      "#{version.strip},#{match[1]}.#{match[2]}"
+    end
+  end
+
+  depends_on macos: :sonoma
+
+  app "xprocheck#{version.major}/XProCheck.app"
+
+  zap trash: [
+    "~/Library/Caches/co.eclecticlight.XProCheck",
+    "~/Library/HTTPStorages/co.eclecticlight.XProCheck",
+    "~/Library/Preferences/co.eclecticlight.XProCheck.plist",
+    "~/Library/Saved Application State/co.eclecticlight.XProCheck.savedState",
+  ]
+end

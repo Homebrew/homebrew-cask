@@ -1,0 +1,36 @@
+name: Git cache
+
+on:
+  # Scheduled runs only. Every CI run restores this cache and trusts its contents,
+  # so no push, pull request or manual run may save it.
+  schedule:
+    # Once a day, off the hour because GitHub delays or drops scheduled runs at the top of the hour.
+    - cron: "17 3 * * *"
+
+concurrency:
+  group: git-cache
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  save:
+    if: github.repository_owner == 'Homebrew' && github.event_name == 'schedule'
+    # `ci.yml` restores this on macOS. The cache version includes the compression method, so save on macOS too.
+    runs-on: macos-latest
+    permissions:
+      actions: write # to delete the other Git caches
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      # Only scheduled runs may save, with a key that can't be guessed. The run records the cache's ID and key in an
+      # artifact for `ci.yml` to check, then deletes every other `git-snapshot-` cache. If the new cache can't be
+      # found, the run fails and `ci.yml` keeps using the previous run's cache.
+      - name: Save Git cache
+        uses: Homebrew/actions/save-git-cache@0b16b605ebbe8881267b416ec353d8c56db035f2 # 2026.12.16.1
