@@ -1,6 +1,6 @@
 cask "surge" do
-  version "6.13.0,13100,2c6be12d19335cd162d8d4118371a045"
-  sha256 "71256fc3d4355fafe95a73e3431d5275e6d91207e6d6467bf20abec2b54c2333"
+  version "6.13.1,13110,195e62896e5ef7192efd39663ac10ec0"
+  sha256 "e7cb8f651de025d139eeb691adc755d961589006a535fb2468fa145e4f0d6df6"
 
   url "https://dl.nssurge.com/mac/v#{version.major}/Surge-#{version.tr(",", "-")}.zip"
   name "Surge"
