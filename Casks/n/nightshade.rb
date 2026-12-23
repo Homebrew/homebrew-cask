@@ -1,6 +1,6 @@
 cask "nightshade" do
-  version "1.1"
-  sha256 "ce9df85dd4227763bb89505a275e3b0dba58452b8c86a9b4ceec159fca188e0a"
+  version "1.1.1"
+  sha256 "bc2f84ac34f4401705a3fe410c7cc663c368d166b98633a29af26c52bd1672e8"
 
   url "https://webvault.cs.uchicago.edu/sandlab/fawkes/files/nightshade/Nightshade-#{version}-m1.dmg"
   name "Nightshade"
