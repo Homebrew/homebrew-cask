@@ -1,6 +1,6 @@
 cask "ob-xf" do
-  version "1.1.0"
-  sha256 "b5c90a17f8da6a4f97f3a35cdeebbd727259586096280e26155f1bc106b75807"
+  version "1.1.1"
+  sha256 "adeca7f1b888a70577d332199e604e51e21aa157b306cadfec1b0971f9bf244a"
 
   url "https://github.com/surge-synthesizer/OB-Xf/releases/download/v#{version}/ob-xf-macOS-v#{version}.dmg"
   name "OB-Xf"
