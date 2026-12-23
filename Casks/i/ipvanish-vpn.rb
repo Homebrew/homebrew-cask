@@ -1,6 +1,6 @@
 cask "ipvanish-vpn" do
-  version "5.5.2,179057"
-  sha256 "fdf78146001177f5e39505ed721b135b375abf93d75f82344467f1a8f15bfdeb"
+  version "5.5.3,180453"
+  sha256 "b557a860d0389a52c3d5a86c18f72da3d074ceb17fa6c677bb1e049e7a256f2c"
 
   url "https://www.ipvanish.com/software/osx/IPVanish_v#{version.csv.first}_#{version.csv.second}.zip"
   name "IPVanish"
