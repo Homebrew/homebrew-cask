@@ -7,10 +7,7 @@ cask "zappy" do
   desc "Screen capture tool for remote teams"
   homepage "https://zapier.com/zappy"
 
-  livecheck do
-    url "https://zappy.zapier.com/releases/appcast.xml"
-    strategy :sparkle, &:short_version
-  end
+  disable! date: "2026-12-23", because: :no_longer_available
 
   auto_updates true
   depends_on macos: :sequoia
