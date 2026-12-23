@@ -6,10 +6,11 @@ cask "royal-tsx@6" do
   name "Royal TSX"
   desc "Remote management solution"
   homepage "https://www.royalapps.com/ts/mac/features"
-
+  
+  depends_on macos: ">= :sonoma"
+  
   livecheck do
-    url "https://royaltsx-v#{version.major}.royalapps.com/updates_stable.php"
-    strategy :sparkle
+    skip "Legacy v6 cask"
   end
 
   auto_updates true
