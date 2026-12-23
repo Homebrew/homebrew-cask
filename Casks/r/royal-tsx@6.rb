@@ -6,16 +6,10 @@ cask "royal-tsx@6" do
   name "Royal TSX"
   desc "Remote management solution"
   homepage "https://www.royalapps.com/ts/mac/features"
-  
-  depends_on macos: ">= :sonoma"
-  
-  livecheck do
-    skip "Legacy v6 cask"
-  end
 
-  auto_updates true
   conflicts_with cask: "royal-tsx@beta"
-  depends_on :macos
+
+  depends_on macos: :sonoma
 
   app "Royal TSX.app"
 
@@ -27,4 +21,8 @@ cask "royal-tsx@6" do
     "~/Library/Caches/com.lemonmojo.RoyalTSX.App",
     "~/Library/Preferences/com.lemonmojo.RoyalTSX.App.plist",
   ]
+
+  livecheck do
+    skip "Legacy v6 cask"
+  end
 end
