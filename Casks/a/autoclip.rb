@@ -1,6 +1,6 @@
 cask "autoclip" do
-  version "1.8.1"
-  sha256 "bff81d332b594b3468183e3e722e97a93b6f80aacd4b00e642b622f84baacb50"
+  version "1.8.2"
+  sha256 "07babc584c3fae92904e092d007c4f74e539953c70077f4c3ab54f05d592a60a"
 
   url "https://github.com/zhouxiaoka/autoclip/releases/download/v#{version}/AutoClip.Desktop_#{version}_aarch64.dmg"
   name "AutoClip Desktop"
