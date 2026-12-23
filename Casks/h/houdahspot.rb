@@ -1,6 +1,6 @@
 cask "houdahspot" do
-  version "6.9.1,0f626f90-6c3e-4562-a25e-bde7bd319aa3"
-  sha256 "071eae5aa7baf24f617c6670b82c08d23d1ff8bbbe71d07bbc286b4a01e7b467"
+  version "7.0,d3a3d1c5-9414-4301-93a8-5883deaa84cf"
+  sha256 "15cd60612d01cea5f3054e313dd0422deea85c0a9b8186764e14f08979952032"
 
   url "https://dl.houdah.com/houdahSpot/updates/cast_assets/#{version.csv.second}/HoudahSpot_#{version.csv.first}.dmg"
   name "HoudahSpot"
@@ -19,9 +19,11 @@ cask "houdahspot" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "HoudahSpot.app"
+
+  uninstall quit: "com.houdah.HoudahSpot4"
 
   zap trash: [
     "~/Library/Application Scripts/com.houdah.HoudahSpot4.FinderExtension",
@@ -34,5 +36,6 @@ cask "houdahspot" do
     "~/Library/HTTPStorages/com.houdah.HoudahSpot4",
     "~/Library/Mail/Bundles/HoudahSpotMailPlugin.mailbundle",
     "~/Library/Preferences/com.houdah.HoudahSpot4.plist",
+    "~/Library/WebKit/com.houdah.HoudahSpot4",
   ]
 end
