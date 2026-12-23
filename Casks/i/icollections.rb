@@ -1,5 +1,5 @@
 cask "icollections" do
-  version "9.7.8"
+  version "10.0.0"
   sha256 :no_check
 
   url "https://naarakstudio.com/download/iCollections.dmg"
@@ -7,10 +7,13 @@ cask "icollections" do
   desc "App to help keep the desktop organised"
   homepage "https://naarakstudio.com/icollections/"
 
+  # The feed only provides the build number (e.g. `100016` for 10.0.0), so we
+  # treat the first two digits as the major version.
   livecheck do
     url "https://naarakstudio.com/download/icollections/update.ver"
-    strategy :page_match do |page|
-      page.split(":").first[0..2].chars.join(".")
+    regex(/^(\d{2})(\d)(\d)\d+:/i)
+    strategy :page_match do |page, regex|
+      page.scan(regex).map { |match| match.join(".") }
     end
   end
 
