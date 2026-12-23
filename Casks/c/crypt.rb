@@ -2,12 +2,12 @@ cask "crypt" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "0.3.1,19c20bea94b01ba7c1717c19db013d8049dcd2208b2e196131bee1cf37e10fe1"
-    sha256 "19c20bea94b01ba7c1717c19db013d8049dcd2208b2e196131bee1cf37e10fe1"
+    version "0.3.2,fe166a4d7bb63b100a0d65d7770a450b4df30d5ddc013340049b48175837d5f6"
+    sha256 "fe166a4d7bb63b100a0d65d7770a450b4df30d5ddc013340049b48175837d5f6"
   end
   on_intel do
-    version "0.3.1,acdd0f281479b71b106cc3d773523d8b56db993e201dda19fedd3c64013c681c"
-    sha256 "acdd0f281479b71b106cc3d773523d8b56db993e201dda19fedd3c64013c681c"
+    version "0.3.2,7566bc55fb279c51eb332c497568ec9aaeb02836675a2e0c666e3e09b0fc0efa"
+    sha256 "7566bc55fb279c51eb332c497568ec9aaeb02836675a2e0c666e3e09b0fc0efa"
   end
 
   url "https://anoma.ly/release/crypt/files/#{version.csv.second}/Crypt-macos-#{arch}.dmg"
