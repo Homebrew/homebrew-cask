@@ -1,9 +1,9 @@
 cask "weasis" do
   arch arm: "aarch64", intel: "x86-64"
 
-  version "4.8.1"
-  sha256 arm:   "2e9425de62acb63cf2447f8aa9a022cbeadbd415d6869060800099b9dfd551be",
-         intel: "025c68bb92059751de50b3521bdc51ee6355ff6d7600c651717f153a50f0270f"
+  version "4.8.2"
+  sha256 arm:   "67e89d0280cec11a9ff38f037e8f54af4d8cd88c2b75476b4ac6db3670dadcfe",
+         intel: "8802939fd3f7fdcde723f7d362492c9b8e58e4fecb0beb7f2aac3c40b177370f"
 
   url "https://github.com/nroduit/Weasis/releases/download/v#{version}/Weasis-#{version}-#{arch}.pkg"
   name "Weasis"
