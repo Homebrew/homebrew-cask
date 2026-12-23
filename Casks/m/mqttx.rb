@@ -2,11 +2,11 @@ cask "mqttx" do
   arch arm: "-arm64"
   os macos: "dmg", linux: "AppImage"
 
-  version "1.13.3"
-  sha256 arm:          "1113d6f099665ac51b867444032be40f6dd14d3b7c6e7340c675238d36116ecc",
-         intel:        "182339f7c8e3bdcf6e14fd2d39114980acec509bb4bb16d3a158bedb931f90bd",
-         arm64_linux:  "6f56a0d9466dcb465880bf64daec044ff962c86a3131a75c09aee140bb8f1bcf",
-         x86_64_linux: "72562eae4423e845b30a284b147652146f1bb3b0607ecfddbb9cce2d3fabf209"
+  version "1.14.1"
+  sha256 arm:          "246cd4661a645277bafa7b4cefd31435eb369212a80723857216d5a55826b16e",
+         intel:        "ed3f11522d186e0461aea171401605644ef2ad407e6ab07935a9d67b8eed3de7",
+         arm64_linux:  "ed3b6b5bbcea871a18ee6dd3d8e0784d1c5ce9c60df749d138d58580455066a0",
+         x86_64_linux: "86f95c6d5b1c8c73509fc4237ff03b0ca1f93faf4e68204707c8f1688f05f1f7"
 
   on_macos do
     depends_on macos: :monterey
