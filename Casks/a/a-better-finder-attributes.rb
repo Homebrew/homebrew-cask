@@ -1,6 +1,6 @@
 cask "a-better-finder-attributes" do
-  version "7.57"
-  sha256 "dd7a10ea907a95eef90bca127e62cdf9fc984026cf3c561e2605599a2ecd2ac0"
+  version "7.58"
+  sha256 "f4ea5344b6d540b1d69ef91667c4b7da6009706d00ebabe3691d8bdb8e9d66ba"
 
   url "https://www.publicspace.net/download/signedABFA#{version.major}.zip"
   name "A Better Finder Attributes"
