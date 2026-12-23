@@ -1,6 +1,6 @@
 cask "linguax" do
-  version "2025.12,6201"
-  sha256 "fba8b3bbdc1d8f1fe7c38ea015b9209c7e4f587c5012fc121341ce0d799e9353"
+  version "2025.12,6103"
+  sha256 "35e59f16b1d15e66c73bf04b732c323051f74ab77f8ba59f9452a507ebb19bbe"
 
   url "https://st.deepzz.com/linguax/LinguaX#{version.csv.first}.#{version.csv.second}.zip"
   name "LinguaX"
@@ -9,7 +9,9 @@ cask "linguax" do
 
   livecheck do
     url "https://st.deepzz.com/linguax/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle do |items|
+      items.find { |item| item.channel.nil? }&.nice_version
+    end
   end
 
   auto_updates true
