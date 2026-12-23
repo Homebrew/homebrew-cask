@@ -3,11 +3,11 @@ cask "android-commandlinetools" do
        intel: on_system_conditional(macos: "_x86_64")
   os macos: "mac", linux: "linux"
 
-  version "15859902"
-  sha256 arm:          "835b62a26162b229b441d1f6d4680383815a270809eb33522c0d480fa5002c4e",
-         intel:        "c5a6378ab5cf7e0d5701921405115befff13e9ff7417fb588389338f8bd050f3",
-         arm64_linux:  "4e4c464f145a7512b57d088ac6c278c03c9eea610886b35a5e0804e74eedf583",
-         x86_64_linux: "4e4c464f145a7512b57d088ac6c278c03c9eea610886b35a5e0804e74eedf583"
+  version "17093898"
+  sha256 arm:          "ad8b5eb52d4c3138caa7cc23533d6ac2fb2768276c4c2ccf903965e89a39bb9a",
+         intel:        "68fff08b9029a454da85def3ecba2063853e59ec68895734ab64bee222d83bda",
+         arm64_linux:  "c71a5ad028f8cd0ed744b0876beb0007f93d082a7ba3e215685bb2b6420da9d3",
+         x86_64_linux: "c71a5ad028f8cd0ed744b0876beb0007f93d082a7ba3e215685bb2b6420da9d3"
 
   url "https://dl.google.com/android/repository/commandlinetools-#{os}#{arch}-#{version}_latest.zip"
   name "Android SDK Command-line Tools"
@@ -15,8 +15,11 @@ cask "android-commandlinetools" do
   homepage "https://developer.android.com/studio"
 
   livecheck do
-    url :homepage
-    regex(%r{href=.*?/commandlinetools[._-]#{os}#{arch}[._-](\d+)[._-]latest\.zip}i)
+    url "https://dl.google.com/android/repository/repository2-4.xml"
+    regex(/commandlinetools[._-]#{os}#{arch}[._-](\d+)[._-]latest\.zip/i)
+    strategy :xml do |xml, regex|
+      xml.get_elements("//remotePackage[@path='cmdline-tools;latest']//url").map { |item| item.text&.[](regex, 1) }
+    end
   end
 
   android_sdk_root = "#{HOMEBREW_PREFIX}/share/android-commandlinetools"
