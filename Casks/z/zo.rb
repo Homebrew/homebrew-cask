@@ -1,6 +1,6 @@
 cask "zo" do
-  version "1.5.17"
-  sha256 "037da8125681187d4394f5493c8d18048dd3a4dc8dc028931020c21aafe7d177"
+  version "1.5.18"
+  sha256 "66fbfca15e3671475774db7b1c40b216668236ef81809602da5ce44df90de4bb"
 
   url "https://github.com/zocomputer/Zo/releases/download/v#{version}/Zo-#{version}-universal-mac.zip"
   name "Zo"
@@ -8,7 +8,7 @@ cask "zo" do
   homepage "https://www.zo.computer/"
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Zo.app"
 
