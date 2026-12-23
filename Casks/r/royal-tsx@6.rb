@@ -7,8 +7,12 @@ cask "royal-tsx@6" do
   desc "Remote management solution"
   homepage "https://www.royalapps.com/ts/mac/features"
 
-  conflicts_with cask: "royal-tsx@beta"
+  livecheck do
+    url "https://royaltsx-v#{version.major}.royalapps.com/updates_stable.php"
+    regex(/royaltsx[._-]v?(6(?:\.\d+)+)\.dmg/i)
+  end
 
+  conflicts_with cask: "royal-tsx@beta"
   depends_on macos: :sonoma
 
   app "Royal TSX.app"
@@ -21,9 +25,4 @@ cask "royal-tsx@6" do
     "~/Library/Caches/com.lemonmojo.RoyalTSX.App",
     "~/Library/Preferences/com.lemonmojo.RoyalTSX.App.plist",
   ]
-
-  livecheck do
-    url "https://royaltsx-v#{version.major}.royalapps.com/updates_stable.php"
-    regex(/royaltsx[._-]v?(6(?:\.\d+)+)\.dmg/i)
-  end
 end
