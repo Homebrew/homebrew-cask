@@ -1,6 +1,6 @@
 cask "tableplus" do
-  version "27.5.0,862"
-  sha256 "42d045053c9cbf0e07cde39449557f3c1a72b1482bf0ba714ecac60863dcf8cf"
+  version "27.6.0,868"
+  sha256 "b563ee155a2f6d740f41a69dfdc9ab72d1944b1e071c481433ac3c62e4dd8637"
 
   url "https://files.tableplus.com/macos/#{version.csv.second}/TablePlus.dmg"
   name "TablePlus"
