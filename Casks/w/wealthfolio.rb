@@ -1,9 +1,9 @@
 cask "wealthfolio" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.14.0"
-  sha256 arm:   "9858da1ecc8b28199d78aa0075e0ed7489360947b9097b7a5fe7f19f3a9621ba",
-         intel: "2b9a9ee291082c1f4b65d581c8baa716aa968d5e2fd48743d01c77fb149d5d3f"
+  version "3.14.1"
+  sha256 arm:   "0f9bfe55178b4f25a58ed71c481d8b87552a50fcb10a614ed3b5069cf61ef4f6",
+         intel: "1aa1d5b67bf53c24674e834c8913c942275547f03e04ff66c1716796d03a6005"
 
   url "https://github.com/afadil/wealthfolio/releases/download/v#{version}/Wealthfolio_#{version}_#{arch}.dmg"
   name "Wealthfolio"
