@@ -1,6 +1,6 @@
 cask "koharu" do
-  version "0.127.3"
-  sha256 "39f4749810b812a85d5f7f0e25b2577c620a3981a8cd560090077b538b3fc2b6"
+  version "0.128.0"
+  sha256 "c23119b15e101db358a2c6155650b738f7804127493e4fbfa6bc3521e3f24015"
 
   url "https://github.com/koharu-rs/koharu/releases/download/#{version}/Koharu_#{version}_aarch64.dmg"
   name "Koharu"
