@@ -1,6 +1,6 @@
 cask "akiflow" do
-  version "2.88.5,9bf86f0a"
-  sha256 "4d2dcf4dc950d4997612b4528768fc7282ce23e7a8d3fbeb04b2317e17ac3867"
+  version "2.88.9,0e061240"
+  sha256 "dffb2f25260cbdc56f90b9352c123dde11a7e412867427240d6476130db1d3b4"
 
   url "https://download.akiflow.com/builds/Akiflow-#{version.csv.first}-#{version.csv.second}-universal.dmg"
   name "Akiflow"
