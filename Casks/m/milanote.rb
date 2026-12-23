@@ -1,6 +1,6 @@
 cask "milanote" do
-  version "3.18.160"
-  sha256 "8ad480bc5320f2e6fcb16d8701b20f06fdc670db1724daa60d37823081e420dc"
+  version "3.18.161"
+  sha256 "62d4f02665ee587d1e55c6b4ee1830c6ca4954041b0b5320e4ae72cab0af9159"
 
   url "https://milanote-app-releases.s3.amazonaws.com/Milanote-#{version}.dmg"
   name "Milanote"
