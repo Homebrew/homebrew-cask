@@ -1,6 +1,6 @@
 cask "linphone" do
-  version "6.2.5"
-  sha256 "71c66dc98d1fb6b66d995bc70e3bb3946ac2aaa46717a0ead2c3f1ea7866cc1b"
+  version "6.2.6"
+  sha256 "408575162b11dbfe1ff38e0454bb6c136f347b114f7177e7138cd3328017aa60"
 
   url "https://download.linphone.org/releases/macosx/app/Linphone-#{version}-mac.dmg"
   name "Linphone"
