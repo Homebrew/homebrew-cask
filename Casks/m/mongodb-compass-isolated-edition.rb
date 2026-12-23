@@ -1,9 +1,9 @@
 cask "mongodb-compass-isolated-edition" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.54.1"
-  sha256 arm:   "ab55fea8150f4677506032c9611cfe6621a34f5cac2a523370517018c08dd645",
-         intel: "1132db5165020a1137eafae5c3abf021ab54578b2de70a8d1e207ed8bd7ac060"
+  version "1.55.0"
+  sha256 arm:   "9e992c45ffbd5457600465e39f4bdd47cd2d44351565c3e4753f12cc6b363eac",
+         intel: "56051ba1e3737e943d76502281527ab5961d4779a2002d2c8c166039709a16d5"
 
   url "https://downloads.mongodb.com/compass/mongodb-compass-isolated-#{version}-darwin-#{arch}.dmg"
   name "MongoDB Compass Isolated"
