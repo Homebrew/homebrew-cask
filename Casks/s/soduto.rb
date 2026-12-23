@@ -7,10 +7,7 @@ cask "soduto" do
   desc "Communicate and share information between devices"
   homepage "https://soduto.com/"
 
-  livecheck do
-    url "https://soduto.com/downloads/"
-    regex(%r{href=.*?/Soduto_v?(\d+(?:\.\d+)*)\.dmg}i)
-  end
+  disable! date: "2026-12-23", because: :discontinued
 
   depends_on :macos
 
