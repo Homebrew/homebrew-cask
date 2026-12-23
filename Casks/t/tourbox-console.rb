@@ -1,15 +1,23 @@
 cask "tourbox-console" do
-  version "5.11.3,260612142948"
-  sha256 "59ba5f51b7022253b7912b5b1b1e284947bad4dfd71cecaef732b53175f27abd"
+  arch arm: "arm64", intel: "intel"
 
-  url "https://cdn.tourboxtech.com/prod/console/TourBoxInstall#{version.csv.join("_")}.zip"
+  on_arm do
+    version "5.14.1,261216192153"
+    sha256 "353d895d0a92b80114fb1f57e3691d0ec298f4e38c5b61887210b7cd6ebc0252"
+  end
+  on_intel do
+    version "5.14.1,261216192300"
+    sha256 "b0389d4709ae72e88b74b115594e15f276b3a411e644bfd9cccbced5c0413be6"
+  end
+
+  url "https://cdn.tourboxtech.com/prod/console/TourBoxInstall#{version.csv.first}_#{arch}_#{version.csv.second}.zip"
   name "TourBox Console"
   desc "Configuration app for TourBox devices"
   homepage "https://www.tourboxtech.com/"
 
   livecheck do
     url "https://www.tourboxtech.com/en/downloads/macos/"
-    regex(/TourBoxInstall(\d+(?:\.\d+)+)_(\d+)\.zip/i)
+    regex(/TourBoxInstall(\d+(?:\.\d+)+)_#{arch}_(\d+)\.zip/i)
     strategy :page_match do |page, regex|
       page.scan(regex).map { |match| "#{match[0]},#{match[1]}" }
     end
@@ -17,7 +25,7 @@ cask "tourbox-console" do
 
   depends_on :macos
 
-  pkg "TourBoxInstall#{version.csv.first}/TourBoxInstall#{version.csv.first}.pkg"
+  pkg "TourBoxInstall#{version.csv.first}_#{arch}/TourBoxInstall#{version.csv.first}_#{arch}.pkg"
 
   uninstall quit:    "com.tourbox.ui.launch",
             pkgutil: "com.tourbox.ui.launch"
