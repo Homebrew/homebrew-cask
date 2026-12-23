@@ -1,6 +1,6 @@
 cask "adguard" do
-  version "2.20.5.2645"
-  sha256 "02cd43799de07c8133a050c33b49a93adbf5659e512f9aa0f447794c4ed04af5"
+  version "2.20.6.2652"
+  sha256 "738d20f79bf2486e68abe6cb6dd21a3bd36d3556dfcfa742d70250770853e944"
 
   url "https://static.adguard.com/mac/release/AdGuard-#{version}.dmg"
   name "AdGuard"
