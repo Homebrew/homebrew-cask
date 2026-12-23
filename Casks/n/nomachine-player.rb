@@ -1,15 +1,15 @@
-cask "nomachine-enterprise-client" do
-  version "10.1.7_1"
-  sha256 "31f6bd4924bfe77f272952c0a6fddeb4bc19dde4b0d69a60feba15e3066df358"
+cask "nomachine-player" do
+  version "10.3.10_1"
+  sha256 "1b324817922c5de5aa2ebc4b9e81814c2e1a409326a356910a76a12304afe288"
 
-  url "https://download.nomachine.com/download/#{version.major_minor}/MacOSX/nomachine-enterprise-client_#{version}.dmg"
-  name "NoMachine Enterprise Client"
+  url "https://download.nomachine.com/download/#{version.major_minor}/MacOSX/nomachine-player_#{version}.dmg"
+  name "NoMachine Player"
   desc "Remote desktop software"
   homepage "https://www.nomachine.com/"
 
   livecheck do
     url "https://download.nomachine.com/download/?id=7&platform=mac"
-    regex(/nomachine[._-]enterprise[._-]client[._-]?v?(\d+(?:[._]\d+)+)\.dmg/i)
+    regex(/nomachine[._-]player[._-]v?(\d+(?:[._]\d+)+)\.dmg/i)
   end
 
   depends_on :macos
