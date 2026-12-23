@@ -1,6 +1,6 @@
 cask "adguard-vpn@nightly" do
-  version "2.12.0.1179"
-  sha256 "7dbf1811954f01b415e07a7df884cae8aeb999305e84fed8cbe6dce7ea4a6989"
+  version "2.12.0.1182"
+  sha256 "8a3bbba1faefae2f2c222b66df3562f6af77691553b7df3483a70d88b34feb93"
 
   url "https://static.adguard-vpn.com/mac/nightly/AdGuardVPN-#{version}.dmg"
   name "AdGuard VPN"
