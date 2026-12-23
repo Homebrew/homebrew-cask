@@ -1,5 +1,5 @@
 cask "music-miniplayer" do
-  version "1.13"
+  version "1.3"
   sha256 :no_check
 
   url "https://marioaguzman.github.io/musicminiplayer/updater/Music%20MiniPlayer.dmg"
@@ -13,7 +13,7 @@ cask "music-miniplayer" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :sequoia
 
   app "Music MiniPlayer.app"
 
