@@ -1,6 +1,6 @@
 cask "audius" do
-  version "1.5.194"
-  sha256 "a5a8ce04fa2064d5e5404055f6c0842191d4eaf66fd62d8694ff5d3471d482cd"
+  version "1.5.195"
+  sha256 "917440a4efc171ab84be160af3e2518dc82ada89faf161a382f0c877ab6ba69a"
 
   url "https://download.audius.co/Audius-#{version}-universal.dmg"
   name "Audius"
