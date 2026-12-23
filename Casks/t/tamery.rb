@@ -1,9 +1,9 @@
 cask "tamery" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.99.6"
-  sha256 arm:   "e888941ffda6e56603cb6d485b23825d8f40c15ae6fb462fc632f66ff99c86c5",
-         intel: "33d329c1fa4ecdfcbb8b52fec7e308e3b868b7d5466d27957ba6678adf384e58"
+  version "1.0.0"
+  sha256 arm:   "2b971f5c2a40f221dcf7c56744e424edb84f6958e6a317310f1b0e714c7762bd",
+         intel: "3125410e058374284bbfedc803ada93bcd5cc807d700259dc31ab036ae09a3d8"
 
   url "https://download.tamery.app/versions/#{version}/mac/dmg/#{arch}"
   name "Tamery"
@@ -19,6 +19,10 @@ cask "tamery" do
   depends_on macos: :ventura
 
   app "Tamery.app"
+
+  # `quit:` and `TERM` only hide the app while its MCP server is running
+  uninstall quit:   "com.wannabespace.tamery",
+            signal: ["KILL", "com.wannabespace.tamery"]
 
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.wannabespace.tamery.sfl*",
