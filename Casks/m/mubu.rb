@@ -1,9 +1,9 @@
 cask "mubu" do
   arch arm: "-arm64"
 
-  version "6.2.1"
-  sha256 arm:   "5abf1130af7b58d033b4835c9d74a54a24b76f7361488bed180027154fa6f526",
-         intel: "22780aea51d336ca267648bf2f0a1f653abdb29b2b92aa47ee18f274b7c00068"
+  version "6.3.0"
+  sha256 arm:   "501ba5824cacf7bd3622e6e79eff4079ebb9280acbb7f2ebf12087f538af5de5",
+         intel: "6d59a495eeded7a6e7bd1ac7c67d41f8fdf5aebbe2f0f33d758a50de24d72dda"
 
   url "https://assets.mubu.com/client/#{version}/Mubu-#{version}#{arch}.dmg"
   name "Mubu"
