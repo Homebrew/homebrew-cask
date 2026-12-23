@@ -1,6 +1,6 @@
 cask "synology-drive" do
-  version "4.2.1,20062"
-  sha256 "25607bcdaeb6732b5531136526585879bf0ce49d6af0281e3442c1d00307c44d"
+  version "4.0.4,17894"
+  sha256 "f8e960f7ba3d5922e0807fe3696ef2dbcc38bb7f47bb99df98738a3270d48040"
 
   url "https://global.download.synology.com/download/Utility/SynologyDriveClient/#{version.tr(",", "-")}/Mac/Installer/synology-drive-client-#{version.csv.second}.dmg"
   name "Synology Drive"
@@ -9,13 +9,22 @@ cask "synology-drive" do
 
   # The release notes also list builds for DSM Enterprise, which are not
   # compatible with regular DSM, so check the downloads for a regular DSM model
+  # and only match clients that are compatible with its Synology Drive Server
   livecheck do
     url "https://www.synology.com/api/support/findDownloadInfo?lang=en-us&product=DS923%2B"
     strategy :json do |json|
+      server = json.dig("info", "packages", "detail")
+                   &.flat_map { |group| group["items"].to_a }
+                   &.find { |item| item["package"] == "SynologyDrive" }
+      next if server.blank?
+
+      server_version = Version.new(server["version"]).major_minor
+
       json.dig("info", "utilities", "detail")&.map do |group|
         group["items"]&.map do |item|
           next if item["identify"] != "SynologyDriveClient"
           next if item.dig("files", "Mac").blank?
+          next if Version.new(item["version"]).major_minor != server_version
 
           item["version"]&.tr("-", ",")
         end
