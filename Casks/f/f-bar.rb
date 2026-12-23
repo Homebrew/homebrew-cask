@@ -9,7 +9,9 @@ cask "f-bar" do
 
   livecheck do
     url "https://app.laravel-forge-menubar.com/appcast.xml"
-    strategy :sparkle, &:short_version
+    strategy :sparkle do |items|
+      items.map(&:short_version)
+    end
   end
 
   auto_updates true
