@@ -2,11 +2,11 @@ cask "muse-code" do
   arch arm: "aarch64", intel: "x86"
   os macos: "macos", linux: "linux"
 
-  version "1.5.1-R11278.1"
-  sha256 arm:          "b412695ab374939b701bec2811f934e14effdcc2a784968e45aa044fcdd159f1",
-         intel:        "e3445c328061aa7630991f522defea91f7e05f0c88f5e923e44fff4d64c0179f",
-         arm64_linux:  "132420aa4fc4fc53adfea24443274bc62fe5648a44987854096803fc47e9f0de",
-         x86_64_linux: "2b1058e2aff3ed9e5d80c07a9e293ba90f27409efae0b1d9dff728c32197fbec"
+  version "1.5.4-R11531.1"
+  sha256 arm:          "2b8add1e769f5cd2366996ef17e08c7d6a7da4e9cace1dbb7bc9d14f00ac1e6f",
+         intel:        "e250ecac584a95b8469a86a2be52532f76b7659cedccfe1bd74302642ab31140",
+         arm64_linux:  "517597153eda8db27efa99b318e663b6e8efb7ea88f0c4131626a77ceda6c018",
+         x86_64_linux: "1c0648c6ebae998b31b94e5ff9f5d6779332ec4cd6b61b0e68b273905bb7f8c8"
 
   on_macos do
     depends_on macos: :monterey
