@@ -1,26 +1,29 @@
 cask "kstars" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.8.5"
-  sha256 arm:   "ea15f0e9d46ff7a261c1e8657930d8d35d9b6e3d2586015887ea2090414053a1",
-         intel: "46494af5b4b41e54d5cb3571682c792cf8a7e6ba73ede084a3a33271b0c5bf72"
+  version "3.8.6,11163"
+  sha256 arm:   "719f425318eb0fe3bba0fb703a326a932ce9134173152bde66cd320eb9c2f4b3",
+         intel: "5321a02a033926b8e60239320f06607e370f63ce21b0aacd764346ce828953c0"
 
-  url "https://www.indilib.org/jdownloads/kstars/kstars-#{version}-#{arch}.dmg",
-      user_agent: :browser
+  url "https://cdn.kde.org/ci-builds/education/kstars/stable-#{version.csv.first}/macos-#{arch}/kstars-stable-#{version.csv.first}-#{version.csv.second}-macos-clang-#{arch}.dmg"
   name "KStars"
   desc "Astronomy software"
   homepage "https://kstars.kde.org/"
 
   livecheck do
     url "https://kstars.kde.org/download/macos/"
-    regex(/href=.*?kstars[._-]v?(\d+(?:\.\d+)+)[._-]#{arch}\.dmg/i)
+    regex(/href=.*?kstars[._-]stable[._-]v?(\d+(?:\.\d+)+)[._-](\d+)[._-]macos[._-]clang[._-]#{arch}\.dmg/i)
+    strategy :page_match do |page, regex|
+      page.scan(regex).map { |match| "#{match[0]},#{match[1]}" }
+    end
   end
 
   depends_on macos: :ventura
 
   app "kstars.app"
 
-  uninstall launchctl: "org.freedesktop.dbus-kstars"
+  uninstall launchctl: "org.freedesktop.dbus-kstars",
+            quit:      "org.kde.kstars"
 
   zap trash: [
     "~/Library/Application Support/kstars",
