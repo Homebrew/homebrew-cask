@@ -2,10 +2,10 @@ cask "greycard" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "#{arch}-macos.dmg", linux: "linux-x86_64.AppImage"
 
-  version "0.14.1"
-  sha256 arm:          "be30db3289ea588f53fee34cf954b981be2248ba081b21e7b6f4306fc0dbe6cc",
-         intel:        "5d9ace784b4381b077e63e4ca346f7a381fde863eb60135195667ef7f6414c0e",
-         x86_64_linux: "4eb924ff2da61e5695d15b50b5c77c41ecf4327839086b86651d65aaed961a7a"
+  version "0.15.0"
+  sha256 arm:          "3bddc84b9795d4acf4b213122b21c014acc96235efc3391ec2ed1824ab89cc46",
+         intel:        "f599ef6270d935f94e9fae119ff0a7be07fd06602848d63ba69c7a27858e65d8",
+         x86_64_linux: "d301e8703d48a7d42f798b445adcc071dcfa5daedee181109875518654c8c550"
 
   on_macos do
     depends_on macos: :ventura
