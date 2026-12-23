@@ -1,6 +1,6 @@
 cask "brewy" do
-  version "0.27.0"
-  sha256 "b19e34572b295f37352c172981738029759fed73b3f0609b067408639b5da39f"
+  version "0.27.1"
+  sha256 "93f151ca29210d47914d355fa7962ae8b1da4b5615c3e4a18545504c92628bcc"
 
   url "https://github.com/starhaven-io/Brewy/releases/download/#{version}/Brewy-#{version}.zip"
   name "Brewy"
