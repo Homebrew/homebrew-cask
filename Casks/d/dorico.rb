@@ -1,6 +1,6 @@
 cask "dorico" do
-  version "6.2.31,27a07da9-fcfa-41e3-939e-e39e7ecf1d8c"
-  sha256 "2240db8753cdf82354f82bb63d23a9f41d5e3cc4c3090c29533dbef9d1caee0d"
+  version "6.2.51,d7d2d509-1c48-437d-8d45-94d34e6f286f"
+  sha256 "064727755c684c3d4a0de314474ef2d2c9ac13fb74df0f6275b3c9b23bc7230f"
 
   url "https://download.steinberg.net/automated_updates/sda_downloads/#{version.csv.second}/Dorico_#{version.csv.first}_Installer_mac.dmg"
   name "Dorico"
@@ -8,7 +8,7 @@ cask "dorico" do
   homepage "https://www.steinberg.net/dorico/"
 
   livecheck do
-    url "https://o.steinberg.net/en/support/downloads/dorico_#{version.major}.html"
+    url "https://download.steinberg.net/downloads/software/dorico-#{version.major}.html"
     regex(%r{href=.*?/([\h-]+)/Dorico[._-]v?(\d+(?:\.\d+)*)[._-]Installer[._-]mac\.dmg}i)
     strategy :page_match do |page, regex|
       page.scan(regex).map { |match| "#{match[1]},#{match[0]}" }
