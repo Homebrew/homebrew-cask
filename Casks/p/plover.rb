@@ -1,6 +1,6 @@
 cask "plover" do
-  version "5.4.2"
-  sha256 "541e161657808dd9d0290fea3088404a6c39f5450502e1c1ee326102dd171d68"
+  version "5.4.3"
+  sha256 "f8ddf07f5f48978ce6a41ba177b7ecd99136b3b391cb9831810dfe2fa5a1aaf3"
 
   url "https://github.com/openstenoproject/plover/releases/download/v#{version}/plover-#{version}-macosx_26_0_universal2.dmg"
   name "Plover"
