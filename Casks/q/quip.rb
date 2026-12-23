@@ -1,6 +1,6 @@
 cask "quip" do
-  version "9.59.0"
-  sha256 "1091d886dae9bcf7cd7c93e68fc4824d03e46f68da01c6620d79d51cda0ce6ae"
+  version "9.77.0"
+  sha256 "7b845ebf9c46c8dbb97044fa5c26d61491ee3b53363dd6d8b5e5ad8f05f2b769"
 
   url "https://quip-clients.com/macosx_#{version}.dmg"
   name "Quip"
@@ -13,7 +13,7 @@ cask "quip" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Quip.app"
 
