@@ -1,9 +1,9 @@
 cask "couchbase-server-enterprise" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "8.0.4"
-  sha256 arm:   "06e4fcc3f9faad0b5dc08ecb98fe3f877ecfe24f7cd3e23f15b5ca2493f61096",
-         intel: "bc7c30551cf1e04b0e84050126e05aa100bdf3ef02e4f913424c74db75304b5c"
+  version "8.0.5"
+  sha256 arm:   "90bfe06278ed0cf9b0ea9fee2a9f2eb92d8c23d3024605f0f8350bbba2312807",
+         intel: "f79004ddf02d1d45eca96633e9df1746935bfd1429ebbe661168c0b489d3184d"
 
   url "https://packages.couchbase.com/releases/#{version}/couchbase-server-enterprise_#{version}-macos_#{arch}.dmg"
   name "Couchbase Server"
