@@ -20,16 +20,26 @@ cask "mysqlworkbench" do
   end
   on_monterey :or_newer do
     on_arm do
-      version "26.10.0"
-      sha256 "b0ea97a20a0ff368247ddd3b90dbb2f4ad866a43e0e722d4b1a13f43bbba51ed"
+      on_monterey do
+        version "26.10.0"
+        sha256 "b0ea97a20a0ff368247ddd3b90dbb2f4ad866a43e0e722d4b1a13f43bbba51ed"
+
+        livecheck do
+          skip "Legacy version"
+        end
+      end
+      on_ventura :or_newer do
+        version "26.10.0.1"
+        sha256 "5c44ece5fc7785c559d025d88d583ab51eb4b398851d46294a9c8c4f26548897"
+
+        livecheck do
+          url "https://dev.mysql.com/downloads/workbench/?tpl=platform&os=33",
+              user_agent: :curl
+          regex(/mysql[._-]workbench[._-]v?(\d+(?:\.\d+)+)[._-]macos[._-]#{arch}\.dmg/i)
+        end
+      end
 
       url "https://cdn.mysql.com/Downloads/MySQLGUITools/mysql-workbench-#{version}-macos-#{arch}.dmg"
-
-      livecheck do
-        url "https://dev.mysql.com/downloads/workbench/?tpl=platform&os=33",
-            user_agent: :curl
-        regex(/mysql[._-]workbench[._-]v?(\d+(?:\.\d+)+)[._-]macos[._-]#{arch}\.dmg/i)
-      end
 
       app "MySQL Workbench.app"
 
