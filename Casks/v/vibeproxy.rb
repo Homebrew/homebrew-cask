@@ -1,9 +1,9 @@
 cask "vibeproxy" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.8.358"
-  sha256 arm:   "c19af248f27f9495190cacbe807eee21e4d4847cfcf8dc337df4cf51d5125f7e",
-         intel: "021e4c4ebd25a9b0de4db6b3a54dd32b9b745c5fc8c53965ea8d5d46cde6bea6"
+  version "1.8.407"
+  sha256 arm:   "a9e090022adfd844996aa7896ea79ab0ce7c7e263edf7570cb128ef97860d6b3",
+         intel: "e461baea7e4a64ac51f8c64b466b488f215ae131a7c7401984583302b0523967"
 
   url "https://github.com/automazeio/vibeproxy/releases/download/v#{version}/VibeProxy-#{arch}.dmg"
   name "VibeProxy"
