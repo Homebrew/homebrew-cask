@@ -1,9 +1,9 @@
 cask "structuredlogviewer" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.3.269"
-  sha256 arm:   "480e1ceed3555580874bb36026963ad28f3a8ea6b9bc400936cde61b7d2e287b",
-         intel: "f0da63527c757b88905f8e6af0599d18b3b2d8bca92a442d8c97ce0398c168e5"
+  version "2.3.285"
+  sha256 arm:   "e2b2b529fdae725be54f20dd2d1c0db11ed6fc030f09150cc4c8eb981f25a985",
+         intel: "19b3d7336eef08b9eb68bebab5c7565d31a888b8854a160669664168359dc299"
 
   url "https://github.com/KirillOsenkov/MSBuildStructuredLog/releases/download/v#{version}/StructuredLogViewer-#{arch}.dmg"
   name "Structured Log Viewer"
