@@ -1,6 +1,6 @@
 cask "vrew" do
-  version "5.1.1"
-  sha256 "6d4ebae084f426d494a41f56017c21b4a5cc9e737b383978a194c146438228e5"
+  version "5.1.2"
+  sha256 "9f7e6bbfbe3d48e331283e2a47a69585dbfe2d9cca8176715b5fa005b2bb130d"
 
   url "https://vrew-files.voyagerx.com/Vrew-#{version}.dmg"
   name "Vrew"
