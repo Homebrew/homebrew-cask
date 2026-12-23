@@ -1,3 +1,6 @@
+# typed: strict
+# frozen_string_literal: true
+
 cask "android-cli" do
   arch arm: "arm64", intel: "x86_64"
   os macos: "darwin", linux: "linux"
@@ -17,6 +20,8 @@ cask "android-cli" do
     url "https://dl.google.com/android/cli/latest/#{os}_#{arch}/METADATA"
     regex(/version=v?(\d+(?:\.\d+)+)/i)
   end
+
+  conflicts_with cask: "android-commandlinetools"
 
   binary "android"
 

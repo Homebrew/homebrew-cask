@@ -1,3 +1,6 @@
+# typed: strict
+# frozen_string_literal: true
+
 cask "android-commandlinetools" do
   arch arm:   on_system_conditional(macos: "_arm64"),
        intel: on_system_conditional(macos: "_x86_64")
@@ -21,6 +24,8 @@ cask "android-commandlinetools" do
       xml.get_elements("//remotePackage[@path='cmdline-tools;latest']//url").map { |item| item.text&.[](regex, 1) }
     end
   end
+
+  conflicts_with cask: "android-cli"
 
   android_sdk_root = "#{HOMEBREW_PREFIX}/share/android-commandlinetools"
   android_clt_dir = "#{android_sdk_root}/cmdline-tools/latest"
