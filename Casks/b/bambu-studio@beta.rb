@@ -9,7 +9,7 @@ cask "bambu-studio@beta" do
     }ix,
     linux: %r{
       /\D*(\d+(?:\.\d+)+[^/]*?)/
-      Bambu[._-]?Studio[._-]ubu(?:ntu)?[._-]?24(?:\.04)?[._-]
+      Bambu[._-]?Studio[._-]ubu(?:ntu)?[._-]?2[468](?:\.\d+)*[._-]
       v?(\d+(?:\.\d+)+)[._-](\d+)\.AppImage
     }ix,
   )
