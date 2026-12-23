@@ -1,6 +1,6 @@
 cask "singlebox" do
-  version "70.18.0"
-  sha256 "266ccc629cc05177826a48f6c3b41f638de33047d4b31ef76a41bbb0d3f01192"
+  version "70.19.1"
+  sha256 "1849d90efccc0273f64cf21ddeb95b969b08dbf2c13ba8e3159e63126da6dce4"
 
   url "https://cdn-2.webcatalog.io/singlebox2/Singlebox-#{version}-universal.dmg"
   name "Singlebox"
