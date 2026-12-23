@@ -1,8 +1,8 @@
 cask "insta360-studio" do
-  version "6.0.8,release_insta360,RC_build100,_20261106_165633_signed,9d18170f216349579082218151203cdd"
-  sha256 "cb7545c6380701adfcb815173ce35e25444d8e8504ba0071bbfca1b287fd9f10"
+  version "6.1.2,build101_20261209_214817_signed,25be24d0b0be4d4d80b99c7cb7fb4aa1"
+  sha256 "67ad714687e6ab6845a7a99e9c04f04c59ea91acd1d89f1ba0fd2260a65de497"
 
-  url "https://wassets.insta360.com/common/#{version.csv.fifth}/Insta360_Studio_#{version.csv.first}_#{version.csv.second}(#{version.csv.third})#{version.csv.fourth}.zip"
+  url "https://wassets.insta360.com/common/#{version.csv.third}/Insta360_Studio_#{version.csv.first}_#{version.csv.second}.zip"
   name "Insta360 Studio"
   desc "Video and photo editor"
   homepage "https://www.insta360.com/"
