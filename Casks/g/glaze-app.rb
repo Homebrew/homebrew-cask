@@ -1,9 +1,15 @@
 cask "glaze-app" do
   arch arm: "arm64", intel: "Intel"
 
-  version "2.1"
-  sha256 arm:   "8fe831d650ffb4c8cf425bb77bb529148756e850368fff19315e8457c0fdbdde",
+  sha256 arm:   "b6f320f1d5168e3644b05c6e49fbf15bfcb59bc2c6d234b06d16a4b1ed8688ba",
          intel: "34546f93a98625cfad6a215c7274acdacb365f8d666e338219af02465ff7ba94"
+
+  on_arm do
+    version "2.2.1"
+  end
+  on_intel do
+    version "2.1"
+  end
 
   url "https://webvault.cs.uchicago.edu/sandlab/fawkes/files/glaze/Glaze-#{version}-#{arch}.dmg"
   name "Glaze"
