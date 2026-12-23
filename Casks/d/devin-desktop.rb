@@ -1,9 +1,9 @@
 cask "devin-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.14.30833,a165b2eb0a68542b92a3c89cc68b4700e819a409"
-  sha256 arm:   "153c1be68404ae2c53164018733824643b797737b4a75b9943bd9ee10ae968e4",
-         intel: "249d366b060a72329972bf41730e9c8efde24c9414eb8e846e62b48ed622a6a1"
+  version "3.18.2,b22fc24837bd3ed25768af47d2f58185381c8a81-887903dced41ffffabf212a429614bf2"
+  sha256 arm:   "7158bbf352152f626403fb9af5b0429faaf2fc5080fad1a9c9e4368d92babe8a",
+         intel: "9c6a5337cf3ef8cc714b0b8e5dcec97f14a8e8b2ad6fb8117b09922b35bb8c81"
 
   url "https://windsurf-stable.codeiumdata.com/darwin-#{arch}-dmg/stable/#{version.csv.second}/Devin-darwin-#{arch}-#{version.csv.first}.dmg"
   name "Devin Desktop"
@@ -12,12 +12,12 @@ cask "devin-desktop" do
 
   livecheck do
     url "https://windsurf-stable.codeium.com/api/update/darwin-#{arch}-dmg/stable/latest"
-    strategy :json do |json|
-      version = json["windsurfVersion"]
-      hash = json["version"]
-      next if version.blank? || hash.blank?
+    regex(%r{/stable/(\h+(?:-\h+)?)/Devin[._-]darwin[._-]#{arch}[._-]v?(\d+(?:\.\d+)+)\.dmg}i)
+    strategy :json do |json, regex|
+      match = json["url"]&.match(regex)
+      next if match.blank?
 
-      "#{version},#{hash}"
+      "#{match[2]},#{match[1]}"
     end
   end
 
