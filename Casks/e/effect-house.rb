@@ -3,12 +3,12 @@ cask "effect-house" do
   livecheck_arch = on_arch_conditional arm: "arm64", intel: "x86_64"
 
   on_arm do
-    version "5.17.0,1712,11182026,104"
-    sha256 "fff9c43ada85a0b192402986671adc7ddb4cb2436bff038325ca332d5ec3096c"
+    version "5.18.0,0209,12162026,104"
+    sha256 "5a3a27d10b159dba34e8773cb427985825a531a816bb24628e906b65e1180bb6"
   end
   on_intel do
-    version "5.17.0,3031,11182026,104"
-    sha256 "f99c5fd55240aa3f564da07d5969909f63cc41c1bfa1595631621feba73a057e"
+    version "5.18.0,4782,12162026,104"
+    sha256 "e71fc21a6bcc78cf3961f06c75788db111a4833199088965790b54389b19e02b"
   end
 
   url "https://sf16-va.tiktokcdn.com/obj/eden-va2/olaa_ajlmml_zlp/ljhwZthlaukjlkulzlp/V#{version.csv.first.no_dots}External_Release_Builds_#{version.csv.third}/Effect_House_v#{version.csv.first}.#{version.csv.second}_#{arch}_#{version.csv.fourth}.dmg"
