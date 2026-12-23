@@ -2,11 +2,11 @@ cask "teamwork-graph-cli" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "1.6.1"
-  sha256 arm:          "ef58685c2d560b4694472c4950c7a62cce0b3254bb1d2db8b397cb3404692381",
-         intel:        "601134a48bfb0dfb2dce1324773f9ac62ac1f97eb2cb502d2b542b38afceb022",
-         arm64_linux:  "085be47389c61293733f80a7dbf75899b81678042a22f2e2665527c817d5a28d",
-         x86_64_linux: "e6c9e6772762a11185ad2b6e02559b6dba703cf3fd6111ff9ec33ef51cd8f5d0"
+  version "1.6.2"
+  sha256 arm:          "f627d13460244ab59ad2bf8e4a6dd93f5726d65fc3d1523733afd27e2fac9981",
+         intel:        "516c188fbb39be77989101353efa156386c3692d76c7c883301b8b37e905cea9",
+         arm64_linux:  "23f9e22680d9bc66de5e21e86f7e68a631cb9ac1104ac075ee6058cf8a55783c",
+         x86_64_linux: "9a7c0bae2fb1f650c2ef85332fdc9e2e17df4131446961845c31965dd005b08e"
 
   on_macos do
     depends_on macos: :ventura
