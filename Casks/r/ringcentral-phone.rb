@@ -7,10 +7,7 @@ cask "ringcentral-phone" do
   desc "Phone system manager"
   homepage "https://www.ringcentral.com/apps/rc-phone"
 
-  livecheck do
-    url "https://downloads.ringcentral.com/sp/RingCentralForMac"
-    strategy :header_match
-  end
+  disable! date: "2026-12-23", because: :discontinued, replacement_cask: "ringcentral"
 
   depends_on :macos
 
