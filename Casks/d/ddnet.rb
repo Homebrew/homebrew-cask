@@ -1,6 +1,6 @@
 cask "ddnet" do
-  version "20.2.1"
-  sha256 "7a6d1a4c7926b3aa403c71a1cfbee47b4bca0e9ac07a1c0f905260881ca6e78a"
+  version "20.3"
+  sha256 "9b1548d50dd05e2a036339e8e70be605487fa5c67838e5b3879cec4615b4bb06"
 
   url "https://ddnet.org/downloads/DDNet-#{version}-macos.dmg"
   name "DDNet"
