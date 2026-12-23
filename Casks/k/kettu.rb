@@ -1,9 +1,9 @@
 cask "kettu" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.97"
-  sha256 arm:   "121ef54b1877aa8d74a8e2d56b5c65fc0b5a560768c769f7587c416dd7fe10ef",
-         intel: "7eefa5814dd7d2fefa10657cbafd09989bd0c81f7c68ec61580faa1e9e038e77"
+  version "0.1.98"
+  sha256 arm:   "5c2cbfd145e24600858c235d8c801eca4eb78e6d4be7d451fed22b04f8ef38e1",
+         intel: "271ec679f9ef1dfb8e7c0bf48fecb27b27e2db59c36faa90ec10011231dddc39"
 
   url "https://github.com/KettuAI/Kettu/releases/download/v#{version}/Kettu-#{version}-#{arch}.dmg"
   name "Kettu"
