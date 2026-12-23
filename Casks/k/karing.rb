@@ -1,6 +1,6 @@
 cask "karing" do
-  version "1.2.28.3100"
-  sha256 "e0bad2e10f43fdcbf79f31a5a5a9eceff50b499cf4af9730e563832bf99e58d4"
+  version "1.2.29.3210"
+  sha256 "581fa4aefb35b974bc31775d494572196002d9aaf4579861a9c9d93272c2a5fe"
 
   url "https://github.com/KaringX/karing/releases/download/v#{version}/karing_#{version}_macos_universal.dmg"
   name "Karing"
@@ -12,7 +12,7 @@ cask "karing" do
     strategy :github_latest
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Karing.app"
 
