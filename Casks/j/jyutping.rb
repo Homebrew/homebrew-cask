@@ -1,6 +1,6 @@
 cask "jyutping" do
-  version "0.85.0"
-  sha256 "9d27e3a25e7000b2e970752714526b17d69eb5a23cbb39d6f5902019d977aeba"
+  version "0.89.0"
+  sha256 "078bcfa3ee80547bafd31b1f50e54e6a3c306ce93a8045b62ebec6edcc393653"
 
   url "https://github.com/yuetyam/jyutping/releases/download/#{version}/Jyutping-v#{version}-Mac.pkg"
   name "Jyutping"
@@ -13,7 +13,7 @@ cask "jyutping" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   pkg "Jyutping-v#{version}-Mac.pkg"
 
