@@ -1,5 +1,5 @@
 cask "tabtab" do
-  version "2.2.8"
+  version "2.2.9"
   sha256 :no_check
 
   url "https://github.com/riccqi/TabTabApp/releases/download/prod/tabtab.dmg"
