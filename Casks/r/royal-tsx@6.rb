@@ -23,6 +23,7 @@ cask "royal-tsx@6" do
   ]
 
   livecheck do
-    skip "Legacy v6 cask"
+    url "https://royaltsx-v#{version.major}.royalapps.com/updates_stable.php"
+    regex(/royaltsx[._-]v?(6(?:\.\d+)+)\.dmg/i)
   end
 end
