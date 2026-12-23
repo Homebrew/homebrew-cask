@@ -7,10 +7,7 @@ cask "dixa" do
   desc "Customer service platform"
   homepage "https://dixa.com/"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
+  disable! date: "2026-12-23", because: :no_longer_available
 
   depends_on :macos
 
