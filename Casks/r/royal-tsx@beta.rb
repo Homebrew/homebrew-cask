@@ -1,6 +1,6 @@
 cask "royal-tsx@beta" do
-  version "26.0.1000.0"
-  sha256 "095abf2f2397e1d7f0399e997fdb5f46fc9ee2eac9a0b41ac45dc837a51f4a52"
+  version "26.0.1001.0"
+  sha256 "b977d19213b685c762645f6d61750d5e0c257c764a029878b65e2ffd0175394f"
 
   url "https://royaltsx-v#{version.major}.royalapps.com/app/updates/downloads/royaltsx_#{version}.dmg"
   name "Royal TSX"
@@ -9,7 +9,7 @@ cask "royal-tsx@beta" do
 
   livecheck do
     url "https://royaltsx-v#{version.major}.royalapps.com/app/updates"
-    strategy :sparkle
+    strategy :sparkle, &:version
   end
 
   auto_updates true
