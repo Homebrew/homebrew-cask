@@ -1,20 +1,20 @@
 cask "royal-tsx" do
-  version "6.4.5.1000"
-  sha256 "aea06877ff32bba0c9627b162e3bb44473551936708e6a931b95a1ece4127454"
+  version "26.0.1001.0"
+  sha256 "b977d19213b685c762645f6d61750d5e0c257c764a029878b65e2ffd0175394f"
 
-  url "https://royaltsx-v#{version.major}.royalapps.com/updates/royaltsx_#{version}.dmg"
+  url "https://royaltsx-v#{version.major}.royalapps.com/app/updates/dl/royaltsx_#{version}.dmg"
   name "Royal TSX"
   desc "Remote management solution"
   homepage "https://www.royalapps.com/ts/mac/features"
 
   livecheck do
-    url "https://royaltsx-v#{version.major}.royalapps.com/updates_stable.php"
-    strategy :sparkle
+    url "https://royaltsx-v#{version.major}.royalapps.com/app/updates"
+    strategy :sparkle, &:version
   end
 
   auto_updates true
   conflicts_with cask: "royal-tsx@beta"
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Royal TSX.app"
 
