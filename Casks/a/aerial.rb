@@ -9,8 +9,8 @@ cask "aerial" do
     end
   end
   on_tahoe :or_newer do
-    version "4.2.0"
-    sha256 "fed8598012d14cdc042984c73bf1ba6dbd1d7024cf880251b12648883a4f6f7b"
+    version "4.2.1"
+    sha256 "dcdd91254685bee677e56a989aa71a69b067279bdcd54a4d71c58a4359ec5b53"
 
     livecheck do
       url :url
