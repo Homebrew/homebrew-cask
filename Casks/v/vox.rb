@@ -1,6 +1,6 @@
 cask "vox" do
-  version "3.8.1,3810.7"
-  sha256 "705e2ab12eacd423cbcabd0844c338f419af4aaf4ab446a044148c453a66cb5b"
+  version "3.8.2,3820.3"
+  sha256 "da24975a3c157d40428af0717e9134a7273f65949a50bc671d6061a90c8e6ca3"
 
   url "https://cdn.vox.rocks/vox-player/releases/versions/VOX-#{version.csv.second}.zip"
   name "VOX"
