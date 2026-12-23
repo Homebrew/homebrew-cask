@@ -2,7 +2,7 @@ cask "avec" do
   version "1.0.1"
   sha256 :no_check
 
-  url "https://www.avec.ai/mac"
+  url "https://api.net.inc/api/desktop/download/latest"
   name "Avec"
   desc "Email client for Gmail"
   homepage "https://www.avec.ai/"
