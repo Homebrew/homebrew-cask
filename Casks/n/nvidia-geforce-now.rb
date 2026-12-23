@@ -1,5 +1,5 @@
 cask "nvidia-geforce-now" do
-  version "2.0.91.130"
+  version "2.0.91.121"
   sha256 :no_check
 
   url "https://download.nvidia.com/gfnpc/GeForceNOW-release.dmg"
@@ -7,10 +7,12 @@ cask "nvidia-geforce-now" do
   desc "Cloud gaming platform"
   homepage "https://www.nvidia.com/en-us/geforce-now/download/"
 
+  # The feed returns an empty array for the current version or without a
+  # `deviceId`, so we query a truncated version with a placeholder ID.
   livecheck do
-    url "https://play.geforcenow.com/mall/shared/assets/config/config.json"
+    url "https://ota.nvidia.com/release/available?product=GFN-mac&channel=OFFICIAL&version=#{version.major_minor_patch}&deviceId=0"
     strategy :json do |json|
-      json.dig("build", "version")
+      json.map { |release| release["version"] }
     end
   end
 
