@@ -1,15 +1,18 @@
 cask "android-performance-analyzer" do
-  version "0.9.0"
-  sha256 "5b9c5935277eb6d12992d0c35d20114614025a501c9462f1459e5217567557bc"
+  version "1.0.0,stable-spin2"
+  sha256 "59fb2b957429f37d588edd5ff50653b28b7693bd588535c726fd065cb63d3188"
 
-  url "https://dl.google.com/android/apa/install/v#{version}/android-performance-analyzer-mac.dmg"
+  url "https://dl.google.com/android/apa/install/v#{version.tr(",", "-")}/android-performance-analyzer-mac.dmg"
   name "Android Performance Analyzer"
   desc "Toolchain for profiling apps and games"
   homepage "https://developer.android.com/android-performance-analyzer"
 
   livecheck do
     url :homepage
-    regex(%r{/v?(\d+(?:\.\d+)+)/android-performance-analyzer-mac\.dmg}i)
+    regex(%r{/v?(\d+(?:\.\d+)+)(?:-(stable[^/]*))?/android-performance-analyzer-mac\.dmg}i)
+    strategy :page_match do |page, regex|
+      page.scan(regex).map { |match| match.compact.join(",") }
+    end
   end
 
   auto_updates true
