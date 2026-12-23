@@ -2,11 +2,11 @@ cask "http-toolkit" do
   arch arm: "arm64", intel: "x64"
   os macos: "dmg", linux: "AppImage"
 
-  version "1.27.4"
-  sha256 arm:          "06397ca729d7c77fbb43fc27029301b782f5fed4917b7b9f3c2394a56c3808be",
-         intel:        "1a71439ff7dcf4374f5de1fcc251bb553c8546327e4c465dc760a8a62a9b04f9",
-         arm64_linux:  "e1ab69e80dedc429f002b8ba795969c4aa8ace5b4151fa963e70baf86f08d7f8",
-         x86_64_linux: "f3cccb975ca617341d50c2988fcedfa2522d009792376ca9e71d22727d852dc8"
+  version "1.28.0"
+  sha256 arm:          "1ea4fe0ce1d61a01c7687a60e3666160ba2af84a92d49b85c682705977b060c3",
+         intel:        "057e743ad3a9f24e8034097ee75ec1c96821974edbc252c3e568832aec6ad1fd",
+         arm64_linux:  "a7e2ff01082e286a33405de74a942d96aedfe30f167461d380d85b61cdd36b63",
+         x86_64_linux: "2e8988468d86fb62cabb17f04b9c74ef5b4f34fa8750b0bb7cc5d5b546c58fcd"
 
   on_macos do
     depends_on macos: :monterey
