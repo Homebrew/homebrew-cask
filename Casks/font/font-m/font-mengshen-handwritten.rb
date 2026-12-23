@@ -2,11 +2,11 @@ cask "font-mengshen-handwritten" do
   version "3.1.0,3.1.0"
   sha256 "ef83971de468ec23cf46adc9bde85476811b97a90d72e7673779e352700220ec"
 
-  url "https://github.com/MaruTama/Mengshen-pinyin-font/releases/download/v#{version.csv.second}/Mengshen-Handwritten.ttf"
+  url "https://github.com/21d4e/Mengshen-pinyin-font/releases/download/v#{version.csv.second}/Mengshen-Handwritten.ttf"
   name "Mengshen Pinyin Handwritten"
   name "萌神拼音 手写体"
   desc "Handwriting-style Chinese font with pinyin pronunciation guides"
-  homepage "https://github.com/MaruTama/Mengshen-pinyin-font"
+  homepage "https://github.com/21d4e/Mengshen-pinyin-font"
 
   livecheck do
     url :url
