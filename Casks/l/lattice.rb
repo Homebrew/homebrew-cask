@@ -1,9 +1,9 @@
 cask "lattice" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.36.0"
-  sha256 arm:   "7cd90374fc440e9e91672a1a3cf9acb3621d84e52dfd2fc0f8e72396bdd1659b",
-         intel: "3b0a2715b393a9e997ad481feabb3535ad9b10f9c6a399f6045dcf6dc6df78c1"
+  version "0.37.0"
+  sha256 arm:   "07f09e332e34b0536992732cd926802c4cd3b8eef66ab7214709c2b1a3206c36",
+         intel: "a80f5fd658223e8fef84dcd9a19c72526c28395b7503045831ca4c0fb37d190d"
 
   url "https://github.com/lattice-writer/lattice/releases/download/v#{version}/Lattice-native_#{version}_#{arch}.dmg"
   name "Lattice"
