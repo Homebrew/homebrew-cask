@@ -1,6 +1,6 @@
 cask "halion-sonic" do
-  version "7.5,c7e52464-1b72-4194-b0b1-0c2deaca8b01"
-  sha256 "542a505ae186bd502436c7a2673f8081b3acca28ddc65cb06e68cd03f1b83757"
+  version "7.5.10,2937a24b-e1d2-48bf-a5db-3a1401c0b3d8"
+  sha256 "762d0ae30d835cd656de3f21e9ab89e9d65f79589c8eb1119dd5bcc94dc69012"
 
   url "https://download.steinberg.net/automated_updates/sda_downloads/#{version.csv.second}/Halion_Sonic_#{version.csv.first}_Installer_mac.dmg"
   name "HALion Sonic"
@@ -8,7 +8,7 @@ cask "halion-sonic" do
   homepage "https://www.steinberg.net/vst-instruments/halion/sonic/"
 
   livecheck do
-    url "https://o.steinberg.net/en/support/downloads/halion_sonic_#{version.csv.first.major}.html"
+    url "https://download.steinberg.net/downloads/software/halion-sonic-#{version.csv.first.major}.html"
     regex(%r{href=.*?downloads/([^/]+)/Halion[._-]Sonic[._-]v?(\d+(?:\.\d+)+)[._-]Installer[._-]mac\.dmg}i)
     strategy :page_match do |page, regex|
       match = page.match(regex)
