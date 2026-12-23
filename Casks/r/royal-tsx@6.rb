@@ -12,11 +12,8 @@ cask "royal-tsx@6" do
     regex(/royaltsx[._-]v?(6(?:\.\d+)+)\.dmg/i)
   end
 
-  conflicts_with cask: [
-    "royal-tsx",
-    "royal-tsx@beta",
-  ]
-  depends_on macos: :sonoma
+  conflicts_with cask: ["royal-tsx","royal-tsx@beta"]
+  depends_on macos: :big_sur
 
   app "Royal TSX.app"
 
