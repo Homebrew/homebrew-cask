@@ -1,6 +1,6 @@
 cask "texshop" do
-  version "6.00"
-  sha256 "896a5b80b7a409151d498bd343266992e5fc31f3f2f8e97707d6bbbd8a9162e5"
+  version "6.01"
+  sha256 "f5798c5b5e8ccf4eb84bb0f5988da58811e51c8faeaa1e06e8cf5226d23db2bd"
 
   url "https://github.com/TeXShopProject/TeXShop/releases/download/v.#{version}/TeXShop-#{version}.zip"
   name "TeXShop"
