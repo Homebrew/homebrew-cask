@@ -1,4 +1,4 @@
-cask "royal-tsx" do
+cask "royal-tsx@6" do
   version "6.4.5.1000"
   sha256 "aea06877ff32bba0c9627b162e3bb44473551936708e6a931b95a1ece4127454"
 
