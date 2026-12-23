@@ -7,10 +7,7 @@ cask "thangs-sync" do
   desc "Secure, 3D-native revision control in the cloud"
   homepage "https://thangs.com/sync"
 
-  livecheck do
-    url "https://storage.googleapis.com/production-thangs-public/sync/darwin/latest/latest-mac.yml"
-    strategy :electron_builder
-  end
+  disable! date: "2026-12-23", because: :no_longer_available
 
   depends_on :macos
 
