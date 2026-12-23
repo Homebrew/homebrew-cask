@@ -1,9 +1,9 @@
 cask "smartgit" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "26.2.030"
-  sha256 arm:   "6671d1ae5c0faf47e4009d4eb8474a1379b058ba8674f9f77aa39795f3c34614",
-         intel: "570f9f13204614b9dcd449e1995357fc581f2655afa662ae6b29c529cb6b38b9"
+  version "26.2.032"
+  sha256 arm:   "f1174e3cd149cb6466622b9c0cc8b5091a4d3fd999307f1306d45dd5000cdd46",
+         intel: "6cf7816351d17c2a91733c7dc986f1ff5a2e8ca9825bd0b8311bd9de1d753848"
 
   url "https://download.smartgit.dev/smartgit/smartgit-#{version.dots_to_underscores}-macos-#{arch}.dmg"
   name "SmartGit"
