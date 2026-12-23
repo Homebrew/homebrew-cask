@@ -1,10 +1,10 @@
 cask "thinkrail" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.0"
-  sha256 arm:          "b277400baac3ae1c40e089b8b6f8234862611b8e6df8226001d55eb9f011dc7d",
-         arm64_linux:  "cec0af8191596d843e7c4e1f64f90091d5768f8a54497df85e4acad130a24037",
-         x86_64_linux: "96d0abc9a735ba39d8d99a10f4c3120770962282fedc81dbac4fd2c1a1cc3072"
+  version "0.6.1"
+  sha256 arm:          "9a9b711567931edab57dceeeb3fecb9be44c25d5750dcd661742e5b6347367d8",
+         arm64_linux:  "b4c0c4d8202e0565f61251684321acdb51abe73f7babc8190843c19ff00a6eef",
+         x86_64_linux: "eea28c4cfbe1126335ab828c189e045c4734c586df659a66e02ece561fc45dbe"
 
   on_macos do
     url "https://github.com/JetBrains/thinkrail/releases/download/v#{version}/thinkrail-desktop-darwin-arm64.dmg"
