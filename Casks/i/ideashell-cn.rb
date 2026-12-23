@@ -1,8 +1,8 @@
 cask "ideashell-cn" do
-  version "0.9.41"
-  sha256 "d1b8f957eaf1027d4b3d11de23741ad4976b71eeba32b81050b5038484ecf3cd"
+  version "2026.1222.4"
+  sha256 "e8d02ceedbe9f33c161ba887aead91eb66e4dc7e978f2995185108d80fbec9b4"
 
-  url "https://static.ideashell.cn/desktop/artifacts/stable/darwin/arm64/#{version}/ideaShell-darwin-arm64-#{version}.zip"
+  url "https://static.ideashell.cn/desktop/artifacts/stable/darwin/arm64/#{version}/cn/ideaShell-darwin-arm64-#{version}.zip"
   name "ideaShell CN"
   desc "AI partner for notes, voice, and to-dos (China edition)"
   homepage "https://ideashell.cn/"
