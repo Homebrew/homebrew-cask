@@ -7,10 +7,7 @@ cask "whatsapp@beta" do
   desc "Native desktop client for WhatsApp"
   homepage "https://www.whatsapp.com/"
 
-  livecheck do
-    url "https://web.whatsapp.com/desktop/mac_native/updates/?configuration=Beta&branch=master"
-    strategy :sparkle, &:short_version
-  end
+  disable! date: "2026-12-23", because: :discontinued, replacement_cask: "whatsapp"
 
   auto_updates true
   conflicts_with cask: "whatsapp"
