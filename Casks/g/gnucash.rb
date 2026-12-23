@@ -1,14 +1,14 @@
 cask "gnucash" do
   arch arm: "Arm", intel: "Intel"
 
-  version "5.17-1"
-  sha256 arm:   "adbc91d6d69a297c1c599ad2849303a06c01310130d355473c0700f80dd2eb32",
-         intel: "56f13c494bca3cd38f7bc1974158d08ddb12e03e877a1cc1fd11a9bbb4ba8c1b"
+  version "5.18-1"
+  sha256 arm:   "a8fb1091be8a9987f9917277110e640a45aecabd1656d35bb45af2bffee774ec",
+         intel: "b0696f62e51f943b3a4d0d3d05a5fb91374bf8ddc165297563896ae1df7b3ee9"
 
   url "https://github.com/Gnucash/gnucash/releases/download/#{version.hyphens_to_dots.major_minor}/Gnucash-#{arch}-#{version}.dmg"
   name "GnuCash"
   desc "Double-entry accounting program"
-  homepage "https://www.gnucash.org/"
+  homepage "https://code.gnucash.org/website/"
 
   livecheck do
     url :url
