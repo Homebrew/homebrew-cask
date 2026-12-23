@@ -1,6 +1,6 @@
 cask "lemonade-server" do
-  version "2026.51.5"
-  sha256 "e525016fd70ad1b8faf171f4aeb50de63070abe6b48c350e7673ba482a3ed43f"
+  version "2026.52.0"
+  sha256 "8fcf06d2b7c5a6154b0897b32a39e9f8a67913934c2cfa0e9507ba441a35f1e3"
 
   url "https://github.com/lemonade-sdk/lemonade/releases/download/v#{version}/Lemonade-#{version}-Darwin.pkg"
   name "Lemonade Server"
