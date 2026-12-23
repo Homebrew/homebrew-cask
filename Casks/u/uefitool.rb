@@ -1,15 +1,14 @@
 cask "uefitool" do
-  version "A78"
-  sha256 "1fd00876a1c9fac7216b7e10a79b915195b373639692612b2517904b527882b0"
+  version "0.40.0"
+  sha256 "ac4fbd620a3301cd72f8f9931a796cb34da6fa4f1ca034ee30911c867b760671"
 
-  url "https://github.com/LongSoft/UEFITool/releases/download/#{version}/UEFITool_NE_#{version}_universal_mac.dmg"
+  url "https://github.com/LongSoft/UEFITool/releases/download/#{version}/UEFITool_#{version}_universal_mac.dmg"
   name "UEFITool"
   desc "UEFI firmware image viewer"
   homepage "https://github.com/LongSoft/UEFITool"
 
   livecheck do
     url :url
-    regex(/^(A\d+)$/i)
     strategy :github_latest
   end
 
