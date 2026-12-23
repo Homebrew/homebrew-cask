@@ -1,9 +1,9 @@
 cask "crypto-native-app-ng" do
   arch arm: "arm64", intel: "x64"
 
-  version "26.2.20745"
-  sha256  arm:   "ac270c50e0568debaf55937712d73d368fc4e36eee83574fc2a8e8113f6ab9e6",
-          intel: "30f6d254ef58f925dc47b0ed6e2479c9201d929bdfd6cc2c8252723b93b5d8bb"
+  version "26.2.20788"
+  sha256  arm:   "118d25830be6f0dbfd409771bd0d4792d8362cbbd68d88b8f0adbfd4d9a6f7fd",
+          intel: "fa42efb9aa15b4613a440c901c4029f6376921fae23a7ded06b68af5900fb038"
 
   url "https://download.tescosw.cz/crypto/files/cryptong/Crypto-Native-App-NG-v#{version}-#{arch}-MUI.dmg"
   name "Crypto Native App NG"
@@ -11,8 +11,8 @@ cask "crypto-native-app-ng" do
   homepage "https://download.tescosw.cz/crypto/en/"
 
   livecheck do
-    url "https://download.tescosw.cz/crypto/files/cryptong/"
-    regex(/href=.*?Crypto-Native-App-NG[._-]v?(\d+(?:\.\d+)+)[._-]#{arch}[._-]MUI\.dmg/i)
+    url "https://download.tescosw.cz/crypto/en/start/changelog/"
+    regex(/<h2[^>]*>\s*v?(\d+(?:\.\d+)+)/i)
   end
 
   depends_on macos: :monterey
