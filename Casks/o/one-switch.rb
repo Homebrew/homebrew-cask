@@ -1,8 +1,8 @@
 cask "one-switch" do
-  version "1.35.4,440"
-  sha256 "3c52cfa634a0806385527aea1053bf09ef556d50e97a18ba4349d9a5b481ce9a"
+  version "2.0,479"
+  sha256 "499cc6698868443a2751aa3aba9994f46b5b9823e6a9f91fe41f375dc6595302"
 
-  url "https://fireball.studio/media/uploads/files/OneSwitchOfficial-#{version.csv.second}.dmg"
+  url "https://fireball.studio/api/release_manager/downloads/studio.fireball.OneSwitchOfficial/#{version.csv.second}.zip"
   name "One Switch"
   desc "All system and utility switches in one place"
   homepage "https://fireball.studio/oneswitch"
@@ -12,7 +12,7 @@ cask "one-switch" do
     strategy :sparkle
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :sequoia
 
   app "One Switch.app"
 
