@@ -18,7 +18,12 @@ cask "mcpsafari" do
   depends_on macos: :sequoia
 
   app "MCPSafari.app"
-  binary "#{appdir}/MCPSafari.app/Contents/Helpers/mcp-safari"
+  binary "mcp-safari"
+
+  preflight_steps do
+    # Stop running servers so they don't keep serving an older version.
+    terminate_process "mcp-safari"
+  end
 
   uninstall_preflight_steps do
     # MCP clients keep servers running after the app quits.
