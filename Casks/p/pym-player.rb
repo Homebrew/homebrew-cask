@@ -1,14 +1,15 @@
 cask "pym-player" do
-  version "8.2.4,8C148"
-  sha256 "9e3b380b4f3e736c9043203c7f6d99b34031aa6abadb90738519cb1200c4ffd9"
+  version "8.3,8D165"
+  sha256 "2943947920b983b82b93c4604e9a2e4bc0d41597e70f6e53f69f58be6350927a"
 
-  url "https://pym.uce.pl/download/pliki/PYMPlayer#{version.csv.second}.dmg"
+  url "https://pym.uce.pl/download/pliki/PYMPlayer#{version.csv.second}.dmg",
+      user_agent: :browser
   name "PYM Player"
   desc "Media player that automatically searches for subtitles"
   homepage "https://pym.uce.pl/pym-player/"
 
   livecheck do
-    url "https://pym.uce.pl/downloads/"
+    url "https://pym.uce.pl/downloads/", user_agent: :browser
     regex(/href=.*?PYMPlayer[._-]?v?([^.]+)\.dmg.*v[^\d]*(\d+(?:\.\d+)+)["< ]/i)
     strategy :page_match do |page, regex|
       page.scan(regex).map { |match| "#{match[1]},#{match[0]}" }
