@@ -7,16 +7,7 @@ cask "simpholders" do
   desc "Access utility for iPhone Simulator apps"
   homepage "https://simpholders.com/"
 
-  livecheck do
-    url "https://simpholders.com/releases/"
-    regex(%r{/(\d+)/simpholders[._-](\d+(?:[._]\d+)+)\.dmg}i)
-    strategy :sparkle do |item, regex|
-      item.url.scan(regex).map do |match|
-        release_version = match[1].tr("_", ".")
-        "#{release_version},#{match[0]}"
-      end
-    end
-  end
+  disable! date: "2026-12-23", because: :no_longer_available
 
   auto_updates true
   depends_on :macos
