@@ -1,6 +1,6 @@
 cask "voiceink" do
-  version "2.30"
-  sha256 "c18ee000e3d1fd3c3fc2bef7d3cbd25a9553816f66baa439364063e3b00f5c4d"
+  version "2.31"
+  sha256 "866e891f4970cd4e2bc98c3e49f832f28b74472a078b002151a1488ee402601a"
 
   url "https://github.com/Beingpax/VoiceInk/releases/download/v#{version}/VoiceInk.dmg"
   name "VoiceInk"
