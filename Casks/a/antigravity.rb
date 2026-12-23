@@ -5,11 +5,11 @@ cask "antigravity" do
   livecheck_os = on_system_conditional macos: "mac", linux: "linux#{on_arch_conditional(arm: "-arm64")}"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "2.42.0,6194469217894400"
-  sha256 arm:          "b09381027574fc6a62a7fe1c4ea626007212fbe8084797116469e3c7701f1f58",
-         intel:        "fce6ba76a26e2352b6da336230dc36f7cb482d564430c6422f9aa411d98337ad",
-         arm64_linux:  "4ab425df8e54a340af52b64e77923bdb247b966ace206207e25b1635a9d67564",
-         x86_64_linux: "a08dc72d14e9e63867cbb8255721dd79460d134e5d5f6dc876a770e2a4ae0aaf"
+  version "2.43.0,5263520628080640"
+  sha256 arm:          "a24e54fa1ba4e6ec61171ce5f3c010fd94591726ea75ab610c136b10f611098d",
+         intel:        "5677ffefbd6bf7b12f14b5904e6188111daee851783041edd24d526caf27f3d8",
+         arm64_linux:  "2a51c6e8f4a320f9dcff559ab1c5e19dd53af4691006dd2167b47101c7ea7d36",
+         x86_64_linux: "7912482291b5081aa8f84ad2ac3fb9eeb69a95a3c14b29484ed543844a734a46"
 
   on_macos do
     depends_on macos: :ventura
