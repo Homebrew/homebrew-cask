@@ -1,5 +1,5 @@
 cask "parallels-client" do
-  version "22.0.1,28283"
+  version "22.0.1,28280"
   sha256 "8433a6a7e5706ee5fba63b8e0223dc375290f5f0669f06532b5785f0009daf5c"
 
   url "https://download.parallels.com/ras/v#{version.csv.first.major}/#{version.csv.first.major_minor_patch}.#{version.csv.second}/RasClient-Mac-Notarized-#{version.csv.first.major_minor_patch}-#{version.csv.second}.pkg"
