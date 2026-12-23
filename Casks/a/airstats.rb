@@ -1,6 +1,6 @@
 cask "airstats" do
-  version "1.7"
-  sha256 "7c321daf6d0ffc04c36666d64692269eab98d93c7e458d0964e724977b0daa9e"
+  version "1.7.1"
+  sha256 "505c75071f60674a44c5a5708e2ba00df25b2a62dfbf8ada0eea4e70bb3190de"
 
   url "https://github.com/byrencheema/airstats/releases/download/v#{version}/AirStats.dmg"
   name "AirStats"
