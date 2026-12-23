@@ -1,14 +1,14 @@
 cask "multiviewer" do
   arch arm: "arm64", intel: "x64"
 
-  sha256 arm:   "d759c7793510dd32b6e93f256e18e3a648464729aeff9fcd6b02643bf4e41f35",
-         intel: "42595d40fc79a33d26506004e348fc796b3a70fca303dff04ec0a8b55b27ff12"
+  sha256 arm:   "14bc662b11b144f21e3f70e531b82584652e93ee72e78b56f79df1b0ea91db70",
+         intel: "c0411a3e74608afc61ff23e59577d0d560078ca6ff8f7547fc56dc3db7d41ac2"
 
   on_arm do
-    version "2.18.0,WcSO1Js2Ohio6q5Bvk0zzbI5yl3No8N6"
+    version "2.18.1,4e4R694qwLd9Drgzm7ujix18hcONwv3o"
   end
   on_intel do
-    version "2.18.0,CTX3nyoZC94H6mumSm5oxJrlVyEctUcw"
+    version "2.18.1,DUynPHNCf0b-qcxLh4clJh-FCsOPEjRP"
   end
 
   url "https://releases.multiviewer.app/v/#{version.csv.first}/1/#{version.csv.second}/MultiViewer-#{version.csv.first}-#{arch}.dmg"
