@@ -1,9 +1,9 @@
 cask "camunda-modeler" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.54.0"
-  sha256 arm:   "3f5922dbd2851227cd66125d911be213ae76917262a796d8d4893cfd7f08f3cf",
-         intel: "ef0c9cf693fa9554578eb66c6a5d89688d467b31a12aca56e09ba78b5123daff"
+  version "5.55.0"
+  sha256 arm:   "2575d17f204be48b06d9f812b02f912fb4fd93f96ef4debd97e2bbbecfbfe486",
+         intel: "2d918a9006862d1f661bf7eb99cfa8bb3c443a453d36f95b5f91167728884de0"
 
   url "https://downloads.camunda.cloud/release/camunda-modeler/#{version}/camunda-modeler-#{version}-mac-#{arch}.dmg"
   name "Camunda Modeler"
