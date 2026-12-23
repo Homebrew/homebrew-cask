@@ -1,10 +1,10 @@
 cask "paseo" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.22.3"
-  sha256 arm:          "2950ec9b42b183d0ca9b310beedc976b2a9cd9f7ce050db34bffb144b69bc359",
-         intel:        "93570357c7946420a9ce58c768e3f6a1361a51ca95ba62e6c2261149a61da27d",
-         x86_64_linux: "21c86ff5cb7641ec3e1a4e4723c6272534a6cf038b0f5147b86624cf53a9f3f2"
+  version "0.22.4"
+  sha256 arm:          "e55b0285fcf4d19116748ecad67c99f5655eca66755228baf53f1d436c8dc2d2",
+         intel:        "72592887c3bec122b1935e93638e59dca4b80f3ff3b8da4b33a5ce1053b58a25",
+         x86_64_linux: "637ef91f633a00f28675555b0683fc86de27961ee5414dfebd2bdf9e6740e63f"
 
   on_macos do
     url "https://github.com/getpaseo/paseo/releases/download/v#{version}/Paseo-#{version}-#{arch}.dmg"
