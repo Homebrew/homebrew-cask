@@ -1,6 +1,6 @@
 cask "backglow" do
-  version "1.2.2"
-  sha256 "16e4615cab001f022e1d7345602c861314770db8d08ff5dc794ddfb5c17599f6"
+  version "1.3.1"
+  sha256 "98f766928ffe3633d68b1cc0e9a7d13c46c81bda16db78587f5cdfc3fddb09dd"
 
   url "https://backglow.app/Backglow-#{version}.dmg"
   name "Backglow"
