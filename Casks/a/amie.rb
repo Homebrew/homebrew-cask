@@ -1,9 +1,9 @@
 cask "amie" do
   arch arm: "-arm64"
 
-  version "261216.0.0"
-  sha256 arm:   "d474e2692e2dd901f341921e37375b1fbd01e197c952b38a5a97cfeb5f0e8735",
-         intel: "e8574593fd8354509932b54c8008f5c681e32f68e64c922dbeeb8ab78514e62d"
+  version "261223.1.0"
+  sha256 arm:   "4af50f7e1161a3d89216197f603f4428596e02164452459f44c570bb76386df0",
+         intel: "70baee573638a963a8ec5d9386dbe9ed375336eea302d36a4eb6955d504a0b6f"
 
   url "https://github.com/amieso/electron-releases/releases/download/v#{version}/Amie-#{version}#{arch}-mac.zip"
   name "Amie"
