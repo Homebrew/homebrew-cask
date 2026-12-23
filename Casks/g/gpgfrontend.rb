@@ -27,17 +27,17 @@ cask "gpgfrontend" do
       end
     end
     on_sequoia :or_newer do
-      version "2.2.6"
+      version "2.3.0"
 
       on_sequoia do
         macos_version = "15"
 
-        sha256 "c70b5a4a284067c8ccfdb3209343a39417f6f08f95cb719ceb8dcb355a57d32e"
+        sha256 "2605861779f3ed29aff60ae81e3b07c712f764d592bfbc033321937d0edb33e5"
       end
       on_tahoe :or_newer do
         macos_version = "26"
 
-        sha256 "7a2a5b05c7fb8ebdee34c8d05f41b911e72f77a4f7c3b8740289a94147e4f229"
+        sha256 "d11179a8fbc10847d7828f435fbad03d3ff3969326d2438bfeec9a9ab36ddf3e"
       end
     end
   end
@@ -64,6 +64,10 @@ cask "gpgfrontend" do
         macos_version = "26-intel"
 
         sha256 "070ef2665d534251a3579edc1ede829ff66ccecf12630f8502ddc8564cc9dfa7"
+      end
+
+      livecheck do
+        skip "Legacy version"
       end
     end
   end
