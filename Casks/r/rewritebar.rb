@@ -1,6 +1,6 @@
 cask "rewritebar" do
-  version "2.40.0"
-  sha256 "ef8729307fe430824b2db9378769d41f7d3c8e2081a8f6d10dad0a0ed67cee2d"
+  version "2.41.0"
+  sha256 "2b1f235f27e1bf220a64b1778a9f58969b84fca0b04e013c159365de0300b027"
 
   url "https://rewritebar.com/download/v#{version}.zip"
   name "RewriteBar"
