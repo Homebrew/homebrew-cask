@@ -20,6 +20,5 @@ cask "glidepath" do
     "~/Library/Application Support/Glidepath",
     "~/Library/Caches/me.treamz.glidepath",
     "~/Library/Preferences/me.treamz.glidepath.plist",
-    "~/Library/Saved Application State/me.treamz.glidepath.savedState",
   ]
 end
