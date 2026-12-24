@@ -2,8 +2,8 @@ cask "monarch" do
   arch arm: "aarch64", intel: "x64"
 
   on_arm do
-    version "0.9.72"
-    sha256 "b9b725a44a585ae39689014ba595354b08d66c63cf6fb9f4d655888d361c9d03"
+    version "0.9.73"
+    sha256 "44f25b6ef9a84c342d5e361081b5776031436f85c0981ad9e88d62c96a87dfb4"
 
     url "https://storage.googleapis.com/monarchlauncher/v08/#{arch}/monarch-#{version}.dmg"
 
@@ -13,8 +13,6 @@ cask "monarch" do
         json["version"]
       end
     end
-
-    depends_on macos: :sonoma
   end
   on_intel do
     version "0.7.14"
@@ -25,8 +23,6 @@ cask "monarch" do
     livecheck do
       skip "Legacy version"
     end
-
-    depends_on macos: :monterey
   end
 
   name "Monarch"
@@ -34,6 +30,7 @@ cask "monarch" do
   homepage "https://monarchlauncher.com/"
 
   auto_updates true
+  depends_on macos: :monterey
 
   app "Monarch.app"
 
