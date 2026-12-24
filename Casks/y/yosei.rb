@@ -1,6 +1,6 @@
 cask "yosei" do
-  version "0.9.31"
-  sha256 "83abe171ae40ec3c61ba1f95cb1adae1e3781ffa476236177d18f72394d60ae4"
+  version "0.9.32"
+  sha256 "67db3c1aceb5b8f4b3c90ea8d3a130d5e8083bf1e0958d5926768f78e46e78f1"
 
   url "https://yosei.app/mac/updates/Yosei-#{version}.dmg"
   name "Yosei"
