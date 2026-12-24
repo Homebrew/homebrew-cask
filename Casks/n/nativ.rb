@@ -22,6 +22,7 @@ cask "nativ" do
     "~/Library/HTTPStorages/ai.neywalabs.nativ.mac*",
     "~/Library/HTTPStorages/io.github.blaizzy.nativ*",
     "~/Library/Preferences/ai.neywalabs.nativ.mac.plist",
+    "~/Library/Preferences/group.ai.neywalabs.nativ.mac.firebase.plist",
     "~/Library/Preferences/io.github.blaizzy.nativ.plist",
     "~/Library/WebKit/ai.neywalabs.nativ.mac",
   ]
