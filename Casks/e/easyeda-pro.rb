@@ -1,9 +1,9 @@
 cask "easyeda-pro" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.1.128"
-  sha256 arm:   "b3103de9242227bfe038d2bacdfda02441b8733cc8f7bd4f837217bf49e4c235",
-         intel: "1b539b57158c531a370e2bb9aef5159ea2dc87e179fcd1b6c9d319e35c678fcf"
+  version "4.1.140"
+  sha256 arm:   "26b020f8c7e36124bd87a485b0da0eb634bc4cd816167d26530a3cb5644590d1",
+         intel: "9bad95e79689af522d780dc78fa08312fb61106db51a7b75c4dfc336e3c2b178"
 
   url "https://image.easyeda.com/files/easyeda-pro-mac-#{arch}-#{version}.zip"
   name "EasyEDA Pro"
