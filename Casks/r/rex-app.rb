@@ -1,9 +1,9 @@
 cask "rex-app" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.1,2429"
-  sha256 arm:   "cc238bab7283b756937d3af2b960f61fd894b4ac36c20d9b585e3a0cc0c07f05",
-         intel: "00e9f271051a77cf4d38fd8e4d16395b5358139e8876c26e05d9c5213515873e"
+  version "1.0.2,2522"
+  sha256 arm:   "cf0828390391bf631e5b3624ac1f8e7a3936a741164aa8d5bada913a9cec36d4",
+         intel: "e9d5ebac0163cb152cc0712008d9e4dfa8ca7f5bc26361191b4fddeb70524680"
 
   url "https://blob.superlogical.com/public/rex-app/stable-#{arch}/Rex-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Rex"
