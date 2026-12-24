@@ -1,6 +1,6 @@
 cask "protopie" do
-  version "9.0.0"
-  sha256 "f0324271712b257563b45c45f5cd7f4b2dfae30721f330c75a5f5c697f78c902"
+  version "10.7.0"
+  sha256 "2ec743a2d0c6cdc5f3e58b0ee696b56be74408ad205c4aa031c16876adf43853"
 
   url "https://release.protopie.io/ProtoPie-#{version}-universal.dmg"
   name "ProtoPie"
@@ -8,12 +8,12 @@ cask "protopie" do
   homepage "https://www.protopie.io/"
 
   livecheck do
-    url "https://download.protopie.io/darwin/latest"
+    url "https://download.protopie.io/universal/latest"
     strategy :header_match
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "ProtoPie.app"
 
