@@ -1,6 +1,6 @@
 cask "manus-cue" do
-  version "1.4.1"
-  sha256 "7705595f00c9177a875d2be6e164169ac207e86421d9b103ed39784c4fbf1c71"
+  version "1.4.2"
+  sha256 "9d6316485d538491151339ef51c8e518f81686f1e4dfb2145e8699d8855bb2e4"
 
   url "https://download.cue.im/Cue-#{version}-mac-arm64.dmg"
   name "Cue"
