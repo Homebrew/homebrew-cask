@@ -2,7 +2,7 @@ cask "lasso-app" do
   version "1.8.6"
   sha256 :no_check
 
-  url "https://f003.backblazeb2.com/file/lasso-app/Lasso.dmg"
+  url "https://downloads.thelasso.app/Lasso.dmg"
   name "Lasso"
   desc "Move and resize windows with mouse"
   homepage "https://thelasso.app/"
@@ -10,7 +10,7 @@ cask "lasso-app" do
   # Some older items in the Sparkle feed have a more recent pubDate, so it's necessary to
   # work with all of the items in the feed (not just the newest one).
   livecheck do
-    url "https://f003.backblazeb2.com/file/lasso-app/appcast.xml"
+    url "https://downloads.thelasso.app/appcast.xml"
     strategy :sparkle do |items|
       items.map(&:short_version)
     end
