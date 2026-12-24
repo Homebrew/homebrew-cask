@@ -1,6 +1,6 @@
 cask "taphouse" do
-  version "1.7.0"
-  sha256 "66b1728766791b3e97a8b6c410a1a739550e18a33c89abb5dcd67b0cd43b3e69"
+  version "1.7.0.1"
+  sha256 "bc4bc7fe8bf88cd0de5e1e1dc0cfd23a770e2c8b9c298624ee0cd4f1e2d0fc38"
 
   url "https://taphouse.multimodalsolutions.gr/downloads/Taphouse-#{version}.dmg"
   name "Taphouse"
