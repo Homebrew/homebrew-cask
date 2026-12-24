@@ -1,6 +1,6 @@
 cask "macpulse" do
-  version "1.4.0"
-  sha256 "7bbc755f09144923342b664c668dd85bfd3db347baaded624cb4c1e894b72bad"
+  version "1.5.0"
+  sha256 "f86f14c35582a6687de0ba5fa7a516f14277c4183840f9655fa29335d7e664cc"
 
   url "https://macpulse.app/downloads/MacPulse-#{version}.dmg"
   name "MacPulse"
