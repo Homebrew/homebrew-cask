@@ -1,6 +1,6 @@
 cask "loginputmac" do
-  version "3.7.4,18181"
-  sha256 "4ca4e2bf5360ff43d4602163e84fff34f7dcfa67f0334deb9807f3baebfe2d3e"
+  version "3.7.5,18211"
+  sha256 "ed16cd737b752d5899b3679647616b40d109cec6d08d539a2404d7f0ba6ed9ea"
 
   url "https://download.logcg.com/LogInputMac#{version.csv.first.major}.app#{version.csv.second}.zip"
   name "LoginputMac"
