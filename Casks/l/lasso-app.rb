@@ -1,5 +1,5 @@
 cask "lasso-app" do
-  version "1.8.5"
+  version "1.8.6"
   sha256 :no_check
 
   url "https://f003.backblazeb2.com/file/lasso-app/Lasso.dmg"
