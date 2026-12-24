@@ -11,7 +11,7 @@ cask "siyuan" do
   homepage "https://github.com/siyuan-note/siyuan"
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "SiYuan.app"
   binary "#{appdir}/SiYuan.app/Contents/Resources/kernel/SiYuan-Kernel", target: "siyuan"
