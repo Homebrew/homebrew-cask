@@ -1,9 +1,9 @@
 cask "renameclick" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.0.0"
-  sha256 arm:   "aecbfbd889eb1a271c733b869f3041291a9f0ab6799c36c85edfcdce698ecc0b",
-         intel: "418b5382dd1ef092998a048b260c8125a8cfe959a31acd8d5bbaf574f041842d"
+  version "5.0.1"
+  sha256 arm:   "47777bd15a7bd9d0c1e4de5783de70bcf647ae071cd938b83f91de39d4c480fb",
+         intel: "1dd40f675172a98ef8edd87403a68860da0299c0e89695f83c0cb127150830fc"
 
   url "https://github.com/noemaVision/renameclick/releases/download/v#{version}/RenameClick-#{version}-#{arch}.dmg"
   name "RenameClick"
