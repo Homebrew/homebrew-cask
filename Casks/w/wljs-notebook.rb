@@ -1,9 +1,9 @@
 cask "wljs-notebook" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.4.0"
-  sha256 arm:   "a15cf3c801e6ec2113eca6fb481ca141b4b4d75b650eb318593d59dced8cdbfa",
-         intel: "73ec10f36727f0e29e56ed74126b4813be22b717b66be736f075942b5587f787"
+  version "3.4.1"
+  sha256 arm:   "00d0acaf1bc99af751d0234579df513386caf8ce254cc029d3cab51fa5039d95",
+         intel: "98180669af81528ffac9dbf0164bf2dee269188c7b856a2a86df4a5ef985b1f3"
 
   release_version = version.csv.second || version.csv.first
   url "https://github.com/JerryI/wolfram-js-frontend/releases/download/v#{release_version}/wljs-notebook-#{version.csv.first}-#{arch}-macos.dmg"
