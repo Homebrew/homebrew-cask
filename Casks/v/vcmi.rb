@@ -1,9 +1,9 @@
 cask "vcmi" do
   arch arm: "arm", intel: "intel"
 
-  version "1.7.5"
-  sha256 arm:   "b56b55d0671ae604effb12d0394b74a552f203426cafa165f82488505fb465e3",
-         intel: "613f7e9c2d515e10ff1eae77bab236308cf5bd08b68ff3d1b65cb7a16cde0ef6"
+  version "1.8.0"
+  sha256 arm:   "48013b310a6c20d92fb7f0880ec793db8b0eb85faf60998758ac34c4090d4f46",
+         intel: "b5d2226ff71a1a25c25fac1a035b3dddc85a007ececd6211a7082f9dd9e8e911"
 
   url "https://github.com/vcmi/vcmi/releases/download/#{version}/VCMI-macOS-#{arch}.dmg"
   name "VCMI"
