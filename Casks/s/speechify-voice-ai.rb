@@ -1,6 +1,6 @@
 cask "speechify-voice-ai" do
-  version "3.29.0,650"
-  sha256 "a5e2b6ba0d864095db647d70ef081acca4fbb6394fd39895b4009d028524cc14"
+  version "3.30.0,651"
+  sha256 "fda199d19dc0c48fb3644ab212e75356e3a0dce91d0f7bad129aff347dd83af0"
 
   url "https://lfs-cdn.speechify.com/mac/dmgs/#{version.tr(",", "-")}/SpeechifyVoiceAssistant-#{version.tr(",", "-")}.dmg"
   name "Speechify AI Assistant"
