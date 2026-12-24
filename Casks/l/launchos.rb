@@ -1,6 +1,6 @@
 cask "launchos" do
-  version "2.5.1,546"
-  sha256 "fcf3f7b3403de65d758659a38b622f1cfbe692b9fb998eaf44a3b79eb2346633"
+  version "2.6.0,574"
+  sha256 "7ef3df7c3524cd7690feaf2074bb3c344fa11a225cf86c49fa2fa4d4a8b350be"
 
   url "https://static.remixdesign.app/launchos/LaunchOS-#{version.csv.first}-#{version.csv.second}.dmg"
   name "LaunchOS"
