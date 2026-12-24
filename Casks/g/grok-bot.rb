@@ -2,9 +2,9 @@ cask "grok-bot" do
   arch arm: "arm64", intel: "x64"
   arch_suffix = on_arch_conditional intel: "_x64"
 
-  version "1.15.0"
-  sha256 arm:   "714b65011c20faf743fa5aeaf6f1c7c80afcff7400d44382816142b570f25d4f",
-         intel: "8e24ff82caf9d311c903748e1b5d81f600f1af5b2bddd2a520832529341acb91"
+  version "1.15.1"
+  sha256 arm:   "9663a67c92df2604837a2495c05883632f2055710bcad07952efd20651392d4f",
+         intel: "a15771abcaecbc7474b2c0f5f39a66e3530ea8779dcd8e34da0bafc5ba63e6c6"
 
   url "https://downloads.cursor.com/sand/stable/darwin-#{arch}/#{version}/Grok_Bot_#{version}#{arch_suffix}.dmg"
   name "Grok Bot"
