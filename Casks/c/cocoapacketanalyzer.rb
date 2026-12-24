@@ -1,6 +1,6 @@
 cask "cocoapacketanalyzer" do
-  version "4.4.0"
-  sha256 "2005784f8b9cb332631ed96f65bd73c29739781e7c722a23554a5ad512673ece"
+  version "4.5.0"
+  sha256 "49328150d29e882f20a5ad421928ce9557be84b3adf33f1c11f61bbe59ed10c9"
 
   url "https://appcast.tastycocoabytes.com/cpa/downloads/CPA_#{version.no_dots}.dmg"
   name "Cocoa Packet Analyzer"
