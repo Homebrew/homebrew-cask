@@ -1,6 +1,6 @@
 cask "rippling" do
-  version "3.6.66"
-  sha256 "2165e4dc2d785c521733bf2b7109095679d1e6ab12739a3538d50ad5eae769d4"
+  version "3.6.67"
+  sha256 "8cf90982ac39821830533ae4211ea4a77bb2121b05762248eae49f4026c9e44d"
 
   url "https://public-assets.ripplingcdn.com/global/hardware-public/device_release/electron-installer/#{version}/macos/Rippling.dmg"
   name "Rippling"
