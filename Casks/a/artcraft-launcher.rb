@@ -17,6 +17,7 @@ cask "artcraft-launcher" do
       "~/Library/Application Support/ai.storyteller.artcraft-launcher",
       "~/Library/Application Support/ArtCraft Launcher",
       "~/Library/Caches/ArtCraft Launcher",
+      "~/Library/Preferences/ai.storyteller.artcraft-launcher.plist",
     ]
   end
   on_linux do
