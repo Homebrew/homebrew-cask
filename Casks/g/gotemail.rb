@@ -1,6 +1,6 @@
 cask "gotemail" do
-  version "1.7.3"
-  sha256 "ab2288dfe7b7eff4b16703eac97bb414cbc921bc98ebd7183ed14ded0ca000f2"
+  version "1.7.4"
+  sha256 "98fe0e53f3577e1dffba0431b2bc96f16aaf706ebf35a3033d41934883f2df4e"
 
   url "https://gotemail.net/download/GotEmail-#{version}.dmg"
   name "GotEmail"
