@@ -1,6 +1,6 @@
 cask "mgba-app" do
-  version "0.10.5"
-  sha256 "443b490ec728293dfcde1cb9db160f73d94c457cb1864f3ce0407e60e174b09c"
+  version "0.11.0"
+  sha256 "0b4a94c2db46e8e2471901cde1986e684f5ed5bfcc89531d6f609f749d2208b0"
 
   url "https://github.com/mgba-emu/mgba/releases/download/#{version}/mGBA-#{version}-macos.dmg"
   name "mGBA"
