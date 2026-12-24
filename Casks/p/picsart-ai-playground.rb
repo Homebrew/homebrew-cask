@@ -1,6 +1,6 @@
 cask "picsart-ai-playground" do
-  version "2.88.0"
-  sha256 "8fd821dbe73665836e828940e2bbb35f795eb71a21970e7c2a313ba5cde225c3"
+  version "2.89.0"
+  sha256 "ff7ba5017ac5d539e6563a50946af48208cc3682938e0bd40f273741534ac12e"
 
   url "https://picsart.com/ai-playground/desktop/update/AI-Playground-#{version}.zip"
   name "Picsart AI Playground"
