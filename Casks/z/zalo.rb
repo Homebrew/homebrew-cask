@@ -1,6 +1,6 @@
 cask "zalo" do
-  version "26.12.10"
-  sha256 "6ab12a334cbfd57830aad367343e4f066bfa0c35bebd20f0f853e7c54bb07112"
+  version "26.12.20"
+  sha256 "3c7298cdd7075fb158b15488a25e91d66a8060e3227345f2784471cda0db2559"
 
   url "https://res-download-pc.zadn.vn/mac/ZaloSetup-universal-#{version}.dmg"
   name "Zalo"
