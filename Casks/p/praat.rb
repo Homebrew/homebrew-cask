@@ -1,6 +1,6 @@
 cask "praat" do
-  version "7.0.03,7003"
-  sha256 "5a8eda57682cd16ec38ebd0461bb5e699b30ba2e25fe135ba3847961d8e4fdbb"
+  version "7.0.04,7004"
+  sha256 "af70f6468fcf4b86dbf8e82fc2324628cf8fe7b9aa165dddfc29b74258337435"
 
   url "https://github.com/praat/praat.github.io/releases/download/v#{version.csv.first}/praat#{version.csv.second}_mac.dmg"
   name "Praat"
@@ -20,7 +20,7 @@ cask "praat" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Praat.app"
   binary "#{appdir}/Praat.app/Contents/MacOS/Praat", target: "praat"
