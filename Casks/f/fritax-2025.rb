@@ -1,6 +1,6 @@
 cask "fritax-2025" do
   # NOTE: "2025" is not a version number, but an intrinsic part of the product name
-  version "25.3.32"
+  version "25.3.33"
   sha256 :no_check
 
   url "https://standalone.webupdate.ringler.ch/download?canton=FR&type=NP&taxyear=2025&channel=PROD&os=mac"
