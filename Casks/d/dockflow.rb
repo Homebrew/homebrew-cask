@@ -1,6 +1,6 @@
 cask "dockflow" do
-  version "1.99"
-  sha256 "5e2deab5aff1acd7f869bdb9ad081984640dcaf127f7700e817c3409cbb4f4c7"
+  version "2.0.1"
+  sha256 "8d59d1fa4cb88c0bf388f202f362c31e4f1497010ed79913483688b45ded9b88"
 
   url "https://github.com/AppitStudio/dock-flow-updates/releases/download/v#{version}/DockFlow.dmg"
   name "DockFlow"
@@ -9,7 +9,7 @@ cask "dockflow" do
 
   livecheck do
     url "https://raw.githubusercontent.com/AppitStudio/dock-flow-updates/refs/heads/main/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
