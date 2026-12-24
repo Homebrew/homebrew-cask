@@ -1,6 +1,6 @@
 cask "setapp" do
-  version "4.0.5,171,1797517373"
-  sha256 "389a2c90ccd681609be0af0a91bab0613619bc54ceff70fb1420c8f1fdc0d789"
+  version "4.0.6,173,1798109381"
+  sha256 "90a9ce41eaeda4d835ea7fb81a4f517428a8468e2e13a0c1b097b58a68134e27"
 
   url "https://dl.devmate.com/com.setapp.DesktopClient/#{version.csv.second}/#{version.csv.third}/Setapp-#{version.csv.second}.zip"
   name "Setapp"
