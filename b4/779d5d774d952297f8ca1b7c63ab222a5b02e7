@@ -1,0 +1,14 @@
+Casks/m/magpie.rb
+  h_9df9c32c3f321d 4-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b4779d5d774d952297f8ca1b7c63ab222a5b02e7",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
