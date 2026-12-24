@@ -1,10 +1,10 @@
 cask "openpencil" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.18.0"
-  sha256 arm:          "431e8d528c3f3df4247c8da1e440d1b876c90c8a5aa1b3003556d00c88f6d710",
-         intel:        "522c5f14fd114301586f82881f4800ab3b43530e0701a04a05bacfe7105816b4",
-         x86_64_linux: "0c75d77dbb55d023aa82e77bc8b1bb091b4ffce4ae1c30503d817463457d1392"
+  version "0.19.0"
+  sha256 arm:          "68943332a0d1a0fedb4c9249843b278c2f97f84eeb8e3a4d216bebad06242ce4",
+         intel:        "f73340cc1d91edb6f19ad440173a624c99ab7189d5b29eadb341e393f0a37517",
+         x86_64_linux: "a952f8f124fafebd55eb3f9b4f723ee5d7d82fde1fc36c738ae4f2ca19c77f7f"
 
   on_macos do
     url "https://github.com/open-pencil/open-pencil/releases/download/v#{version}/OpenPencil_#{arch}.app.tar.gz"
