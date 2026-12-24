@@ -7,7 +7,7 @@ cask "archivewebpage" do
          x86_64_linux: "f3fa17727481695ab501c836d8770e293af659ea0ef415bf124fdea6c334ffdf"
 
   on_macos do
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "ArchiveWeb.page.app"
 
