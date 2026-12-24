@@ -1,23 +1,26 @@
 cask "crosspaste" do
-  arch arm: "aarch64", intel: "amd64"
-  url_end = on_system_conditional macos: "mac-#{arch}.zip", linux: "#{arch}.AppImage"
+  arch arm: "arm64", intel: "x86_64"
+  os macos: "CrossPaste", linux: "crosspaste"
+  url_end = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "2.3.2.2845"
-  sha256 arm:          "ad79aee2a1d828fce598a9dc0910c9a85a0bca44d470778ec70a263103901099",
-         intel:        "44fa6cc8fdd43898dac9905083c4277ace2644177ecb89acad0454bed7870d06",
-         arm64_linux:  "e5101616ebbb9300e9177216d1e24a18320a68eebd99bf240524a30144f52e00",
-         x86_64_linux: "dec2f331f87a384eb7edaebb0cac00a2c147d02bbdd52983b0a3b2c226115546"
+  version "3.0.0.3190"
+  sha256 arm:          "6895fc1d3724f8b39370a532615c3fe523e09b736a21ddd13a7f8f07d68a498b",
+         intel:        "6895fc1d3724f8b39370a532615c3fe523e09b736a21ddd13a7f8f07d68a498b",
+         arm64_linux:  "4e6699a9dcfeb30a396b0874de091802340e8b67cb29863e0aff5dd13e7a1d0f",
+         x86_64_linux: "8b1b78ad234a0d687ce91e2451c62736783db3fa6ea53ef0cd8c80bcafc1940d"
 
-  build_number = version.split(".").last
   on_macos do
+    auto_updates true
     depends_on macos: :sonoma
 
     app "CrossPaste.app"
 
-    uninstall launchctl: "com.crosspaste.mac"
+    uninstall launchctl: "com.crosspaste.mac",
+              quit:      "com.crosspaste.mac"
 
     zap trash: [
       "~/Library/Application Support/CrossPaste",
+      "~/Library/Caches/com.crosspaste.mac",
       "~/Library/HTTPStorages/com.crosspaste.mac",
       "~/Library/HTTPStorages/com.crosspaste.mac.binarycookies",
       "~/Library/LaunchAgents/com.crosspaste.mac.plist",
@@ -25,16 +28,17 @@ cask "crosspaste" do
     ]
   end
   on_linux do
-    app_image "crosspaste-#{version.major_minor_patch}-#{build_number}-#{arch}.AppImage",
+    app_image "crosspaste-#{version.major_minor_patch}-linux-#{arch}.AppImage",
               target: "CrossPaste.AppImage"
 
     zap trash: [
+      "~/.cache/crosspaste",
       "~/.config/autostart/crosspaste.desktop",
       "~/.local/share/.crosspaste",
     ]
   end
 
-  url "https://github.com/CrossPaste/crosspaste-desktop/releases/download/#{version}/crosspaste-#{version.major_minor_patch}-#{build_number}-#{url_end}"
+  url "https://github.com/CrossPaste/crosspaste-desktop/releases/download/#{version}/#{os}-#{version.major_minor_patch}-#{url_end}"
   name "CrossPaste"
   desc "Universal Pasteboard Across Devices"
   homepage "https://crosspaste.com/en/"
