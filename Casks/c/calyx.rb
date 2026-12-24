@@ -1,6 +1,6 @@
 cask "calyx" do
-  version "0.53.1"
-  sha256 "907a74222b6bd46810b1dadb8505def7e743ec3587e23d1aa82fd916b899a9b8"
+  version "0.54.0"
+  sha256 "cab3923a5f337799183afc1c45f3f187fbc874bacbbb33264820b6f8c1f883b1"
 
   url "https://github.com/yuuichieguchi/Calyx/releases/download/v#{version}/Calyx.zip"
   name "Calyx"
