@@ -1,5 +1,5 @@
 cask "tageditor" do
-  version "2.0.6,1378"
+  version "2.0.6,1379"
   sha256 :no_check
 
   url "https://amvidia.com/downloads/tag-editor-mac.dmg"
