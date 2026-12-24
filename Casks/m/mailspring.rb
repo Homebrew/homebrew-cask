@@ -1,9 +1,9 @@
 cask "mailspring" do
   arch arm: "-AppleSilicon"
 
-  version "2.0.2"
-  sha256 arm:   "a3be125e6ee16fc11d2d6438ee5c8a5f05e1f214d6782a5b9db908a56258aa02",
-         intel: "99a0e87193e8b078bdc5104b2f2a2612eff191510967e64a34218f9578373fa3"
+  version "2.0.3"
+  sha256 arm:   "faf15dbab115a46316cb989c40fc6812dfda5718db2518b8513bda043ebead22",
+         intel: "34de0b7ee28753bbe247f42dd5b85d9c2af1653a28f5f2a6b0f4eda7aa652f6e"
 
   url "https://github.com/Foundry376/Mailspring/releases/download/#{version}/Mailspring#{arch}.zip"
   name "Mailspring"
