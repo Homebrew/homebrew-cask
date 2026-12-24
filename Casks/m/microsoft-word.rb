@@ -22,8 +22,8 @@ cask "microsoft-word" do
     end
   end
   on_sequoia :or_newer do
-    version "16.118.26121439"
-    sha256 "6dff7cede4b95457b3fe0a4cd2cae45a84e58eae0dd0781011759cff06bfecf9"
+    version "16.118.26121929"
+    sha256 "000b02e4ea30c7d13311e26ca21cde0def0629a793a8e520deb73519d37d6279"
 
     livecheck do
       url "https://go.microsoft.com/fwlink/p/?linkid=525134"
