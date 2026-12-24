@@ -1,6 +1,6 @@
 cask "swish" do
-  version "1.13.3"
-  sha256 "8e968454db7617b6a293f3e0e551c214c5aa86f443bc669b3e1316114a18d52c"
+  version "1.13.4"
+  sha256 "2534982bec5be88ff4cae10d56cb97b5d4be73e401de0afc9ac7b660e1b67440"
 
   url "https://github.com/chrenn/swish-dl/releases/download/#{version}/Swish.dmg"
   name "Swish"
