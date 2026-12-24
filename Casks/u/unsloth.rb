@@ -1,9 +1,9 @@
 cask "unsloth" do
   os macos: "MacOS.dmg", linux: "Linux.AppImage"
 
-  version "0.1.941-beta"
-  sha256 arm:          "6a0ddebdc254aa0df98d07d456f5474529656cc430d5c57593aee38b35592a46",
-         x86_64_linux: "037ac32b999f5b99914f5323d772698e9f8d2dff1cd78d1969fc377b3e21fccc"
+  version "0.1.942-beta"
+  sha256 arm:          "34e521018e9eb991d30421830b15a0566d0bc7a533248c54fe0e715e6570d478",
+         x86_64_linux: "36706450451d7846e8c43eebc1acb6ad80b5ee06782dc92e3c6d4d69ae1b4d60"
 
   on_macos do
     auto_updates true
