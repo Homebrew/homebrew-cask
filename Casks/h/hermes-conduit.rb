@@ -1,6 +1,6 @@
 cask "hermes-conduit" do
-  version "1.2.3"
-  sha256 "215561036ef589df91ed79a5d74ecb1046391e18aaef338216b497408cd9b2ab"
+  version "1.2.4"
+  sha256 "e8ccc53bf379dd94c9ca9db5a9759fea933eea70191cb94f14d1968614d3c003"
 
   url "https://github.com/kaishi00/hermes-conduit-desktop/releases/download/v#{version}/Conduit-mac.dmg"
   name "Hermes Conduit"
