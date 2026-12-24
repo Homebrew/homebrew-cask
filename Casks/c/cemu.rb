@@ -10,9 +10,16 @@ cask "cemu" do
   desc "TI-84 Plus CE and TI-83 Premium CE calculator emulator"
   homepage "https://ce-programming.github.io/CEmu/"
 
-  depends_on :macos
+  livecheck do
+    url :url
+    strategy :github_latest
+  end
+
+  depends_on macos: :sonoma
 
   app "CEmu.app"
+
+  uninstall quit: "com.yourcompany.CEmu"
 
   zap trash: [
     "~/Library/Preferences/cemu-dev",
