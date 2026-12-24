@@ -2,11 +2,11 @@ cask "tangleguard-cli" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-gnu"
 
-  version "0.35.0"
-  sha256 arm:          "95ea54a2eb8e6b6137f04051735a944b3cda51c23b8dbc96a6a75fdab39eb184",
-         intel:        "76d13002e31f6c8af28d989b265903f36c70a6d8be1fe49eb54ef4860300b71b",
-         arm64_linux:  "3b1b220821a33ef5e3b14bd94f3c97ec350eeebc10e3095593acf1ab59ccbc4f",
-         x86_64_linux: "e521b330ae9eb6630ff0a61edf86ca6cd5ff72f7af44dd4bf492af1db7e27ec1"
+  version "0.36.0"
+  sha256 arm:          "f09457037eceb76f58ad4eecc588565210031c00a531e7cede10a86ba067ce70",
+         intel:        "c966470414a32cf604fcc9c00ccf01dc9270905928208c5a1b97be3f166197d0",
+         arm64_linux:  "fc057433f8f07a874806ec86fb0e7f1b10147cd3550654241db703b3e2c53dc2",
+         x86_64_linux: "70fb6f9a11261035950430676d975be8ab060e481952c30d7981532873bc8b96"
 
   on_macos do
     zap trash: "~/Library/Application Support/CrashReporter/tangleguard*"
