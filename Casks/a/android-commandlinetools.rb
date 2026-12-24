@@ -1,6 +1,3 @@
-# typed: strict
-# frozen_string_literal: true
-
 cask "android-commandlinetools" do
   arch arm:   on_system_conditional(macos: "_arm64"),
        intel: on_system_conditional(macos: "_x86_64")

@@ -1,6 +1,3 @@
-# typed: strict
-# frozen_string_literal: true
-
 cask "android-cli" do
   arch arm: "arm64", intel: "x86_64"
   os macos: "darwin", linux: "linux"
