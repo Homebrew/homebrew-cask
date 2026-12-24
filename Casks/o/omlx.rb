@@ -41,5 +41,6 @@ cask "omlx" do
     "~/Library/Caches/app.omlx",
     "~/Library/HTTPStorages/app.omlx*",
     "~/Library/Preferences/app.omlx.plist",
+    "~/Library/Saved Application State/app.omlx.savedState",
   ]
 end
