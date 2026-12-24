@@ -1,6 +1,6 @@
 cask "mission-control-plus" do
-  version "1.32"
-  sha256 "9202c83f547943f07041afb7b599cc16b6e3536fdc16eb9b205b48f2ed755554"
+  version "1.33"
+  sha256 "368f4327a853f5d8e209a5de8f9f473c3688ea681e75e41d7d68cb4f73c133a6"
 
   url "https://github.com/ronyfadel/MissionControlPlusReleases/releases/download/v#{version}/Mission.Control.Plus.tgz"
   name "Mission Control Plus"
