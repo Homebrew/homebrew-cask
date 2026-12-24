@@ -18,8 +18,8 @@ cask "glidepath" do
 
   zap trash: [
     "~/Library/Application Support/Glidepath",
-    "~/Library/Logs/Glidepath",
     "~/Library/Caches/me.treamz.glidepath",
+    "~/Library/Logs/Glidepath",
     "~/Library/Preferences/me.treamz.glidepath.plist",
   ]
 end
