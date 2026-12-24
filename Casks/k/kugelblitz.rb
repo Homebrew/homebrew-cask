@@ -1,6 +1,6 @@
 cask "kugelblitz" do
-  version "1.6.2"
-  sha256 "b2e9429addc3b03e5ed8a8e658131a20f743ed4df98e82f024df51be398c4c34"
+  version "1.6.3"
+  sha256 "20654f4590b07e049ac8bd3731746877e7ff8455ad82cd03a496f1480c5efa4a"
 
   url "https://apps.metaebene.me/dl/kugelblitz/#{version}/Kugelblitz-#{version}.dmg"
   name "Kugelblitz"
