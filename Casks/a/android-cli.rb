@@ -18,6 +18,8 @@ cask "android-cli" do
     regex(/version=v?(\d+(?:\.\d+)+)/i)
   end
 
+  conflicts_with cask: "android-commandlinetools"
+
   binary "android"
 
   zap trash: [

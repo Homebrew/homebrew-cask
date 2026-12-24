@@ -22,6 +22,8 @@ cask "android-commandlinetools" do
     end
   end
 
+  conflicts_with cask: "android-cli"
+
   android_sdk_root = "#{HOMEBREW_PREFIX}/share/android-commandlinetools"
   android_clt_dir = "#{android_sdk_root}/cmdline-tools/latest"
 
