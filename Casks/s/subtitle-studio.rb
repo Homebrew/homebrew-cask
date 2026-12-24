@@ -1,6 +1,6 @@
 cask "subtitle-studio" do
-  version "1.14.2"
-  sha256 "4c92e8c2feac41ef00531d198f68e4ac5b8f190132739a440a370be7f9254988"
+  version "1.14.3"
+  sha256 "4fb29dbf8a76f5a8b67ca56e7874b287f96baa8a4c162a6524fea34a263324a7"
 
   url "https://assets.subtitlestudio.ai/releases/Subtitle%20Studio-arm64-#{version}.dmg"
   name "Subtitle Studio"
