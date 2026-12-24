@@ -1,6 +1,6 @@
 cask "telari" do
-  version "0.7.3"
-  sha256 "6d40fabc96701e4c5c903ebdce942b02a29eac0023176890d01cd264a6d725bf"
+  version "0.7.4"
+  sha256 "4bd1b36d4f14cb35f02b32ebee95c26adfab930e97352e5e57d37ab4520d09f1"
 
   url "https://dl.telari.app/Telari-#{version}.dmg"
   name "Telari"
