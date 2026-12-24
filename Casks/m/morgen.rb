@@ -1,9 +1,9 @@
 cask "morgen" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.7.0,2612210pu2ugzxv"
-  sha256 arm:   "819def16465221ea46a0b6c55e40e7f6a8c178c33ab94ce64389ce0bedf19dc4",
-         intel: "fdc63d3341d2d5f836d06d5cfb1cbb0143283e688b6d7bc0b9acf19a4fed6648"
+  version "4.7.1,261224e672ppsl7"
+  sha256 arm:   "a0e8841df4861e2250cac5fd602850339420a302d852906840af3a2efd6d8299",
+         intel: "a5c6688c7d5749e0a69f08ea3360ed43708cc96b663fcbba5c5c22e56fb19d9b"
 
   url "https://download.todesktop.com/210203cqcj00tw1/Morgen%20#{version.csv.first}%20-%20Build%20#{version.csv.second}-#{arch}.dmg"
   name "Morgen"
