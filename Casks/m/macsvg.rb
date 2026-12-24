@@ -1,6 +1,6 @@
 cask "macsvg" do
-  version "1.8.0"
-  sha256 "297364d46997e9b321d4092627b0306b3bcad9698217066ca3914a6d8ca306f0"
+  version "1.9.0"
+  sha256 "b330150f491902323cd9acfa7a4715e5f75be1221232db9ac898bc00f70684fb"
 
   url "https://github.com/dsward2/macSVG/releases/download/v#{version}/macSVG-v#{version.chomp(".0")}.zip"
   name "macSVG"
