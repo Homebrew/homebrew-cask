@@ -1,8 +1,8 @@
 cask "doubaoime" do
-  version "1.1.2,1010204"
-  sha256 "68b0a205e5bfc79abb59ecf3d32d61d6007895e00464aabcf65b26fc8ab11e6a"
+  version "1.2.1,1020102,20261223_173313_9baf16f6"
+  sha256 "69226315ee717d6074df5ac2891ad866e392d9608a22f451b608baedb3c189f5"
 
-  url "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/macos/DoubaoImeInstaller_v#{version.csv.second}_release.zip"
+  url "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/macos/DoubaoImeInstaller_v#{version.csv.second}_release_#{version.csv.third}.zip"
   name "Doubao Input Method"
   name "豆包输入法"
   desc "Chinese input method with voice input and intelligent suggestions"
@@ -10,13 +10,13 @@ cask "doubaoime" do
 
   livecheck do
     url "https://shurufa.doubao.com/api/v1/app/download_url?platform=macos"
-    regex(/DoubaoImeInstaller[._-]v?(\d+)[._-]release\.zip/i)
+    regex(/DoubaoImeInstaller[._-]v?(\d+)[._-]release[._-](\d+[._-]\d+[._-][0-9a-f]+)\.zip/i)
     strategy :json do |json, regex|
       short_version = json.dig("data", "version_name")&.sub(/\Av/i, "")
       match = json.dig("data", "url")&.match(regex)
       next if short_version.blank? || match.blank?
 
-      "#{short_version},#{match[1]}"
+      "#{short_version},#{match[1]},#{match[2]}"
     end
   end
 
