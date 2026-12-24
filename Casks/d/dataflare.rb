@@ -1,9 +1,9 @@
 cask "dataflare" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "3.2.6"
-  sha256 arm:   "cdff49c8dbef15115cb0e065add739dbb7c842d144554f1a5e68334297cd9443",
-         intel: "58ad937229aaabcfd890983e45a012caf21e70aa1aff257cefe5c5baf8f66b4c"
+  version "3.2.9"
+  sha256 arm:   "f6fb780426e2be588044941522a92eb094286c1139f518c3af37f4795606a69f",
+         intel: "e6aa72722a23384d7fab5ac2681618ab874414478e02eeb37c61fdd87636fe66"
 
   url "https://assets.dataflare.app/release/darwin/#{arch}/Dataflare-#{version}.dmg"
   name "Dataflare"
