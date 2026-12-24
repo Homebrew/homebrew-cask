@@ -1,6 +1,6 @@
 cask "secure-pipes" do
-  version "2.0.20"
-  sha256 "12998e9c23de0533d51bb23b0b045b7be8165c6a2f9938b713533e23f5c35913"
+  version "2.0.21"
+  sha256 "a097de1181ec271a0791e8fe9ac5fcf043aeea017cd1f701ca8a9c171fadce5b"
 
   url "https://secure-pipes.app/api/v1/releases/versions/#{version}/download"
   name "Secure Pipes"
