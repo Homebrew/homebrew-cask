@@ -2,10 +2,10 @@ cask "tabularis@nightly" do
   arch arm: "aarch64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  version "0.37.1-8,20261223-69a96f8"
-  sha256 arm:          "cd3c768c481267620e2318b9f192f6b52c3b7f2886389deed488808bd9834318",
-         intel:        "63219092678aa7580486878698db7683ec48901025da514f55fd35e4f91ff255",
-         x86_64_linux: "1a56b5cf75bfd3c1558714c63e0cfeb773109dd9b69979d0d1fb1079975fc196"
+  version "0.38.1-1,20261224-db1ecbc"
+  sha256 arm:          "dc0417b3d11a33f91cd8d73ae67ec876a0044c4f77ec7b783540ff11daa507dc",
+         intel:        "4cb7094aa8a238bc365557b226cdb3d3985de4b05184b57adaf17b039216b864",
+         x86_64_linux: "3e54382c75733a28f4dbc7ed1ef1af7e5314bc364f52d57782f96c3a0a99869d"
 
   on_macos do
     depends_on macos: :monterey
