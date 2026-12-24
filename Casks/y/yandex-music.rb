@@ -1,6 +1,6 @@
 cask "yandex-music" do
-  version "5.132.0"
-  sha256 "ad9e3cf04c5f803310d28ed42c7e98fe01f7589915a8ebbb70b8a2d98ec6e144"
+  version "5.133.2"
+  sha256 "2aeeb5dd5d6ffa1b8a806fbd68536bf639ab9d1479aec56775c22a084ee73a15"
 
   url "https://desktop.app.music.yandex.net/stable/Yandex_Music_universal_#{version}.dmg"
   name "Yandex Music"
