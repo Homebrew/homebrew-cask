@@ -15,6 +15,7 @@ cask "agentsview" do
 
     zap trash: [
       "~/.agentsview",
+      "~/Library/Application Support/io.agentsview.desktop",
       "~/Library/Caches/agentsview",
       "~/Library/Caches/io.agentsview.desktop",
       "~/Library/Logs/io.agentsview.desktop",
