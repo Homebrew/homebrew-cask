@@ -1,6 +1,6 @@
 cask "usmart-trade" do
-  version "4.6.13,20261030_113740,f79053f4-418b-497d-b288-446df3802b1a,2026-10-30"
-  sha256 "8e3858e9766031326b5ca98a356cbf1659430f31dfbf3c684beaee089dfa1add"
+  version "4.6.14,20261224_125652,4c029c72-a641-4c20-81eb-385a4d7bf0d3,2026-12-24"
+  sha256 "c344894fadcaf3a6f19dad0c903a6bebc283695faf20ae032718fbd7f61f9e3e"
 
   url "https://hk-static.usmartglobal.com/admin/app-version-file/#{version.csv.fourth}/#{version.csv.third}/usmart_macapp_#{version.csv.first}_#{version.csv.second}.dmg"
   name "uSMART Trade"
