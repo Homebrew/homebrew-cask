@@ -33,4 +33,4 @@ jobs:
       # artifact for `ci.yml` to check, then deletes every other `git-snapshot-` cache. If the new cache can't be
       # found, the run fails and `ci.yml` keeps using the previous run's cache.
       - name: Save Git cache
-        uses: Homebrew/actions/save-git-cache@0b16b605ebbe8881267b416ec353d8c56db035f2 # 2026.12.16.1
+        uses: Homebrew/actions/save-git-cache@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
