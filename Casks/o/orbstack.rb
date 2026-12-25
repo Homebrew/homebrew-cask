@@ -1,9 +1,9 @@
 cask "orbstack" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.3.1,25406"
-  sha256 arm:   "1180974169df185c8af93ced8eb50cd934657dd3c26c00d141bf1d6c12db2303",
-         intel: "f6239588588f07995c5facdd0bf90dd9247ac278b1e885577fae1c717313bb84"
+  version "2.3.1,25428"
+  sha256 arm:   "468bc1e2912913ab8b231b6698d844adfb0254c8f0cf285ae5642b7402f435c9",
+         intel: "4b5cdc6690369961d6af3030841df1db9dbd8a560ae36fe1543ea5ddf7dd86b7"
 
   url "https://cdn-updates.orbstack.dev/#{arch}/OrbStack_v#{version.csv.first}_#{version.csv.second}_#{arch}.dmg"
   name "OrbStack"
