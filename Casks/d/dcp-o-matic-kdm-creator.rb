@@ -1,6 +1,6 @@
 cask "dcp-o-matic-kdm-creator" do
-  version "2.19.4"
-  sha256 "834210d6d8c2de86764744164e4a46b75ccad57601365ead57ca8e1f9a8ac448"
+  version "2.18.53"
+  sha256 "b858afe9ff38b1eac4fc05fcdc7568e67559be8aa0e57987410fc56eb382c6d2"
 
   url "https://download.dcpomatic.com/dl.php?id=osx-10.10-kdm&version=#{version}"
   name "DCP-o-matic KDM Creator"
