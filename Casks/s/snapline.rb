@@ -1,6 +1,6 @@
 cask "snapline" do
-  version "4.4.0"
-  sha256 "2302899e3fea7c9485daef182ef3a467e3a6cd29c1f7d290a753e5269f69e89e"
+  version "4.5.0"
+  sha256 "22b5f8eb9aebea9d482b871d9b51a04a0db2495f74ca23e9299738bc41ac56a7"
 
   url "https://snap-line.app/updates/Snapline-#{version}.zip"
   name "Snapline"
@@ -13,7 +13,7 @@ cask "snapline" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Snapline.app"
 
