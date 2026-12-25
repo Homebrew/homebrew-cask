@@ -1,9 +1,9 @@
 cask "trilium-notes" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.108.1"
-  sha256 arm:   "acd11097066a3ce3944001fbbe9dd8514b1051b11a21fc86c9465f625ee857a6",
-         intel: "1418204349dc2f655e18acc1faf78eebb65a59265f8f90a574be606c9844844c"
+  version "0.109.0"
+  sha256 arm:   "5e5bb8cdef6b8f129f2c444d4545983ee071fe95c7c0d20054636a3dc8202e39",
+         intel: "edc79309e009b636937f79578a26634e97fe5b8414e0995573005ad14836ac9c"
 
   url "https://github.com/TriliumNext/Trilium/releases/download/v#{version}/TriliumNotes-v#{version}-macos-#{arch}.dmg"
   name "TriliumNext Notes"
