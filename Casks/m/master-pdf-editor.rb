@@ -20,6 +20,7 @@ cask "master-pdf-editor" do
   zap trash: [
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/net.code-industry.masterpdfeditor3.sfl*",
     "~/Library/Application Support/Master PDF Editor",
+    "~/Library/Preferences/net.code-industry.Master PDF Editor #{version.major}.plist",
     "~/Library/Preferences/net.code-industry.Master PDF Editor.plist",
     "~/Library/Saved Application State/net.code-industry.MasterPDFEditor3.savedState",
   ]
