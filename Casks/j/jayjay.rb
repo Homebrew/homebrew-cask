@@ -1,6 +1,6 @@
 cask "jayjay" do
-  version "0.3.25"
-  sha256 "ceced715e43bfc9b8031bf7911993f32dcb49f9243ef4ed02226d2b2e837d33d"
+  version "0.3.26"
+  sha256 "ec3084e7bd81d582d53fc8f97a452fd362103a52201c6761aabfb2cb98f62bef"
 
   url "https://github.com/hewigovens/jayjay/releases/download/v#{version}/JayJay-#{version}.zip"
   name "JayJay"
