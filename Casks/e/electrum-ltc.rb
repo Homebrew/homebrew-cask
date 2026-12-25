@@ -12,7 +12,10 @@ cask "electrum-ltc" do
   # Renamed to avoid conflict with electrum
   app "Electrum.app", target: "Electrum-LTC.app"
 
-  zap trash: "~/.electrum-ltc"
+  zap trash: [
+    "~/.electrum-ltc",
+    "~/Library/Preferences/org.electrum.electrum-ltc.plist",
+  ]
 
   caveats do
     requires_rosetta
