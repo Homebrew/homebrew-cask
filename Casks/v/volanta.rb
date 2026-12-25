@@ -1,6 +1,6 @@
 cask "volanta" do
-  version "1.20.0,4255b6dd"
-  sha256 "5694d3d6d1d3c5ba072b0cccaa8d9fda3026e2a5ad8b49e343b279a6ec3a6666"
+  version "1.20.1,d56f6bc9"
+  sha256 "6aac2aa7005a54345b39c6b4dc2f5711f09627ea5678b392c1389f0ac64642ca"
 
   url "https://cdn.volanta.app/software/volanta-app/#{version.csv.first}-#{version.csv.second}/volanta-#{version.csv.first}.dmg"
   name "Volanta"
