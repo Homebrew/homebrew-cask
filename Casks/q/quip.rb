@@ -22,6 +22,7 @@ cask "quip" do
     "~/Library/Application Support/com.quip.Desktop",
     "~/Library/Caches/com.quip.Desktop",
     "~/Library/Containers/com.quip.Desktop.Quick-Look-Preview",
+    "~/Library/HTTPStorages/com.quip.Desktop",
     "~/Library/Preferences/com.quip.Desktop.plist",
     "~/Library/WebKit/com.quip.Desktop",
   ]
