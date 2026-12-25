@@ -1,9 +1,9 @@
 cask "wondershare-uniconverter" do
   arch arm: "_arm"
 
-  version "18.0.5"
-  sha256 arm:   "7b00f0dba597583064f7a37ea82626bba20c22cb59037ed5fc20ee9c4581198c",
-         intel: "58fd4daa3037ed3b5507ce7f8b5fcf96e0385a1eecb2f00624f2fdc181f2c4b4"
+  version "18.0.10"
+  sha256 arm:   "f4c985ba41b0f4c22ecd84ea7721d78a7fb0829a91a52d298884114b5bfc518b",
+         intel: "b1de05d11804c1e96b8808e6f4a802e9cf20ee9fd3d5fb723ffb38d81e2f0894"
 
   url "https://download.wondershare.com/cbs_down/uniconverter-mac#{arch}_#{version}_full14207.zip"
   name "UniConverter"
