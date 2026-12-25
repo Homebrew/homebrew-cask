@@ -1,10 +1,10 @@
 cask "archivewebpage" do
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.17.4"
-  sha256 arm:          "a49e5bbd0991572bdd452a5047101a3515f684c1cd44d7def2a05845764514f9",
-         intel:        "a49e5bbd0991572bdd452a5047101a3515f684c1cd44d7def2a05845764514f9",
-         x86_64_linux: "f3fa17727481695ab501c836d8770e293af659ea0ef415bf124fdea6c334ffdf"
+  version "0.17.5"
+  sha256 arm:          "6ec239570ccf21be9e02ccb6a1891326dac91c3c4d7b5346841203be1496d52b",
+         intel:        "6ec239570ccf21be9e02ccb6a1891326dac91c3c4d7b5346841203be1496d52b",
+         x86_64_linux: "1ccf23b5447f8af3c453470044fb186a1a703c15206c5d0c09706123dc2429c4"
 
   on_macos do
     depends_on macos: :ventura
