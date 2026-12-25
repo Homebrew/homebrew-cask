@@ -1,9 +1,9 @@
 cask "vorta" do
   arch arm: "arm", intel: "intel"
 
-  version "0.12.2"
-  sha256 arm:   "2a377fa5e04068cdc4f8c9316e34046cc1bae11acca4e8daf20e4ca7fdb8723d",
-         intel: "4b260b07af23eb807ad239936c9848ca62bb1be85c654e23398dddb6b73fa5b5"
+  version "0.12.3"
+  sha256 arm:   "6bc7d861df62136bfd2dc8a917e04a901a7920a206f66d36249f2b59277b944d",
+         intel: "9682c38539e61b351fb727eed20f7e318b7409d3f323efccaa80eec8c8ea22b3"
 
   url "https://github.com/borgbase/vorta/releases/download/v#{version}/Vorta-v#{version}-#{arch}.dmg"
   name "Vorta"
