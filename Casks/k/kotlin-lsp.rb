@@ -2,11 +2,11 @@ cask "kotlin-lsp" do
   arch arm: "-aarch64"
   os macos: "sit", linux: "tar.gz"
 
-  version "271.4960.0"
-  sha256 arm:          "075d383fb5401de7c57e71599ea141b83e242f1cf73280676bf742ced5169c7e",
-         intel:        "e82dea84a057592512e4073b396a483dbaf98846fe007d27d0a4dd6d82e82a18",
-         arm64_linux:  "d65821b18221e2bcdcc6a482d0567ac178c3e3047d3491f2fead9fc23e55bb56",
-         x86_64_linux: "97f7b150f2e5fa99ef6839f9aa6c1d2a66a9abcce04b1a6d5ba1379f9ee5ebaf"
+  version "271.6135.0"
+  sha256 arm:          "12292300886d9c796b7fa85aebf9d20ad48817777f5e236c287f0a3bb092cb9e",
+         intel:        "cce783ac0fc597393cbe50b5fc932be447ce08416f7e128ab966d55b3bf9cc5f",
+         arm64_linux:  "275753f169c46c596d09caae44858077b625a57e164ddea5273441b7fd783353",
+         x86_64_linux: "e0407b58bd94622dad6ceb8752cb146b970fdaa12ee6ea8d34d36a1b1f9fd08d"
 
   url "https://download.jetbrains.com/language-server/kotlin-server/#{version}/kotlin-server-#{version}#{arch}.#{os}"
   name "Kotlin LSP"
