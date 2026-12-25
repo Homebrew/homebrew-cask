@@ -1,16 +1,15 @@
 cask "nomachine" do
-  version "9.8.2_1"
-  sha256 "08d67260ec02f4bd68b2c4c8868187ebe94d0da7109d55dbdcb68bd92cd978f6"
+  version "10.3.10_1"
+  sha256 "936a749ee2385a74e20afaab796aedce8e82c00204322ba8349339d426ae9a11"
 
-  url "https://download.nomachine.com/download/#{version.major_minor}/MacOSX/nomachine_#{version}.dmg"
+  url "https://download.nomachine.com/download/#{version.major_minor}/MacOSX/nomachine-personal-edition_#{version}.dmg"
   name "NoMachine"
   desc "Remote desktop software"
   homepage "https://www.nomachine.com/"
 
   livecheck do
-    url "https://www.nomachine.com/dwl_nm_bann.php"
-    regex(/nomachine[._-]v?(\d+(?:\.\d+)+_\d+)\.dmg/i)
-    strategy :header_match
+    url "https://download.nomachine.com/download/?id=117&platform=mac"
+    regex(/nomachine[._-]personal[._-]edition[._-]v?(\d+(?:\.\d+)+_\d+)\.dmg/i)
   end
 
   auto_updates true
@@ -31,6 +30,7 @@ cask "nomachine" do
               "com.nomachine.uninstall",
               "com.nomachine.uninstallAgent",
             ],
+            quit:      "com.nomachine.nxdock",
             pkgutil:   [
               "com.nomachine.nomachine.NoMachine-*.pkg",
               "com.nomachine.nxnode",
