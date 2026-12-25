@@ -1,6 +1,6 @@
 cask "dolphin" do
-  version "2609b"
-  sha256 "d7a3464ae2b71106e9bce9f53dfdbf5a6a3df2637ee8f3f78234f77653eb0a64"
+  version "2612"
+  sha256 "04b2c9711ac2ff41a9b2043075d267fa6db603050966b93a3ff740df28de54f0"
 
   url "https://dl.dolphin-emu.org/releases/#{version}/dolphin-#{version}-universal.dmg"
   name "Dolphin"
