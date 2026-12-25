@@ -1,6 +1,6 @@
 cask "netron" do
-  version "9.4.1"
-  sha256 "9b3bacf31427e3fd17d57b51612c204762cd30ab0b3adaec482aa62a5409b74f"
+  version "9.4.2"
+  sha256 "e1ee76bb9ad752aaa49c3794aa0b5532eac9a0eb8b06bd406ddb4c74220f95a4"
 
   url "https://github.com/lutzroeder/netron/releases/download/v#{version}/Netron-#{version}-mac.zip"
   name "Netron"
