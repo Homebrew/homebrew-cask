@@ -1,9 +1,9 @@
 cask "gitx" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.8"
-  sha256 arm:   "778d0e031f9b971831d58b10e3c4896fc2798ac5d530851a9066ba27713b46a6",
-         intel: "8f1a37eecbe005c6c41d8eb9127b62a5d303ff7ac050abb6d7b8dccaa3d3eade"
+  version "1.9"
+  sha256 arm:   "0e62a9d75e4b6dfa3992745afc071f0b121901c5b8de836b18e954c1661b5997",
+         intel: "c592b11ec1d5e8fb0f579c5adf74c786a492bd88271840299a637f1c5e3c04a3"
 
   url "https://github.com/gitx/gitx/releases/download/#{version}/GitX-#{arch}.dmg"
   name "GitX"
