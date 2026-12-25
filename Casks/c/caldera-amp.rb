@@ -1,6 +1,6 @@
 cask "caldera-amp" do
-  version "1.1.1"
-  sha256 "5b1b2d1760c2ba346e87e6d08ca2d63a93aa8a5a8f9315e5e7349024de9adeb8"
+  version "1.2.0"
+  sha256 "84531e0a2da8bf0773b5c6753508f8762c153057d026157ca86a5ff531cb049a"
 
   url "https://releases.caldera.homes/music/amp/macos/v#{version}/CalderaAmp-#{version}.dmg"
   name "Caldera Amp"
