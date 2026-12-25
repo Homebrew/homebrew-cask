@@ -35,6 +35,7 @@ cask "yab" do
     "~/Library/Caches/Yab",
     "~/Library/HTTPStorages/dev.serafim.fast",
     "~/Library/HTTPStorages/dev.serafim.fast.binarycookies",
+    "~/Library/Preferences/ByHost/com.apple.controlcenter.displayablemenuextras.*.plist",
     "~/Library/Preferences/dev.serafim.fast.plist",
     "~/Library/Saved Application State/dev.serafim.fast.savedState",
     "~/Library/WebKit/dev.serafim.fast",
