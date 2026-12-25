@@ -1,9 +1,9 @@
 cask "jlcone" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.74"
-  sha256 arm:   "6c5182500629cace0198f19a1c8c131210ebe230a8cf8896315c322d60ab8b1c",
-         intel: "a957e37789d9a704153250cb79cca43bea796a822478312b2198208e7596855f"
+  version "1.0.75"
+  sha256 arm:   "f7011a0a20404f8ffeed0d223c9a53f6a4be4f49a52b99a65bbdaec4a8c4f3a0",
+         intel: "d5d7686b17d1e93ff0c3e3001367499d06ec2cf3f8c6055aeebe553a7a784fa5"
 
   url "https://rs.jlcone.com/static/APP/app_version/jlcone-#{version}-#{arch}.dmg"
   name "JLCONE"
