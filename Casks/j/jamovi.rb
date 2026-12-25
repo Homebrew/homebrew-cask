@@ -1,9 +1,9 @@
 cask "jamovi" do
   arch arm: "arm64", intel: "x64"
 
-  version "28.21.0.0"
-  sha256 arm:   "db44b238e424b1ba13d4ec0159660a4f2fc92686b7c721ec8ebd2d811ec8fa56",
-         intel: "fcc2b9ff2e518e6fd5e57e0dc632adc094dc0f15a8342b35cbc9b42075958f68"
+  version "28.23.0.0"
+  sha256 arm:   "6f7752d3aea1c061fb23e3a1f1a27f0617a1df12f553d8394dfa21ebff331e38",
+         intel: "b20bb975571c4e0599bb3d9fd9f861ca9d7588159fd01125a3b9b1b9b687ef16"
 
   url "https://www.jamovi.org/downloads/jamovi-#{version}-macos-#{arch}.dmg",
       referer: "https://www.jamovi.org/download.html"
