@@ -1,6 +1,6 @@
 cask "repobar" do
-  version "0.13.1"
-  sha256 "3a6b90e5e296d007f1b3d09511f0706aea70f671fdd4d75ad04276792725e545"
+  version "0.13.2"
+  sha256 "d99e513f195fb376ec86f3bcf1f207f2859a400ef1bd4761e8e9bc613c289c43"
 
   url "https://github.com/steipete/RepoBar/releases/download/v#{version}/RepoBar-#{version}.zip"
   name "RepoBar"
