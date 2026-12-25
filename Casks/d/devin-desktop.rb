@@ -1,9 +1,9 @@
 cask "devin-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.18.2,b22fc24837bd3ed25768af47d2f58185381c8a81-887903dced41ffffabf212a429614bf2"
-  sha256 arm:   "7158bbf352152f626403fb9af5b0429faaf2fc5080fad1a9c9e4368d92babe8a",
-         intel: "9c6a5337cf3ef8cc714b0b8e5dcec97f14a8e8b2ad6fb8117b09922b35bb8c81"
+  version "3.18.13,ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3"
+  sha256 arm:   "44916f73d8ebd54b9ba52b6aaa5a0169639ceacfa069d101beb0ed6fe8e26a8d",
+         intel: "c90dd9fcf9bf10dd745a7486de59785902d719b3b5932466b608dabbb91f7e0a"
 
   url "https://windsurf-stable.codeiumdata.com/darwin-#{arch}-dmg/stable/#{version.csv.second}/Devin-darwin-#{arch}-#{version.csv.first}.dmg"
   name "Devin Desktop"
