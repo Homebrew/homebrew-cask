@@ -4,11 +4,11 @@ cask "lightcraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.23.0"
-  sha256 arm:          "02b3d91b4cdc409cf423a0443906f275ee26993ee2705254f303dd2a001b5dc1",
-         intel:        "02b3d91b4cdc409cf423a0443906f275ee26993ee2705254f303dd2a001b5dc1",
-         arm64_linux:  "feb453d6b30111f259e9192d5a1789e77b41b0e33aba4ffc04f73533b8c4e84d",
-         x86_64_linux: "3ff667803365f92868a20ca3ae9f71fbb3de51c36f677cf62eea96bfde123606"
+  version "0.24.0"
+  sha256 arm:          "f8380c7fade46c69812e5a6e338481cbd492ead479fcacf48087a82023625602",
+         intel:        "f8380c7fade46c69812e5a6e338481cbd492ead479fcacf48087a82023625602",
+         arm64_linux:  "54cb43fe473c3bd7a97a172769abac87fe76c9953bddabe3a284689e1339de08",
+         x86_64_linux: "b6be2fcf5debfd1b242b2b947c385c8eaea4e1b643c44dce1c3e60604e31ec89"
 
   on_macos do
     app "LightCraft.app"
