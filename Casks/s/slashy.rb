@@ -1,6 +1,6 @@
 cask "slashy" do
-  version "1.3.70"
-  sha256 "cd0a29b05ac2596401eaf78817c5d7fb521a68e58ecb3ed35fbdfa43c2480367"
+  version "1.3.71"
+  sha256 "a8800394f31a46969fb835d50611c462975197edd03441ef431e0a19adbec00f"
 
   url "https://dl.slashy.com/Slashy-#{version}-universal.dmg"
   name "Slashy"
