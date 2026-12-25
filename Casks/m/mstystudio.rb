@@ -1,7 +1,7 @@
 cask "mstystudio" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.0.2"
+  version "3.0.3"
   sha256 :no_check
 
   url "https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_#{arch}.dmg"
