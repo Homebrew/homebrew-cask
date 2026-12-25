@@ -2,12 +2,12 @@ cask "popo" do
   arch arm: "arm", intel: "intel"
 
   on_arm do
-    version "4.38.2,1797588256024"
-    sha256 "7ef74d61e38e67200436fed8c49767f46df187afc93998ae67162b57b83969bf"
+    version "4.39.0,1798180797988"
+    sha256 "095e5daf165dbf2c8d80898f1713a3cb71e36b0ede3114d85e6d43aca4c8dcbf"
   end
   on_intel do
-    version "4.38.2,1797588259413"
-    sha256 "2684556e31654fea121b759ac4fbdbb3d857c51fd4236f83bf23b7044d231ba6"
+    version "4.39.0,1798180806324"
+    sha256 "b951e718234b3c144ed6383ac296b4a2834ba2e4ad4839712f629735002e08fe"
   end
 
   url "https://popo.netease.com/file/popomac/POPO-setup_#{version.csv.first}_#{arch}_prod_#{version.csv.second}.dmg"
@@ -32,7 +32,7 @@ cask "popo" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "popo_mac.app"
 
