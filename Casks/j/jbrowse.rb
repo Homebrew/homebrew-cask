@@ -1,6 +1,6 @@
 cask "jbrowse" do
-  version "4.3.0"
-  sha256 "92174e68abf9bc088983c2c32f3d76921a56938436476fc46441b3b694d7b6d2"
+  version "4.3.1"
+  sha256 "602e748bf3cf8ecf40448e078183e7d8aa356888318d34d3d9fb6c6bc73b5a35"
 
   url "https://github.com/GMOD/jbrowse-components/releases/download/v#{version}/jbrowse-desktop-v#{version}-mac.dmg"
   name "JBrowse"
