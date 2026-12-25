@@ -1,6 +1,6 @@
 cask "dcp-o-matic-editor" do
-  version "2.19.4"
-  sha256 "5afaaba4d70266d773d67c46315a7c5ef3e9c97bcf71c34ff45c005f62f79cd5"
+  version "2.18.53"
+  sha256 "ea82a710d71c849b6a81b48bf5a203001a441cf1bbb43b67aef85351d05648b9"
 
   url "https://download.dcpomatic.com/dl.php?id=osx-10.10-editor&version=#{version}"
   name "DCP-o-matic Editor"
