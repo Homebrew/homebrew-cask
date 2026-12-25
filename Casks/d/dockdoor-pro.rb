@@ -1,6 +1,6 @@
 cask "dockdoor-pro" do
-  version "1.9.7"
-  sha256 "34a4d7d2fc9ee062464dd5f7e868a5919616ac5c67fe4250b8626a1676190d82"
+  version "1.9.8"
+  sha256 "43d33b74749abf53fadb20cc05629fe8662d2b296b343b1e57974d5eaba75baa"
 
   url "https://downloads.dockdoor.net/v/#{version}/DockDoorPro.dmg"
   name "DockDoor Pro"
