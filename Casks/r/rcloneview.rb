@@ -1,6 +1,6 @@
 cask "rcloneview" do
-  version "1.7.7"
-  sha256 "537c5ef3ddaf5fbdf77a9a7a8cc544e10d6d8e7a255144cabab44e423abf8441"
+  version "1.8.4"
+  sha256 "5d5371e4dc8b46b9f5306b373856aa2c5592af4b650c069c76a6f05df69f574a"
 
   url "https://downloads.bdrive.com/rclone_view/builds/RcloneView-#{version}.dmg"
   name "RcloneView"
