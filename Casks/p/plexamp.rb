@@ -1,9 +1,9 @@
 cask "plexamp" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "5.0.1"
-  sha256 arm:   "d85e55ea2d3081b76c890b74b11bd5d275476129344ccc58ae5f500c037ca3b6",
-         intel: "1746c2dd3b194fb3dff8dbca9463a27e858c5bb6770aa548ad16c0305a2c0a92"
+  version "5.0.2"
+  sha256 arm:   "1315f824f7ee7053ebe133481ec0375bbaa74fc8d19b987e9da2dec7f0e9175d",
+         intel: "043e9c5f5def721fd08b2ef4a7daea963c21437068338b999099d23f499e845a"
 
   url "https://plexamp.plex.tv/desktop/Plexamp-#{version}-#{arch}.dmg"
   name "Plexamp"
