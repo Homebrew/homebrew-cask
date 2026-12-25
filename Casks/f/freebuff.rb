@@ -1,6 +1,6 @@
 cask "freebuff" do
-  version "0.0.212"
-  sha256 "58cab353b2dd8cdbd4d4c2fa55339e307c9008807d5a72d257014b84cd6eb6dd"
+  version "0.0.213"
+  sha256 "66e53235e0643711cdb841729d86120e1399873abaa1e0de9f9e582ec0f00332"
 
   url "https://github.com/CodebuffAI/codebuff-community/releases/download/freebuff-desktop-v#{version}/Freebuff-#{version}-mac-arm64.dmg"
   name "Freebuff"
