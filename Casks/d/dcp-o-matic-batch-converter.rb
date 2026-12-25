@@ -1,6 +1,6 @@
 cask "dcp-o-matic-batch-converter" do
-  version "2.19.4"
-  sha256 "5bc923fbe2eae0c1416b090c66e3d8e2f7a0ae1a5454215005adba0de604d6b4"
+  version "2.18.53"
+  sha256 "d5a0fccd5e065391eeadfdf297b5b125fd9ff10633905da4ff15563e5adcac64"
 
   url "https://download.dcpomatic.com/dl.php?id=osx-10.10-batch&version=#{version}"
   name "DCP-o-matic Batch converter"
