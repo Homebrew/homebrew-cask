@@ -24,7 +24,9 @@ cask "ibabel" do
   app "iBabel.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.macinchem.ibabel.sfl*",
     "~/Library/Caches/com.macinchem.iBabel",
+    "~/Library/Preferences/com.macinchem.iBabel.plist",
     "~/Library/WebKit/com.macinchem.iBabel",
   ]
 end
