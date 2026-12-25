@@ -1,9 +1,9 @@
 cask "devin-desktop@next" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.18.1002+next.b22fc24837,b22fc24837bd3ed25768af47d2f58185381c8a81-fa63c0a45038ba97438a008084bceab3"
-  sha256 arm:   "5d70bbdb066263f8ff9d1845653e3de9a43d7895466118a2345d48bc77a640d3",
-         intel: "056d746c6304a0ebfca1b56ba10d4441e5ae8eebd934da0ed5df6051ce64c97b"
+  version "3.18.1013+next.ff4183aacc,ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-6dc3a81fdb01c1850a965dea44a8f4aa"
+  sha256 arm:   "d07cee2a0023c9b05c947f208f3d96efc0958ad0738920a41078e4832587942a",
+         intel: "850e0d5ed1235cd8e7668a99ec21d4bc3eb838288531f713c88838922dd430d4"
 
   url "https://windsurf-stable.codeiumdata.com/darwin-#{arch}-dmg/next/#{version.csv.second}/Devin-darwin-#{arch}-#{version.csv.first}.dmg"
   name "Devin Desktop Next (Beta)"
