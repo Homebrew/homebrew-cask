@@ -1,6 +1,6 @@
 cask "quarkclouddrive" do
-  version "7.7.0.839,3004627"
-  sha256 "b0c2cef4974912d82f1d2d9d4b2a1c2b024f83cd6aad4d04fc3ebef8182bad36"
+  version "7.7.5.841,3004627"
+  sha256 "d4d16fc80651a5c665892020347d325897e6d4aeae902dcc03af6659e570b85a"
 
   url "https://umcdn.quark.cn/download/37213/quarkclouddrivemac/pckk@product_guanwang_macmini/QuarkCloudDriveMac_V#{version.csv.first}_mac_pf30003_(zh-cn)_releasemini_(Build#{version.csv.second}).dmg"
   name "Quark Cloud Drive"
