@@ -30,6 +30,7 @@ cask "nomachine" do
               "com.nomachine.uninstall",
               "com.nomachine.uninstallAgent",
             ],
+            quit:      "com.nomachine.nxdock",
             pkgutil:   [
               "com.nomachine.nomachine.NoMachine-*.pkg",
               "com.nomachine.nxnode",
