@@ -1,9 +1,9 @@
 cask "utools" do
   arch arm: "-arm64"
 
-  version "8.0.2"
-  sha256 arm:   "812b48d68e60d49aa6a433426ead2ff3434124e79b703355d9378d7d4df34190",
-         intel: "44d2b9201d3766774b64d77ddfd4ff40f1b76a359c2f2ef979063f77afd0fa77"
+  version "8.1.1"
+  sha256 arm:   "ca24c74b39435614a2cef198ca113c0ce70b000a77cbe47822f2bfc446cd2289",
+         intel: "8aabe4aff40912b1e7d7816a3c6817932e48e25455fabdcda0c40ea1ea505a0c"
 
   url "https://open.u-tools.cn/download/uTools-#{version}#{arch}.dmg"
   name "uTools"
