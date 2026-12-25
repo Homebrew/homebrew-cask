@@ -1,9 +1,9 @@
 cask "roblox" do
   arch arm: "arm64/"
 
-  version "0.751.0.7511587,946bb971ab374656"
-  sha256 arm:   "97bc653b6e7d6fc1ce1826a1c4b3eaa82416781d76eafaa298aac4cee168c702",
-         intel: "20cf49ecc68ce9b2da699ce5397d67076bd9ab2c7c220e5f3c4189edd6d79396"
+  version "0.751.0.7511605,9949074535e54a0f"
+  sha256 arm:   "d85657d969c0fb075b1db77cb1c4eec679f7f4c06fefc103f2ddd099c5c7286b",
+         intel: "0a77563e1540005826c11376fe2ad5a5559a6e9b205cdd545a8f1f90e6a804a1"
 
   url "https://setup.rbxcdn.com/mac/#{arch}version-#{version.csv.second}-RobloxPlayer.zip"
   name "Roblox"
