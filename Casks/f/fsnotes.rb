@@ -1,5 +1,5 @@
 cask "fsnotes" do
-  version "7.6.4"
+  version "7.6.5"
   sha256 :no_check # required as upstream package is updated in-place
 
   url "https://github.com/glushchenko/fsnotes/releases/download/v#{version}/FSNotes_v#{version}.zip"
