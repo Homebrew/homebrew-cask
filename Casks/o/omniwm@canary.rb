@@ -1,8 +1,8 @@
 cask "omniwm@canary" do
-  version "20261225-0413-51722258676-1"
-  sha256 "72af7191de7dcd0f72a395095c63b0bd27b109d73c576faec77382e8f5ab13c7"
+  version "20261226-0412-51894744291-1"
+  sha256 "7765003438e4d927c903440c46459e3f52ddefdf42aaec8fe7cb4baa9abfd3c2"
 
-  url "https://github.com/OmniNull/OmniWM/releases/download/canary-#{version}/OmniWM-canary-canary-#{version}.zip"
+  url "https://github.com/OmniNull/OmniWM/releases/download/canary-#{version}/OmniWM-canary-canary-#{version}-macos.zip"
   name "OmniWM Canary"
   desc "Tiling window manager"
   homepage "https://omniwm.app/"
@@ -14,7 +14,7 @@ cask "omniwm@canary" do
 
   conflicts_with cask: "omniwm"
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "OmniWM.app"
   binary "#{appdir}/OmniWM.app/Contents/MacOS/omniwmctl"
