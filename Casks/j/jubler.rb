@@ -1,9 +1,16 @@
 cask "jubler" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "10.0.0"
-  sha256 arm:   "68b241a9fa4dd1d1d9c747871664d506be01df9fdd8b683976ed5cf107fc9ccb",
-         intel: "3f8fabd5195a65c0c1a82e4b95d6bf76de83cc2796fe42ea554f433464dfaeca"
+  version "11.0.0"
+  sha256 arm:   "025f45d126333ba8dc9ebb5a241dcea2fe7643b6ca1a9f4a435527e868aa4112",
+         intel: "83099980933e33bc278b9517e2094db88f229f585fd65e8d7d6067b71c641c7f"
+
+  on_arm do
+    depends_on macos: :ventura
+  end
+  on_intel do
+    depends_on macos: :monterey
+  end
 
   url "https://github.com/teras/Jubler/releases/download/v#{version}/Jubler-#{version}-#{arch}.dmg"
   name "Jubler"
@@ -15,12 +22,12 @@ cask "jubler" do
     strategy :github_latest
   end
 
-  depends_on :macos
-
   app "Jubler.app"
 
   zap trash: [
     "~/Library/Application Support/Jubler",
+    "~/Library/Caches/Jubler",
+    "~/Library/Logs/Jubler.log",
     "~/Library/Preferences/com.panayotis.jubler.config",
     "~/Library/Preferences/com.panayotis.jubler.config.old",
     "~/Library/Preferences/com.panayotis.jubler.plist",
