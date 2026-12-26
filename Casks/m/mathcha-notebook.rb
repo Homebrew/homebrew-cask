@@ -1,9 +1,9 @@
 cask "mathcha-notebook" do
   arch arm: "-arm64"
 
-  version "1.0.491"
-  sha256 arm:   "3888d2e69d2ffa4db52f25331f88dd591a616f74bab6a9b4066c8c6b51fc1435",
-         intel: "a0f4e58d832f51ca2beb384cde09f5232304ab951b5e449287c03d54b8f675f6"
+  version "1.0.492"
+  sha256 arm:   "25ee6b36bc30d65e7051790fb39a1e68117db23fd6fa9b57e68ed1337033c8b3",
+         intel: "5ab7394084249d6ece084d2dad6e52638fefc1391a0deec4d75480ed1c02ba06"
 
   url "https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-#{version}#{arch}-mac.zip"
   name "Mathcha Notebook"
