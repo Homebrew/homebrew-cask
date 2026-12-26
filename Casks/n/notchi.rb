@@ -1,6 +1,6 @@
 cask "notchi" do
-  version "1.3.4"
-  sha256 "bf4accb3394e333193f76a24c411c324812104b9dc69ca1538332133e66a6517"
+  version "1.3.5"
+  sha256 "e48bb19e570c33b6bd7ac1777c3e617f133a265b1d436a9a9e85c317f5ab7dd3"
 
   url "https://github.com/sk-ruban/notchi/releases/download/v#{version}/Notchi-#{version}.dmg"
   name "Notchi"
