@@ -1,6 +1,6 @@
 cask "slideshower" do
-  version "4.18"
-  sha256 "849adbeefdbb62286a90ad598d6d8384d0ef420005474e3ad36ad959c350ba7a"
+  version "4.19"
+  sha256 "6fd76278b5e99a538ca6daf809c2581ef7262d5192d55109361b85bebc639f01"
 
   url "https://slideshower.com/slideshower_#{version.dots_to_underscores}.dmg"
   name "Slideshower for macOS"
