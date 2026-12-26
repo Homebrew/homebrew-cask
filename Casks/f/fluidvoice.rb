@@ -1,6 +1,6 @@
 cask "fluidvoice" do
-  version "1.6.15"
-  sha256 "4abc0e150f6b6f80279bac6c1a64fa523ebc0e3bcbb1c692621a4b6b5853da19"
+  version "1.6.16"
+  sha256 "503d6e822555a9bf9bca2cc79818a4460a0329b2b926cc7296901f5414edb3de"
 
   url "https://github.com/altic-dev/FluidVoice/releases/download/v#{version}/Fluid-oss-#{version}.dmg"
   name "FluidVoice"
