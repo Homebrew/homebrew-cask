@@ -1,6 +1,6 @@
 cask "kubeterm" do
-  version "2.8.4"
-  sha256 "d45f26373aa806c0a16d4967494b67550e70cb2d825400c7c6a9462dc80f44aa"
+  version "2.8.8"
+  sha256 "3d7459f5552d9216b93d915f9798ab16dddc312a125a98e2670101dc10d4cbb2"
 
   url "https://github.com/kbterm/kubeterm/releases/download/v#{version}/Kubeterm-v#{version}-universal.dmg"
   name "Kubeterm"
