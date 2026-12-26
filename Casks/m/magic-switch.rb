@@ -7,11 +7,6 @@ cask "magic-switch" do
   desc "Switch Bluetooth keyboards, mice and trackpads between computers"
   homepage "https://github.com/MegaManSec/magic-switch"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
   auto_updates true
   depends_on macos: :monterey
 
