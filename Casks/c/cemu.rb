@@ -1,11 +1,11 @@
 cask "cemu" do
   arch arm: "arm", intel: "intel"
 
-  version "2.0"
-  sha256 arm:   "e554ca753f263b2ebba75d36c1e724b5a31b35a24c19bd004c70c59b8135abc8",
-         intel: "ab903065536cd393f7c8c118be929753be542d4ab9314d91c3258daa87b6290a"
+  version "3.0.2"
+  sha256 arm:   "442b97e3a96f8a0096bac136a630cae4c54ea793d8e87a039c498d5abfe4783b",
+         intel: "53c4663a199e385476541d070893a3170890fe19eec0388c46b72a40d3514013"
 
-  url "https://github.com/CE-Programming/CEmu/releases/download/v#{version}/CEmu-v#{version}_macOS_Qt6_#{arch}.dmg"
+  url "https://github.com/CE-Programming/CEmu/releases/download/v#{version}/CEmu-v#{version}_mac_#{arch}.dmg"
   name "CEmu"
   desc "TI-84 Plus CE and TI-83 Premium CE calculator emulator"
   homepage "https://ce-programming.github.io/CEmu/"
