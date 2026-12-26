@@ -23,7 +23,7 @@ cask "ghostex" do
               "com.madda.ghostex.gxserver",
               "com.madda.ghostex.gxserver-login-recovery",
             ],
-            quit:      "com.madda.ghostex.gpui"
+            quit:      "com.madda.ghostex.host"
 
   zap trash: [
     "~/.cache/ghostex",
@@ -32,13 +32,17 @@ cask "ghostex" do
     "~/.local/share/ghostex",
     "~/.local/state/ghostex",
     "~/Library/Application Support/Ghostex",
-    "~/Library/Caches/com.madda.ghostex.gpui",
+    "~/Library/Caches/com.madda.ghostex.host",
     "~/Library/Caches/com.madda.ghostex.host.editor",
-    "~/Library/HTTPStorages/com.madda.ghostex.gpui",
+    "~/Library/Caches/Ghostex",
+    "~/Library/HTTPStorages/com.madda.ghostex.host",
+    "~/Library/LaunchAgents/com.madda.ghostex.gxserver-at-login.plist",
+    "~/Library/LaunchAgents/com.madda.ghostex.gxserver-login-recovery.plist",
     "~/Library/LaunchAgents/com.madda.ghostex.gxserver.plist",
-    "~/Library/Preferences/com.madda.ghostex.gpui.plist",
+    "~/Library/Logs/Ghostex",
     "~/Library/Preferences/com.madda.ghostex.host.plist",
-    "~/Library/Saved Application State/com.madda.ghostex.gpui.savedState",
+    "~/Library/Saved Application State/com.madda.ghostex.host.savedState",
+    "~/Library/WebKit/com.madda.ghostex.host",
     "~/Library/WebKit/com.madda.ghostex.host.editor",
   ]
 end
