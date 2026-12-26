@@ -3,8 +3,8 @@ cask "bibigpt" do
   livecheck_arch = on_arch_conditional intel: "-intel"
 
   on_arm do
-    version "4.898.0"
-    sha256 "ef3dd7b20e7433f159d740788c25b6354a05e68d785d4f3a9b49b0c2e641265b"
+    version "4.900.0"
+    sha256 "0b7b912eba7908ba98f752f47db128c7cda304763bd10ec037a70fc830ecbfa9"
 
     depends_on macos: :sonoma
   end
