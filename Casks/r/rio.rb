@@ -1,6 +1,6 @@
 cask "rio" do
-  version "0.5.32"
-  sha256 "642c6fa13e6b709450b90e49b16938752b257e835c0bf18e0510a96acc64aea3"
+  version "0.6.0"
+  sha256 "ff143dd9432e7009efdf9c6952a5a779fd40afc2a8f19a9a7359e60253bd8769"
 
   url "https://github.com/raphamorim/rio/releases/download/v#{version}/rio.dmg"
   name "Rio"
