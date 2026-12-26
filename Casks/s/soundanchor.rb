@@ -1,6 +1,6 @@
 cask "soundanchor" do
-  version "1.9.4"
-  sha256 "17d414afc35385bc319bb1cb99afe6d494de20acd3f7a4866e662205ecbad37c"
+  version "1.9.6"
+  sha256 "db33d429b2914ae39321d7a545b49a5981c0da8d43af4588b38898016c68959f"
 
   url "https://cdn.kopiro.me/soundanchor/soundanchor-#{version}.dmg"
   name "SoundAnchor"
