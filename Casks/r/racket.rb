@@ -1,9 +1,9 @@
 cask "racket" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "9.3"
-  sha256 arm:   "21f4937ca0bf37c31e60c1d77f5fd20f175e3ad51f6197f27149055bc222e559",
-         intel: "07a35b94f8118be6728db0bce355576373deddb265e75f0295524e297e14f839"
+  version "9.4"
+  sha256 arm:   "81f1e526a068e7b76113be521d4c80158e8f839c3d7a80e8a1508ed7bf19b808",
+         intel: "0b828b92c1d76b4c4b9adf70de1a6d4db2f55483e5165bc0bf9a3298067eb634"
 
   url "https://mirror.racket-lang.org/installers/#{version}/racket-#{version}-#{arch}-macosx-cs.dmg"
   name "Racket"
