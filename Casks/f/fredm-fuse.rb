@@ -1,6 +1,6 @@
 cask "fredm-fuse" do
-  version "1.10.1"
-  sha256 "2dcbc5252b4aedd98ef954ed8a21d7a61d7cecb37b0efaf18f4000b228ae4594"
+  version "1.10.2"
+  sha256 "da458d48a740bc04aa4ad1e3970b7e607d86603a7a328c480053b12158e7ecdb"
 
   url "https://downloads.sourceforge.net/fuse-for-macosx/fuse-for-macosx/#{version}/FuseForMacOS-#{version}.zip"
   name "Fuse for Mac OS X"
