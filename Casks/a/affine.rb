@@ -3,10 +3,10 @@ cask "affine" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: ".zip", linux: ".appimage"
 
-  version "0.27.4"
-  sha256 arm:          "1139f5788f40e3f0552416d8f57615d1c2750c5f184a2a1b754dde9a4d0077f6",
-         intel:        "0db7851f16082a35db4b990fa6fff04717d745b81c2a202eb1d30d596099c63b",
-         x86_64_linux: "102ff093ea3af7067893e76ae85b8a5d5818aa92c8785d399312bd8f468f5cac"
+  version "0.27.5"
+  sha256 arm:          "5cae1e3b4513314aec50ca51fdca0ac723df3b1b2c7b36bfcadaf0fa3e2eb52f",
+         intel:        "22f2a4d6d9072a1f1c093e21b590c6ec6f05e629f36b5810af33e80ee9e8a750",
+         x86_64_linux: "1d0fca660b10d8aac7a1279114da3e227b5a5cb4117cfbb4ecdadf5ba3353447"
 
   on_macos do
     depends_on macos: :monterey
