@@ -1,6 +1,6 @@
 cask "plamo-translate" do
-  version "0.10.2"
-  sha256 "9a0e0219cb37edb3b92d25f60b5007013ddec186bea4afdac35615821b46f1a9"
+  version "0.10.9"
+  sha256 "5a843287e8959351ba32526c359cae0be83b3de0ecddf9455e5b73b0042a02b7"
 
   url "https://storage.googleapis.com/plamo-translate-web-downloads-prd/desktop/plamo-translate-desktop-#{version}.dmg"
   name "PLaMo Translate"
