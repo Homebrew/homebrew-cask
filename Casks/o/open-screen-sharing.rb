@@ -1,6 +1,6 @@
 cask "open-screen-sharing" do
-  version "1.1.0"
-  sha256 "08913eeebad19d9cef18a1dc7bd1d331c18adc98d0249e447727025cb31ad68f"
+  version "1.1.1"
+  sha256 "1d9b8ff7d5bccce943cfc47e85b60e37cdecde70174789c652bd2846ed7a7915"
 
   url "https://github.com/nekohasekai/open-screen-sharing/releases/download/v#{version}/OpenScreenSharing.pkg"
   name "Open Screen Sharing"
