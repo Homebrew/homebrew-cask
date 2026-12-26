@@ -2,11 +2,11 @@ cask "deckcraft" do
   arch arm: "aarch64", intel: "x86_64"
   url_end = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.20.0"
-  sha256 arm:          "e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86",
-         intel:        "e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86",
-         arm64_linux:  "c56caa0b4f183a27f5efa0168a446faacb47867f5cb153ae709fdbdc2e771f46",
-         x86_64_linux: "55343fb3b2dcb1ffca35623b0f8321cdee59639edfad2c66a30bfba960058ed0"
+  version "0.21.0"
+  sha256 arm:          "7f1dc6aa65dc8f5bce734c2b322a978c11e951830fd3d0ccf06d6b993ba31609",
+         intel:        "7f1dc6aa65dc8f5bce734c2b322a978c11e951830fd3d0ccf06d6b993ba31609",
+         arm64_linux:  "4e0adc19ac79ee6bdedaff5e1d1eed8a264292bdcb201b56e44d03bc5dd37b5b",
+         x86_64_linux: "eb68ab12287e12c6d2ff9b2a8cd928a944f62e318762f8cc74d79037a24cddd3"
 
   on_macos do
     app "DeckCraft.app"
