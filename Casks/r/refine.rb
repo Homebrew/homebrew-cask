@@ -1,6 +1,6 @@
 cask "refine" do
-  version "1.48"
-  sha256 "289cfffd6028c3d7f3fea1e318852eabbb37684d10c2c05f2b925c95fd438797"
+  version "1.48.1"
+  sha256 "f17c6474dcde024cb6b049c5469d1772675b1c766f8c2c302b4334544d297eb2"
 
   url "https://refine.sh/release/stable/Refine_#{version}.zip"
   name "Refine"
