@@ -1,6 +1,6 @@
 cask "geospoof-gps" do
-  version "0.2.3"
-  sha256 "9d4ce24717cd08436aa9812a7bec558a2e48291d8a288b79d42fad9683e99660"
+  version "0.2.4"
+  sha256 "0141eeb54f8997125c9b98eda938f94d7517b78d5cdd7077195d05624638bd1d"
 
   url "https://cdn.geospoof.com/gps/GeoSpoof-GPS-v#{version}.dmg"
   name "GeoSpoof GPS"
