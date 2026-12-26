@@ -1,6 +1,6 @@
 cask "doubao-cli" do
-  version "2.41.1"
-  sha256 "7f6b9a51be94ab88340c96d124eb11a9013ef2fd02f0fc857232a14e02391dcf"
+  version "2.42.1"
+  sha256 "59fab1660d7cbad3d291d6b91fbaba1c9f388a1091656b770fe1a9686663c947"
 
   url "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_cli/#{version}/doubao-cli-#{version}-darwin-arm64-signed-signed.tar.gz"
   name "Doubao CLI"
