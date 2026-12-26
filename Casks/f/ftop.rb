@@ -1,6 +1,6 @@
 cask "ftop" do
-  version "0.2.11"
-  sha256 "f7ab14e415ea03732a568b804a36113163f16c061b128c0ff6fac769c12e38f8"
+  version "0.2.12"
+  sha256 "37843db16559db2397a444364d54595cf76a444a15f5b4e9a197f2ec6771686d"
 
   url "https://github.com/Nongfsq/ftop/releases/download/v#{version}/Ftop-#{version}-arm64.zip"
   name "ftop"
