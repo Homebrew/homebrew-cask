@@ -1,6 +1,6 @@
 cask "wins" do
-  version "4.1,61"
-  sha256 "6788233ecbf6d1688e0702b14c3304b4ffe56c3e15ce9626b102574a82ce6f20"
+  version "4.1.1,62"
+  sha256 "8e773629b9904000936dadb92297ba5f3c52119c7b9e2bfbe8fd5c544ba45f2a"
 
   url "https://winswebsite.s3.us-east-005.backblazeb2.com/Wins-#{version.csv.first}.zip"
   name "Wins"
