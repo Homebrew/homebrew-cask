@@ -1,14 +1,14 @@
 cask "direqual" do
-  version "7.7.0.15"
+  version "7.7.3.01"
   sha256 :no_check
 
   url "https://naarakstudio.com/download/DirEqual.dmg"
   name "DirEqual"
   desc "Advanced directory compare utility"
-  homepage "https://naarakstudio.com/direqual/"
+  homepage "https://naarakstudio.com/direqual/", browsed: "2026-12-24"
 
   livecheck do
-    url "https://naarakstudio.com/download/direqual/update.ver"
+    url "https://naarakstudio.com/download/direqual/update.ver", user_agent: :browser
     regex(/v?(\d+(?:\.\d+)*):DirEqual\.dmg/i)
     strategy :page_match do |page, regex|
       page.scan(regex).map do |match|
