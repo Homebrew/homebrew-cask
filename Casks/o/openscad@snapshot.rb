@@ -1,6 +1,6 @@
 cask "openscad@snapshot" do
-  version "2026.12.25"
-  sha256 "3dd46b7fe9fd6635e46164ff9e1e6831e4c3b17a323af2dac69fc348df6c3536"
+  version "2026.12.26"
+  sha256 "39d7514a53a3284a00db5aaa486c5c9de5b80eaa3de2095d13ed6a7f78f55eb6"
 
   url "https://files.openscad.org/snapshots/OpenSCAD-#{version}.dmg"
   name "OpenSCAD"
