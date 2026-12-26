@@ -1,9 +1,9 @@
 cask "magnitude" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.54"
-  sha256 arm:   "abf29634c8c7476c00643ee7037f765c44b50bc00cb7c0cdef749a4ac841859b",
-         intel: "1cef11be77ac92dfa631e2658dc0973da20710d74483f2af6af7266bb60a08df"
+  version "0.3.55"
+  sha256 arm:   "0cd0c547e596e3fa276f45ed3af268e27e3345ab3a895229fc7c7b3f2436df0f",
+         intel: "733f6298f712c4ac07a6c513dc240c5001696b22def06880cdec47c66f24a502"
 
   url "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev%2Fcli%40#{version}/magnitude-desktop-darwin-#{arch}.dmg"
   name "Magnitude"
