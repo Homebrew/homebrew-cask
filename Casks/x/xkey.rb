@@ -1,6 +1,6 @@
 cask "xkey" do
-  version "1.2.33,20261225"
-  sha256 "0d7c193d7a9f77789489392ddc09ea15b9d56a3b5e616e5c930bc8ad0c9c45e4"
+  version "1.2.34,20261226"
+  sha256 "b1692155289643142793fdb0f7fb95db31e063d30eeb90375b6b2b904ef64802"
 
   url "https://github.com/xmannv/xkey/releases/download/v#{version.csv.first}-#{version.csv.second}/XKey.dmg"
   name "XKey"
