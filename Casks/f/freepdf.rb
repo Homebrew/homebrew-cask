@@ -1,6 +1,6 @@
 cask "freepdf" do
-  version "6.0.3"
-  sha256 "765afdb2057cccaa8c162fbada1bcf15e599e3b17bd03494bf5110a785b62789"
+  version "6.0.4"
+  sha256 "e34021278e0fdfa9f3a90743002b963e4323479b06168b6f320d58d9aebe005e"
 
   url "https://github.com/zstar1003/FreePDF/releases/download/v#{version}/FreePDF_v#{version}_macOS.dmg"
   name "FreePDF"
