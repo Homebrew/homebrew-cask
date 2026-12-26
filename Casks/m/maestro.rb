@@ -4,11 +4,11 @@ cask "maestro" do
   name_prefix = on_system_conditional macos: "Maestro", linux: "maestro"
   url_end = on_system_conditional macos: "-mac.dmg", linux: ".AppImage"
 
-  version "1.0.6"
-  sha256 arm:          "dab686a6798e1307de3bbfbb709a05dfe4ce4c704c0618c2adf7300c25de32c4",
-         intel:        "f9f2044a782f7723376b9c3f81f274f85f2d784bfe5fb3b617bccb7efb283e33",
-         arm64_linux:  "6615bdb1c7835e0e672b0ffd96cfb377f812aeb0a8dc57273314f691606cbd98",
-         x86_64_linux: "6abad28e3da941e8107bc2baf5f7e0b6204916e3af3240879aed1741cff37174"
+  version "1.0.7"
+  sha256 arm:          "bc8d5e90ebcafd5fa79feee5d80d5dd16b6a19dfef5627c3b05865db87b0cfb6",
+         intel:        "e4cf075c7790a80a708010939abda032f73be07de2c35d66e863d51f61c34fe5",
+         arm64_linux:  "427d70a1e295fb01d7276c2684355ec10fda06cc7a268d5d785c9da5b2ff8b1f",
+         x86_64_linux: "bb0c0b76e99caae3f3d1a5c4cd294864c7d3e6a51ac505ff9903682be00e7ccd"
 
   release_version = version.csv.second || version.csv.first
   on_macos do
