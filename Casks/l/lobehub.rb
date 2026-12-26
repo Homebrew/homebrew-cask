@@ -3,10 +3,10 @@ cask "lobehub" do
   os macos: "-mac"
   url_end = on_system_conditional macos: "zip", linux: "AppImage"
 
-  version "2.3.11"
-  sha256 arm:          "55e19aba8057d74503ad2c20bc0ab09bbf9b49ef5805127f3527082955698fbb",
-         intel:        "b07a5dff680349712eb63fcc10ff90cf7941f6f9e37f0d71bff13491ac897e33",
-         x86_64_linux: "b1869b15b1bc6f472b4cc8ab4985635f13ea191af045ad66c9529f77b55ce66a"
+  version "2.3.12"
+  sha256 arm:          "3690dd0f768967e0d98d81d433bc1d3760ea988863452919672f15f40aa798b4",
+         intel:        "ce2ab20896b0278b98545fa65ecdf2af334debd1ed04b20a3300b9e2593da8ed",
+         x86_64_linux: "fa3eb38b232853cdfcf850815f94dbe4ebcfc1538dd8836c90b1a2b6b257112c"
 
   on_macos do
     depends_on macos: :ventura
