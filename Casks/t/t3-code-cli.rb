@@ -9,6 +9,13 @@ cask "t3-code-cli" do
 
   on_macos do
     depends_on arch: :arm64
+
+    binary "t3-#{version}-#{os}-#{arch}/t3"
+    generate_completions_from_executable "t3-#{version}-#{os}-#{arch}/t3", "--completions"
+  end
+  on_linux do
+    binary "t3-#{os}-#{arch}/t3"
+    generate_completions_from_executable "t3-#{os}-#{arch}/t3", "--completions"
   end
 
   url "https://github.com/pingdotgg/t3code/releases/download/v#{version}/t3-#{version}-#{os}-#{arch}.tar.gz"
@@ -20,9 +27,6 @@ cask "t3-code-cli" do
     url :url
     strategy :github_latest
   end
-
-  binary "t3-#{version}-#{os}-#{arch}/t3"
-  generate_completions_from_executable "t3-#{version}-#{os}-#{arch}/t3", "--completions"
 
   zap rmdir: "~/.t3"
 end
