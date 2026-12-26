@@ -1,14 +1,14 @@
 cask "kate" do
   arch arm: "arm64", intel: "x86_64"
 
-  sha256 arm:   "bcd0434a9b54654b17443ebb578fe905447e78bfd89429cd85a0a8a1013a445f",
-         intel: "5b10f7827ad0f933921476884e5c69add9746d21bc2f41496cd74f0524a53a15"
+  sha256 arm:   "169283038dfa342cd75a6cf811b911e2175608d3271fc62e9e9f1d1adb62b39d",
+         intel: "2effc29092a1e78c378d58ab16619935e288558ecb5d63bd8da9dd089c9fd98f"
 
   on_arm do
-    version "26.12,13186"
+    version "26.12,13266"
   end
   on_intel do
-    version "26.12,13228"
+    version "26.12,13266"
   end
 
   url "https://cdn.kde.org/ci-builds/utilities/kate/release-#{version.csv.first}/macos-#{arch}/kate-release_#{version.csv.first}-#{version.csv.second}-macos-clang-#{arch}.dmg"
@@ -36,7 +36,7 @@ cask "kate" do
     end
   end
 
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "kate.app"
   command_wrapper "kate",
