@@ -1,9 +1,9 @@
 cask "passepartout" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.12.11"
-  sha256 arm:   "1a2875581c5b0071ae7325da09cdd114438480241f126b597454b0928ac4a4fe",
-         intel: "91b1b4706f1182f07eeba43443cbe6421d5fc0250aa66708f2bfb7d060b662ad"
+  version "3.12.12"
+  sha256 arm:   "9246e6ead5a619eb21482ad380d959a7eaf8e6231cce110159df54df96cf0a41",
+         intel: "bbf17e2d57a1814172ecc05eb3c22c29b2a3f827b8cec372ed90b41f25b8ebad"
 
   url "https://github.com/partout-io/passepartout/releases/download/v#{version}/Passepartout.#{arch}.dmg"
   name "Passepartout"
