@@ -1,6 +1,6 @@
 cask "only-switch" do
-  version "3.10.0"
-  sha256 "77d4dfc4da90cfeee698956446b2a21ab5faa12cd7327965752a586a384fe1e8"
+  version "3.10.1"
+  sha256 "651b659cbf4edc5903f1eccd5ec9b6aacfd1b4b1fc0b9d63e5b3b315fbe4cf6c"
 
   url "https://github.com/jacklandrin/OnlySwitch/releases/download/release_#{version}/OnlySwitch.dmg"
   name "OnlySwitch"
