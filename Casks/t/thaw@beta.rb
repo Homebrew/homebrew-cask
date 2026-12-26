@@ -5,7 +5,7 @@ cask "thaw@beta" do
   url "https://github.com/thaw-app/Thaw/releases/download/#{version}/Thaw_#{version}.zip"
   name "Thaw"
   desc "Menu bar manager"
-  homepage "https://github.com/thaw-app/Thaw/"
+  homepage "https://www.getthaw.app/"
 
   livecheck do
     url :url
