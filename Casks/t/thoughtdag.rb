@@ -1,9 +1,9 @@
 cask "thoughtdag" do
   arch arm: "-arm64"
 
-  version "0.5.30"
-  sha256 arm:   "849dacb07dca52d14b514d18094d50397a3b87301a5bebedf2ca91d18a9d9310",
-         intel: "c9be742092a1f82ddde7c3a0724d8bfe47765ef4f10d6bccfb60f0e84a324234"
+  version "0.5.31"
+  sha256 arm:   "3d0e7d0b453af5efd465f66e1b7695fb67ac5418e43db957f3152e7d26155091",
+         intel: "46d6cf097b67e3a1b8a667c75da4e091112360a236eeec2431e6d0fcb0c35ab2"
 
   url "https://github.com/chenxiachan/thoughtdag/releases/download/v#{version}/ThoughtDAG-#{version}#{arch}.dmg"
   name "ThoughtDAG"
