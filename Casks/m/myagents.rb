@@ -1,9 +1,9 @@
 cask "myagents" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.6.3"
-  sha256 arm:   "43d3087896de5af5ae20006af3ee5a9dfe67c0f447be28ab0314d736c21d94c3",
-         intel: "42967f27326b426b5122083c8977132e6ba8628f318c7de6d14f30795588437a"
+  version "0.6.4"
+  sha256 arm:   "cfd5d6af73dc5e3091ab86b113430a03eb7e6ad184794649d6ecc6867295b917",
+         intel: "8a2cbf05cd50a1b31a67ee2c9d00540e5cc278626ed5e3e04ad4dfc74ee6e23a"
 
   url "https://github.com/hAcKlyc/MyAgents/releases/download/v#{version}/MyAgents_#{version}_#{arch}.dmg"
   name "MyAgents"
