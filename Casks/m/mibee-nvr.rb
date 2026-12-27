@@ -4,7 +4,7 @@ cask "mibee-nvr" do
 
   url "https://github.com/Mi-Bee-Studio/MiBeeNvr/releases/download/v#{version}/MiBeeNVR-v#{version}-macOS-universal.dmg"
   name "MiBee NVR"
-  desc "self-hosted NVR for ONVIF/GB28181 cameras with a web console"
+  desc "Self-hosted NVR for ONVIF/GB28181 cameras with a web console"
   homepage "https://github.com/Mi-Bee-Studio/MiBeeNvr"
 
   livecheck do
@@ -12,5 +12,14 @@ cask "mibee-nvr" do
     strategy :github_latest
   end
 
+  depends_on macos: :monterey
+
   app "MiBeeNVR.app"
+
+  zap trash: [
+    "~/Library/Application Support/MiBeeNVR",
+    "~/Library/Caches/com.mibee-studio.MiBeeNVR",
+    "~/Library/Preferences/com.mibee-studio.MiBeeNVR.plist",
+    "~/Library/Saved Application State/com.mibee-studio.MiBeeNVR.savedState",
+  ]
 end
