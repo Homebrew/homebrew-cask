@@ -1,6 +1,6 @@
 cask "runtimeviewer" do
-  version "3.0.0"
-  sha256 "54a73efaf1bbc81ae9504c94124c80648f8562c7d43d69b8583b6087bc290dad"
+  version "3.1.0"
+  sha256 "87c6316ffeb21e25f6ba01983945bf4a7991b049eaaae329b63023a6d3c3e317"
 
   url "https://github.com/MxIris-Reverse-Engineering/RuntimeViewer/releases/download/v#{version}/RuntimeViewer-macOS.zip"
   name "RuntimeViewer"
