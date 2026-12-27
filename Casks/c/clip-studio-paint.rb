@@ -8,8 +8,14 @@ cask "clip-studio-paint" do
   homepage "https://www.clipstudio.net/en"
 
   livecheck do
-    url "https://www.clipstudio.net/en/dl/release_note/latest/"
-    regex(/Version\s+v?(\d+(?:\.\d+)+)/i)
+    url "https://www.clipstudio.net/gd?id=csp-latest-install-mac"
+    regex(/CSP[._-]v?(\d+)(\d)(\d)m[._-]app\.pkg/i)
+    strategy :header_match do |headers, regex|
+      match = headers["location"]&.match(regex)
+      next if match.blank?
+
+      match.captures.join(".")
+    end
   end
 
   depends_on macos: :monterey
