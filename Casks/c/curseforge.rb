@@ -1,6 +1,6 @@
 cask "curseforge" do
-  version "1.342.0-45837"
-  sha256 "954661ad5f883403c83563f28c580614257410ca4361843afb812cf782397785"
+  version "1.343.0-46619"
+  sha256 "90b3e0426dcb91b31fcdf00ad61f4d787b095782a27ab3e64f607e33c44911d7"
 
   url "https://curseforge.overwolf.com/electron/mac/CurseForge-#{version}-universal-mac.zip"
   name "CurseForge"
