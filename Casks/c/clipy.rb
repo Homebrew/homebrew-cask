@@ -1,6 +1,6 @@
 cask "clipy" do
-  version "1.4.2"
-  sha256 "1eaa6076c11d31e3427f775c12b7afdbdd14dedf96828390cf365376adc225a2"
+  version "2.0.0"
+  sha256 "b0c9ea51d640ac860049a078b2db0c26fff890afa889da93d20e409d921d22e6"
 
   url "https://github.com/Clipy/Clipy/releases/download/#{version}/Clipy_#{version}.dmg"
   name "Clipy"
@@ -13,7 +13,7 @@ cask "clipy" do
   end
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "Clipy.app"
 
