@@ -7,6 +7,11 @@ cask "amethyst-nostr" do
   desc "Nostr client"
   homepage "https://github.com/vitorpamplona/amethyst"
 
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   conflicts_with cask: "amethyst"
   depends_on arch: :arm64
   depends_on :macos
