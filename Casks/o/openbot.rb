@@ -1,9 +1,9 @@
 cask "openbot" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.96.8"
-  sha256 arm:   "72270e537c64856c3d52db39a870b27781c15215394ca6186e605c7936a25858",
-         intel: "872e6714e51c1f8ef98f15406179f1f1898251dfb7a1e511541f0278314feed8"
+  version "0.96.9"
+  sha256 arm:   "c7a96cb09ddbd4b80795ea212a58b2cc6129a889298b8132b45b9df8f4fd7c19",
+         intel: "f5b2c1363293ec0ecf816c789dfcc2dce7304a1a7ba15466352762be6ee19266"
 
   url "https://github.com/openbot-hub/openbot/releases/download/v#{version}/OpenBot-#{version}-#{arch}.dmg"
   name "OpenBot"
