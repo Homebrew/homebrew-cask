@@ -1,13 +1,11 @@
 cask "exist-db" do
-  version "6.4.1"
-  sha256 "22873e01f000466433e3cf4b91403f78e0285848562585ba4c3eab2c2b63d7d5"
+  version "6.4.2"
+  sha256 "46e3d0b900314afc96971d59d535b94c988812c58c4d5aae767ec60281e431c9"
 
-  url "https://github.com/eXist-db/exist/releases/download/eXist-#{version}/eXist-db-#{version}.dmg"
+  url "https://github.com/eXist-db/exist/releases/download/eXist-#{version}/eXist-db-#{version}-notarized.dmg"
   name "eXist-db"
   desc "Native XML database and application platform"
   homepage "https://exist-db.org/exist/apps/homepage/index.html"
-
-  disable! date: "2026-09-01", because: :fails_gatekeeper_check
 
   depends_on :macos
 
