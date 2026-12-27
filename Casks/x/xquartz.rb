@@ -1,6 +1,6 @@
 cask "xquartz" do
-  version "2.8.7"
-  sha256 "025cde5c3541950b7f12ba9cf04861892d500b3b3072a622302bc20764e2fce6"
+  version "2.8.8"
+  sha256 "685b7d950e16f2c8252525cb5045d496d6d3b14429d040b31bca8bb102fbc8c7"
 
   url "https://github.com/XQuartz/XQuartz/releases/download/XQuartz-#{version}/XQuartz-#{version}.pkg"
   name "XQuartz"
