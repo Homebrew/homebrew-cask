@@ -1,6 +1,6 @@
 cask "font-iosevka-aile" do
-  version "34.9.2"
-  sha256 "f677aece1f84f059f7e48967ae842e449cf02f4611188e43394d1b21e623bbac"
+  version "34.10.0"
+  sha256 "064e6857556ff83843b746b8d46c020120a2f7074a838a943f7a960046f81be3"
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaAile-#{version}.zip"
   name "Iosevka Aile"
