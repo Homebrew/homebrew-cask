@@ -1,6 +1,6 @@
 cask "ohmyshot" do
-  version "0.12.1"
-  sha256 "a08a9a7a0423df0a04585d110f08fe19c0bf22c031239f67604ea930031cc4b8"
+  version "0.12.2"
+  sha256 "549923675bb029dd92852477fb78046074b776f9719cf8b27005f74317b8d1a5"
 
   url "https://github.com/MMFoundation/OhMyShot/releases/download/v#{version}/OhMyShot-#{version}.dmg"
   name "OhMyShot"
