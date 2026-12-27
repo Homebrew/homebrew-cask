@@ -40,7 +40,7 @@ cask "maintenance" do
     url "https://www.titanium-software.fr/download/26/Maintenance.dmg"
   end
   on_golden_gate :or_newer do
-    version "3.6.3"
+    version "3.6.4"
 
     url "https://www.titanium-software.fr/download/27/Maintenance.dmg"
 
