@@ -1,6 +1,6 @@
 cask "claudebar" do
-  version "0.5.42"
-  sha256 "0618fbb3b6a006921968203eb2001c09de86f1ffa64cf8b9f1140394b008bc10"
+  version "0.5.43"
+  sha256 "bbc5b267ce66d690eccfa353800f3ba52cc8467952046cf4c47ef14dba89c485"
 
   url "https://github.com/tddworks/ClaudeBar/releases/download/v#{version}/ClaudeBar-#{version}.dmg"
   name "ClaudeBar"
