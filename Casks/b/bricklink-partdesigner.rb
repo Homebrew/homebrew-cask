@@ -1,8 +1,8 @@
 cask "bricklink-partdesigner" do
-  version "2.26.11_1"
-  sha256 "1d7a52a9443b22c6f7dcf59840a0559079f05d9160020d5ed690aa686927e0d4"
+  version "2.26.11_2"
+  sha256 :no_check
 
-  url "https://studio.download.bricklink.info/PartDesigner/Archive/#{version}/PartDesigner.pkg"
+  url "https://studio.download.bricklink.info/PartDesigner/PartDesigner.pkg"
   name "PartDesigner"
   desc "Design your own LEGO parts"
   homepage "https://www.bricklink.com/v3/studio/partdesigner.page"
