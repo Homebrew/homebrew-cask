@@ -18,6 +18,7 @@ cask "mi@beta" do
   app "mi.app"
 
   zap trash: [
+    "~/Library/Application Support/mi3",
     "~/Library/Caches/net.mimikaki.mi",
     "~/Library/HTTPStorages/net.mimikaki.mi",
     "~/Library/Preferences/net.mimikaki.mi.plist",
