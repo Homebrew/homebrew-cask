@@ -1,6 +1,6 @@
 cask "mrbizarro-phosphene" do
-  version "5.1.0"
-  sha256 "3df7c75d096b10523d6ac1499fc8231d6193080413a8a9b3a4f7b9bbeef7510e"
+  version "5.2.21"
+  sha256 "ba14131f6af6302105c4cb46c3133433518d210a7fbc44ddb4e3522e12132a15"
 
   url "https://phosphene.video/app/Phosphene-#{version}.dmg"
   name "Phosphene"
