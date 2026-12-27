@@ -15,6 +15,7 @@ cask "affine" do
 
     zap trash: [
       "~/Library/Application Support/AFFiNE",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/pro.affine.app.sfl*",
       "~/Library/Logs/AFFiNE",
       "~/Library/Preferences/pro.affine.app.plist",
       "~/Library/Saved Application State/pro.affine.app.savedState",

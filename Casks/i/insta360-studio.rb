@@ -53,9 +53,11 @@ cask "insta360-studio" do
             ]
 
   zap trash: [
+    "~/Library/Application Scripts/com.insta360.studio.QuickLookHost*",
     "~/Library/Application Support/Insta360/Insta360 Studio",
     "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.insta360.studio",
     "~/Library/Caches/Insta360/Insta360 Studio",
+    "~/Library/Containers/com.insta360.studio.QuickLookHost*",
     "~/Library/Saved Application State/com.insta360.studio.savedState",
   ]
 end

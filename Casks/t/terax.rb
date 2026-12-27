@@ -14,6 +14,7 @@ cask "terax" do
 
     zap trash: [
       "~/Library/Application Support/app.crynta.terax",
+      "~/Library/Application Support/Terax",
       "~/Library/Caches/app.crynta.terax",
       "~/Library/Caches/terax",
       "~/Library/Logs/app.crynta.terax",

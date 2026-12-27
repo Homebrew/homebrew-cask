@@ -18,11 +18,13 @@ cask "paperweight" do
   app "Paperweight.app"
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/email.paperweight.sfl*",
     "~/Library/Application Support/paperweight/Cache",
     "~/Library/Application Support/paperweight/GPUCache",
     "~/Library/Caches/email.paperweight",
     "~/Library/Caches/email.paperweight.ShipIt",
     "~/Library/Caches/paperweight-updater",
+    "~/Library/Logs/paperweight",
     "~/Library/Preferences/email.paperweight.plist",
   ]
 end

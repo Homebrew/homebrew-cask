@@ -19,6 +19,7 @@ cask "jbrowse" do
   zap trash: [
     "~/Library/Application Support/@jbrowse",
     "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/org.jbrowse*.app.sfl*",
+    "~/Library/Application Support/JBrowse 2",
     "~/Library/Preferences/org.jbrowse*.app.plist",
   ]
 end

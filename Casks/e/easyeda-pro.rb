@@ -25,6 +25,7 @@ cask "easyeda-pro" do
 
   zap trash: [
     "~/.config/EasyEDA-Pro",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.easyeda.pro.sfl*",
     "~/Library/Preferences/com.easyeda.pro.plist",
   ]
 end
