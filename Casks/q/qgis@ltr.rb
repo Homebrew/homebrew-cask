@@ -1,6 +1,6 @@
 cask "qgis@ltr" do
-  version "3.44.16"
-  sha256 "ad60c6715e7ca9eb38b1dd13e957bfc649339f69d79e09be5bb44e7c35106048"
+  version "3.44.17"
+  sha256 "e9d9225082a55298900be916886a20659f8622706ab7e106a18c4957540906b5"
 
   archive_version = version.dots_to_underscores.csv.join("_")
   url "https://download.qgis.org/downloads/macos/ltr/qgis_ltr_final-#{archive_version}.dmg"
