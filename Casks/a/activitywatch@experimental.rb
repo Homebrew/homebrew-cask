@@ -1,9 +1,9 @@
 cask "activitywatch@experimental" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.14.5"
-  sha256 arm:   "71906bc12b9261a5fa4c8c3c20576590351c27b9eb0b4acbb087f643b16e2a73",
-         intel: "d08c23a3ab4f3a6b97c1099be597cbf57049b13f70e2df22528cc773aca685cd"
+  version "0.14.6"
+  sha256 arm:   "179472c12655aa52303ff6afd6659d9b55815c862df777c61ce5f7cbd3c4cf44",
+         intel: "0b293ea946262d1ef17555710f63eb2dd63c03031179e1a809d52885b7ca3df2"
 
   url "https://github.com/ActivityWatch/activitywatch/releases/download/v#{version}/activitywatch-tauri-v#{version}-macos-#{arch}.dmg"
   name "ActivityWatch"
