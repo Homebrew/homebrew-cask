@@ -2,11 +2,11 @@ cask "wizcli" do
   arch arm: "arm64", intel: "amd64"
   os macos: "darwin", linux: "linux"
 
-  version "1.90.0"
-  sha256 arm:          "44627e8e092d65b3b67f23e2ec46a4bf1ef5bcafecfb245e36646441edb17db4",
-         intel:        "3693409764a5e0894d75bcf14b05ecbc80b7d1fa6525e09881d36428822d5729",
-         arm64_linux:  "384af62f7d0f03e9a216db9ddbf80404b736ac328a1f9f7e45842fe4c9acd2d4",
-         x86_64_linux: "d106519a0c2400a3dcb2dbbbbcf553d4325cb704e10db545f33bed71d097b384"
+  version "1.91.0"
+  sha256 arm:          "bc19c23818b287310af3815829fbcf4471414551a6bbe4c2fbfa7eaf6f9e2b8e",
+         intel:        "3aaf80db1d69b11e4d641525b979465ef32b11294e62759904f634db79a6ac8c",
+         arm64_linux:  "8668338a75cf39c247e9d0bd6c6abf613d98816a40ac0d7c1bf7c7f4124f3b4a",
+         x86_64_linux: "9abdc2b10e64a33853d08d7937308789c767810a93750fde5a6cc4fd8151ee0e"
 
   url "https://downloads.wiz.io/v#{version.major}/wizcli/#{version}/wizcli-#{os}-#{arch}"
   name "Wiz CLI"
