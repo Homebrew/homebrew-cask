@@ -22,6 +22,7 @@ cask "rscode" do
       "/Library/Logs/DiagnosticReports/rscode_*.cpu_resource.diag",
       "~/.rscode",
       "~/.vscode-gpui-shared",
+      "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.rokartur.rscode.sfl*",
       "~/Library/Application Support/CrashReporter/rscode_*.plist",
       "~/Library/Caches/com.rokartur.rscode",
       "~/Library/Caches/com.rokartur.rscode.ShipIt",
