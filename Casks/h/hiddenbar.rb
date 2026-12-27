@@ -1,6 +1,6 @@
 cask "hiddenbar" do
-  version "1.14.0"
-  sha256 "aeb760554d3aa85b119b9df36924dc910fa1b8498e34a97bd69a7d20cae31572"
+  version "1.15.0"
+  sha256 "a857a08ec8d4465ea6a38b7cb890b01ad33d3617875253900fd894a1dc7ee1d8"
 
   url "https://github.com/consolelabs/hidden/releases/download/v#{version}/Hidden-Bar-v#{version}-macos.zip"
   name "Hidden Bar"
