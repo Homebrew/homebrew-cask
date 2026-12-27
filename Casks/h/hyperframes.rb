@@ -1,9 +1,9 @@
 cask "hyperframes" do
   arch arm: "arm64", intel: "x64"
 
-  version "2023,ee9535584"
-  sha256 arm:   "24a69fb2db1f0c22c0caba43d5010ba38c416353cddbc1bea6fdc5a72b9d1db5",
-         intel: "76189243ff24a35a2959fc0df45487de7f59655620de381014d5632af21d2c4c"
+  version "2025,f04f2ff71"
+  sha256 arm:   "14b49349ca45f47693dbc36ca5123090afc1896cecfdeedb8ce8293efdcc4538",
+         intel: "3c90f7c56d6ae0f02ad2ac37c9a7b9948b315f560a8fcff946bc3353aecaae7f"
 
   url "https://static.heygen.ai/hyperframes-oss/desktop/HyperFrames-b#{version.csv.first}-#{version.csv.second}-#{arch}.zip"
   name "HyperFrames"
