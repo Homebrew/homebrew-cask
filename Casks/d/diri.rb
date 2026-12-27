@@ -26,12 +26,13 @@ cask "diri" do
   # daemon's state (sessions, saved agent logins, notes the user wrote) and is
   # shared with the legacy Dirijor.app, so it is left out entirely for now.
   zap trash: [
+    "~/Library/Application Support/CrashReporter/diri-odin_*.plist",
     "~/Library/Application Support/diri",
-    "~/Library/Application Support/Dirijor",
     "~/Library/Caches/com.dirijor.diri",
     "~/Library/Caches/diri",
     "~/Library/HTTPStorages/com.dirijor.diri",
     "~/Library/HTTPStorages/com.dirijor.diri.binarycookies",
+    "~/Library/Logs/DiagnosticReports/diri-odin-*.ips",
     "~/Library/Preferences/com.dirijor.diri.plist",
     "~/Library/Saved Application State/com.dirijor.diri.savedState",
     "~/Library/WebKit/com.dirijor.diri",
