@@ -1,6 +1,6 @@
 cask "casement-home" do
-  version "1.0.13,2280"
-  sha256 "c123fbf26601c05b748c5aef48eec040bb8777c68690796a3cd97cc5dc2ec954"
+  version "1.0.14,2284"
+  sha256 "a27ee2c3fdfd10b50348919090b0058502249f8683de8742f08f7220f3808b84"
 
   url "https://download.casement.win/CasementHome-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Casement Home"
