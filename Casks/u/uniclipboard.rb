@@ -1,9 +1,9 @@
 cask "uniclipboard" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.8.0,5"
-  sha256 arm:   "ee57974d6ede69ec32529fe0801aaa0a10c4c02594e678e930fda3d0c31aebc1",
-         intel: "4eaade60e89410af61118b27c829c55ad0bcd895610192509d18ad9a2dd0e5af"
+  version "2.8.1,1"
+  sha256 arm:   "e2a7c8e38077f97a22e8007e310932ef209db53ebec5f441c8d3ee77dced9c04",
+         intel: "7a0c9bde4398af162814af1c57d60d9a83292b6545bafd489280eb3b220664fe"
 
   url "https://github.com/UniClipboard/UniClipboard/releases/download/desktop%2Fv#{version.csv.first}-build.#{version.csv.second}/uniclipboard-#{version.csv.first}-build.#{version.csv.second}-darwin-#{arch}.dmg"
   name "UniClipboard"
