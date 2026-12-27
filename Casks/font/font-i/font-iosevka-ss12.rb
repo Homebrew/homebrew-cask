@@ -1,6 +1,6 @@
 cask "font-iosevka-ss12" do
-  version "34.9.2"
-  sha256 "8d1e2797ad6965100a5f3334b57a439c2a93bacc1029e7ea75bc97a03107db5f"
+  version "34.10.0"
+  sha256 "8061954a2e0ba91803c7bc8c0311e8b8c70996cc836931ab64639324b844ef08"
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS12-#{version}.zip"
   name "Iosevka SS12"
