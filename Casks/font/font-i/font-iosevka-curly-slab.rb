@@ -1,6 +1,6 @@
 cask "font-iosevka-curly-slab" do
-  version "34.9.2"
-  sha256 "d1bcaf3a5bf1b567af92f2da50521ee64777164a2b162381b852621800c9203a"
+  version "34.10.0"
+  sha256 "0e70ee4dc2d860a2834dca926ce09fd31157c4aaef2261d3382b5f27fa9b3ad1"
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaCurlySlab-#{version}.zip"
   name "Iosevka Curly Slab"
