@@ -1,6 +1,6 @@
 cask "pallotron-yubiswitch" do
-  version "0.19"
-  sha256 "974d7481b388fe79b03f1eea2c39f45a2f74051b774a489a00e2fe00c9df1b31"
+  version "0.20"
+  sha256 "f1858f4b69e7b71b00bf8b7a9a69c8f01b0bd48243b793d82b4e3f77495cd4ae"
 
   url "https://github.com/pallotron/yubiswitch/releases/download/v#{version}/yubiswitch_#{version}.dmg"
   name "Yubiswitch"
