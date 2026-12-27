@@ -1,6 +1,6 @@
 cask "rowel" do
-  version "1.2.3"
-  sha256 "73aa7c7d0146d20a67e5f8dee0fb671e491b4bb9bc862424e432fe26efb316ce"
+  version "1.3.0"
+  sha256 "bd4c2a8c764c567ae68bb51d66a89a4ecd0f69b24243304b7ade37471e895900"
 
   url "https://github.com/fwdai/rowel/releases/download/v#{version}/Rowel_#{version}_universal.dmg"
   name "Rowel"
