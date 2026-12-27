@@ -1,6 +1,6 @@
 cask "font-iosevka-ss05" do
-  version "34.9.2"
-  sha256 "f25a864ad3bb4669b0a71d7749b3980870f87c3187c161664f3fe96ca02f3afe"
+  version "34.10.0"
+  sha256 "d027a6534a12c31bbda735a8ab1b62ec71756452abf46b1ff359c8a7009d08d3"
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaSS05-#{version}.zip"
   name "Iosevka SS05"
