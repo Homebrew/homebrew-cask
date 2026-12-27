@@ -1,9 +1,9 @@
 cask "feedflow" do
   url_end = on_system_conditional macos: ".dmg", linux: "-x86_64.AppImage"
 
-  version "1.22.0,all"
-  sha256 arm:          "251f80682ab3ec8632ccef5d0a896948bf2244f653231fc9c8b4392796f635c3",
-         x86_64_linux: "b4ca3ff6f6b45660ef7564e98aa9623c6870135387d2b1112514d230aa2f54d0"
+  version "1.23.0,all"
+  sha256 arm:          "ac735a8cd871ddb4721d642f5e898daad55ab92d2028661b57e07ef4a7d35260",
+         x86_64_linux: "f69dc4f43f87d5ecdda2e886f00c18f00692bd63813a61086c62a5375ec9a7e2"
 
   on_macos do
     depends_on arch: :arm64
