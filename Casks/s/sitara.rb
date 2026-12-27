@@ -2,8 +2,7 @@ cask "sitara" do
   version "8.1.0"
   sha256 "6b49bac57c7ac0b92c95b3832a423f6ee4f20473091b88b4c71a167adbd9aa34"
 
-  url "https://github.com/muhib-karim/sitara/releases/download/v#{version}/Sitara-#{version}.dmg",
-      verified: "github.com/muhib-karim/sitara/"
+  url "https://github.com/muhib-karim/sitara/releases/download/v#{version}/Sitara-#{version}.dmg"
   name "Sitara"
   desc "Open-source music studio with bundled audio, AutoEQ and karaoke"
   homepage "https://muhib-karim.github.io/sitara/"
