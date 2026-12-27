@@ -1,9 +1,9 @@
 cask "diffcode" do
   arch intel: "-Intel"
 
-  version "0.68.0"
-  sha256 arm:   "2e5999d1534624729a302875d136f8ad44ca1b6fbbf2d9249df611c7e998218d",
-         intel: "3c156aed901d0fbc3b7139b622834abbf73d3acd6a7e0db1d81481e31053e176"
+  version "0.68.1"
+  sha256 arm:   "03b346e41ece5462c9794195be00c318052e7387acc41b861ef1f67dd45d8827",
+         intel: "87144c54d22d1a97f33f9e638396f209a54dfe76e6be82835ad0436c07f88919"
 
   url "https://github.com/ihou/DiffCode/releases/download/v#{version}/DiffCode#{arch}.zip"
   name "DiffCode"
