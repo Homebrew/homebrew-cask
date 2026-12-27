@@ -10,9 +10,23 @@ cask "eez-studio" do
   desc "Visual tool for GUI development and T&M automation"
   homepage "https://www.envox.eu/studio/studio-introduction/"
 
+  # Upstream uploads the macOS files separately, so they may not be available
+  # when a GitHub release is created.
   livecheck do
     url :url
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    regex(/^EEZ[._-]Studio[._-]v?(\d+(?:\.\d+)+)[._-]#{arch}\.zip$/i)
+    strategy :github_releases do |json, regex|
+      json.map do |release|
+        next if release["draft"] || release["prerelease"]
+
+        release["assets"]&.map do |asset|
+          match = asset["name"]&.match(regex)
+          next if match.blank?
+
+          match[1]
+        end
+      end.flatten
+    end
   end
 
   depends_on macos: :monterey
