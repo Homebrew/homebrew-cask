@@ -1,9 +1,9 @@
 cask "tavotto" do
   arch arm: "macOS", intel: "macOS-Intel"
 
-  version "1.0.3"
-  sha256 arm:   "4df87dec7a45583e4ed422b3ef109f9a1296c1db0b0547c93f30e6682240852b",
-         intel: "c77a90fe20105e3055944bc2296214a95af05e57b595770332a83cd82a0a326d"
+  version "1.1.0"
+  sha256 arm:   "d8973b19678b569ac9b11ec13ded4d36e5b176b78f618c2aed38122ed7dd5640",
+         intel: "cfba31e79085cfd499a895f4a67c10991d2789f92e8d91e9a94f9767add931f6"
 
   on_arm do
     depends_on macos: :sonoma
