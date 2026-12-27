@@ -7,14 +7,19 @@ cask "mcbopomofo" do
   desc "Input method for Bopomofo (Phonetic Symbols of Mandarin Chinese)"
   homepage "https://mcbopomofo.openvanilla.org/"
 
+  # The plist on `master` changes before a release is published and can hold a
+  # `-dev` version afterwards, so we read the build number at the release tag.
   livecheck do
-    url "https://raw.githubusercontent.com/openvanilla/McBopomofo/master/Source/McBopomofo-Info.plist"
-    strategy :xml do |xml|
-      short_version = xml.elements["//key[text()='CFBundleShortVersionString']"]&.next_element&.text
-      version = xml.elements["//key[text()='CFBundleVersion']"]&.next_element&.text
-      next if short_version.blank? || version.blank?
+    url :url
+    strategy :github_latest do |json|
+      tag = json["tag_name"]
+      next if tag.blank?
 
-      "#{short_version.strip},#{version.strip}"
+      plist = Homebrew::Livecheck::Strategy.page_content("https://raw.githubusercontent.com/openvanilla/McBopomofo/#{tag}/Source/McBopomofo-Info.plist")
+      build = plist[:content]&.[](%r{<key>CFBundleVersion</key>\s*<string>(\d+)</string>}i, 1)
+      next if build.blank?
+
+      "#{tag},#{build}"
     end
   end
 
