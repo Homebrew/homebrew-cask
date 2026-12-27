@@ -1,6 +1,6 @@
 cask "font-iosevka-etoile" do
-  version "34.9.2"
-  sha256 "647654c655d74907e72e4caa54b2debf706d7abdf985afda5405b7892d70a1c4"
+  version "34.10.0"
+  sha256 "e38d5021e3005e31efccb6e3b4f1e5f5ba28b27ecee684da1e5cd16b7dc8953b"
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-IosevkaEtoile-#{version}.zip"
   name "Iosevka Etoile"
