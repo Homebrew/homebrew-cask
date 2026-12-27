@@ -1,6 +1,6 @@
 cask "tinyhand" do
-  version "1.1.0"
-  sha256 "7ada4aa2ff1b2075c0bb9516374dd22dcf0f54fa86aa977cfa8e6769adbc4702"
+  version "1.2.0"
+  sha256 "f13f72cc5906b5acb61568c4d680fffd639a9c09897c9faa76bdcabe967a8434"
 
   url "https://github.com/nilbuild/tinyhand/releases/download/v#{version}/TinyHand-#{version}.dmg"
   name "TinyHand"
