@@ -1,9 +1,9 @@
 cask "attachecase" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.5.5"
-  sha256 arm:   "4f0fc78c465075c3c55ce21e44d333a6e1f5562505764da4676ad01ce1eae383",
-         intel: "1ced89f487bba8230763cf59591548bfb40bfb9886a108350e966bf6988de5ac"
+  version "5.5.6"
+  sha256 arm:   "ddbe5de6d41f51805e55be0940ce5318db73e9ca9980984e5ce2aaee942fbb02",
+         intel: "c92b66ebca62a25a95421efeca87be7c35b76e99463076adb048affdc489dcec"
 
   url "https://hibara.jp/d/attachecase/mac/#{version.no_dots}/AtcMac#{version.no_dots}-#{arch}.dmg"
   name "AttacheCase"
