@@ -25,7 +25,9 @@ cask "atv-remote" do
 
   zap trash: [
     "~/Library/Application Support/ATV Remote",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.atvmacremote.sfl*",
     "~/Library/Preferences/com.electron.atvDesktopRemote.plist",
+    "~/Library/Preferences/com.electron.atvMacRemote.plist",
     "~/Library/Saved Application State/com.electron.atvDesktopRemote.savedState",
   ]
 end
