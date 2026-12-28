@@ -27,6 +27,7 @@ cask "startupfolder" do
             ]
 
   zap trash: [
+        "~/Library/Caches/com.lowtechguys.StartupFolder",
         "~/Library/Caches/startup-folder-favicons",
         "~/Library/HTTPStorages/com.lowtechguys.StartupFolder",
         "~/Library/Preferences/com.lowtechguys.StartupFolder.plist",
