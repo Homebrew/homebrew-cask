@@ -1,5 +1,5 @@
 cask "macx-dvd-ripper-pro" do
-  version "6.9.0"
+  version "6.9.1"
   sha256 :no_check
 
   url "https://www.macxdvd.com/download/macx-dvd-ripper-pro.dmg"
@@ -27,7 +27,10 @@ cask "macx-dvd-ripper-pro" do
 
   app "MacX DVD Ripper Pro.app"
 
+  uninstall quit: "com.macxdvd.macxvideoconverterpro"
+
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.macxdvd.macxvideoconverterpro.sfl*",
     "~/Library/Application Support/Digiarty/MacX DVD Ripper Pro",
     "~/Library/Caches/com.macxdvd.macxvideoconverterpro",
     "~/Library/HTTPStorages/com.macxdvd.macxvideoconverterpro",
