@@ -1,9 +1,9 @@
 cask "bb" do
   os macos: "arm64.dmg", linux: "x86_64.AppImage"
 
-  version "0.52.0"
-  sha256 arm:          "f6e10bc5dd0ef9fbf8c2282435ecadf83e8e6c0c41ae86e8e1f9bd53554b5a5c",
-         x86_64_linux: "0af5d80067a4ff667a585893dde7cf04a02b620edd732e186ec497d79a06cc87"
+  version "0.52.1"
+  sha256 arm:          "bb212979429515646d05a5aade7a7868abd933d2e10c9bf51266b6a9d629ed8b",
+         x86_64_linux: "d2acab1d2ab13febb633d592b68c87c63ae7e08a164d1e2df8cac67ba854db80"
 
   on_macos do
     depends_on arch: :arm64
