@@ -1,9 +1,9 @@
 cask "rayon" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.18.0"
-  sha256 arm:   "51118eec8d5d7994f9a466e177c5d8b5bc4e6c00a59fbd128e0b279de8f58e11",
-         intel: "ba428f2d18617690fea30d1c4ba9e807a4fbb12ac15f9c5ced94ccd554cb478d"
+  version "2.19.0"
+  sha256 arm:   "fb4ca3791a420fa881ec5444d3295f30bd899f14fc2b0c26e20b815118ea646a",
+         intel: "0395d99f55a897cc5a472cd9b92be3887e43245be7b2afae16668d25c9dd6d3c"
 
   url "https://rayon-electron.s3.eu-west-3.amazonaws.com/rayon-electron/rayon-electron/rayon-electron-#{version}-#{arch}.dmg"
   name "Rayon"
