@@ -1,9 +1,9 @@
 cask "gitbutler" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.23.7,3413"
-  sha256 arm:   "3cf740ab7b15ed95bf049bc8abdc38d08cb02636ccbf6ba7e31527926d20e859",
-         intel: "c49518c0f10b19f4d9f89b7f2c2155dc0b2a33bb979a824439ac97c8a3a8fb84"
+  version "0.23.8,3431"
+  sha256 arm:   "de2acd696dbd9eabe0a028d9aae9ce0bbe855a8320bb1cf4d16b34665d5daca4",
+         intel: "d504dbf18fac8e7875d3c9b6852c54558de18a82972d649d4ec7099bcf436076"
 
   url "https://releases.gitbutler.com/releases/release/#{version.csv.first}-#{version.csv.second}/macos/#{arch}/GitButler.app.tar.gz"
   name "GitButler"
