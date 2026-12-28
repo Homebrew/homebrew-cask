@@ -1,9 +1,9 @@
 cask "tamery" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.2"
-  sha256 arm:   "005904a79bf01d8af3c44b3aca39b4bb5978c495a8fda65c6f30471eb3914524",
-         intel: "fe8bfe6173ecc5a46c54722d9cd21bdfba60684e3230293bfc606142e4211eb8"
+  version "1.0.3"
+  sha256 arm:   "53d7b5b40835f2acc9a1875554076223e8349a8c732802d207f0846852cd74aa",
+         intel: "2cecf66d962d9e157ecb3def5bb3526e83ebaabf526b2396105888cdde82521f"
 
   url "https://download.tamery.app/versions/#{version}/mac/dmg/#{arch}"
   name "Tamery"
