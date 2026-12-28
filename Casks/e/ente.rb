@@ -1,6 +1,6 @@
 cask "ente" do
-  version "2.0.0"
-  sha256 "8a7c1953abcabd0089501ec0d844cc2fd8cfdf5fca5f4fcaa3b84fae72c127a7"
+  version "2.0.1"
+  sha256 "ff4ab355b8af84ce2fe386769a280607a079c0e6e50ea3f7492c8a7370e87c2c"
 
   url "https://github.com/ente-io/photos-desktop/releases/download/v#{version}/ente-#{version}-universal.dmg"
   name "Ente"
