@@ -1,6 +1,6 @@
 cask "shiyin" do
-  version "6.4.2"
-  sha256 "04354c4a186671bcf7665dfa00f90288afde45e5505f2a22e44f31aba7c13af5"
+  version "6.5.0"
+  sha256 "c386351aa140fdd7a82efdfa2f77e9c8fd0a8679e78819c286e7795ee7691349"
 
   url "https://github.com/juinwei7/Shiyin/releases/download/v#{version}/Shiyin-#{version}.dmg"
   name "Shiyin"
