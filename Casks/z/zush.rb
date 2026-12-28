@@ -1,6 +1,6 @@
 cask "zush" do
-  version "3.37.0"
-  sha256 "2cd6b92ddc3e963274a2d0c135ebdaee7331d4b25b68ad6b98d6bd449f882aad"
+  version "3.37.1"
+  sha256 "2eb59d1e901a825370bebf6810c109dd4fff05e577af869cdc49238ffcfa6557"
 
   url "https://zushapp.com/releases/Zush-#{version}.dmg"
   name "Zush"
