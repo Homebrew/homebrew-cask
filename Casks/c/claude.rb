@@ -8,15 +8,13 @@ cask "claude" do
   homepage "https://claude.com/download"
 
   livecheck do
-    url "https://downloads.claude.ai/releases/darwin/universal/RELEASES.json"
+    url "https://api.anthropic.com/api/desktop/darwin/universal/zip/latest"
     regex(%r{/(\d+(?:\.\d+)+)/Claude[._-](\h+)\.zip}i)
     strategy :json do |json, regex|
-      json["releases"]&.map do |release|
-        match = release.dig("updateTo", "url")&.match(regex)
-        next if match.blank?
+      match = json["url"]&.match(regex)
+      next if match.blank?
 
-        "#{match[1]},#{match[2]}"
-      end
+      "#{match[1]},#{match[2]}"
     end
   end
 
