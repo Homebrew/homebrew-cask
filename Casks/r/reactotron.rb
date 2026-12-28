@@ -2,10 +2,10 @@ cask "reactotron" do
   arch arm: "-arm64"
   os macos: "#{arch}-mac.zip", linux: ".AppImage"
 
-  version "3.11.0"
-  sha256 arm:          "9d0cd7ddf65de5587160dd7a9e4b862265b7275df548423d20e12dcce1cef1ae",
-         intel:        "53d8b29b3ee39f0b6ba0dcf06df6e43a6b529f8e9a0acd76402dd55d7059f4a5",
-         x86_64_linux: "e579b3e53963fd81061c72e60ee8f92e63ac000d14a33057d4292c3e2ef58956"
+  version "3.11.1"
+  sha256 arm:          "e514989e9e4efd4baa753e15bd368bfd928e3f1cf3af3f29df5e2176116796bb",
+         intel:        "d65806eb531dd68967db9eeef61bea72677b8038d08b138fd2bb53bdfc46fa96",
+         x86_64_linux: "7e6c1ef2d6103f9114adef2d4a4168f4d836fdea2d8b7c6f4a2ed51823d0a5ab"
 
   on_macos do
     auto_updates true
