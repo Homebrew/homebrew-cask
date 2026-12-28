@@ -1,9 +1,9 @@
 cask "crossdesk" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.7.14,20261228"
-  sha256 arm:   "bae6f216ccbf2733c1636b354812f10f763e4d2e04a6ed3e1bfe953b8f97f2fe",
-         intel: "6ee6173aa63285140ae834463cbd51be92517709a3fa6e5245bfa34786bc5d5b"
+  version "1.7.14,20261228,1"
+  sha256 arm:   "eb0997c4618ad482b342955597324176a1b0530dca5130dee4dcdbfbd04f2bae",
+         intel: "263a39e34c32a9ccbfa33111cff94f5449e115f5e24e881f099ce2bdd0751458"
 
   build_suffix = "-#{version.csv.third}" if version.csv.third
 
