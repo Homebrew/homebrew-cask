@@ -12,8 +12,8 @@ cask "qbittorrent" do
     end
   end
   on_ventura :or_newer do
-    version "5.2.3"
-    sha256 "9e37f6c7ff848c7bdd3c10167614c0cb78c00e2ddcc323f1ad3ac6c008a0481f"
+    version "5.3.2"
+    sha256 "67d6b55c8da4ded29212f490c17f172c311d4d263974bcaea23ddacf06a8ced6"
 
     livecheck do
       url "https://sourceforge.net/projects/qbittorrent/rss?path=/qbittorrent-#{os}"
@@ -36,8 +36,8 @@ cask "qbittorrent" do
     ]
   end
   on_linux do
-    version "5.2.3"
-    sha256 "c1467a713929323aaf253e021449992ac299a6c830a933643b023007d8641ed0"
+    version "5.3.2"
+    sha256 "95ac2ee5c1b90a562fc240dcff1b65833ecb17e17451e4d30d192ff23f200bfd"
 
     livecheck do
       url "https://sourceforge.net/projects/qbittorrent/rss?path=/qbittorrent-#{os}"
