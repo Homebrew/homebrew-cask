@@ -1,9 +1,9 @@
 cask "libation" do
   arch arm: "arm64", intel: "x64"
 
-  version "14.3.7"
-  sha256 arm:   "bb58fbf20f20b7d93a66530dc13087efd5c193c613e90059153b544c18c2824b",
-         intel: "41a49f9d1f5462272556f11f8c0089ad6b248e84cf13fdfb7944bd76e8b2644a"
+  version "14.6.0"
+  sha256 arm:   "ed244c9f5cc7e28037bdd52392f540a93cd814e9f0037b0aee712973b34262dc",
+         intel: "cf0fcec4a171bfd570d5c2c95a70201936b2392392c004f7cefa260454d3783b"
 
   url "https://github.com/LibationOrg/Libation/releases/download/v#{version}/Libation.#{version}-macOS-chardonnay-#{arch}.dmg"
   name "Libation"
