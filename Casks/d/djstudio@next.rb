@@ -2,9 +2,9 @@ cask "djstudio@next" do
   arch arm: "-arm64"
   livecheck_arch = on_arch_conditional arm: "-apple"
 
-  version "5.5.0-beta.4"
-  sha256 arm:   "2845e78f70851501e6b77fe16c3b1cf82e3c696ed8e24d2a5abb1194bc4ac8ef",
-         intel: "eecf9ccf4bf22a1dd7e4d3222dd5279443e3fa34274a1247a3f80cd6b6f5259e"
+  version "5.5.0-beta.5"
+  sha256 arm:   "c927fc692604f99c71bc423de808e9c9190f2d18891c220140c23c652bae3566",
+         intel: "65123f10b95dac70a5044c9df02ec4fc3680ee187a41bc525fa7b73ae16a0104"
 
   url "https://download.next.dj.studio/DJ.Studio%20Next-#{version}#{arch}.dmg"
   name "DJ.Studio Next"
