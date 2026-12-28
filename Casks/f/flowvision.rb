@@ -1,6 +1,6 @@
 cask "flowvision" do
-  version "1.7.6"
-  sha256 "be9d3f34592ee279ccb59d8b25c637ed1665c7c59699a197c3bc93bb8cd981b9"
+  version "1.8.0"
+  sha256 "84c9885134eafa3341906114e062e06f186bd3549b7e5cdbe37f5b04f4a46adc"
 
   url "https://github.com/netdcy/FlowVision/releases/download/#{version}/FlowVision.#{version}.zip"
   name "FlowVision"
