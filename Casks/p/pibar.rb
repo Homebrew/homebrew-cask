@@ -1,6 +1,6 @@
 cask "pibar" do
-  version "1.2.1"
-  sha256 "a36a898bc4f933c700e9d42d4a589b4253b504d460bbbd63929b492f44f5c6f3"
+  version "1.2.3"
+  sha256 "1a07f43fa9409c47dd252563c70d4e810e4332ca1981d5b6172cdfa14759047c"
 
   url "https://amiantos.s3.amazonaws.com/PiBar-#{version}.zip"
   name "PiBar"
