@@ -1,6 +1,6 @@
 cask "hermes-desktop" do
-  version "1.1.1,rc.1"
-  sha256 "f7d24fa1ffa71a8d18d9b7b3af33b95db0017e7ae4ce72b943b6723dc5fffb28"
+  version "1.1.2,rc.1"
+  sha256 "41c290d1c26e5f0179f5e67f9620f31949f1a16cdba4074c8ae0e2adcd1b375a"
 
   url "https://hermes-assets.nousresearch.com/releases/tag/#{version.csv.second}-v#{version.csv.first}/HermesBundled-#{version.csv.first}-mac-arm64.dmg"
   name "Hermes Agent Desktop"
