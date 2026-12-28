@@ -1,33 +1,42 @@
 cask "longbridge-pro" do
-  arch arm: "arm64", intel: "x64"
+  arch arm: "aarch64", intel: "x86_64"
 
-  version "2.41.2"
-  sha256 arm:   "7b54bad76b3fe0179bfc3f44a0726651537b0567214936e5e9deb59a4cb789e5",
-         intel: "8e594b23dc779e681cc74de53c3b9a8864df3c915c82a62a2aef2b5d1f0b47eb"
+  version "1.4.1,ba8745c"
+  sha256 arm:   "a957a2aa9f9530f5e1a635840dd2168fb2bb3decef15ed55aa91420fccf532ac",
+         intel: "4b340a97cf356c395647a1265a74d78fc5d3c843c131be3b2d43d084efca266d"
 
-  url "https://download.lbkrs.com/longbridge-desktop/prod/longbridge-pro-#{version}-mac-#{arch}.dmg"
+  url "https://assets.lbkrs.com/github/release/longbridge-desktop/stable/longbridge-v#{version.csv.first}-g#{version.csv.second}-macos-#{arch}.dmg"
   name "Longbridge Pro"
   desc "Stock trading platform"
-  homepage "https://longbridge.com/"
+  homepage "https://longbridge.com/desktop"
 
   livecheck do
-    url "https://download.wbrks.com/longbridge-desktop/prod/latest-mac.yml"
-    strategy :electron_builder
+    url "https://assets.lbkrs.com/github/release/longbridge-desktop/stable/latest.json"
+    regex(/longbridge[._-]v?(\d+(?:\.\d+)+)-g(\h+)-macos-#{arch}\.dmg/i)
+    strategy :json do |json, regex|
+      json["assets"]&.map do |asset|
+        match = asset["url"]&.match(regex)
+        next if match.blank?
+
+        "#{match[1]},#{match[2]}"
+      end
+    end
   end
 
   depends_on :macos
 
-  app "Longbridge Pro.app"
+  app "Longbridge.app"
 
-  uninstall quit: "global.longbridge.app.desktop"
+  uninstall quit: "com.longbridge.app.desktop"
 
   zap trash: [
-    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/global.longbridge.app.desktop.sfl*",
-    "~/Library/Application Support/Longbridge Pro",
-    "~/Library/Caches/global.longbridge.app.desktop",
-    "~/Library/Caches/global.longbridge.app.desktop.ShipIt",
-    "~/Library/HTTPStorages/global.longbridge.app.desktop",
-    "~/Library/Logs/Longbridge Pro",
-    "~/Library/Preferences/global.longbridge.app.desktop.plist",
+    "~/Library/Application Support/Longbridge",
+    "~/Library/Caches/com.longbridge.app.desktop",
+    "~/Library/Caches/longbridge",
+    "~/Library/Group Containers/45NG8MW7WK.com.longbridge.app.desktop",
+    "~/Library/HTTPStorages/com.longbridge.app.desktop",
+    "~/Library/Logs/Longbridge",
+    "~/Library/Preferences/com.longbridge.app.desktop.plist",
+    "~/Library/WebKit/com.longbridge.app.desktop",
   ]
 end
