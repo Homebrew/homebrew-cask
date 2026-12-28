@@ -1,6 +1,6 @@
 cask "claudoscope" do
-  version "1.5.0"
-  sha256 "05085c2bb9ba0657e723883480a6884723e87ecce4f84c7d896906b5bbf2281c"
+  version "1.6.1"
+  sha256 "720e4d8daf5a083f76b97b92824c59c1d1acb6345c9414716919853914a80d00"
 
   url "https://github.com/cordwainersmith/Claudoscope/releases/download/v#{version}/Claudoscope.dmg"
   name "Claudoscope"
