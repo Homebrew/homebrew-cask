@@ -1,6 +1,6 @@
 cask "rotato" do
-  version "163"
-  sha256 "b0da3157dd076bfef61533aa3b4d14d575b22f391b41ca35e0f431d36663dfe7"
+  version "163.1"
+  sha256 "4870ec6828cd100fe08f24e4aafd9384031a61286d135677743abf932fe1ad74"
 
   url "https://download.rota.to/Rotato-#{version}.dmg"
   name "Rotato"
