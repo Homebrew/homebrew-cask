@@ -1,9 +1,9 @@
 cask "tally-arbiter" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.5.0"
-  sha256 arm:   "6f3bf65d1eabf9722e758ff9eaa72f59bd694ae20bb6fccc0d5cc5090226f587",
-         intel: "85aaf3438b3f67d3ad023f6dc09d7eb6003d08bf9ec888ec7a5170462e8cce74"
+  version "3.6.0"
+  sha256 arm:   "bc4f001c98a7bff0543cea4338a9d488a1360af1210a187642f6bb6d728a14de",
+         intel: "f94432a58c79bd9205d782c465ca922233ba9e17437d0adc0eb272033fdfa3be"
 
   url "https://github.com/josephdadams/TallyArbiter/releases/download/v#{version}/tallyarbiter-v#{version}-mac-#{arch}.dmg"
   name "TallyArbiter"
