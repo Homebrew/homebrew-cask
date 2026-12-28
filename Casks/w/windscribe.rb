@@ -1,15 +1,15 @@
 cask "windscribe" do
-  version "2.24.12"
-  sha256 "0a5624463d1ad4959181d7317658b7afd3121802c3a2e83e653d7eb85d1534a9"
+  version "2.26.9"
+  sha256 "4343bf01fde14fbc19f52f56704e7c4296690ab1fec8b02018a82f04abef6fcd"
 
-  url "https://deploy.totallyacdn.com/desktop-apps/#{version}/Windscribe_#{version}_universal.dmg"
+  url "https://github.com/Windscribe/Desktop-App/releases/download/v#{version}/Windscribe_#{version}_universal.dmg"
   name "Windscribe"
   desc "VPN client for secure internet access and private browsing"
   homepage "https://windscribe.com/"
 
   livecheck do
-    url "https://windscribe.com/install/desktop/osx"
-    strategy :header_match
+    url :url
+    strategy :github_latest
   end
 
   auto_updates true
