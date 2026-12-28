@@ -19,6 +19,7 @@ cask "nordvpn" do
 
   uninstall launchctl:  [
               "com.nordvpn.macos.helper",
+              "com.nordvpn.macos.updater",
               "com.nordvpn.NordVPN.Helper",
             ],
             quit:       [
@@ -33,15 +34,22 @@ cask "nordvpn" do
               "/Library/PrivilegedHelperTools/ovpn",
             ]
 
-  zap trash: [
-    "~/Library/Application Support/com.nordvpn.macos",
-    "~/Library/Caches/com.nordvpn.macos",
-    "~/Library/Containers/com.nordvpn.NordVPN.*",
-    "~/Library/Cookies/com.nordvpn.macos.binarycookies",
-    "~/Library/HTTPStorages/com.nordvpn.macos",
-    "~/Library/Logs/NordVPN",
-    "~/Library/Preferences/com.nordvpn.macos.plist",
-    "~/Library/Preferences/group.com.nordvpn.macos.firebase.plist",
-    "~/Library/Saved Application State/com.nordvpn.macos.savedState",
-  ]
+  zap delete: [
+        "/Library/Application Support/com.nordvpn.macos.updater",
+        "/Library/LaunchDaemons/com.nordvpn.macos.helper.plist",
+        "/Library/LaunchDaemons/com.nordvpn.macos.updater.plist",
+        "/Library/PrivilegedHelperTools/com.nordvpn.macos.helper",
+        "/Library/PrivilegedHelperTools/com.nordvpn.macos.updater",
+      ],
+      trash:  [
+        "~/Library/Application Support/com.nordvpn.macos",
+        "~/Library/Caches/com.nordvpn.macos",
+        "~/Library/Containers/com.nordvpn.NordVPN.*",
+        "~/Library/Cookies/com.nordvpn.macos.binarycookies",
+        "~/Library/HTTPStorages/com.nordvpn.macos",
+        "~/Library/Logs/NordVPN",
+        "~/Library/Preferences/com.nordvpn.macos.plist",
+        "~/Library/Preferences/group.com.nordvpn.macos.firebase.plist",
+        "~/Library/Saved Application State/com.nordvpn.macos.savedState",
+      ]
 end
