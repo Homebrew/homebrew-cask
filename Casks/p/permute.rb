@@ -1,7 +1,7 @@
 cask "permute" do
   on_arm do
-    version "4.1.6,4218"
-    sha256 "f87e2a21eb16d13d3cd41df0bfc1316d057e02e1000f939197ee1ca731f4c966"
+    version "4.1.7,4223"
+    sha256 "3dc04d7c7ffbe8e64b59cd2d7249f814e37556482f9b04ecd236105286891820"
 
     depends_on macos: :tahoe
   end
