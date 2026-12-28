@@ -1,6 +1,6 @@
 cask "startupfolder" do
-  version "1.2.1"
-  sha256 "e76683b8e4332a5c928f4ea69436bd6e0f1b101a7073267faf7bfb7e6575c96f"
+  version "1.2.2"
+  sha256 "a4208575792c679b6c8ded2cddda5a2208e9bea6e4653dba78fa89ff8231d1d3"
 
   url "https://files.lowtechguys.com/releases/StartupFolder-#{version}.dmg"
   name "Startup Folder"
