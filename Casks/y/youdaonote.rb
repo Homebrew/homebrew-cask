@@ -1,9 +1,9 @@
 cask "youdaonote" do
   arch arm: "-arm64"
 
-  version "8.2.100"
-  sha256 arm:   "3d961410ec816147a0846347390e92c8195153a12a029fae613e418029e56893",
-         intel: "967255a39f4cd0f53b01538be1a092032b7364fd5200cc304157ce14d1a45cd4"
+  version "8.3.2"
+  sha256 arm:   "685a276801069367e2ae49a33ae14279eafc67625e8914b04e82dfc6fa340ca3",
+         intel: "f63686f0ca3cfa60afeb4e3d233eb40df8ae63766fe1c5ab23857f9b2cbbf560"
 
   url "https://artifact.lx.netease.com/download/ynote-electron/%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-#{version}#{arch}.dmg",
       user_agent: :fake
