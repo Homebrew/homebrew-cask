@@ -1,6 +1,6 @@
 cask "nordvpn" do
-  version "10.17.1"
-  sha256 "7d865d64ba1dea8e78f1f4eb385447fde178d2ccdf83c6be03f6e455df7afe27"
+  version "10.18.1"
+  sha256 "641a1df0a9eb5c6840e3acb8de9fe072b729aa7b0bc4efb1b4d7e85b45143343"
 
   url "https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/#{version}/NordVPN.pkg"
   name "NordVPN"
