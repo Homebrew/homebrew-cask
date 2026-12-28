@@ -21,6 +21,7 @@ cask "tally-arbiter" do
   ]
 
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/dev.josephadams.tallyarbiter.sfl*",
     "~/Library/Application Support/tallyarbiter",
     "~/Library/Preferences/com.electron.tallyarbiter.plist",
     "~/Library/Preferences/dev.josephadams.tallyarbiter.plist",

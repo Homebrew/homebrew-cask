@@ -28,6 +28,7 @@ cask "stellarium" do
 
     zap trash: [
       "~/Library/Application Support/Stellarium",
+      "~/Library/Caches/stellarium",
       "~/Library/Preferences/Stellarium",
     ]
   end
