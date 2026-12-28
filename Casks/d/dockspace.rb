@@ -1,6 +1,6 @@
 cask "dockspace" do
-  version "1.0"
-  sha256 "62b70f767308b5a701b1fbd7767efc0198c9426c9a59746734f5a2ab4034a286"
+  version "1.1"
+  sha256 "25ba8baa2b373d75342edc407463485c7e266c851987978396d6c534b731dfa6"
 
   url "https://s4.getdockspace.app/releases/Dockspace-#{version}.zip"
   name "Dockspace"
