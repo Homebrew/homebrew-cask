@@ -1,6 +1,6 @@
 cask "doubao" do
-  version "2.41.16"
-  sha256 "5eb17f83684d8507404ccf2a091b09c12084ba53c22279d6977ce73329e5c0fa"
+  version "2.42.14"
+  sha256 "e00ae84b9c941efe1d521949785ab31c58d030947ebf6edde8932862a77aa585"
 
   url "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/#{version}/Doubao_universal_#{version}.dmg"
   name "doubao"
