@@ -1,6 +1,6 @@
 cask "surge-xt" do
-  version "1.4.1"
-  sha256 "99836dc0d982c05bf7137ab1d7940f534f54240e3b3de54fd0f7ee72a950d0bf"
+  version "1.4.2"
+  sha256 "d4d46ebef7bdb5262ba11267ada43348fec92deff3b68a32878a90c4ed57e936"
 
   url "https://github.com/surge-synthesizer/surge/releases/download/v#{version}/surge-xt-macOS-#{version}.dmg"
   name "Surge XT"
