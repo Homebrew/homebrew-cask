@@ -3,8 +3,8 @@ cask "rooftop" do
   livecheck_arch = on_arch_conditional intel: "-x64"
 
   on_arm do
-    version "3650.0.0"
-    sha256 "0e65d4101cfafbf9e1d9b924ab561519b24ecc6b26168960995b5c87b16268db"
+    version "3885.0.0"
+    sha256 "b58f27ea19ecf031c625567bcd51aa5343a3e94c8150b7754e18e498d6a97948"
   end
   on_intel do
     version "3627.0.0"
