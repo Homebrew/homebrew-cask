@@ -1,6 +1,6 @@
 cask "adguard-vpn" do
-  version "2.11.2.1184"
-  sha256 "5b975c76dfab8e4d7b947dd4e51bc51be048777c74c648bc2a7cce85b7fdcca2"
+  version "2.11.3.1186"
+  sha256 "171e44d26a1bc961617642f40ae85a530507dbcd0f9f489bbb64ed30a1892703"
 
   url "https://static.adguard-vpn.com/mac/release/AdGuardVPN-#{version}.dmg"
   name "AdGuard VPN"
