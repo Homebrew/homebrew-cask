@@ -2,10 +2,10 @@ cask "dbcode" do
   arch arm: on_system_conditional(macos: "arm64", linux: "aarch64"), intel: "x86_64"
   extension = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.41.1"
-  sha256 arm:          "6ae46493a29cc1696ff5b23521abf9a7a28ae0f750d95df14ecdc26a793f1458",
-         arm64_linux:  "1065b2d464f17d06228bbd72519ba4356a144002803fc2e7f906026245e0bf1a",
-         x86_64_linux: "00c6a79fd5b72945a82fb9f2a2cdadaacf8c6d3eaa2b8cc5bd66b234041b2d4b"
+  version "1.41.2"
+  sha256 arm:          "396ce9ededc84931d14dbd221e4055b03d90e3be2dcf802c237d46bbe8e2e032",
+         arm64_linux:  "5fd02017c1acc4df227b52683f95c74f77d5fe3e09c9221e15a439fda07941c7",
+         x86_64_linux: "3ff36d6c81ca75d3618ae7868813e576ea5e670b8fac63cad866584fbf1c562e"
 
   on_macos do
     depends_on arch: :arm64
