@@ -19,6 +19,8 @@ cask "4k-image-compressor" do
 
   app "4K Image Compressor.app"
 
+  uninstall quit: "com.openmedia.4kimagecompressor"
+
   zap trash: [
     "~/Library/Application Support/4kdownload.com/4K Image Compressor",
     "~/Library/Preferences/com.4kdownload.4K Image Compressor.plist",
