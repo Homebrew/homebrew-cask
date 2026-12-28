@@ -1,6 +1,6 @@
 cask "rcmd" do
-  version "3.9.1"
-  sha256 "c1186dc51941c7f9bda9f2321ce9b18d6894ee4977d924281a4c2c1a1be3d7c6"
+  version "3.9.2"
+  sha256 "cc15bfb4d5fd1abe756f47dee9640ff929b9464da0260497e1489a2fc79ddd28"
 
   url "https://files.lowtechguys.com/releases/rcmd-#{version}.dmg"
   name "rcmd"
