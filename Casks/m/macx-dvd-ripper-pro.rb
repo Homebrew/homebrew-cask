@@ -27,7 +27,10 @@ cask "macx-dvd-ripper-pro" do
 
   app "MacX DVD Ripper Pro.app"
 
+  uninstall quit: "com.macxdvd.macxvideoconverterpro"
+
   zap trash: [
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.macxdvd.macxvideoconverterpro.sfl*",
     "~/Library/Application Support/Digiarty/MacX DVD Ripper Pro",
     "~/Library/Caches/com.macxdvd.macxvideoconverterpro",
     "~/Library/HTTPStorages/com.macxdvd.macxvideoconverterpro",
