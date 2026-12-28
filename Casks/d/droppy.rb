@@ -21,6 +21,8 @@ cask "droppy" do
 
   zap trash: [
     "~/Library/Application Support/Droppy",
+    "~/Library/Application Support/iordv.Droppy",
+    "~/Library/Caches/iordv.Droppy",
     "~/Library/Preferences/iordv.Droppy.plist",
   ]
 end
