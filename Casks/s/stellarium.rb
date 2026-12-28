@@ -1,6 +1,6 @@
 cask "stellarium" do
   on_big_sur :or_older do
-    version "26.3"
+    version "26.4"
     sha256 "f6d08ed9bc7c7272f237b78dd91eb299aac4ed9ef9c4b25a5e89f65eef2495e0"
 
     url "https://github.com/Stellarium/stellarium/releases/download/v#{version.major_minor}/Stellarium-#{version}-qt5-x86_64.zip"
@@ -11,8 +11,8 @@ cask "stellarium" do
     end
   end
   on_monterey :or_newer do
-    version "26.3"
-    sha256 "919579d2e5537089796e7fb925d8f2d07926dae657a147b60cb756cb391aba8b"
+    version "26.4"
+    sha256 "a4c117f020afc3754bb7ae8383c7c63719d01bca6c21841a8ee971d59c911c27"
 
     url "https://github.com/Stellarium/stellarium/releases/download/v#{version.major_minor}/Stellarium-#{version}-qt6-macOS.zip"
 
@@ -32,8 +32,8 @@ cask "stellarium" do
     ]
   end
   on_linux do
-    version "26.3"
-    sha256 "c1297da651217b2566d00f934d300ce9c666e3ee94a6bcb26832cf1a42641e94"
+    version "26.4"
+    sha256 "d09846d39e2979e33152a962df5dbc3f61ceb796d25894831da71c8dc5606e1c"
 
     url "https://github.com/Stellarium/stellarium/releases/download/v#{version.major_minor}/Stellarium-#{version}-qt6-x86_64.AppImage"
 
