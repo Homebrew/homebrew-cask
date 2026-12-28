@@ -1,6 +1,6 @@
 cask "mia-for-gmail" do
-  version "3.0.3"
-  sha256 "6e84348f4e6141f84c768e2a999e2579c511537b918c87c97ac4979de4f052c0"
+  version "3.0.4"
+  sha256 "6e555c73308b5f96c20d31507940f6a468fbecfcd8320818b46be3d832b00acf"
 
   url "https://www.sovapps.com/application/notifier-pro-for-gmail/mia.#{version}.zip"
   name "Mia for Gmail"
