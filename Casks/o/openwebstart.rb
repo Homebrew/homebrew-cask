@@ -1,9 +1,9 @@
 cask "openwebstart" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.14.1"
-  sha256 arm:   "b258281ccb61a05ca7e796d4cf64c12b11804d98ab8d506774e254779e1d0b6b",
-         intel: "f7a9049a4c385144efdce43bf7a763d81773fa4374fd6ed5fe6ad99fede1caea"
+  version "1.15.0"
+  sha256 arm:   "9b13df978a9273366e964ab06cac46394c475014a8f947d110eb58473235cf3f",
+         intel: "b0aecac70e3b3a9d1fd9c7e6b9897b79df518f277ba5efdbefd12b6f48b8727a"
 
   url "https://github.com/karakun/OpenWebStart/releases/download/v#{version}/OpenWebStart_macos-#{arch}_#{version.dots_to_underscores}.dmg"
   name "OpenWebStart"
