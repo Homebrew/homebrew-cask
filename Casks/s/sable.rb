@@ -1,6 +1,6 @@
 cask "sable" do
-  version "26.12.3"
-  sha256 "3d37aad15cc82acc56de66e53fb0952f7287f45454568c84b7ff1e3b9c5f2f46"
+  version "26.12.5"
+  sha256 "594a6bf64a0c49dee912f2283215de0feecb468c2dcbfe49c259a597997cd8b6"
 
   url "https://git.sable.moe/SableClient/sable-next/releases/download/v#{version}/sable-#{version}-arm64.dmg"
   name "Sable"
