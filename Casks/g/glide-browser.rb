@@ -1,9 +1,15 @@
 cask "glide-browser" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.67a"
-  sha256 arm:   "62c8a31b922395ce79de22a82edd4fb64c713655c4e6ea3a0211a519227bd442",
+  sha256 arm:   "6322b9a3b2b48ff13f37fb8e94a04aa9f9b05a11d25ad436e9a845524d6aca74",
          intel: "8e1b533b94c060e9c173f69e2cd6bf4345c0754de52bf1c39bb1c66c849ac89c"
+
+  on_arm do
+    version "0.1.68a"
+  end
+  on_intel do
+    version "0.1.67a"
+  end
 
   url "https://github.com/glide-browser/glide/releases/download/#{version}/glide.macos-#{arch}.dmg"
   name "Glide Browser"
