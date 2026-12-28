@@ -1,6 +1,6 @@
 cask "shimo" do
-  version "6.1.3b1,9638"
-  sha256 "d6728782528b8adbb315e3cbb64d8f13f7f147f267ade5db7f9c4b6ff011262b"
+  version "6.1.3b3,9647"
+  sha256 "9de8dc1dedebc957f2948754dd92a0396872d2c0830f9cc94480bcb7622f656f"
 
   url "https://s3.eu-central-1.amazonaws.com/shimo.jaeger.apps/Shimo_#{version.csv.first}_#{version.csv.second}.zip"
   name "Shimo"
