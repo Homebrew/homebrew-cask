@@ -1,6 +1,6 @@
 cask "clementine" do
-  version "1.4.11"
-  sha256 "60da8001688688a380263909b829e917cc78bbeffbc8091941bc7bc6e65feb10"
+  version "1.4.12"
+  sha256 "3500997d27e909f0dc30311d31af1ca71a684284ee2e596b9a47372a09d1ed16"
 
   url "https://github.com/clementine-player/Clementine/releases/download/#{version}/clementine-#{version}.dmg"
   name "Clementine"
