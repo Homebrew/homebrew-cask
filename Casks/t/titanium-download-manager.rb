@@ -8,12 +8,14 @@ cask "titanium-download-manager" do
   url "https://github.com/anondevxx/titanium-download-manager/releases/download/v#{version}/TitaniumDownloadManager-macos-#{arch}-dmg-#{version}.dmg"
   name "Titanium Download Manager"
   desc "Free download manager with segmented downloads, torrents and a built-in VPN"
-  homepage "https://titanium-download-manager.pages.dev"
+  homepage "https://titanium-download-manager.pages.dev/"
 
   livecheck do
     url :url
     strategy :github_latest
   end
+
+  depends_on macos: ">= :monterey"
 
   app "Titanium Download Manager.app"
 
