@@ -2,12 +2,12 @@ cask "popo" do
   arch arm: "arm", intel: "intel"
 
   on_arm do
-    version "4.39.0,1798180797988"
-    sha256 "095e5daf165dbf2c8d80898f1713a3cb71e36b0ede3114d85e6d43aca4c8dcbf"
+    version "4.39.1,1798468860790"
+    sha256 "91671267d81b7605c0d6c3cc357bea8d1aa87b14d223e3040f25455fbf6f79ec"
   end
   on_intel do
-    version "4.39.0,1798180806324"
-    sha256 "b951e718234b3c144ed6383ac296b4a2834ba2e4ad4839712f629735002e08fe"
+    version "4.39.1,1798469177123"
+    sha256 "3b514e5cb6fd68aabb07ad0c1a22e633fe6ed0ef3a11e5b2a8c089f0f477e010"
   end
 
   url "https://popo.netease.com/file/popomac/POPO-setup_#{version.csv.first}_#{arch}_prod_#{version.csv.second}.dmg"
