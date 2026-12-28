@@ -2,14 +2,14 @@ cask "brave-browser@beta" do
   arch arm: "arm64", intel: "x64"
   folder = on_arch_conditional arm: "beta-arm64", intel: "beta"
 
-  sha256 arm:   "c002737faa1e8e70bc6fbd30e80d373d77402881dc55f20ce91b6cb36b43cee9",
-         intel: "bfccda6a91f147e5a62bfbf842981de7c00b2f212cbc6003666fcd75467dd9bc"
+  sha256 arm:   "f2766c7aa563f6d102a9afdbfa1d4fdb7df08264303e852d45909d6dfdd76154",
+         intel: "ccf4a5116d124697d4fe5604bee4e9b83ff38d3c85fa0030f1ff3c9dc14b0363"
 
   on_arm do
-    version "1.103.53.0,203.53"
+    version "1.103.57.0,203.57"
   end
   on_intel do
-    version "1.103.53.0,203.53"
+    version "1.103.57.0,203.57"
   end
 
   url "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/#{folder}/#{version.csv.second}/Brave-Browser-Beta-#{arch}.dmg"
