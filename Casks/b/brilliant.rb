@@ -1,6 +1,6 @@
 cask "brilliant" do
-  version "1.0.0-beta.123"
-  sha256 "bbb1a3545414a4c1e2542463d95bb64d155f2c6536a4523483dbd512679314f5"
+  version "1.0.0-beta.124"
+  sha256 "09826004a96db87bb89f8d3cb47bb391ba09eff0f0e7b32da1dbd0d3eca044ea"
 
   url "https://api.brilliant.design/v1/download/macos/#{version}"
   name "Brilliant"
