@@ -12,7 +12,8 @@ cask "openscreen" do
     depends_on macos: :ventura
 
     app "Openscreen.app"
-    binary "#{appdir}/Openscreen.app/Contents/MacOS/Openscreen", target: "openscreen"
+    command_wrapper "openscreen",
+                    executable: "#{appdir}/Openscreen.app/Contents/MacOS/Openscreen"
 
     zap trash: [
       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.etiennelescot.openscreen.sfl*",
