@@ -1,9 +1,9 @@
 cask "chapar" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.14.1"
-  sha256 arm:   "4345fb04985656b5bca3da6ddc5b4e510120444f395e2b4be6e2eb1ff614e1ca",
-         intel: "662da058c13e6ff288f55bad672dff28fe25bdd62309d714f2a4bd9c8a605a52"
+  version "0.14.2"
+  sha256 arm:   "2e713cd62921ea2d95254626197735034b98db06f115e7fa87bef4368499bfcc",
+         intel: "f9e86d2897b840021762a79e27a10b168a3d22b0e1d1e983c264ddaf8c52100e"
 
   url "https://github.com/chapar-rest/chapar/releases/download/v#{version}/chapar-macos-v#{version}-#{arch}.dmg"
   name "Chapar"
