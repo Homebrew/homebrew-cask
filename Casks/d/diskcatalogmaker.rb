@@ -1,6 +1,6 @@
 cask "diskcatalogmaker" do
-  version "9.3.2"
-  sha256 "296812ec0df35a3866baf3878adec176de141918ed5c9b0a897b612b4036590e"
+  version "9.3.3"
+  sha256 "5048b69bcf8a6ffdba3c1bd356641fd339392578689eb1a88ede6d959437cbe6"
 
   url "https://diskcatalogmaker.com/download/zip/DiskCatalogMaker#{version.no_dots}.zip"
   name "DiskCatalogMaker"
