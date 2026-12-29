@@ -1,6 +1,6 @@
 cask "djv" do
-  version "3.8.0"
-  sha256 "784aff06c94821c113de851366909a32681a678a8b55201e45c76fb827f78b11"
+  version "3.8.1"
+  sha256 "ff98256ff2a5f8d98a554b48acf84961983ab563a5b86483af7887a45c922069"
 
   url "https://github.com/grizzlypeak3d/DJV/releases/download/#{version}/DJV-#{version}-macOS-arm64.dmg"
   name "DJV"
