@@ -1,6 +1,6 @@
 cask "yojam" do
-  version "1.3.1"
-  sha256 "17836ff02c90ad9b8fbeec8b3735442ffd4d6b4c66b31111294c067bf46e3243"
+  version "1.4.1"
+  sha256 "d4cec9638730d200c6f6f5c389c3ef6d9a65044abcca514767f76d907da5a0c1"
 
   url "https://yoj.am/releases/Yojam-#{version}.dmg"
   name "Yojam"
@@ -27,12 +27,14 @@ cask "yojam" do
 
   zap trash: [
     "~/.config/yojam",
+    "~/Library/Application Scripts/com.yojam.app.ShareExtension",
     "~/Library/Application Scripts/group.org.yojam.shared",
     "~/Library/Application Support/*/*/NativeMessagingHosts/org.yojam.host.json",
     "~/Library/Application Support/*/NativeMessagingHosts/org.yojam.host.json",
     "~/Library/Application Support/com.yojam.app",
     "~/Library/Application Support/Yojam",
     "~/Library/Caches/com.yojam.app*",
+    "~/Library/Containers/com.yojam.app.ShareExtension",
     "~/Library/Group Containers/group.org.yojam.shared",
     "~/Library/HTTPStorages/com.yojam.app",
     "~/Library/HTTPStorages/com.yojam.app.binarycookies",
