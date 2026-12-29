@@ -24,8 +24,4 @@ cask "mycard" do
     "~/Library/Preferences/com.mycard.mycard.plist",
     "~/Library/Saved Application State/com.mycard.mycard.savedState",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
