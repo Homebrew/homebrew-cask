@@ -1,10 +1,10 @@
 cask "openclaw" do
   os macos: ".dmg", linux: "-amd64.AppImage"
 
-  version "2026.12.21"
-  sha256 arm:          "63e6f730a237f4ca39f9f55546bf95a3279ba4af0f735dfd8d3ff15d43070ed6",
-         intel:        "63e6f730a237f4ca39f9f55546bf95a3279ba4af0f735dfd8d3ff15d43070ed6",
-         x86_64_linux: "8c8aa90880e471ff341a258c0bd3e0dac7d94ccd777d5a5d0ed7c9a36856136b"
+  version "2026.12.22"
+  sha256 arm:          "3f15e0b86dff7f30d6372da1a31c8b9a59252a0d2cad76970354604660715d14",
+         intel:        "3f15e0b86dff7f30d6372da1a31c8b9a59252a0d2cad76970354604660715d14",
+         x86_64_linux: "5617a416e5a4df457cd951cf688415c7fa96e7421e0386ef4d0e680f4175ef9f"
 
   on_macos do
     depends_on macos: :tahoe
