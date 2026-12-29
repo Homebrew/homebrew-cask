@@ -1,9 +1,9 @@
 cask "suzuri" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.9.0"
-  sha256 arm:   "52b5b1a7a056f4e88ee1f08c6d65cc6c5c6a2d8a8c45442f77265d79ec3922e1",
-         intel: "8084cbf7d0e3932f29e8a56560ca0649f360d54bfb90b22b7f5855b349d20185"
+  version "0.9.1"
+  sha256 arm:   "6af3d17d3aabfa6a28c7066ed320f04b9d439af062f48ae07462ee7516888a3d",
+         intel: "f44284cf05ad785716f2e98282de9f4605dc97762c33b48cbde48c2e5ab2ca5a"
 
   url "https://github.com/harrywang/suzuri/releases/download/suzuri-v#{version}/suzuri-#{arch}.dmg"
   name "Suzuri"
