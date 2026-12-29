@@ -3,11 +3,11 @@ cask "switchhosts" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "5.0.3"
-  sha256 arm:          "dcc3feabcea1906941532150f13fd6d8a30e52d21d7dcccd6df65704ffc0792c",
-         intel:        "8ca7c6b309cee80a30b076c713e8da25e0daf23c01b7bc57405807331e94bf31",
-         arm64_linux:  "f313d7e431826034a20e564ecc41ff6ebf8eb262736dd51e251dc6c5ba53b6ab",
-         x86_64_linux: "fa6b2ac5eed7163eed2f7a777b5294e30b651c7a3afc7dc367bbad6f471960f0"
+  version "5.0.4"
+  sha256 arm:          "3cc349624efd805306fb7fd1870fffcd41f8b42ad64fa105cf7f9cd3d73c70fa",
+         intel:        "29e06bc6bdfb0237e3ae056447c52b378533e8eeef608f23963aa865ab374e9e",
+         arm64_linux:  "ef4e927c2aad7288ba9bf98e2ca178f662890125c2aa04f1838333298830c703",
+         x86_64_linux: "d915177f27dbca42b44e7c0f79655eca0af3ecc17e5c5312cc856892985ce92f"
 
   on_macos do
     app "SwitchHosts.app"
