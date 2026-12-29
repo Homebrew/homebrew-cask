@@ -1,14 +1,16 @@
 cask "parsify" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.1"
-  sha256 arm:   "d4f9027b297089ec755880e95b0d0f4998c4f6988b3f0a845720cbc514b36c38",
-         intel: "a2d44bd3c947d73562e73162be276ec62fe6f8f55d1410f211ec487f5f3fb6f0"
+  version "2.1.0"
+  sha256 arm:   "a3423d99c97dba8df8368a39db91813f77e92ebd16f7d054b174820178313051",
+         intel: "68dca5d2464a072a3a6657d424b26c270be115c27f5acd050a4181ef6554bda6"
 
   url "https://github.com/parsify-dev/desktop/releases/download/v#{version}/Parsify-#{version}-mac-#{arch}.zip"
   name "Parsify"
   desc "Extensible calculator with unit and currency conversions"
   homepage "https://parsify.app/"
+
+  deprecate! date: "2026-12-28", because: :discontinued
 
   depends_on :macos
 
