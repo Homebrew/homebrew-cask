@@ -1,6 +1,6 @@
 cask "elgato-stream-deck" do
-  version "8.0.0.24582"
-  sha256 "12f8d7533177bc0280f787754782d2bb6cdb6b60c71e18e3f25d62f4cb60aaf1"
+  version "8.0.1.24641"
+  sha256 "515969f8eadc4fcdcdc0b014ee5f8fb2ef0cf7fb37a819b2518544abd4abe103"
 
   url "https://edge.elgato.com/egc/macos/sd/Stream_Deck_#{version}.pkg"
   name "Elgato Stream Deck"
