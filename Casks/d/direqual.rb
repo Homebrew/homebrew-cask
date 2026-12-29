@@ -7,15 +7,9 @@ cask "direqual" do
   desc "Advanced directory compare utility"
   homepage "https://naarakstudio.com/direqual/"
 
-  livecheck do
-    url "https://naarakstudio.com/download/direqual/update.ver"
-    regex(/v?(\d+(?:\.\d+)*):DirEqual\.dmg/i)
-    strategy :page_match do |page, regex|
-      page.scan(regex).map do |match|
-        match[0].split("", 4).join(".")
-      end
-    end
-  end
+  # CI runners cannot reach the homepage and download the artifact
+  deprecate! date: "2026-12-29", because: :unreachable
+  disable! date: "2027-12-29", because: :unreachable
 
   depends_on :macos
 
