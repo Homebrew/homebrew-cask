@@ -1,9 +1,9 @@
 cask "synology-image-assistant" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.3-76"
-  sha256 arm:   "38d0f92c2c4b564c9e469fea8345cd651a7cfdd5468794f1de8dbb163209a01f",
-         intel: "704ef5289c54a6e6dea5287aade999bae553cf05dec70fbfec16c7452c14bed3"
+  version "1.0.4-87"
+  sha256 arm:   "9ee57316a13392c02f6bc4eeefbb519fbc783c42be37b99bff1eb32ee5bb42b0",
+         intel: "7972042fb39010bbad327f3731006e670e8aa3052958b085f6b981741a3b2aec"
 
   url "https://global.download.synology.com/download/Utility/SynologyImageAssistant/#{version}/Mac/SynologyImageAssistant-#{version}-#{arch}.pkg"
   name "Synology Image Assistant"
