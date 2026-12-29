@@ -2,11 +2,11 @@ cask "emdash" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "dmg", linux: "AppImage"
 
-  version "1.2.31"
-  sha256 arm:          "c5dd27b47890b84c01aea2afd5c0bcbbf1709732b18e5a2b72b66f282f769b0d",
-         intel:        "3b941863c60397992bb11b9975cd0257a35522cdb6e4981e279aa2a160345eed",
-         arm64_linux:  "73d907eef7d236e609eac117ee6e1dec711fe0df23ed72eadf5000a60e46f18a",
-         x86_64_linux: "8be545c02b26114ac0ff8bd0f8c73c91ee6315bf89692cc516c6ab022ebdab52"
+  version "1.2.32"
+  sha256 arm:          "fefea03036018ff7eb1152c95f3c3ecd56cedaaec35b16ddce1178701c7ced34",
+         intel:        "7080783f8db7fff7efba7feea51ea1f825d339020fbdfc09563ecd9f357badce",
+         arm64_linux:  "5fb4fae686fb31d791e74d2e15a55f5ffe6b9de451eb44c75c66c8a1fd78c4ca",
+         x86_64_linux: "2605260f69d04c2adfe4a9a9565c7db4478f2ed2fe33660cf5c12f7fdf4695ba"
 
   on_macos do
     depends_on macos: :ventura
