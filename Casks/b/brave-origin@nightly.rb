@@ -3,13 +3,13 @@ cask "brave-origin@nightly" do
   folder_arch = on_arch_conditional arm: "-arm64"
 
   sha256 arm:   "c533750b81092c32a23c7e5b679c5b99ca6a396de7ad682a932fa9ebcc3eef1a",
-         intel: "da738276a070a8a866980a56219747231f231010c7bf1a7d74d1987641db8364"
+         intel: "a88dc5b51e37810af39070ac465d50b581ca6a0a6e2145bbdd7545d967e08905"
 
   on_arm do
     version "1.104.26.0,204.26"
   end
   on_intel do
-    version "1.104.26.0,204.26"
+    version "1.104.30.0,204.30"
   end
 
   url "https://updates-cdn.bravesoftware.com/sparkle/Brave-Origin/nightly#{folder_arch}/#{version.csv.second}/Brave-Origin-Nightly-#{arch}.dmg"
