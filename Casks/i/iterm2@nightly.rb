@@ -1,7 +1,7 @@
 cask "iterm2@nightly" do
   # NOTE: "2" is not a version number, but an intrinsic part of the product name
-  version "3_7_20261228"
-  sha256 "bbbf1cd13e3f07a62296c6b9ce1713e1bb72320e16064df5e13b413108ef2087"
+  version "3_7_20261229"
+  sha256 "5b69272337cd859a08bb3e82f2bcb5b947d83225b9aa8378f2c5c09cb28cd2c0"
 
   url "https://iterm2.com/downloads/nightly/iTerm2-#{version}-nightly.zip"
   name "iTerm2"
