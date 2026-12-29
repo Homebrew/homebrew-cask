@@ -1,6 +1,6 @@
 cask "bytemail" do
-  version "2.1.5"
-  sha256 "e49ffab8a9911e7dc70c30edfbdb96403b74a2499a08e671ccccd93a1a1d065e"
+  version "2.1.6"
+  sha256 "feea639c9e4960daa64d74bcd610bcb7fdf1c48b6a38fc579a305f89f67e67a1"
 
   url "https://bytemailapp.com/downloads/ByteMail-#{version}.dmg"
   name "ByteMail"
