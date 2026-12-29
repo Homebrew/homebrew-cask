@@ -1,9 +1,9 @@
 cask "cemu" do
   arch arm: "arm", intel: "intel"
 
-  version "3.0.2"
-  sha256 arm:   "442b97e3a96f8a0096bac136a630cae4c54ea793d8e87a039c498d5abfe4783b",
-         intel: "53c4663a199e385476541d070893a3170890fe19eec0388c46b72a40d3514013"
+  version "3.1"
+  sha256 arm:   "19fbb7b7b62e272d2f5c2a5e0e83d8a213ae79f62dd5ac5665e7a7b505db2906",
+         intel: "08b258cf1ad7d9f9a6a454a76fdf397116dfc812ebf2020aae6951764b02b49e"
 
   url "https://github.com/CE-Programming/CEmu/releases/download/v#{version}/CEmu-v#{version}_mac_#{arch}.dmg"
   name "CEmu"
