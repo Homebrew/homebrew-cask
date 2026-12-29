@@ -3,13 +3,13 @@ cask "dyad" do
   os macos: "-darwin-#{arch}-", linux: "_"
   url_end = on_system_conditional macos: ".zip", linux: "_x86_64.AppImage"
 
-  version "1.26.0"
-  sha256 arm:          "f03a62f247c4ae93cf4c0aed21a55cb018604d310da57ed08188836db8ee12ed",
-         intel:        "2774a6020b70af45bb91e338570eb169d89add69eb63e3ff827042855a484095",
-         x86_64_linux: "b519d56116d6b7576b96834547179e7a6975e0620b4d832f6ea5dcf95b82d115"
+  version "1.27.0"
+  sha256 arm:          "bdd515c5fea1a96114eefdefeeeb9f59c7ab96e170ad89ce83fd3212a3f00e40",
+         intel:        "007a83df71f1bb326c2f9043e16a20c63228d62398a09003076396b8f9b9f044",
+         x86_64_linux: "bde322c656155978c70620e45ea07d1226ba71e3f3b7987e043c146574c3152c"
 
   on_macos do
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "dyad.app"
 
