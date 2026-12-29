@@ -1,6 +1,6 @@
 cask "skyfall" do
-  version "0.4.0"
-  sha256 "86c711351e495081d0a6989df37e1eed5b59de2937107b2b72e11f0a93a21dc0"
+  version "0.4.1"
+  sha256 "6125bf4cd6df2ffc12a2102ab62eed72a4dccbd818796a1d09a0e91a885b05d9"
 
   url "https://github.com/PycKamil/skyfall/releases/download/v#{version}/Skyfall-#{version}.dmg"
   name "Skyfall"
