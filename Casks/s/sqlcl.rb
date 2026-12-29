@@ -14,6 +14,10 @@ cask "sqlcl" do
 
   binary "sqlcl/bin/sql", target: "sqlcl"
 
+  postflight_steps do
+    set_permissions "sqlcl", "o+rX"
+  end
+
   zap trash: "~/.sqlcl"
 
   caveats do
