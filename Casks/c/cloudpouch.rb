@@ -1,10 +1,10 @@
 cask "cloudpouch" do
   url_end = on_system_conditional macos: "-universal-mac.zip", linux: ".AppImage"
 
-  version "2.1.1"
-  sha256 arm:          "996f871a9da18a9a88ac828935a32cdae550c145eb02483ed14f01a563fc792d",
-         intel:        "996f871a9da18a9a88ac828935a32cdae550c145eb02483ed14f01a563fc792d",
-         x86_64_linux: "057bbc4a2286c13ac0b2cac40575dd6e382fd00ba132d8053f442a481f70ea93"
+  version "2.2.0"
+  sha256 arm:          "0974ff3d2ba92799a3bec655cf734f383ee3a4757200c221d66ff79a352cd62f",
+         intel:        "0974ff3d2ba92799a3bec655cf734f383ee3a4757200c221d66ff79a352cd62f",
+         x86_64_linux: "6350dd882148e4feb6124b14f9b7c012bc5fc1bf9ad51bb15ac8e100c618f2c1"
 
   on_macos do
     depends_on macos: :monterey
