@@ -1,4 +1,4 @@
-cask "longbridge-pro" do
+cask "longbridge" do
   arch arm: "aarch64", intel: "x86_64"
 
   version "1.4.1,ba8745c"
