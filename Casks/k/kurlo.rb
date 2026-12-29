@@ -7,19 +7,20 @@ cask "kurlo" do
   desc "API client"
   homepage "https://kurlo.dev/"
 
-  livecheck do
-    url :url
-    strategy :github_latest
-  end
-
   auto_updates true
   depends_on macos: :monterey
 
   app "Kurlo.app"
 
   zap trash: [
-    "~/Library/Caches/dev.kurlo.app",
-    "~/Library/Preferences/dev.kurlo.app.plist",
-    "~/Library/WebKit/dev.kurlo.app",
-  ]
+        "~/Library/Application Support/Kurlo/locks",
+        "~/Library/Application Support/Kurlo/logs",
+        "~/Library/Caches/dev.kurlo.app",
+        "~/Library/Preferences/dev.kurlo.app.plist",
+        "~/Library/WebKit/dev.kurlo.app",
+      ],
+      rmdir: [
+        "~/Documents/Kurlo",
+        "~/Library/Application Support/Kurlo",
+      ]
 end
