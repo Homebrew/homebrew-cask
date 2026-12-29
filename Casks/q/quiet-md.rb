@@ -1,14 +1,31 @@
 cask "quiet-md" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.17"
-  sha256 arm:   "896bfc6d0ca3c19d1ff747230ea91d08e8a80ac628f3ce57f3bbd9ddc8a548d8",
+  sha256 arm:   "06f34c70a3ea8ec8b7e583c785357c5b469561de3735159fede821c59b3bf806",
          intel: "76799b4d3302e494d6cf7b105d8c1fd0be049279577b8010557dbf471fb617b0"
+
+  on_arm do
+    version "0.2.19"
+  end
+  on_intel do
+    version "0.2.17"
+  end
 
   url "https://github.com/s1dashu/quiet-md/releases/download/v#{version}/quiet-md-#{version}-macos-#{arch}.dmg"
   name "Quiet"
   desc "Markdown editor"
   homepage "https://quiet.md/"
+
+  livecheck do
+    url :url
+    regex(%r{/quiet-md[._-](\d+(?:\.\d+)+)[._-]macos[._-]#{arch}\.dmg}i)
+    strategy :github_latest do |json, regex|
+      match = json["body"]&.match(regex)
+      next if match.blank?
+
+      match[1]
+    end
+  end
 
   auto_updates true
   conflicts_with cask: "quiet"
