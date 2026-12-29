@@ -1,6 +1,6 @@
 cask "tradingview" do
-  version "3.5.1"
-  sha256 "cdad82143590dcdf82efcd9e7f0cb4c994d331cb3bc76c7a96362910d02d3c23"
+  version "4.0.0"
+  sha256 "b1cb5972fbb5160f4ef1ce5cd67f16ed4c51dfd8abc1c6c4f8a5d73349775c99"
 
   url "https://tvd-packages.tradingview.com/stable/#{version}/darwin/TradingView.dmg"
   name "TradingView Desktop"
