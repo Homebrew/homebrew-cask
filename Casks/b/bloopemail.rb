@@ -1,6 +1,6 @@
 cask "bloopemail" do
-  version "1.8.31"
-  sha256 "f07df1bf1de0015220497f859ca6bfe18be0e65f976e1d226785112e2aa64a62"
+  version "1.8.32"
+  sha256 "85b82f8503790ce432f0d7802978958ea91eea77f71315126845b823ff93478e"
 
   url "https://github.com/bloop-email/releases/releases/download/mac-v#{version}/Bloop.email-#{version}.zip"
   name "Bloop.email"
