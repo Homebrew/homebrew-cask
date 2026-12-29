@@ -1,6 +1,6 @@
 cask "xmind" do
-  version "27.01.05089-202611160640"
-  sha256 "c0e0b60650659ef5ebee67b9c76e8c7c94a822d730cb69d075f3af40a32a9382"
+  version "27.02.04042-202612281847"
+  sha256 "a9f0de7b75744da730ec35d8eb710d36cca9ecf7b930e568f092e72f4bcf5028"
 
   url "https://dl3.xmind.net/Xmind-for-macOS-#{version}.dmg"
   name "XMind"
