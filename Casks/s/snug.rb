@@ -1,6 +1,6 @@
 cask "snug" do
-  version "2.17.1"
-  sha256 "28687e946c803dff71dc128afa192b4b19e1793a0600f709c4a7948ac321fce3"
+  version "2.17.2"
+  sha256 "aacd4cacdfb07acddccb337777776fea8ef2294f96d6df460ab72904f7bb5135"
 
   url "https://github.com/zephyr4123/snug/releases/download/v#{version}/Snug-#{version}.dmg"
   name "Snug"
