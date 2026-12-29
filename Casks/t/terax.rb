@@ -2,10 +2,10 @@ cask "terax" do
   arch arm: "aarch64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  version "1.0.1"
-  sha256 arm:          "632f4d735e389c96ca443d57ae3b67bc20c31c8e611c16d1bbb415d2d724c326",
-         intel:        "204bbed9d3902ba79ae5d534481f68eb80ce22123c6534bed13f9c2bf624a4b9",
-         x86_64_linux: "d728b46d1fe6c6555a0a66f4a90ad976486f93770107b74bc280f771eb99243e"
+  version "1.0.2"
+  sha256 arm:          "878e1142edeeafce333c8ab3541537da8ed6d376205d34b9cb82bb17a283bc89",
+         intel:        "8bf19fbc901ced8133d50b288ce9499029e39a425916fcae9698979ddcbe65c9",
+         x86_64_linux: "caa13f74f2fea52d8cfcd7b5998a7b2b4da1eb22a16c9896c3cba17c7a73c739"
 
   on_macos do
     depends_on macos: :ventura
