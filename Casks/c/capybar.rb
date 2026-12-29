@@ -1,6 +1,6 @@
 cask "capybar" do
-  version "0.12.0"
-  sha256 "df1a706f87129f6a7575ac616e7753b83a948a32b7d9b8d9820e025ac8dd35a9"
+  version "0.13.0"
+  sha256 "0d8f6f3171a66f53f4c300e49849736ed5dedddeb2ea30201212b8ecf6441e63"
 
   url "https://github.com/stepn1k/CapyBar/releases/download/v#{version}/CapyBar.zip"
   name "CapyBar"
