@@ -1,6 +1,6 @@
 cask "telegram-desktop@beta" do
-  version "7.5.4"
-  sha256 "4b40d33daa3659bcfd1cea0818c65f9a3b9bd75a0be82a8c4d20c760e543850f"
+  version "7.6.0"
+  sha256 "d662d97f37906a3d5e66134e09720058c119ffbac43415845032c30a505f3988"
 
   release_version = version.csv.second || version.csv.first
   url "https://github.com/telegramdesktop/tdesktop/releases/download/v#{release_version}/td-setup-mac-#{version.csv.first}.dmg"
