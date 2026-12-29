@@ -1,9 +1,9 @@
 cask "geolibre" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.16.0"
-  sha256 arm:   "7d4c96acd5a225f080c23eb42ccf5d63d716f738d39a1aa5add443bd2c6b7d8d",
-         intel: "d621c34e76dfb1e1fe9ff44864967770cd33a9e11dc1f5647b541abdec9fd271"
+  version "3.17.0"
+  sha256 arm:   "7791a4d2955e50f4f3ca019fbe054babaf357dd04709e329cc8d387ff6a7cc05",
+         intel: "1bd85141817c2186e62ace0804d27a8fecc3f3d4d623c37462aca3dffcc49523"
 
   url "https://github.com/opengeos/GeoLibre/releases/download/v#{version}/GeoLibre.Desktop_#{version}_#{arch}.dmg"
   name "GeoLibre Desktop"
