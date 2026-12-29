@@ -2,11 +2,11 @@ cask "photocraft" do
   arch arm: "aarch64", intel: "x86_64"
   url_end = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.24.6"
-  sha256 arm:          "27374a348493300059273cac4b8f62ddc2d732b946b90bec42820eb6f80f2117",
-         intel:        "27374a348493300059273cac4b8f62ddc2d732b946b90bec42820eb6f80f2117",
-         arm64_linux:  "8a06033d0af3b3415565b05b4faa531b386301dc3454eb9b68e73825f921f840",
-         x86_64_linux: "997155e6c0eeec84b90011f5d2e409414d730b9e62dc17b203ffb18edcb899fa"
+  version "0.25.0"
+  sha256 arm:          "d12736c12a3a2b8b6631437cef6f0317d7451f70b9eac14d2d82d95f8fe93c37",
+         intel:        "d12736c12a3a2b8b6631437cef6f0317d7451f70b9eac14d2d82d95f8fe93c37",
+         arm64_linux:  "084f72297f5b5dea5f55642f0640642eeca042f76a7e3341c200db9b86b5e6dc",
+         x86_64_linux: "0df75b78da252b2f184d140d2aef1b9c392330105d2296c39889fabb0663d3db"
 
   on_macos do
     app "PhotoCraft.app"
