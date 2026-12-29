@@ -1,9 +1,9 @@
 cask "bitcoin-core" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "32.1"
-  sha256 arm:   "6fb94e4d2254bf45f0f58a6679c10f16206c5e885be8541fd974d395fe49d46c",
-         intel: "c23e112cfce25918789cfb639b49d896c2d6ab450c226b55f981222ef9744d52"
+  version "32.2"
+  sha256 arm:   "42ae6c2b783d2808cc36c803cc6e0ef2457f7a47e6b1db9e1a495d6b14bc3e9b",
+         intel: "18ffee3b004a93a67b49c9e33661ec4078c04926717f8108963258045fa4aab5"
 
   url "https://bitcoincore.org/bin/bitcoin-core-#{version}/bitcoin-#{version}-#{arch}-apple-darwin.zip"
   name "Bitcoin Core"
