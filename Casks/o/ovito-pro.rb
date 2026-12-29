@@ -22,7 +22,7 @@ cask "ovito-pro" do
 
   auto_updates true
   conflicts_with cask: "ovito"
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Ovito.app"
 
