@@ -1,6 +1,6 @@
 cask "expressvpn" do
-  version "14.4.0.17595"
-  sha256 "b01703bbcf3e6f86a17852808ab4d1bda898069a72b59b73c18d851bba24ce4d"
+  version "14.4.2.17606"
+  sha256 "5336f47c17ec2ebb96f99897c986a0746116257c1bc3b344484ff660c89bec2d"
 
   url "https://www.expressvpn.works/clients/mac/expressvpn-macos-universal-#{version}_release.zip"
   name "ExpressVPN"
