@@ -1,6 +1,6 @@
 cask "tiger-trade" do
-  version "9.31.3"
-  sha256 "3036141aa25ae10e31d6ea2ed04f7e7cb0d7b6aa8204e606b7994b02de146cbe"
+  version "9.32.2"
+  sha256 "d47e30eed7433510779c1176300256c44a98bdeea99f83f2e20a5d87e22c5f18"
 
   url "https://download.tigerfintech.com/desktop/cdn/f/TigerTrade_#{version}.dmg"
   name "Tiger Trade"
