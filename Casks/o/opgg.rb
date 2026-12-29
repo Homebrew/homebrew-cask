@@ -1,6 +1,6 @@
 cask "opgg" do
-  version "3.4.4"
-  sha256 "e5073cdd407dd3fd4d1093581e7c60e94fee8104f4935e3472e34c494404b3a9"
+  version "3.5.3"
+  sha256 "43eb38b3a08a8318d86bfbc4857f31f5d782fb91e8216f815a120c7266778058"
 
   url "https://desktop-patch.op.gg/update/general/OP.GG-#{version}-universal.dmg"
   name "OP.GG Desktop"
@@ -13,7 +13,7 @@ cask "opgg" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "OP.GG.app"
 
