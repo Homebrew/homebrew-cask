@@ -1,6 +1,6 @@
 cask "paperweight" do
-  version "1.3.0"
-  sha256 "f7decf7c191f185516cfbcd045d5bdb07078b7a85a0c1508a7ffa711c18aefb2"
+  version "1.4.0"
+  sha256 "119a31154a2c43cf91468e4c49dcb011bb13c8027fc608e80329483fc1f88129"
 
   url "https://github.com/wslyvh/paperweight/releases/download/v#{version}/Paperweight-#{version}.dmg"
   name "Paperweight"
