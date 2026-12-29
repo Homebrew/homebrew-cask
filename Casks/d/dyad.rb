@@ -9,7 +9,7 @@ cask "dyad" do
          x86_64_linux: "bde322c656155978c70620e45ea07d1226ba71e3f3b7987e043c146574c3152c"
 
   on_macos do
-    depends_on macos: :monterey
+    depends_on macos: :ventura
 
     app "dyad.app"
 
