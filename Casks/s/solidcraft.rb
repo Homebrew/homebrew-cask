@@ -2,11 +2,11 @@ cask "solidcraft" do
   arch arm: "aarch64", intel: "x86_64"
   url_end = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "0.76.0"
-  sha256 arm:          "66f075e831ceb6a0d87a8c01884b04186519a8cc0010ad1b8b61d88ba3237e36",
-         intel:        "66f075e831ceb6a0d87a8c01884b04186519a8cc0010ad1b8b61d88ba3237e36",
-         arm64_linux:  "92915a629c3a97b095ad419b30536cfa1b0b48746cbe47c5aacab6cc41c37598",
-         x86_64_linux: "ba66dfad294ac9ec1f88c8a998f833f6f1fef36dbfe58e755e0d98cefb76988b"
+  version "0.77.0"
+  sha256 arm:          "a6735fb7a1fbed711c60ec84dfb06eb4657d546bd41a877352b25da06e62e3f6",
+         intel:        "a6735fb7a1fbed711c60ec84dfb06eb4657d546bd41a877352b25da06e62e3f6",
+         arm64_linux:  "6e3fcca7775e41ae8fab38da65cbfb39aab87d51f2fd39499b65742a0052aaf8",
+         x86_64_linux: "b66d8aca21e0e469cdc34311ca06dd1de2ccf9372fd8b3d77d0ffbab34f8535d"
 
   on_macos do
     app "SolidCraft.app"
