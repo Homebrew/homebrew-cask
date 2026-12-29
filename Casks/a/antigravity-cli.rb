@@ -5,11 +5,11 @@ cask "antigravity-cli" do
   os macos: "darwin", linux: "linux"
   file_os = on_system_conditional macos: "mac", linux: "linux"
 
-  version "1.6.4,4620199824064512"
-  sha256 arm:          "3efb2d78bd8f0d22fa8114b04c915b242511fe7c857ebba16ab70a7126fa5ad8",
-         intel:        "9429e0cc40d6c7cca1318101afb1896cfd5ac841b27ae7100b5293fa034ef5d7",
-         arm64_linux:  "eeade1b2b4f13bb950c1eceea202ba3ed3476ddc09a356ee442c711293361564",
-         x86_64_linux: "67034c90fbd89a50bf474a1031c2aef8a4af9233ee9bab085a103636cd417ff0"
+  version "1.6.5,6320729260687360"
+  sha256 arm:          "f90ba4354af22903ceb09fa1ff134eda3ec96613510a7fdd65391550d71c531e",
+         intel:        "012984681c8126407a1ee3aa1499b25fbe18e564aa7aa8e750544e932e588a45",
+         arm64_linux:  "d6e8f61839a3a4a6fa9e81c2c2621dca02949173f1fa6bc5676f89b8b65abd77",
+         x86_64_linux: "308f1921e3148e6bd0a3414c033b2e131eca530016c633bb3a0283c7c2d5130b"
 
   on_macos do
     depends_on macos: :monterey
