@@ -1,6 +1,6 @@
 cask "macwhisper" do
-  version "16.4,1640"
-  sha256 "da0f7c54922b15c15dcf8a57e8eac3be2fa2d814a0669f2e6ed7c964eba5b3e8"
+  version "16.5,1650"
+  sha256 "f0babd5f2cb87499421de4341b4606419b146124b68561e3f52b7617ecd56585"
 
   download_suffix = "_#{version.csv.third}" if version.csv.third
   url "https://cdn.macwhisper.com/macwhisper/MacWhisper-#{version.csv.second}#{download_suffix}.zip"
