@@ -1,5 +1,5 @@
 cask "pichon" do
-  version "1.12.0"
+  version "1.13.0"
   sha256 :no_check
 
   url "https://desktop.icons8.com/updates/pichon/Pichon.dmg"
@@ -12,7 +12,7 @@ cask "pichon" do
     strategy :sparkle, &:short_version
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Pichon.app"
 
