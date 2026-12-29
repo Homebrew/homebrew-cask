@@ -1,6 +1,6 @@
 cask "grid" do
-  version "2.0"
-  sha256 "2ab676c9577184c12051dc999e05fb9829743412c6b42f5755463f8045aa8532"
+  version "2.0.1"
+  sha256 "b9282d7d253cba003d1c3d18e74b550f942426885a0726c206cc341e841d6821"
 
   url "https://macgrid.app/download/Grid-#{version}.dmg"
   name "Grid"
