@@ -1,9 +1,9 @@
 cask "asana" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.12.1"
-  sha256 arm:   "c8262d12911ac16a0baaa7bfe80436bb2af30a183ce6648e6565bbc9a05fb2f5",
-         intel: "f030f4a38628ebc496b2c9575d401bc401c2dd0810f2a3d1c1d110dbb2ab58f9"
+  version "2.13.0"
+  sha256 arm:   "05785b869415b2334e2ffc81069348284a8ac6ca495857cba05fe2d281290025",
+         intel: "74a172027545101151aee5adbfdb1819b07245f65708982d5b618a4a888a3bfc"
 
   url "https://desktop-downloads.asana.com/darwin_#{arch}/prod/v#{version}/Asana-darwin-#{arch}-#{version}.zip"
   name "Asana"
