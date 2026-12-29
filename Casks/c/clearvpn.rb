@@ -1,6 +1,6 @@
 cask "clearvpn" do
-  version "3.5.2,202612.11.1422,1796999406"
-  sha256 "7088a366fc2a6b8cd68ae4db747105dd78e69897e4dbeb977857d757b7325a53"
+  version "3.5.3,202612.23.1927,1798054768"
+  sha256 "242e9d7e911d7f52fdbfe4bf69b260e909912084183dd908b06dca64226cabe9"
 
   url "https://dl.devmate.com/com.macpaw.clearvpn.macos-site-ver/#{version.csv.second}/#{version.csv.third}/ClearVPN-#{version.csv.second}.zip"
   name "ClearVPN"
