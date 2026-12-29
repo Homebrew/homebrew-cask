@@ -2,8 +2,8 @@ cask "ovito" do
   arch arm: "arm64", intel: "intel"
 
   on_arm do
-    version "3.18.0"
-    sha256 "295dcb5254b7bf079eb7f52012a9c6304a42baf3007e2cb73468e135907a5085"
+    version "3.18.1"
+    sha256 "50bceb345418f4f8be2c19039ef6188c7e493a17ae7f4081b637fbf3650220bc"
   end
   on_intel do
     version "3.12.0"
@@ -22,7 +22,7 @@ cask "ovito" do
 
   auto_updates true
   conflicts_with cask: "ovito-pro"
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Ovito.app"
 
