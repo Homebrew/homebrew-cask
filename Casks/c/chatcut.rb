@@ -1,9 +1,9 @@
 cask "chatcut" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.12.29"
-  sha256 arm:   "2b173ee364b1551414ef3abdd5d3cef9a30f0c7bc54613b652620e26a01c63d7",
-         intel: "682bb2414653d1430136e8564be620008047e1d57c753ad19a8608fc92a5c57d"
+  version "0.12.31"
+  sha256 arm:   "555edb79f5919102f7533620508087b9f4ea0d2c613357851d525036cc2381c5",
+         intel: "fab390d06d1f5d8d928cf968da041a029cebbabe4e66ce66c5e30ae21f696d5a"
 
   url "https://api.chatcut.io/desktop/update/global/ChatCut-#{version}-#{arch}.dmg"
   name "ChatCut"
