@@ -2,10 +2,10 @@ cask "astro-editor" do
   os macos: "universal", linux: "amd64"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "1.2.2"
-  sha256 arm:          "f3d457f103df4e14d2fcff2a6a833898b8c359f4cec5a60db396a3a1b6195881",
-         intel:        "f3d457f103df4e14d2fcff2a6a833898b8c359f4cec5a60db396a3a1b6195881",
-         x86_64_linux: "165b4cfc90771401fe2fbcfc6ccd494fe95714fe3f7dea5e2e976fdb1cf70d52"
+  version "1.2.3"
+  sha256 arm:          "955ff7bbab2987c9a98d700826ce1c790fdd008fdc6a77222a124e1d51dd7eff",
+         intel:        "955ff7bbab2987c9a98d700826ce1c790fdd008fdc6a77222a124e1d51dd7eff",
+         x86_64_linux: "4b9eb7d2b469a1a053f18dd41d7724f0c1479ca061860a8aa6cb0d9c857ad73d"
 
   on_macos do
     depends_on macos: :monterey
