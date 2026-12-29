@@ -1,6 +1,6 @@
 cask "mycard" do
-  version "3.0.87"
-  sha256 "ed302498dd66e3f0d42e428991ed1f93f953f3a7b295c568eab116a0d83a2634"
+  version "3.1.0"
+  sha256 "04f2899ff279369ed8633c220a45596629ea539e8bc411ad116e64a2a643eab7"
 
   url "https://cdn02.moecube.com:444/downloads/MyCard-#{version}.dmg"
   name "MyCard"
@@ -24,8 +24,4 @@ cask "mycard" do
     "~/Library/Preferences/com.mycard.mycard.plist",
     "~/Library/Saved Application State/com.mycard.mycard.savedState",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
