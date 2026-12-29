@@ -1,5 +1,5 @@
 cask "mylio" do
-  version "24.8.7904"
+  version "24.8.7912"
   sha256 :no_check
 
   url "https://myliodownloads.com/Mylio.dmg"
@@ -13,7 +13,7 @@ cask "mylio" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Mylio.app"
 
