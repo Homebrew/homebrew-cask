@@ -2,9 +2,9 @@ cask "tnas-pc" do
   arch arm: "arm64", intel: "amd64"
   folder = on_arch_conditional arm: "arm", intel: "X86"
 
-  version "5.2.564"
-  sha256 arm:   "24cc3c0344c4bdbe519de2eeda20f8a804b9677f95cb86bc0d2d4b44077c4ecd",
-         intel: "553430abefe9e5daac933193e768acc98c16a992863207a600706e5299003f46"
+  version "5.2.570"
+  sha256 arm:   "5a70a1c470291dafcf82ef12913fb51b04d21f5fb8e284c70bd5087d75720791",
+         intel: "2895e40fa0d1079c1d5b72ae7170f98e2862ee9bd9e015b316fc70a192414e24"
 
   url "https://download3.terra-master.com/Apps/TNAS%20PC/macOS/#{folder}/TNAS%20PC-#{arch}-#{version}.pkg"
   name "TNAS PC"
