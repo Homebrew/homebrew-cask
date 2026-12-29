@@ -1,6 +1,6 @@
 cask "bettertouchtool" do
-  version "6.1260,2026122801"
-  sha256 "1c8d8497b0b06a2ef2b04d5802c0738bb01a817b86c12a980942cc4c092fbd81"
+  version "6.1265,2026122904"
+  sha256 "6e72a4d3623a65e06fbbf8de61bcfdcbad1c23e18da254a38435efdf0edf3068"
 
   url "https://folivora.ai/releases/btt#{version.csv.first}-#{version.csv.second}.zip"
   name "BetterTouchTool"
