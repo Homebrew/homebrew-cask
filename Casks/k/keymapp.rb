@@ -1,6 +1,6 @@
 cask "keymapp" do
-  version "2.2.3"
-  sha256 "381981862ddae586f4501d63f21b261b39f801a146471d00a58e4ea60c06c08b"
+  version "2.2.4"
+  sha256 "9ecd5335a6adc5d48b0e2ec8a3db969c7429d94cff084077420ebf0b01c1820f"
 
   url "https://downloads.zsa.io/files/keymapp/#{version}/Keymapp_#{version}_universal.dmg"
   name "Keymapp"
