@@ -1,6 +1,6 @@
 cask "sipgate" do
-  version "2.46.2"
-  sha256 "252f5447260f08d14a17f14e4e8e468d33bc515086fa8b5d828f930f2b03ed99"
+  version "2.46.6"
+  sha256 "de86ebfefe1264199374734152f380da14113e4e48c7fd852c7ff41cc561575d"
 
   url "https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/sipgate-#{version}.zip"
   name "sipgate"
