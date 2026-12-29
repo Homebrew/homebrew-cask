@@ -1,9 +1,9 @@
 cask "op-studio" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.11.0"
-  sha256 arm:   "387e64a3c26c2900d49730e2ee577a67ea00a06c5585b04c57bef77abb4c17c7",
-         intel: "7096d3dceffc114c8a6be3d8366ad7fd4c922c362f55caec67045f18d6ad9b54"
+  version "0.11.1"
+  sha256 arm:   "d9d6f613796620f98820cdaca9625ce04ecd0a00d35e6581df8ee57b814a10e2",
+         intel: "b43b496d311f5ecc7ca80d4bc083fd2e38015116ee5bdf3faeb57ca814e48c02"
 
   url "https://github.com/ZSeven-W/op-studio/releases/download/v#{version}/OpenPencil-#{version}-#{arch}-mac.dmg"
   name "OP Studio"
