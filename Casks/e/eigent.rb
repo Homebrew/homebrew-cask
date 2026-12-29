@@ -29,7 +29,7 @@ cask "eigent" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Eigent.app"
 
