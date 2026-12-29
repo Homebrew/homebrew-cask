@@ -1,6 +1,6 @@
 cask "patchy" do
-  version "1.62"
-  sha256 "6b108d17504e36512fe18bd288b8b2ca97a35b60b2d21b573cd9cf324e0cc273"
+  version "1.63"
+  sha256 "070f70519bfb335c85b1982e32019133797ac251f4d4084309f42b5bfd5b7ef3"
 
   url "https://github.com/SethRobinson/Patchy/releases/download/v#{version}/PatchyMacOS.dmg"
   name "Patchy"
