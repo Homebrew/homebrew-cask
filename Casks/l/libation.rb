@@ -15,7 +15,7 @@ cask "libation" do
     regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
-  depends_on macos: :ventura
+  depends_on macos: :sonoma
 
   app "Libation.app"
   binary "#{appdir}/Libation.app/Contents/MacOS/LibationCli", target: "libationcli"
