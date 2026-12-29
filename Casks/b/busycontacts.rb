@@ -25,9 +25,10 @@ cask "busycontacts" do
 
   pkg "BusyContacts Installer.pkg"
 
-  uninstall quit:    "com.busymac.busycontacts",
-            signal:  ["KILL", "com.busymac.busycontacts"],
-            pkgutil: "com.busymac.busycontacts.pkg"
+  uninstall launchctl: "N4RA379GBW.com.busymac.busycontacts.sync-agent",
+            quit:      "com.busymac.busycontacts",
+            signal:    ["KILL", "com.busymac.busycontacts"],
+            pkgutil:   "com.busymac.busycontacts.pkg"
 
   zap trash: [
     "~/Library/Application Scripts/com.busymac.busycontacts",
