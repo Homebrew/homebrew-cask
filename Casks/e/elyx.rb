@@ -4,7 +4,7 @@ cask "elyx" do
 
   url "https://updates.elyx.design/public/builds/#{version.csv.second}/Elyx-#{version.csv.first}-arm64.dmg"
   name "Elyx"
-  desc "Design tool for creating production-ready interfaces"
+  desc "Design tool for user interfaces"
   homepage "https://elyx.design/"
 
   livecheck do
