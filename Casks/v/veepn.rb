@@ -1,6 +1,6 @@
 cask "veepn" do
-  version "2.4.4"
-  sha256 "45997a7428a9a51c25803c9c22a0085e9b4ffb043c6035614b7fa1b980564d48"
+  version "2.4.5"
+  sha256 "36c1a164acd2148b8ee2e1425871247f40c712df5681d5458f2c3220a0738498"
 
   url "https://download.veepn.com/mac/VeePN_v#{version}.dmg"
   name "VeePN"
