@@ -1,9 +1,9 @@
 cask "brainfm" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.0.339"
-  sha256 arm:   "cda4331331f01495eb55286380f2ace04228f89cc94a733643e58a53beafef9a",
-         intel: "de9dd0e5631b8692ae2d101ea52c497e3b3d54724178ec9bcc26dd543720d8c4"
+  version "0.0.346"
+  sha256 arm:   "e12e7e684bb950ebc24a20b42033b3ff8285ef9b35bc05c80866e5dcda5da49e",
+         intel: "50241c2fe0d9a4f3cad8d40f31c2aace81468955cb9a1aba0ec419428260c214"
 
   url "https://download.brain.fm/darwin/#{arch}/Brain.fm-#{version}-#{arch}.dmg"
   name "Brain.fm"
