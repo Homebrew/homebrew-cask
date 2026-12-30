@@ -214,6 +214,7 @@ Style/InvertibleUnlessCondition:
     :==: :!=
     :zero?:
     :blank?: :present?
+    :present?: :blank?
 Style/ItBlockParameter:
   EnforcedStyle: only_numbered_parameters
 Style/MutableConstant:
