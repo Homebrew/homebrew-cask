@@ -1,6 +1,6 @@
 cask "pritunl" do
-  version "1.4.4823.50"
-  sha256 "31c26a1866a0917950d6ba2130011f412601429e443a6590db6d98ea14f7329f"
+  version "1.4.4856.96"
+  sha256 "d49ef2e0dd17c150a4c587e7fb8d1b0ac8a98b97ab8f89aa4950be4c01b1f2e6"
 
   url "https://github.com/pritunl/pritunl-client-electron/releases/download/#{version}/Pritunl.pkg.zip"
   name "Pritunl"
