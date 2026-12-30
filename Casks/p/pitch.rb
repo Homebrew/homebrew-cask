@@ -1,6 +1,6 @@
 cask "pitch" do
-  version "2.159.0,stable.5,8790452"
-  sha256 "9263cd299e277f5d40f92d8564c166f0e7add278588fb874c85d763d30256452"
+  version "2.160.0,stable.1,8791698"
+  sha256 "4d7db42fb115358c12f207b5a8819fae5f1032440b69e3496afca32cac2e222d"
 
   url "https://desktop-app-builds.pitch.com/Pitch-#{version.csv.first}-#{version.csv.second}-ci#{version.csv.third}.dmg"
   name "Pitch"
