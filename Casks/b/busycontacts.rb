@@ -1,5 +1,5 @@
 cask "busycontacts" do
-  version "2026.4.6"
+  version "2027.1.1"
   # The `bct-2024.3.1.zip` URL redirects to a file with a date at the end
   # (e.g. `bct-2024.3.1-2024-09-19-12-11.zip`) and this changes over time.
   # Upstream appears to delete the previous file when switching to a file with
@@ -25,9 +25,10 @@ cask "busycontacts" do
 
   pkg "BusyContacts Installer.pkg"
 
-  uninstall quit:    "com.busymac.busycontacts",
-            signal:  ["KILL", "com.busymac.busycontacts"],
-            pkgutil: "com.busymac.busycontacts.pkg"
+  uninstall launchctl: "N4RA379GBW.com.busymac.busycontacts.sync-agent",
+            quit:      "com.busymac.busycontacts",
+            signal:    ["KILL", "com.busymac.busycontacts"],
+            pkgutil:   "com.busymac.busycontacts.pkg"
 
   zap trash: [
     "~/Library/Application Scripts/com.busymac.busycontacts",
