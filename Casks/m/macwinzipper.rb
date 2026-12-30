@@ -1,6 +1,6 @@
 cask "macwinzipper" do
-  version "2.7.2"
-  sha256 "c033ac0ccc79babfada6ea2902e5181d339c3bb793bc98e3203f90e626b62d38"
+  version "2.8"
+  sha256 "645647901d931606b40ddd4750e23644fbae4b8cbe42a3f9759413d9060c2b9c"
 
   url "https://tida.co.jp/files/MacWinZipper-#{version}.dmg"
   name "MacWinZipper"
@@ -12,7 +12,7 @@ cask "macwinzipper" do
     regex(%r{href=.*?/MacWinZipper[._-]v?(\d+(?:\.\d+)+)\.dmg}i)
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "MacWinZipper.app"
 
