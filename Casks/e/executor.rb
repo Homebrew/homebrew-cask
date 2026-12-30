@@ -1,9 +1,9 @@
 cask "executor" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.6.11"
-  sha256 arm:   "b16ca56a588cbdef4e96579325f1757f66e77583dafdc8e4d8e0dc9a0f39d849",
-         intel: "f93a2b3841621712ac97e6c146b703cf9cd850be1da8462a27314fb34bdaa880"
+  version "1.6.13"
+  sha256 arm:   "b2b8f064396793aa2756d070a2533acb4c7de3e877354db6b3f3823c37522bfa",
+         intel: "caff7960f930ab8e93e13ab645abb7b27f4c6c55ca8430cc8e49ed01baf7f63c"
 
   url "https://github.com/RhysSullivan/executor/releases/download/v#{version}/executor-desktop-mac-#{arch}.dmg"
   name "Executor"
