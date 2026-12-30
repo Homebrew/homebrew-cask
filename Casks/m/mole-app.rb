@@ -17,15 +17,18 @@ cask "mole-app" do
 
   app "Mole.app"
 
-  zap trash: [
-    "/Library/Mole",
-    "~/.config/mole",
-    "~/Library/Application Support/com.tw93.MoleApp",
-    "~/Library/Caches/com.tw93.MoleApp",
-    "~/Library/HTTPStorages/com.tw93.MoleApp",
-    "~/Library/HTTPStorages/com.tw93.MoleApp.binarycookies",
-    "~/Library/Logs/mole",
-    "~/Library/Preferences/com.tw93.MoleApp.plist",
-    "~/Library/WebKit/com.tw93.MoleApp",
-  ]
+  zap delete: [
+        "/etc/sudoers.d/mole",
+        "/Library/Mole",
+      ],
+      trash:  [
+        "~/.config/mole",
+        "~/Library/Application Support/com.tw93.MoleApp",
+        "~/Library/Caches/com.tw93.MoleApp",
+        "~/Library/HTTPStorages/com.tw93.MoleApp",
+        "~/Library/HTTPStorages/com.tw93.MoleApp.binarycookies",
+        "~/Library/Logs/mole",
+        "~/Library/Preferences/com.tw93.MoleApp.plist",
+        "~/Library/WebKit/com.tw93.MoleApp",
+      ]
 end
