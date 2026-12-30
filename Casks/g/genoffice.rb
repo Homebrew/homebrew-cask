@@ -2,10 +2,10 @@ cask "genoffice" do
   arch arm: "-arm64"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.15.893"
-  sha256 arm:          "e89fbe152c5be414b9bd1ae6fd696471f521a69710f8bc0a13c6269049457ae0",
-         intel:        "4043454953d80249516c7c383b5bbe0cb2bd6f09b45e3bdfcbaf5a0457e89dc2",
-         x86_64_linux: "5fafb80190368d4d6d07bdd973eb8ca1c1d981642b4534e3498b639be8ccc22e"
+  version "0.15.1296"
+  sha256 arm:          "35e06c888c1b27ec593d3ac1d18f47f3d40d711d0940a1d98d7b91efcc0235ff",
+         intel:        "30be94b0677448ceb47f6d76c24b470736f91722757f129ea062a4c64eb99824",
+         x86_64_linux: "5c80e487abc2c66132af81882d74776ea587b48e0ba7bfa43180e1144bb5326c"
 
   on_macos do
     auto_updates true
