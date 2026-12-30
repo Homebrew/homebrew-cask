@@ -1,9 +1,9 @@
 cask "nosqlbooster-for-mongodb" do
   arch arm: "arm64", intel: "x64"
 
-  version "11.2.3"
-  sha256 arm:   "bd891c9568a3c115844147763ea35ff030144c2bab21bbbf96e52ee7c288acea",
-         intel: "f95f69d1a7bc6ec280ed3b720eed1d2d93effb2a664a492ef28e1682d99a8568"
+  version "11.2.4"
+  sha256 arm:   "acabb83f362a0b6466899ba0dd1f4375f7fe2b99e40835cf27de53946c24e6ff",
+         intel: "0782b31918efefc1663ade350648765be88efde280a1903c3b14a52a1971e823"
 
   url "https://s3.nosqlbooster.com/download/releasesv#{version.major}/nosqlbooster4mongo-#{version}-#{arch}.dmg"
   name "NoSQLBooster for MongoDB"
