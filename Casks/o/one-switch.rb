@@ -1,6 +1,6 @@
 cask "one-switch" do
-  version "2.1,486"
-  sha256 "19b4104e987e0d29f9e6aec3f624427da5ccb77fa3b1f2e4569dfb617afbbe4b"
+  version "2.2.1,495"
+  sha256 "b2dc79dcf4068ccd65cf09dbb7e7fd900a71625ae029774ef47c2145428d222e"
 
   url "https://fireball.studio/api/release_manager/downloads/studio.fireball.OneSwitchOfficial/#{version.csv.second}.zip"
   name "One Switch"
