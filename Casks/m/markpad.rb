@@ -1,6 +1,6 @@
 cask "markpad" do
-  version "2.9.4"
-  sha256 "6605c7600a06a01534b07785c75ed04bb147142d56b19c928bb8010912a21792"
+  version "2.9.5"
+  sha256 "fdf2f756545ff7f5129daadaf3548fb1d184905db300e66a60f89be82631ad20"
 
   url "https://github.com/sftwrdotdev/Markpad/releases/download/v#{version}/Markpad_#{version}_universal.dmg"
   name "Markpad"
