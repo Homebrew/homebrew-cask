@@ -1,6 +1,6 @@
 cask "telegram-desktop" do
-  version "7.5.3"
-  sha256 "b8a20a21bb48ec9d67aada4435dbe420e540dcbfd5745dae6987ba61cee8fc65"
+  version "7.6.0"
+  sha256 "d662d97f37906a3d5e66134e09720058c119ffbac43415845032c30a505f3988"
 
   url "https://td.telegram.org/mac/td-setup-mac-#{version}.dmg"
   name "Telegram Desktop"
