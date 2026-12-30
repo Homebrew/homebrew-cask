@@ -1,6 +1,6 @@
 cask "replaywebpage" do
-  version "2.6.0"
-  sha256 "3cb2d98a67ec66a5b95d89434306a0efa5be17694349cf4f6a61ea4bdcb669b4"
+  version "2.6.1"
+  sha256 "48e701134a0f32ae341b409905c5270f3f20fed34c38e505eab725725dc1ef88"
 
   url "https://github.com/webrecorder/replayweb.page/releases/download/v#{version}/ReplayWeb.page-#{version}.dmg"
   name "ReplayWeb.page"
