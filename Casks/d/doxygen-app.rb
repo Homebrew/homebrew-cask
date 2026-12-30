@@ -1,9 +1,9 @@
 cask "doxygen-app" do
   arch arm: "arm", intel: "intel"
 
-  version "1.18.0"
-  sha256 arm:   "59f42b0b991766380a6b0a42afca226e0fc172ef4525145eaef044e3a6663259",
-         intel: "36440a181c89f48e56817d85210d55a6e7f4c60ee6d6238370e1f81089d4d3ab"
+  version "1.19.0"
+  sha256 arm:   "2cd741aa34eec57b023c7e033cc67f769819499e257376b883f4b4b3c6fc0298",
+         intel: "78d3dc967216067782616bcd97b3714f3da4c977c0afb0fb072717d0d5b31b62"
 
   url "https://www.doxygen.nl/files/Doxygen-#{version}-#{arch}.dmg"
   name "Doxygen"
