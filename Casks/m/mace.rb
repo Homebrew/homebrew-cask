@@ -1,6 +1,6 @@
 cask "mace" do
-  version "1.2.4"
-  sha256 "63f46c841d5134bad4b44adbf249048db09acec78ffb18c71700eb790e30a15a"
+  version "1.3.0"
+  sha256 "41fab9b443d77c392b9d2f9d3b57bf120087de6a866a1aba646bfaa452a3510e"
 
   url "https://github.com/MACE-App/MACE/releases/download/v#{version}/M.A.C.E.V#{version}.dmg"
   name "MACE"
