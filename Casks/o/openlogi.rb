@@ -1,9 +1,9 @@
 cask "openlogi" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.9.0"
-  sha256 arm:   "308b676d94be48c8a55f4953cd81699945d0d8740da06881d986a9f289837012",
-         intel: "49b5e36e1d3c6887f2b9568646714fc5a64d99adf4ae370e734ad6880eb3ec19"
+  version "0.9.1"
+  sha256 arm:   "56571fbfbb1f1d6bd6165febeeb0c1b100fdf4ac76df22f349e412bdfcd294f0",
+         intel: "ced73a938e93d7f13d6d019a1e16daf5e433b84622d86fb0ce9b302926386081"
 
   url "https://updates.openlogi.org/releases/v#{version}/OpenLogi-v#{version}-macos-#{arch}.dmg"
   name "OpenLogi"
