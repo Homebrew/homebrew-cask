@@ -1,7 +1,7 @@
 cask "monolingual" do
   on_arm do
-    version "2.0.4"
-    sha256 "b68fabc5de75963287dbdc95eb3f618bb783e5e596e0b4460187fba053516d4a"
+    version "2.0.5"
+    sha256 "4c9a11c314ad70d225d6506fb78b443da54c23a35cd7f548ac12335cd284afc8"
 
     depends_on macos: :golden_gate
   end
