@@ -1,6 +1,6 @@
 cask "egron" do
-  version "1.9.2"
-  sha256 "66b6060c24f4b123e578d88523d565eac1a7f07fe3f4939e52435692b42800c2"
+  version "1.9.3"
+  sha256 "85153a1dab0866665e4202ab76874764d51b335e3f661f9935942883b5e0fd22"
 
   url "https://github.com/Azzurriii/egron/releases/download/v#{version}/Egron-#{version}.dmg"
   name "Egron"
