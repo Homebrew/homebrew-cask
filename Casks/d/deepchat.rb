@@ -1,9 +1,9 @@
 cask "deepchat" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.0"
-  sha256 arm:   "745b67da8ae91b2e80c6147b53750aa5b5c659b296e3c233bfeeb0bf5f8ddf75",
-         intel: "be0bb0cfc49841e3f5ff401e524d6309331d60d3fbdf64d000bdc4101e7330b9"
+  version "1.2.1"
+  sha256 arm:   "385b489d62bb52c9654fad87d6ed8a902c0662acaf8811250f8886bddcacf7d4",
+         intel: "a74028bf8569bfb9e2cdea496ae947d7b0d29bb656500b76af03b709aa1bc0c7"
 
   url "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v#{version}/DeepChat-#{version}-mac-#{arch}.dmg"
   name "DeepChat"
@@ -16,7 +16,7 @@ cask "deepchat" do
   end
 
   auto_updates true
-  depends_on macos: :monterey
+  depends_on macos: :sonoma
 
   app "DeepChat.app"
   binary "#{appdir}/DeepChat.app/Contents/MacOS/DeepChat", target: "deepchat"
