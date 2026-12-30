@@ -1,6 +1,6 @@
 cask "mycard" do
-  version "3.1.0"
-  sha256 "04f2899ff279369ed8633c220a45596629ea539e8bc411ad116e64a2a643eab7"
+  version "3.1.1"
+  sha256 "fb31dc2caa72f6b72343a0dc79509874e52a0ddc91c57ec9294e1e8d379d1e83"
 
   url "https://cdn02.moecube.com:444/downloads/MyCard-#{version}.dmg"
   name "MyCard"
