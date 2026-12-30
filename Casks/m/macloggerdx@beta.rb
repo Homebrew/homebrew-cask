@@ -1,5 +1,5 @@
 cask "macloggerdx@beta" do
-  version "6.64b21"
+  version "6.64b22"
   sha256 :no_check
 
   url "https://www.dogparksoftware.com/files/MacLoggerDX.beta.dmg"
