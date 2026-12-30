@@ -4,11 +4,11 @@ cask "anicraft" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.3.0"
-  sha256 arm:          "4f49f9a2a19d7ef870c6d18f3043fee90801322207e199094deb91d74825824e",
-         intel:        "4f49f9a2a19d7ef870c6d18f3043fee90801322207e199094deb91d74825824e",
-         arm64_linux:  "d682ef5eb46651c2d9aa6c3416e4b6f78a23090d6732c5e26a1a1c38e6de46c3",
-         x86_64_linux: "2f6ed01e0e4ffa17c5d771227836113e0323a806ee0a7d8be3530a000322c911"
+  version "0.4.0"
+  sha256 arm:          "f45a1dced9a2c54ba49b7b395d1a7a731a2da292688826b2a0faf355d17bea0d",
+         intel:        "f45a1dced9a2c54ba49b7b395d1a7a731a2da292688826b2a0faf355d17bea0d",
+         arm64_linux:  "c709c5e89e22fbaeb0a915cd7f98dc21286f79251ab253dab31595c16d556f34",
+         x86_64_linux: "5e0699ae4c7a91ecea39c05091e8d77cb02d5640f7cd7b5c817b916354f9cb88"
 
   on_macos do
     app "AniCraft.app"
