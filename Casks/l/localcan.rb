@@ -1,9 +1,9 @@
 cask "localcan" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.4.0"
-  sha256 arm:   "b4e06a82ec56a22f12d87412cb9f56f0afdd55317d68a778466af1795fc9f4ee",
-         intel: "128f82df539c56a6ac99e5e049d0acad690bfe1ad64110325909d318b2ac25ac"
+  version "3.5.0"
+  sha256 arm:   "0aaa0d56bb7ee93a6b98ac7880e6d31d93c8eb6aa8315e57c6942c26cc15a692",
+         intel: "43047dea2d3401bb6f807ab23f0d2b10d276a07942715abac1536bac9f8bbab1"
 
   url "https://assets.localcan.com/download/LocalCan-#{version}-#{arch}.dmg"
   name "LocalCan"
@@ -15,7 +15,7 @@ cask "localcan" do
     regex(/href=.*?LocalCan[._-]v?(\d+(?:\.\d+)+)[._-]#{arch}\.dmg/i)
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "LocalCan.app"
 
