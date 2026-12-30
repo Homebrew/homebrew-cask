@@ -1,6 +1,6 @@
 cask "monal@beta" do
-  version "1100"
-  sha256 "f0956b00e4e0881c8e191c3d52ec674827199b7f0259e8dcfebd41947998aa74"
+  version "1103"
+  sha256 "ea745d9badcd2791d9d35af13cb1904982efad3c882500b0b551ea172a1f6233"
 
   url "https://downloads.monal-im.org/monal-im/beta/macOS/Monal-#{version}.zip"
   name "Monal"
