@@ -3,11 +3,11 @@ cask "crosspaste" do
   os macos: "CrossPaste", linux: "crosspaste"
   url_end = on_system_conditional macos: "macos-universal.dmg", linux: "linux-#{arch}.AppImage"
 
-  version "3.0.0.3190"
-  sha256 arm:          "6895fc1d3724f8b39370a532615c3fe523e09b736a21ddd13a7f8f07d68a498b",
-         intel:        "6895fc1d3724f8b39370a532615c3fe523e09b736a21ddd13a7f8f07d68a498b",
-         arm64_linux:  "4e6699a9dcfeb30a396b0874de091802340e8b67cb29863e0aff5dd13e7a1d0f",
-         x86_64_linux: "8b1b78ad234a0d687ce91e2451c62736783db3fa6ea53ef0cd8c80bcafc1940d"
+  version "3.0.1.3231"
+  sha256 arm:          "f7fc8a73278695c5bfefc543a8c25e84173aabebcd9e88bccc8f4d9773d4b0d7",
+         intel:        "f7fc8a73278695c5bfefc543a8c25e84173aabebcd9e88bccc8f4d9773d4b0d7",
+         arm64_linux:  "7bd38bb58523cce05b000ca1742c81a30e0139053da2191b4d3c452556c768eb",
+         x86_64_linux: "f8a4ff4480c89e4a250a959911674d43902eedf3b70663cf75c6637bd16d209c"
 
   on_macos do
     auto_updates true
