@@ -1,6 +1,6 @@
 cask "sogouinput" do
-  version "625e"
-  sha256 "410bf265b5a5f79b32ea6e7874a643b9112d6698fc0b27c1edf868057de04a88"
+  version "625f"
+  sha256 "90a93d0aa6babb2fe3aa2e38c3c54dc94d98265c09c112d8b7fb726b030012b4"
 
   url "https://ime.gtimg.com/pc/sogou_mac_#{version}.zip"
   name "Sogou Input Method"
