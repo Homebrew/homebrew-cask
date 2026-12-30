@@ -1,9 +1,9 @@
 cask "leapp" do
   arch arm: "-arm64"
 
-  version "0.26.1"
-  sha256 arm:   "12219dced13feb0cb46e6f47dbda58588749de72b989635068af6cac338c1f8d",
-         intel: "bdf54a3a26649980057e54d0d3cc757f6ce81d5aa02f55b7246b0d0168726790"
+  version "0.26.2"
+  sha256 arm:   "414d2a2d736be26ad95e87922af0f1a006507073ccf9b2afe49ddcc8cd6a8a21",
+         intel: "b7edc5cbaf589a3ed13344e92ac099880488181f42f9aaa9204a97988d4cfa4e"
 
   url "https://asset.noovolari.com/#{version}/Leapp-#{version}#{arch}.dmg"
   name "Leapp"
@@ -16,12 +16,13 @@ cask "leapp" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Leapp.app"
 
   zap trash: [
     "~/.Leapp",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.leapp.app.sfl*",
     "~/Library/Application Support/Leapp",
     "~/Library/Logs/Leapp",
     "~/Library/Preferences/com.leapp.app.plist",
