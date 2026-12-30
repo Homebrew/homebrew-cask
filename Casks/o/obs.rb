@@ -2,9 +2,9 @@ cask "obs" do
   arch arm: "apple", intel: "intel"
   livecheck_folder = on_arch_conditional arm: "arm64", intel: "x86_64"
 
-  version "33.0.3"
-  sha256 arm:   "92212873b6f84c54285203cac3f846590ac00dfad76b312cf266100ff5edf0c8",
-         intel: "45269723d1265563524cb3d635fe090a0b0e1104e3a2eb02ee5355bd16742903"
+  version "33.1.0"
+  sha256 arm:   "c881f919b9f5e44f5021828828f519ee7d08f4a1b3bf86a42c5495f306aa33a2",
+         intel: "44f0ffbff2dab3c8f77360498943d6fcb7c608a9f501298dc10e55727794dfa3"
 
   url "https://cdn-fastly.obsproject.com/downloads/obs-studio-#{version}-macos-#{arch}.dmg"
   name "OBS"
