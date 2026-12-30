@@ -1,9 +1,9 @@
 cask "spaceeye" do
   arch arm: "-arm64"
 
-  version "3.0.0"
-  sha256 arm:   "63fc325daddf2d25db456d1ad637dea34b488f81b8d2db903cdea0519f3ae198",
-         intel: "d898fd3e48a1c9d2b7bbc47f048a6ac71b74c036f040aa24a3e8ae6001b9650b"
+  version "3.0.2"
+  sha256 arm:   "572f917ad31aae8306f767d2011c74eaee2825a3d340579ba1c1708a43d55bec",
+         intel: "111806181b41345013616140357210240ff201439cd96cec34428cc28a8c5875"
 
   url "https://github.com/KYDronePilot/SpaceEye/releases/download/v#{version}/SpaceEye-#{version}#{arch}.dmg"
   name "SpaceEye"
