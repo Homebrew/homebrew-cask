@@ -3,11 +3,11 @@ cask "db-browser-for-sqlite@nightly" do
   os macos: "universal_"
   url_end = on_system_conditional macos: ".dmg", linux: "-#{arch}.AppImage"
 
-  version "20261229"
-  sha256 arm:          "d7901b3c6ec57e551250abf79d689a8b2de5765ec151715d6cd5815e955f29e9",
-         intel:        "d7901b3c6ec57e551250abf79d689a8b2de5765ec151715d6cd5815e955f29e9",
-         arm64_linux:  "4b82537b42b63bd8eec349c2f6729f315a7e78763f63a15f5395858fafe24ad2",
-         x86_64_linux: "a969eccde6ea503db1179d3a7c0f9bcdbc4d6a47375aa4bd92ac9ead30f3e8d8"
+  version "20261230"
+  sha256 arm:          "81d4016869ca7647db19b6bce521c4eb9705e41ada596bd5149ffa759ac8fcd0",
+         intel:        "81d4016869ca7647db19b6bce521c4eb9705e41ada596bd5149ffa759ac8fcd0",
+         arm64_linux:  "a7893e4b39ee2fdf246ba8a026651e8cd61ad47fd9d119338f7335b3603331c4",
+         x86_64_linux: "935541313f624b07beb34771894771c24c3ed6a26fdbb4be01210e31ab6745dd"
 
   on_macos do
     app "DB Browser for SQLite Nightly.app"
