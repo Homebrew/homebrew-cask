@@ -1,9 +1,9 @@
 cask "eigent" do
   arch arm: "-arm64"
 
-  version "1.0.12"
-  sha256 arm:   "1dd906c3c9f884ff4ecc4f006eed10dfe579abb3ba31bc4892f45a685bdec4a5",
-         intel: "6a76f21fcdfe6fdd51f8a828f05a1ac1a4eed29221c2fe5e2fff517b922a70c6"
+  version "1.0.14"
+  sha256 arm:   "51e1ee3627362fc7b43385a45ac7f0c1416a6b6c274980674abc43e86004e99f",
+         intel: "b430d9625d12b60038509c67339c030ab772a62d998eaf11dc92bff9479bc419"
 
   url "https://github.com/eigent-ai/eigent/releases/download/v#{version}/Eigent-#{version}#{arch}.dmg"
   name "Eigent"
@@ -29,7 +29,7 @@ cask "eigent" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Eigent.app"
 
