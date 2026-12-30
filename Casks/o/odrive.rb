@@ -1,6 +1,6 @@
 cask "odrive" do
-  version "8042"
-  sha256 "9fcf305ecc256c5c0d90116c6c9ad463d8147ca4148aa4198575030bc5218a72"
+  version "8042.1"
+  sha256 "b30d849841e1d7f90ec8f2fff51d7153479293945b43b58a2cd94d0d333f5eb2"
 
   url "https://d3huse1s6vwzq6.cloudfront.net/odrivesync.#{version}.pkg"
   name "odrive"
