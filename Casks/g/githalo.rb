@@ -1,9 +1,9 @@
 cask "githalo" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.10.23"
-  sha256 arm:   "f1f34f05287fe845fe3a927d1525baccedc41c1e893631340017ccdb989b57de",
-         intel: "71b3230de084a2749d2ae338f90c0f8838808263058c8bbc906b14c009c1bd81"
+  version "0.10.25"
+  sha256 arm:   "d277ffe6b8921d1257241daf9ef380a5ccdbb1bc8ce15f2f0a674b13be9b030d",
+         intel: "423de37619bb93e2fe7218e827166a1146f07364246cf3462073ed5a031007b0"
 
   url "https://github.com/chobitsX/githalo/releases/download/v#{version}/GitHalo-#{version}-macos-#{arch}.dmg"
   name "GitHalo"
