@@ -1,6 +1,6 @@
 cask "enclave" do
-  version "2026.12.20"
-  sha256 "a3619a7d916afe73bd7c6bf57fedda416a4fe8978e17bbc4e897e68ef2ac5d44"
+  version "2026.12.30"
+  sha256 "3097ec6e5f4ca4c1e368f36e834f76ce8b97b7ff50f200ef596ac0643fd2f40b"
 
   url "https://release.enclave.io/enclave_osx-installer-x64-stable-#{version}.pkg"
   name "Enclave"
