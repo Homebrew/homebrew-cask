@@ -1,6 +1,6 @@
 cask "simpledemviewer" do
-  version "8.7.1"
-  sha256 "81b0ee7217dda4dfbb29566eaaa37a3b5b5f6aa35e2d3ceb3b43a6ebae0543d8"
+  version "8.7.2"
+  sha256 "3dccb70bf3b0f32bf1d22b46719d5fa0be36d0f4c1d18ffef8fdf88a73a951c9"
 
   url "https://jizoh.jp/program/SDVr_#{version.no_dots}.zip"
   name "SimpleDEMViewer"
