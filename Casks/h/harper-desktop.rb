@@ -1,6 +1,6 @@
 cask "harper-desktop" do
-  version "3.4.0"
-  sha256 "3edb174cbd45f9b653bf81333545ace74802d0164ae5e0999f00f2e5e0883087"
+  version "3.5.0"
+  sha256 "cc8b84690742eac119a75301d72f20ebc7b678234b752fce652252cd4657746b"
 
   url "https://github.com/Automattic/harper/releases/download/v#{version}/Harper_#{version}_universal.dmg"
   name "Harper Desktop"
