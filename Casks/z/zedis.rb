@@ -1,11 +1,11 @@
 cask "zedis" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.21.0"
-  sha256 arm:          "ba6e864924ebeec7d74e07ccd494f58cc5750edb5ef127be2e0cae9783333c2d",
-         intel:        "52f88a5e6f8b5b2e5cf119992dbe4c452666e60890e8b85523c2dbff10f82437",
-         arm64_linux:  "dbca47a2c757b10e6a585f3837200ff0c27c82fa2e2e803fdb0f8e5aebaf85fe",
-         x86_64_linux: "d2c1d662596c0418284f2b669bc3725893fc7c052a82cd4af61bbb6d61cfadbe"
+  version "0.22.0"
+  sha256 arm:          "5901bdcd9c309f6658b0ea469c3d92414e83c72fc99dcfc4c76fde787afcecf0",
+         intel:        "ac3b3a9d31adc4a812453220d26ff78edb831fe1220bf3a5293e8d60974fe8c8",
+         arm64_linux:  "ecd5e48a259bf4f37034b15adf0417ef09e56af71e1b1a037a1ca58e0223a3e2",
+         x86_64_linux: "90cf5043987cd6d8eb28340743ebbe9b271f9a9bd1d021ab37c2b1b7dabe39e6"
 
   on_macos do
     url "https://github.com/vicanso/zedis/releases/download/v#{version}/Zedis-#{arch}-fast.dmg"
