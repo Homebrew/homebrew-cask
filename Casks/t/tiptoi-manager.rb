@@ -30,8 +30,4 @@ cask "tiptoi-manager" do
     "~/Library/Preferences/com.ravensburger.tiptoimanager.plist",
     "~/Library/Saved Application State/com.ravensburger.tiptoimanager.savedState",
   ]
-
-  caveats do
-    requires_rosetta
-  end
 end
