@@ -1,9 +1,9 @@
 cask "nimbalyst" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.87.2"
-  sha256 arm:   "fca47c36bb9059c27e1716278421e3b084b3fd64a95e30c8402b144fadd016ba",
-         intel: "d976ac41067589b31dc0688fa4e7bbb5daa1d7c96b7e7d797563473a36902159"
+  version "0.88.1"
+  sha256 arm:   "a44338cbc023eafdd98289482e612bb1b67441bcb1d272c2abf8e903643432ae",
+         intel: "34311fc6d03814ac6ee40438a5500d4075b580fd83d95c1b33f20b701c0c8569"
 
   url "https://github.com/Nimbalyst/nimbalyst/releases/download/v#{version}/Nimbalyst-macOS-#{arch}.dmg"
   name "Nimbalyst"
