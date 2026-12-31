@@ -1,6 +1,6 @@
 cask "popclip" do
-  version "2026.11"
-  sha256 "dd8e039dd1048a81048ecaa4eafeae1b4ae08b9546ae4912c93b078da9629eaf"
+  version "2026.12"
+  sha256 "670d42ea2e74753386c5593ceda855cba9a42ebea65a348334d9005b841c92e1"
 
   url "https://pilotmoon.com/downloads/PopClip-#{version}.zip"
   name "PopClip"
