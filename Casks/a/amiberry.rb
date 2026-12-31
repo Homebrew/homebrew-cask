@@ -1,6 +1,6 @@
 cask "amiberry" do
-  version "8.6.1"
-  sha256 "cc6765185fcb31c8ef10bfbbfc19f268b61132480a4e62afab7affcfa2ae2d76"
+  version "8.6.2"
+  sha256 "f8453caf6d92dc79ed4f7d796eeaa5bbd2ab65e0517463d4574ace0d4097e8ac"
 
   url "https://github.com/BlitterStudio/amiberry/releases/download/v#{version}/Amiberry-#{version}-macOS-universal.dmg"
   name "Amiberry"
