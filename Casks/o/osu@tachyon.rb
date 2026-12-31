@@ -1,9 +1,9 @@
 cask "osu@tachyon" do
   arch arm: "Apple.Silicon", intel: "Intel"
 
-  version "2026.1223.1-lazer"
-  sha256 arm:   "fa5b4b6d2cab6003e9dac05f396aff9eda0418bb42d7b291cb19f92e9becfe9d",
-         intel: "92b30c6f06312f84817f9793fc04daebfb9b352242b10fdc185cf5224f9fea2d"
+  version "2026.1231.0-lazer"
+  sha256 arm:   "fbe2e85ad9a22fe5ecb6b8dedad84cb67f8d28b1fa4a27d5a17b098c20504f8c",
+         intel: "9e92843708c8be8dc0fca87d6e0abf48ad894b7656938fe13af2eb88e766395e"
 
   url "https://github.com/ppy/osu/releases/download/#{version}/osu.app.#{arch}.zip"
   name "osu! (tachyon)"
