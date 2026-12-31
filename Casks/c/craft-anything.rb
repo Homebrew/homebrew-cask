@@ -4,11 +4,11 @@ cask "craft-anything" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.7.0"
-  sha256 arm:          "4a0dcc3b03639fc0d35533f17b4d8277f7bb1559eba5aa99966f7a651c20759a",
-         intel:        "4a0dcc3b03639fc0d35533f17b4d8277f7bb1559eba5aa99966f7a651c20759a",
-         arm64_linux:  "7af42cd2e1348c127d7aadd479ce49f55d380a2bd28b41f510c1faa6b8836a7d",
-         x86_64_linux: "6271cb5260f93c0d1c8e8a78bbf6252347cf73f59e22734c8e1905e482655864"
+  version "0.8.0"
+  sha256 arm:          "bbf2a9b03d6c37aa0748eff97c37aa2ac2a0a656f8b16bf69e37daba7036b51e",
+         intel:        "bbf2a9b03d6c37aa0748eff97c37aa2ac2a0a656f8b16bf69e37daba7036b51e",
+         arm64_linux:  "94217ad7edd146bbbd206cc1ef3b67617350452b96d148aa5f59c6cf090ba6b7",
+         x86_64_linux: "7edf2c4c9509e2c54a7bd4b721d1784a3bc95a40c9b7fbbbc79a4720b3ccb362"
 
   on_macos do
     app "Craft Anything.app"
