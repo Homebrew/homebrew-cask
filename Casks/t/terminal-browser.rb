@@ -2,11 +2,11 @@ cask "terminal-browser" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "0.19.0"
-  sha256 arm:          "ea489bb64aa1b90edbe32b263e8f7ecc9da0e0fda38e200aa7efdb3c436b6e34",
-         intel:        "e8fc0d1a0bedfd26ba4d96267eab0c93bdf5436a73803be94551af1bff776c1e",
-         arm64_linux:  "3788d15c0c80c9db25e0acc4532a7f250b0c692079a8c9aaa517c4bf2d2d644f",
-         x86_64_linux: "9244661b7905c52df1d54a7b1e8647b316ac81e3173c8b2971b6579772d1da7b"
+  version "0.20.0"
+  sha256 arm:          "13772f67803ac73d9567b3925b9c61b6c976b5de700ba877de075d283aed4858",
+         intel:        "aa71e8c3829b9af17ab7508131e7883c16e42ecfc9ef308b5edab5d2017002e9",
+         arm64_linux:  "f9657b30120ff0bc7927d2302b4bece80e06550c30853657e39ee0b774617438",
+         x86_64_linux: "745c2ae5ec2cf67e4319ebda32eb4b5c04279a30c085f6124e2c9f967af5ecd5"
 
   url "https://terminal-browser.sh/install/dl/stable/v#{version}/terminal-browser-#{os}-#{arch}.tar.gz"
   name "terminal-browser"
