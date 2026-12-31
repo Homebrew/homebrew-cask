@@ -1,11 +1,11 @@
 cask "vscodium@insiders" do
   arch arm: "arm64", intel: "x64"
 
-  sha256 arm:   "a755de3306318e530250535564470f7e264797c606fb7895a35311dcad4cbeba",
+  sha256 arm:   "90e4d1779a3bd65018cf19e7e966699da66c0abd4edd712fa781fbe25d0ca585",
          intel: "46e7e3d5034600d3995b213dba831a065f6d8f3ea29bfa38164f8d1fa521f763"
 
   on_arm do
-    version "1.143.17220-insider"
+    version "1.143.18775-insider"
   end
   on_intel do
     version "1.143.17171-insider"
