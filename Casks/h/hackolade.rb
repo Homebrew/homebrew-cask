@@ -1,9 +1,9 @@
 cask "hackolade" do
   arch arm: "ARM64"
 
-  version "9.1.1"
-  sha256 arm:   "9c8f47e61ebc8541136de39477a751a992bf40d03d9c17de384973b0be9775e0",
-         intel: "3cb475cfdb6dfa6e0284696fd8a423b45590dc42d7fd260be12e58c09117ee81"
+  version "9.1.2"
+  sha256 arm:   "f794eb85b7c134ee09b8977d5bc4e2569f318d1a39056ea4db14cf864c282940",
+         intel: "7f944cc2238beab4fa5fcf9c532cb23d0c150f94d0d3d9405a17b53344ddfb21"
 
   url "https://hackolade.s3.amazonaws.com/previous/v#{version}/Hackolade-mac#{arch}-setup-signed.pkg"
   name "Hackolade"
