@@ -1,6 +1,6 @@
 cask "hark" do
-  version "0.1.31"
-  sha256 "d1420429d9ab01e81ab7c4632991e9d8bb1386e915bb583797138f84e400a380"
+  version "0.1.32"
+  sha256 "d5da07f4ff6d8513039f9f20da0faa2e0b4d0ee5efd3437921b5cce6db4e3c8d"
 
   url "https://assets.hark.com/desktop/stable/#{version}/Hark_#{version}_universal.dmg"
   name "Hark"
