@@ -1,6 +1,6 @@
 cask "mumuplayer" do
-  version "2.0.2"
-  sha256 "434073c738973945fe9cb7186476eec2e6fa3e57108c031e05b736857666fcce"
+  version "2.0.4"
+  sha256 "771de3eaf75c62e1300e9bd963bc599642be7e8a32262aee1155f94e938f891a"
 
   url "https://a11.gdl.netease.com/MuMuPlayer_#{version}_default.tar.gz"
   name "Mumu Player Pro"
