@@ -1,9 +1,9 @@
 cask "passenger-ide" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.5.12"
-  sha256 arm:   "dba8fb638f96741b5fad49b6f1e6a17ee1ed101a0b58db5715a073d38114c42c",
-         intel: "a78945a7421ca118dfb1ee85f503aa86bfd4bd50cd34e3aa5f544bde7327462a"
+  version "0.5.13"
+  sha256 arm:   "808e30114d28d5a6988cfd96c539410a2a324319cdb529db2b6ccf5410fed5fb",
+         intel: "8d0c8204c325ae8642be9d39d5a88b5bc0a801174e8a40cb0e30b92ac9bf679e"
 
   url "https://github.com/Zaneris/passenger/releases/download/v#{version}/Passenger-macos-#{arch}.dmg"
   name "Passenger"
