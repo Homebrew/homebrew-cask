@@ -1,8 +1,8 @@
 cask "uefitool" do
-  version "0.40.0"
-  sha256 "ac4fbd620a3301cd72f8f9931a796cb34da6fa4f1ca034ee30911c867b760671"
+  version "0.42.0"
+  sha256 "7c000622668d4bae5777a2e6d11b28fb8dda69db0785656f758c0250dd0e528d"
 
-  url "https://github.com/LongSoft/UEFITool/releases/download/#{version}/UEFITool_#{version}_universal_mac.dmg"
+  url "https://github.com/LongSoft/UEFITool/releases/download/v#{version}/UEFITool_#{version}_universal_mac.dmg"
   name "UEFITool"
   desc "UEFI firmware image viewer"
   homepage "https://github.com/LongSoft/UEFITool"
@@ -12,7 +12,7 @@ cask "uefitool" do
     strategy :github_latest
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "UEFITool.app"
 
