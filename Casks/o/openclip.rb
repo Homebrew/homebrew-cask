@@ -1,6 +1,6 @@
 cask "openclip" do
-  version "1.13.3"
-  sha256 "c952c710f88a79a63073c7bea439e39729cb15804a6f724a700c4d478e12f8fd"
+  version "1.14.0"
+  sha256 "5aeab145318f072cc594c85de574043428e74acd63015d66c48ddbe958b243b4"
 
   url "https://github.com/ganeshmshetty/openclip/releases/download/v#{version}/OpenClip-v#{version}.zip"
   name "OpenClip"
