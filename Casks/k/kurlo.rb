@@ -1,6 +1,6 @@
 cask "kurlo" do
-  version "3.4.0"
-  sha256 "bb3528a31207dfe918d1304f9d9eed5a6e355e15ad44dc4d9bf6058afabd3a7b"
+  version "3.4.1"
+  sha256 "34641ed4acb86a907fac5fd1f2449c409cbc6bbeaf84d7e6d42d66015d52f289"
 
   url "https://github.com/stormhop/kurlo/releases/download/v#{version}/kurlo-#{version}-darwin-universal.dmg"
   name "Kurlo"
