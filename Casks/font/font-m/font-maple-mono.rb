@@ -1,8 +1,8 @@
 cask "font-maple-mono" do
-  version "7.9"
-  sha256 "b9e57677cc4ec069ce178bd965d66cd14bd26c12e37d89d786ff959339bf8c93"
+  version "8.0"
+  sha256 "416086c287cf43060ddfc4ba59a481e991a6fb1009e3c2baac8c84dbc543e797"
 
-  url "https://github.com/subframe7536/Maple-font/releases/download/v#{version}/MapleMono-Variable.zip"
+  url "https://github.com/subframe7536/Maple-font/releases/download/v#{version}/MapleMono-VF.zip"
   name "Maple Mono"
   desc "Monospaced coding font with programming ligatures"
   homepage "https://font.subf.dev/en/"
