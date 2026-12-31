@@ -1,6 +1,6 @@
 cask "maccleaner-pro" do
-  version "4.0.7,707"
-  sha256 "8c8f0d6c81330a6df8255551c38eaf7c3c3952b73ef3e92f3f3ab5ece945bcfe"
+  version "5.0,743"
+  sha256 "d2ab2f15f94437b0818c5f27bad8853a091634763841f2c2446422b05240e688"
 
   url "https://nektony.com/download/mac-cleaner-pro/dmg/mac-cleaner-pro.dmg?build=#{version.csv.second}"
   name "Nektony MacCleaner Pro"
@@ -15,7 +15,7 @@ cask "maccleaner-pro" do
   auto_updates true
   depends_on macos: :monterey
 
-  suite "MacCleaner #{version.major} Pro"
+  suite "MacCleaner Pro"
 
   zap trash: [
     "~/Library/Application Scripts/com.nektony.MacCleaner-PRO-SII*",

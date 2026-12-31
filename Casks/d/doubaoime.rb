@@ -1,6 +1,6 @@
 cask "doubaoime" do
-  version "1.2.2,1020202,20261229_171925_a86960e4"
-  sha256 "0352ba166a9f188a1823556b14e1138507075352512d10f4677ec4da34f7027a"
+  version "1.2.2,1020203,20261230_133338_9225bf3a"
+  sha256 "0e9af146d6d1c58eec91c4b178755f3a72bf67bd4c57ba88ae84766065a9dfa9"
 
   url "https://lf-wave.doubaocdn.com/obj/doubao-ime/app/macos/DoubaoImeInstaller_v#{version.csv.second}_release_#{version.csv.third}.zip"
   name "Doubao Input Method"

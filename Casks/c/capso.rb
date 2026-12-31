@@ -1,6 +1,6 @@
 cask "capso" do
-  version "1.6.1"
-  sha256 "b35f400f76e1d5b32735a78d4627a03d15d6080ce9edac4f2be27a8d517be427"
+  version "1.7.1"
+  sha256 "cde8ea516a91f33a34fbf0f324d54b58ed1cdcc057de025ca27b94c4e39e024f"
 
   url "https://github.com/lzhgus/Capso/releases/download/v#{version}/Capso-#{version}.dmg"
   name "Capso"

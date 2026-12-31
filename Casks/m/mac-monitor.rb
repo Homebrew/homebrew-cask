@@ -1,6 +1,6 @@
 cask "mac-monitor" do
-  version "3.3.0"
-  sha256 "4f2acdd1d82be88ddab1e76cac6b6bc78b8dbf9692b65eb39d89f8f285aa4489"
+  version "3.4.1"
+  sha256 "1c05f70bfca5c3f7775d8097671560000d789fb0204b34044af21da951c09ae9"
 
   url "https://github.com/Brandon7CC/mac-monitor/releases/download/v#{version}/Mac-Monitor.pkg"
   name "Mac Monitor"

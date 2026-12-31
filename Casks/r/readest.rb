@@ -2,11 +2,11 @@ cask "readest" do
   arch arm: "aarch64", intel: "amd64"
   os macos: "universal.dmg", linux: "#{arch}.AppImage"
 
-  version "0.12.26"
-  sha256 arm:          "18057053f5f4c243ad4dc1417536a4dce840e1ac71119f7f36f468b564c36437",
-         intel:        "18057053f5f4c243ad4dc1417536a4dce840e1ac71119f7f36f468b564c36437",
-         arm64_linux:  "b8def68869bbc8c6511e2b3f61338e6ca6951d74e2c8313230b95d1f8b750c35",
-         x86_64_linux: "52e36a5c8c38ed4d37e593a78da6825f3231a55db1fcdbd2564c1107ac86a25a"
+  version "0.12.36"
+  sha256 arm:          "57f31344839b3934af7abcda9b7ad558c493dfe3a005ab848992860630019880",
+         intel:        "57f31344839b3934af7abcda9b7ad558c493dfe3a005ab848992860630019880",
+         arm64_linux:  "1eda22ab116a6ae1e58fa5af6ec7fa3e574ceddebb52829d62494e58a9028dd9",
+         x86_64_linux: "143a4b329406a58f2bbce3ddf9836f085c6c32fdba54f2791901d22f3c84ffb9"
 
   on_macos do
     auto_updates true

@@ -1,6 +1,6 @@
 cask "font-maple-mono-normal-nl-nf" do
-  version "7.9"
-  sha256 "df41f7ef14c8aab8c73618f3c8471f7dd94efb2b1b0289423d54e3246dd022eb"
+  version "8.0"
+  sha256 "4dc94c91a751bea4345f23caf077fa1a1913ecfd964c66c3fa943c8ac5177340"
 
   url "https://github.com/subframe7536/Maple-font/releases/download/v#{version}/MapleMonoNormalNL-NF-unhinted.zip"
   name "Maple Mono Normal NL NF"

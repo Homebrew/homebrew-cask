@@ -1,11 +1,11 @@
 cask "tabletist" do
-  version "0.11.2"
-  sha256 "4000268a2e94ddc83f16e462d24d71ca74b6a339e5ee9402ca598eb1b4c83d59"
+  version "2026.12.2"
+  sha256 "9083a8fd268ebb06792b8d2a3101ea9287f9209732fe27b9cc791f4a1f4b8421"
 
-  url "https://github.com/igor-alexandrov/tabletist/releases/download/v#{version}/tabletist-v#{version}-macos-universal.dmg"
+  url "https://github.com/tabletist/tabletist/releases/download/v#{version}/tabletist-v#{version}-macos-universal.dmg"
   name "Tabletist"
   desc "Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files"
-  homepage "https://igor.works/tabletist/"
+  homepage "https://tabletist.com/"
 
   depends_on :macos
 

@@ -1,9 +1,9 @@
 cask "chatbox" do
   arch arm: "-arm64"
 
-  version "1.25.2"
-  sha256 arm:   "41eab1755d4e9cab12a21b66e038ad37f199a86211fb300a952bd8b6d9d0c20c",
-         intel: "8a7da082ffea33924e58ebcdfce4d40125a0abd577f13ef45a0e67ee05b72116"
+  version "1.25.3"
+  sha256 arm:   "ec46c8df6f7e371015e3b66da18ded42e234aca126bb6e547e0042f83431e12a",
+         intel: "a8b5690470034ccb429260da3d0645e14c0d6a7d6155f4b94d121360acd02703"
 
   url "https://download.chatboxai.app/releases/Chatbox-#{version}#{arch}.dmg"
   name "Chatbox"

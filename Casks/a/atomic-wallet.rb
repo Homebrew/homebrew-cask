@@ -1,6 +1,6 @@
 cask "atomic-wallet" do
-  version "2.106.13"
-  sha256 "106f951cbc42f0677c516456f5045a649d233e049925644c0da04f19bb6b0eb8"
+  version "2.107.11"
+  sha256 "d10b2ab1496c75014556404b410c66d823d51426fa5d46507f9805690de4bb24"
 
   url "https://releases.atomicwallet.io/AtomicWallet-#{version}.dmg"
   name "Atomic Wallet"

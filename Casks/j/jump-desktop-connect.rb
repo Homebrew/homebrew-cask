@@ -1,6 +1,6 @@
 cask "jump-desktop-connect" do
-  version "10.17.26"
-  sha256 "4f24a8c3b45d8947b5ec1d662543c8f76f89e716eb0012cb5626e49fb91c6144"
+  version "10.17.31"
+  sha256 "b42e49c2c6129fc7b7ad8138b70c1526246cc7aafa57c769e7f06a3256fc4742"
 
   url "https://mirror.jumpdesktop.com/downloads/connect/JumpDesktopConnect-#{version}.dmg"
   name "Jump Desktop Connect"

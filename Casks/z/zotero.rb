@@ -4,8 +4,8 @@ cask "zotero" do
   platform = on_system_conditional macos: "mac", linux: "linux-#{arch}"
 
   on_macos do
-    version "11.0"
-    sha256 "5f9adda3cbaa0685713d7408a03328aa5395b6e61e4dfa7c0553e82764574b22"
+    version "11.0.1"
+    sha256 "defcef3294f252205126d68114362404bcfa882cf9ffa81b5cc23578af8c1487"
 
     conflicts_with cask: "zotero@beta"
 
@@ -28,9 +28,9 @@ cask "zotero" do
         rmdir: "~/Zotero"
   end
   on_linux do
-    version "11.0"
-    sha256 arm64_linux:  "fd763bd8bcd2fef1289f6ad770792821cb05a370f45027eba612db40d5f3af5b",
-           x86_64_linux: "b701b3a1c2350098211724a87dc39dcb15e37046ae818b5ff7010d7b545407ba"
+    version "11.0.1"
+    sha256 arm64_linux:  "f22d966782c0dfc492f33ddfbf366c30c3fd51873419708771c63f8d0745c311",
+           x86_64_linux: "97afeecde99d333ead5ba62d2b6b6fe9cf691e2434ac936eb66ca134e8e7d4b7"
 
     binary "Zotero_linux-#{arch}/zotero"
     artifact "Zotero_linux-#{arch}/zotero.desktop", target: "~/.local/share/applications/zotero.desktop"

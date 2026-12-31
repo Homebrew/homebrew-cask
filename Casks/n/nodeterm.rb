@@ -2,10 +2,10 @@ cask "nodeterm" do
   arch arm: "-arm64"
   os macos: "dmg", linux: "AppImage"
 
-  version "0.5.4"
-  sha256 arm:          "ac62dde575b48807d68a9cd8d5d0a683a7add7346a54a92a7c406b80868390d6",
-         intel:        "c21571cc629d2d8023b55816b7a277b2097778d2b7fd7031433e5bd5b188c9e9",
-         x86_64_linux: "6e687ae424cc5d8da6747ee84131d3d9d009e53166b07312ae665c5500a6b097"
+  version "0.5.5"
+  sha256 arm:          "3ee21a8671b6b24a40269b6793ae88004f689bc095bfee0f6c9a94faf9f04866",
+         intel:        "5f27d77a48e6ef995f0f8ae946c36f6bc56886302fe7fa8e5956993ea1e1962c",
+         x86_64_linux: "a1ce64bebd2714d408bb67ea3fe9ddf0e6e3007dc740014a10544f1d5b603c9e"
 
   on_macos do
     depends_on macos: :monterey

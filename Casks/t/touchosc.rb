@@ -1,6 +1,6 @@
 cask "touchosc" do
-  version "1.5.5,272"
-  sha256 "4ae8b9f1df7f886b8f5f9972fb6b950d13db057b1af11cc9080e3e28d6d66a1b"
+  version "1.5.6,277"
+  sha256 "e268aaefb391cc23013955a62176cbb03c20b2898502932bca25203e7ee9523a"
 
   url "https://hexler.net/pub/touchosc/touchosc-#{version.csv.first}.#{version.csv.second}-macos.dmg"
   name "touchosc"

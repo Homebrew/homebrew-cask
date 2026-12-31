@@ -1,6 +1,6 @@
 cask "time-out" do
-  version "4.1"
-  sha256 "054f2847e014243a02364e296e480f3aad7b6fe5a68205a9d3b22479dbfcf562"
+  version "4.2"
+  sha256 "afd9c6a780bb764219c99b7e96643a3fc1c6d69413c1bfcaae170d41d5aa0ba2"
 
   url "https://www.dejal.com/download/timeout-#{version}.zip"
   name "Time Out"

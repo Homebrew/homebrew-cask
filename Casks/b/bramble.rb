@@ -1,6 +1,6 @@
 cask "bramble" do
-  version "0.30.0"
-  sha256 "46775370ba9a4d1b18a5662194691a089bbb9fcc6aba56a427750f596ed46d09"
+  version "0.31.0"
+  sha256 "0843f42c7f6b20d5bdb9ea468316c6cc47d91c95c27de534242be3fdb18c2539"
 
   url "https://github.com/flythenimbus/bramble/releases/download/#{version}-desktop/Bramble_#{version}_universal.dmg"
   name "Bramble"

@@ -1,9 +1,9 @@
 cask "tencent-ugit" do
   arch arm: "arm64", intel: "x64"
 
-  version "5.56.0"
-  sha256 arm:   "15f4dd3756fb737a1aaf5242277d9b60dcc051f7eceeb851712181efdee1bed6",
-         intel: "04ce04c1cacff6acaf654fcd7ff7051ac73e71e78dde6f69671606d54ce3a664"
+  version "5.57.0"
+  sha256 arm:   "1870d7477e2455bbef0bf89c80d77becde847bfbd20376b0ca86539abd366dee",
+         intel: "c68f58040a64a6308d182aefe65c736f6d783763636b4af0f9979b8bad4d97f9"
 
   url "https://ugit.qq.com/downloads/ugit_public/UGit-#{arch}-#{version}.dmg"
   name "UGit"

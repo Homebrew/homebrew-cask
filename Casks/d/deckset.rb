@@ -1,6 +1,6 @@
 cask "deckset" do
-  version "2.1.1,2836"
-  sha256 "6a2657bc2ba1dd7843c8c93701cfce436a6795283597121c76a006da588af7ff"
+  version "2.1.2,2846"
+  sha256 "5e7b018f90eaaafa148ad8f5112fe190b90911a02339ecf8c9bf575b0cecbe7a"
 
   url "https://dl.decksetapp.com/Deckset%2B#{version.csv.first}%2B(#{version.csv.second}).dmg"
   name "Deckset"
@@ -13,7 +13,7 @@ cask "deckset" do
   end
 
   auto_updates true
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "Deckset.app"
 

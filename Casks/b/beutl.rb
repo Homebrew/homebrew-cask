@@ -10,6 +10,11 @@ cask "beutl" do
   desc "Video editor"
   homepage "https://beutl.beditor.net/"
 
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   depends_on formula: "ffmpeg@6"
   depends_on macos: :monterey
 

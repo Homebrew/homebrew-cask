@@ -1,6 +1,6 @@
 cask "tencent-yingyongbao" do
-  version "0.9.1.2511,xxCM5EHSDoJjvbFX"
-  sha256 "680b7a266ce0240d33836b1754d15c6fad5c7520a3a4a6c9e0276a5725da1b26"
+  version "0.9.2.2550,NeDO4CN0A71VhKOy"
+  sha256 "81fe7deb85213fad192fb1952d7842e107625bcc5d7667fc2b0b523410a3dc04"
 
   url "https://downmac.yyb.qq.com/channel/formal/raw/#{version.csv.second}/mac_yyb_#{version.csv.first}.dmg"
   name "腾讯应用宝"
