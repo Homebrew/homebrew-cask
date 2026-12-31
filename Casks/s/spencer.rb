@@ -1,5 +1,5 @@
 cask "spencer" do
-  version "1.8.2"
+  version "1.9.0"
   sha256 :no_check
 
   url "https://get.macspencer.app/Spencer.dmg"
