@@ -1,6 +1,6 @@
 cask "typewhisper" do
-  version "1.9.1"
-  sha256 "e12a3ba37f2617b488fe79778fa6c6c09950247080585790634897b96845cadb"
+  version "1.9.2"
+  sha256 "f88170937b1206d1695efd95dda26de67deb27d22d585cf0f1a6f36170e7aae4"
 
   url "https://github.com/TypeWhisper/typewhisper-mac/releases/download/v#{version}/TypeWhisper-v#{version}.dmg"
   name "TypeWhisper"
