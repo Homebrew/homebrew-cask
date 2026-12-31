@@ -1,6 +1,6 @@
 cask "snapline" do
-  version "4.6.0"
-  sha256 "53e243229a1f54d469a424f21fb66a4af0707ea4616197bb3a04465a6492c2dc"
+  version "4.7.0"
+  sha256 "e92f233c76be7f194263e5502c09ee087d0dca17d6fe7f69b09ab855d1509b0d"
 
   url "https://snap-line.app/updates/Snapline-#{version}.zip"
   name "Snapline"
