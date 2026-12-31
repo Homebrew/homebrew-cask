@@ -1,6 +1,6 @@
 cask "devilutionx" do
-  version "1.5.5"
-  sha256 "10ecd55caf4239d087bc91bce7538943705399b0b2abcff71c347ddbf01d30c6"
+  version "1.5.6"
+  sha256 "ccdd31f14e40d22762010d7d5658b7148527b3c6830efb1c94c6944092a817af"
 
   url "https://github.com/diasurgical/devilutionX/releases/download/#{version}/devilutionx-macos-universal.dmg"
   name "DevilutionX"
