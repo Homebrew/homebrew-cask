@@ -1,6 +1,6 @@
 cask "metashapepro" do
-  version "2.3.2"
-  sha256 "8b6829b9c49e4b34658d04c41913047b1cd9d3e16abcf70c92295c492dd4a2c0"
+  version "2.4.0"
+  sha256 "d10d7fa8f47f40c559640556343e8bf1bf23ae1df58ae79cf51aaf2ee653cadf"
 
   url "https://download.agisoft.com/metashape-pro_#{version.dots_to_underscores}.dmg"
   name "Agisoft Metashape Professional Edition"
