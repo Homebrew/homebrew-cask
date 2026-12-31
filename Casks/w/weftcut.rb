@@ -1,6 +1,6 @@
 cask "weftcut" do
-  version "0.9.3"
-  sha256 "91f805e3feb05fbd47583ecb0a1cd7b138efaa9e8ce4dd1df41d0ab81220205a"
+  version "0.9.4"
+  sha256 "53696edae43d26d8d196b0f938310a13c1ce2789e50930df884dcfbcdf388cf3"
 
   url "https://github.com/WeftCut/WeftCut/releases/download/v#{version}/WeftCut-mac-arm64.dmg"
   name "WeftCut"
