@@ -1,6 +1,6 @@
 cask "font-sketchybar-app-font" do
-  version "3.0.60"
-  sha256 "e0438a0392b92a70f6f4435030a9faeab889501af71421e4e50c7fac4f775ae4"
+  version "3.0.61"
+  sha256 "81e3faf97b0aa07aef7e0697e2a0b63b887de54a331cd255c98407e93e1e733f"
 
   url "https://github.com/kvndrsslr/sketchybar-app-font/releases/download/v#{version}/sketchybar-app-font.ttf"
   name "sketchybar-app-font"
