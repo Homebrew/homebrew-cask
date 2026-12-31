@@ -2,10 +2,10 @@ cask "osu" do
   arch arm: "Apple.Silicon", intel: "Intel"
   os macos: "app.#{arch}.zip", linux: "AppImage"
 
-  version "2026.1223.1-lazer"
-  sha256 arm:          "fa5b4b6d2cab6003e9dac05f396aff9eda0418bb42d7b291cb19f92e9becfe9d",
-         intel:        "92b30c6f06312f84817f9793fc04daebfb9b352242b10fdc185cf5224f9fea2d",
-         x86_64_linux: "b839857532eece00f74c80863b87fc927bb818312c6e0c89d975de0f83e8993d"
+  version "2026.1231.0-lazer"
+  sha256 arm:          "fbe2e85ad9a22fe5ecb6b8dedad84cb67f8d28b1fa4a27d5a17b098c20504f8c",
+         intel:        "9e92843708c8be8dc0fca87d6e0abf48ad894b7656938fe13af2eb88e766395e",
+         x86_64_linux: "101d7fcf15445be403300664c9e5b27d298581ad2f4cd923999445363734e0da"
 
   on_macos do
     app "osu!.app"
