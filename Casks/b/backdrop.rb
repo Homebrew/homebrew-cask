@@ -1,6 +1,6 @@
 cask "backdrop" do
-  version "3.1,9901"
-  sha256 "450016e0efd40014e21f27a07cd96806f6a21998ebffc41fa0b30030048acf54"
+  version "3.2,9902"
+  sha256 "bfde7f3b3cd6446088e6b65c13683a2d60886bb3be4a50700df5e0d68fa7b5bc"
 
   url "https://cdn.cindori.com/apps/backdrop/updates/#{version.csv.first}-#{version.csv.second}/Backdrop.dmg"
   name "Backdrop"
