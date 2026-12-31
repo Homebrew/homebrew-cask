@@ -1,5 +1,5 @@
 cask "mate-translate" do
-  version "11.2.1"
+  version "12.0.0"
   sha256 :no_check
 
   url "https://gikken.co/mate/MateTranslate.dmg"
