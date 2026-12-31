@@ -1,9 +1,9 @@
 cask "kiro" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.7.115"
-  sha256  arm:   "420d8ceb42301169fe513532a595f16c47e256cfd82d7ba86f703de5f99a84a8",
-          intel: "359cb9fcc722cad8f3cf0b17e7388a5dc29c7a80cdc5e435cf72ac445ad312bf"
+  version "1.7.124"
+  sha256  arm:   "315889a0ec5709cfded40efbfa416533de25b68331e67ac2a3fd16bc0975ecc8",
+          intel: "0397b08fd5b4a0ee76a377b9734c7f9284697665b6e0a98c5b93cdc404628490"
 
   url "https://prod.download.desktop.kiro.dev/releases/stable/darwin-#{arch}/signed/#{version}/kiro-ide-#{version}-stable-darwin-#{arch}.dmg"
   name "kiro"
