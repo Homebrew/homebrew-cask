@@ -1,6 +1,6 @@
 cask "ibabel" do
-  version "6.1.1,2026,12"
-  sha256 "0d5ab6f849ddd8897f5857f357d05ea4cfc2a67b5735510a5d3f783358b659ca"
+  version "6.2.2,2026,12"
+  sha256 "bdb27914181b014a71bd57063965f2d40f844be3cff540a9921e3c3e64ff17c4"
 
   url "https://macinchem.org/wp-content/uploads/#{version.csv.second}/#{version.csv.third}/iBabel-#{version.csv.first}.zip"
   name "iBabel"
