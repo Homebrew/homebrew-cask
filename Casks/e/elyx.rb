@@ -1,6 +1,6 @@
 cask "elyx" do
-  version "1.0.3,d94a5338-2b18-4a8e-ad75-e986204b0d57"
-  sha256 "af1701256f09ccc2493f2a5b24cfd9395903d96a3c1c2a371d9496c1c95ea73a"
+  version "1.0.4,e02f665d-b6c4-43e1-ba2c-919fa6d80ddc"
+  sha256 "3efe5d2a4bbc763e71c020addf2584cedf824f02b06f1cc66f174cd61e474e75"
 
   url "https://updates.elyx.design/public/builds/#{version.csv.second}/Elyx-#{version.csv.first}-arm64.dmg"
   name "Elyx"
