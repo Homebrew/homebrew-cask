@@ -2,9 +2,9 @@ cask "marvin" do
   arch arm: "-arm64"
   hostname_arch = on_arch_conditional arm: "amarm", intel: "amazingmarvin"
 
-  version "1.72.1"
-  sha256 arm:   "76bd98428c294f39e2010d78520487ae8357259c74e7910cf227bb459f6dda9c",
-         intel: "823ceb6171a1d8c8407af6f131dd99294f0c3c801551df0f2cc4f3925ddd1069"
+  version "1.73.0"
+  sha256 arm:   "c14f88bf7d6a3bc5b867d3111d52942a9fc8e843c08426d78b462382bb946179",
+         intel: "290966287aa90f84deb1c95f0cd4229a178efdc90944dc291efe7cba43d91b85"
 
   url "https://#{hostname_arch}.s3.amazonaws.com/Marvin-#{version}#{arch}-mac.zip"
   name "Amazing Marvin"
