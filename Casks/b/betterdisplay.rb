@@ -35,8 +35,8 @@ cask "betterdisplay" do
     end
   end
   on_tahoe :or_newer do
-    version "5.4.2"
-    sha256 "b2589315a2d38751ec26c68cdc1ffec919c9fd0e3dc4ff5ee5de18f3594d34ba"
+    version "5.4.3"
+    sha256 "ebe1a0106aeb6cd78ad3ceeccdb76db1f0cfeb3e90f5153afa866a24e29a71e4"
 
     livecheck do
       url "https://betterdisplay.pro/betterdisplay/sparkle/appcast.xml"
