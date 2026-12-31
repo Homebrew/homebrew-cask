@@ -1,9 +1,9 @@
 cask "deltachat" do
   arch arm: "arm64", intel: "universal"
 
-  version "2.69.1"
-  sha256 arm:   "972f905c12b05297b2e9d5b0cc2819db1b5a5987b373167b6447a8d22ff1d3c8",
-         intel: "13ecda04fc7f1bf4294d3d8f42a9d24ee427d9ad9fab02dab8c931d6f9602936"
+  version "2.73.1"
+  sha256 arm:   "9ec0390824136b7f63e7eb1b89ca15c80e6af8809df7bfb5885796bc9f28faea",
+         intel: "959e8e72a15045a4734ffc6905f64b5f55fd80377840956d52832c2008ebd6a7"
 
   url "https://download.delta.chat/desktop/v#{version}/DeltaChat-#{version}-#{arch}.dmg"
   name "Delta Chat"
