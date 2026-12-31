@@ -1,6 +1,6 @@
 cask "sfm" do
-  version "1.14.12"
-  sha256 "4c5d2ee37104ddc9f7927db04fce4c18240904a8d49c00f85b839d720378e4a1"
+  version "1.14.13"
+  sha256 "7f42fdab765157ec2196b534a1a075295027df5a7b9981c4c91106266f3ce316"
 
   url "https://github.com/SagerNet/sing-box/releases/download/v#{version}/SFM-#{version}-Universal.pkg"
   name "SFM"
