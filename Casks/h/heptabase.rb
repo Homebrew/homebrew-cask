@@ -2,10 +2,10 @@ cask "heptabase" do
   arch arm: "-arm64"
   os macos: "#{arch}-mac.zip", linux: ".AppImage"
 
-  version "1.120.3"
-  sha256 arm:          "2fcef8f61d5f6bac06a77a772890e475f8cb94baa51879e9aadf33ad593d9351",
-         intel:        "13a90e27aa780af0a21ffe5bade7a93fa96056feeaf3e1c5debdd37b205c45ca",
-         x86_64_linux: "d98650b5ce3306feca7fb31f3af90739286610e069315a5b1acd3736a519017d"
+  version "1.120.4"
+  sha256 arm:          "82ccafb68b897ab618abe3e17a4b6e29193a911cb5d47265dcf29f3079fea8e2",
+         intel:        "ba7d6b62295a65acd26354d6780626121d30ad86bcde70086cce0c3f76f9b5d4",
+         x86_64_linux: "34efd7f5287e38205568d75df4b5aba1201aae700ea36b4183e5d4aecc728abd"
 
   on_macos do
     depends_on macos: :monterey
