@@ -2,9 +2,9 @@ cask "octarine" do
   arch arm: "aarch64", intel: "x64"
   folder = on_arch_conditional arm: "arm", intel: "intel"
 
-  version "0.62.0"
-  sha256 arm:   "35d9353cfbae57e3fe67ea317e07f56fa460831cb7e2101f70f1356b4b3fe810",
-         intel: "9b281d7ce799234e493c876657c21681c45a849d6785ecc1f8bf49cbc159c3d8"
+  version "0.63.0"
+  sha256 arm:   "7aa933455e4586db64e83fc0680ed645d1cfcef631fef48ccf2a65453fe30a34",
+         intel: "a91aa7751bec94713c2aeb315475f09a0b50f499a3625738de21b8fac55542fa"
 
   url "https://downloads.octarine.app/#{version}/#{folder}/octarine_#{version}_#{arch}.dmg"
   name "Octarine"
