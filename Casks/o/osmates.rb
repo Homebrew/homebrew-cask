@@ -1,6 +1,6 @@
 cask "osmates" do
-  version "0.10.1"
-  sha256 "c8b53b5e460914b6eb74b0f17734fceacaac6cd0a5c2a059e1ab53901d1ace7d"
+  version "0.10.2"
+  sha256 "819ada91623e0c6c0bedcbf40e5f41d534f83a149a647f94b12bd515dbef8167"
 
   url "https://github.com/osmates/osmates/releases/download/v#{version}-beta.1/OSMates-#{version}.dmg"
   name "OSMates"
