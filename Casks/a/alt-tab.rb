@@ -1,6 +1,6 @@
 cask "alt-tab" do
-  version "11.12.0"
-  sha256 "9df3000ad4e423267c3207f7cee51f4d09b13626d11231ae9578dcb609def26e"
+  version "11.13.0"
+  sha256 "d15759e22c164b17b0831157093d5d93838c61d23290fb2f21ddca239e225790"
 
   url "https://github.com/lwouis/alt-tab-macos/releases/download/v#{version}/AltTab-#{version}.zip"
   name "AltTab"
