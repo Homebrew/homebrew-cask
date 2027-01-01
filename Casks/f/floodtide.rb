@@ -1,6 +1,6 @@
 cask "floodtide" do
-  version "1.7.1"
-  sha256 "f14248f68b5e24455ebc5a454daa68c6660dad1d70ef086e87a20671fdf13aa0"
+  version "1.7.2"
+  sha256 "4197af2515b8fed5c1bbddecb6424a9623590df761cd058806f364e309663879"
 
   url "https://bhopstudio.com/floodtide/downloads/Floodtide-#{version}.dmg"
   name "Floodtide"
