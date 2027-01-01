@@ -3,11 +3,11 @@ cask "actual" do
   os macos: "mac", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "26.12.0"
-  sha256 arm:          "50cf44e1c2dfbf2b09e19c4f8ea5a863424932ade77f5a67969822b0f4838acd",
-         intel:        "29137add018d6abbf89eab451fb26c5d7eae4badc3abf957df6c8534e523b1e8",
-         arm64_linux:  "4691ccfec0eab14119cee9a85c66c0f820cf648a16a700d97f7ba44ca1fd2eb9",
-         x86_64_linux: "9bac3da9ab2f921a9255cfab1ac310fb6b30c3a88648f33e5cdd4a29b0788dfd"
+  version "27.1.0"
+  sha256 arm:          "dec43697387a2941c9d28fa01fc76132afcbbf83bc208611297bc877966940c4",
+         intel:        "002d5ebe1d7c2a5f3e52bfc41b1f9074a5dc5098e3b1bdc94f0cbd834c949da9",
+         arm64_linux:  "95bad07fde36323dbf869f26d4bd7999d24bc88f09e4fad731545196f196057f",
+         x86_64_linux: "0c614779ce707af9103d7de8bc0eee80082bf58b27aab57ac23ea2d90cc206cd"
 
   on_macos do
     depends_on macos: :monterey
