@@ -1,6 +1,6 @@
 cask "displaybuddy" do
-  version "3.10.0"
-  sha256 "afbd7c785594d2c2b0915d3be564fab271ee997168a00cf0ce07d8bb72f00952"
+  version "3.11.0"
+  sha256 "2eae7c50a89a9fceb60447ca7212692e9c23e645114d60ae2273acde6031ffd6"
 
   url "https://displaybuddy.app/public/DisplayBuddy_#{version}.dmg"
   name "DisplayBuddy"
