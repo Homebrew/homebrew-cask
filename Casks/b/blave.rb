@@ -1,6 +1,6 @@
 cask "blave" do
-  version "0.2.13"
-  sha256 "14da557ffefacc248c91af86aa2add0bc6cb08012b0932545b83677647609946"
+  version "0.2.14"
+  sha256 "ffbf8ca784f64a2026cf4a46370955f5cc16ae5f32d566bb78651d33697a98cb"
 
   url "https://github.com/Blave-TW/blave-agent/releases/download/desktop-v#{version}/Blave-#{version}-universal.dmg"
   name "Blave"
