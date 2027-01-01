@@ -1,6 +1,6 @@
 cask "macmd-viewer" do
-  version "1.8.3"
-  sha256 "7b01500d5ba3e561bff50714c0be6c9055ff669501d328d4f4abeb7b47907d3c"
+  version "1.9.0"
+  sha256 "a2282080bf705e56cbd03336509946f392892f0ec7a42d44f6cff137e9b0bead"
 
   url "https://macmdviewer.com/downloads/v#{version}/MacMDViewer.dmg"
   name "MacMD Viewer"
