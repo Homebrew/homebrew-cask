@@ -1,6 +1,6 @@
 cask "hyperwhisper" do
-  version "2.53.0"
-  sha256 "f0746a957c24dce60219f8f99dd18aec9b8b1d43cb55b5742e6b620e6bee8122"
+  version "2.54.0"
+  sha256 "915e5e5371edb131391189251d5b6c9ed792a80d0e3b250e1231ea740235675a"
 
   url "https://builds.hyperwhisper.com/hyperwhisper-#{version}.dmg"
   name "HyperWhisper"
