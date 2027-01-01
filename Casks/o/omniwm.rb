@@ -1,8 +1,8 @@
 cask "omniwm" do
-  version "0.9.7"
-  sha256 "133cce1246ba6253ff3698140a23fd1efb7db480361724136fc9328e1dde7808"
+  version "0.9.8"
+  sha256 "87418981b7285b1a4f1638fbfe70d7de8fd1017aa8d365ed995ac6cb96b7cf59"
 
-  url "https://github.com/OmniNull/OmniWM/releases/download/v#{version}/OmniWM-v#{version}.zip"
+  url "https://github.com/OmniNull/OmniWM/releases/download/v#{version}/OmniWM-v#{version}-macos.zip"
   name "OmniWM"
   desc "Tiling window manager"
   homepage "https://omniwm.app/"
@@ -15,7 +15,7 @@ cask "omniwm" do
   auto_updates true
   conflicts_with cask: "omniwm@canary"
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: :golden_gate
 
   app "OmniWM.app"
   binary "#{appdir}/OmniWM.app/Contents/MacOS/omniwmctl"
