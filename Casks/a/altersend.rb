@@ -1,11 +1,11 @@
 cask "altersend" do
   os macos: "dmg", linux: "AppImage"
 
-  version "2.1.0"
-  sha256 arm:          "2e00d552a3de834e3a5c7a1a929a6ca41423f164608ef0085ecc8b433c542c77",
-         intel:        "c49b14859642b00155ef3d01fa7b5ef447d286ec93bd0735cdad4840a933dc45",
-         arm64_linux:  "61fa2de7c00d7305de9253531648e878b850f4edfdbb8da15d3a63ca3f19e70c",
-         x86_64_linux: "697863b20b41c270519a59bb09947b5ce6ae0a0b9d583681206cc9a755956d8a"
+  version "2.2.0"
+  sha256 arm:          "ef0eaa30396f2705e82addd2d4af063c539996dae58dec9ae1afbac1e86babaf",
+         intel:        "7bc4b7987d8f62a48cee4abfaf94932b038769d0a9b151ee84ee0c0bc65cd0f0",
+         arm64_linux:  "f6de4d49071c69ffe13b0a6cbf605b0acf9b56615351309529b6f43e9d9aaf2a",
+         x86_64_linux: "5aa08f8dff5ae872e89de91fdd6e71b7ee75bb3b3835368b5262eaa3dfd50d21"
 
   on_macos do
     arch arm: "-arm64"
