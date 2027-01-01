@@ -1,6 +1,6 @@
 cask "bloom" do
-  version "1.6.4"
-  sha256 "761dda7eeeb25e48fbacc6cf0902470a78404f82ea8241dd83297633936f5216"
+  version "1.6.5"
+  sha256 "1b791816c30263314eeaf40c0fcef66cde9f48cef6553da80deadf4cd40f0e53"
 
   url "https://bloomapp.club/downloads/bloom/Bloom-v#{version}.dmg",
       referer: "https://bloomapp.club"
