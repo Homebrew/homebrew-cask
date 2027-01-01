@@ -2,10 +2,10 @@ cask "cate" do
   arch arm: "-arm64"
   url_end = on_system_conditional macos: "#{arch}.dmg", linux: ".AppImage"
 
-  version "2.1.3"
-  sha256 arm:          "043e5ce24b77fcfa5eefe8995a58f5b6c118c08c0d691076acf6f1c043c1b06b",
-         intel:        "f693769792a5e282f2da3a3f2ff2a1017320c9f4018727ba86e340d572af8205",
-         x86_64_linux: "30662b3db43832c855646ce1aa171a73fc50991566b1ae936f03633b9990565d"
+  version "2.2.0"
+  sha256 arm:          "2da33eddb91071a2573be0bc9f4d1f83ce7b946728ec920dfc2274eb5888a55f",
+         intel:        "f9cea56203544d4178b0e40c85de53c2352ef4321a5074bf36f6d5245b690768",
+         x86_64_linux: "4034b6167074a069dddc2c9271e0b6ded0eb19ce764f86a76963cb4791de89a3"
 
   on_macos do
     depends_on macos: :ventura
