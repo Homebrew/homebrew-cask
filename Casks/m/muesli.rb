@@ -1,6 +1,6 @@
 cask "muesli" do
-  version "0.8.8"
-  sha256 "8b16ad18b351803e5e170feb474cea3729c45a7d3bfffd94d6a286055905d87f"
+  version "0.8.9"
+  sha256 "c7fd844faf947a63a80c31cb1aae6e7cc669fe045979e01ac39ed98440e0ea1b"
 
   url "https://github.com/Muesli-HQ/muesli/releases/download/v#{version}/Muesli-#{version}.dmg"
   name "Muesli"
