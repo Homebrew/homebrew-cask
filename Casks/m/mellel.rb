@@ -1,6 +1,6 @@
 cask "mellel" do
-  version "6.8.1,68101"
-  sha256 "a5e09f2f8ec2157a721584f59bbd74a388181d20070f6d1d8cd0963ca21a53da"
+  version "6.8.2,68204"
+  sha256 "eb28c122efba9260f29bcb1ae270f3ff62f50072ddea2d87a2a3b9125171b2da"
 
   url "https://d1riogbqt3a9uw.cloudfront.net/mellel_#{version.csv.second}.dmg"
   name "Mellel"
