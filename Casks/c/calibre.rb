@@ -22,8 +22,8 @@ cask "calibre" do
     end
   end
   on_sequoia :or_newer do
-    version "9.21.0"
-    sha256 "43e5f3991a8800ad390463b479c3162334d1ccb895ae9276fe92d2f2b715c59e"
+    version "9.22.0"
+    sha256 "093d662bdd2994c54da9f2ab85af65110e3832ea08de025ec179d74d49ef7693"
 
     livecheck do
       url "https://calibre-ebook.com/dist/osx"
