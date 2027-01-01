@@ -1,6 +1,6 @@
 cask "versions" do
-  version "3.0.5,3012"
-  sha256 "f9dd52326c4d3923081a3b4647c82fc1703789900350074b61ac8eb620c0769c"
+  version "3.0.6,3016"
+  sha256 "033710a154f5b3031ff492ba3e0d382b6628e002fef7d588a120413e5a390574"
 
   url "https://updates.versionsapp.com/v#{version.major}/prod/Versions-#{version.csv.first}-#{version.csv.second}.zip"
   name "Versions"
