@@ -1,6 +1,6 @@
 cask "thaw@beta" do
-  version "3.1.0-rc.3"
-  sha256 "ee0b1f01843abdde7c5fadd648475e86adb2df0f6d659b56c1f73fb789733347"
+  version "3.1.0-rc.4"
+  sha256 "628509db537b49eab8a207c7fcc347a87962546de393e182f91e840a3dc7ba21"
 
   url "https://github.com/thaw-app/Thaw/releases/download/#{version}/Thaw_#{version}.zip"
   name "Thaw"
