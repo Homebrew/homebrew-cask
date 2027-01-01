@@ -1,6 +1,6 @@
 cask "captains-deck" do
-  version "1.5.16"
-  sha256 "ffecd971aac92d8b8d053f1485f681a6ddfaa6291d7cbe337b37df3b238c7aa3"
+  version "1.5.17"
+  sha256 "296563ddb863abdb3325395e2368c97953616d5712524446e21b799ed8affef8"
 
   url "https://www.captains-deck.com/downloads/CaptainsDeck-#{version}.dmg"
   name "Captain's Deck"
