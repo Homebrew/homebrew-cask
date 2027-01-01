@@ -2,12 +2,12 @@ cask "unifi-os-server" do
   arch arm: "arm64", intel: "amd64"
 
   on_arm do
-    version "6.0.24,594c9a80-7822-5d06-b9cb-d1daf3b97721,fdbe"
-    sha256 "3b8a5b481acba24be0777dc14a695cbb629c13a5221a9accbde3c67285b33800"
+    version "6.0.27,c57bace5-ec27-58f0-8423-6483ccc0f8d7,81f2"
+    sha256 "39035d34a3a352c5c5fec55ff856ab1a07190b0294aee78390e1901198de8770"
   end
   on_intel do
-    version "6.0.24,2d03150a-8079-5745-82b6-379d78c4c677,72d9"
-    sha256 "1019a3043a8520362bd0502ceb21f5f6b1949f3baedd45e9b4aeefd971dff3e6"
+    version "6.0.27,bd366c24-b376-5b64-b16f-81117d77dc8d,55c1"
+    sha256 "f9f921672be1fd8fde8a3999cb6ba3fadb02b634fa4f44f47fc5d95ce1433277"
   end
 
   url "https://fw-download.ubnt.com/data/unifi-os-server/#{version.csv.third}-macOS-dmg-#{arch}-#{version.csv.first}-#{version.csv.second}.dmg"
@@ -34,14 +34,7 @@ cask "unifi-os-server" do
   app "UniFi OS Server.app"
 
   uninstall signal:     ["TERM", "com.ui.unifi-os-server"],
-            on_upgrade: :signal,
-            script:     {
-              executable: "/bin/sh",
-              args:       [
-                "-c",
-                "for _ in $(seq 150); do pgrep -xqU $(id -u) 'UniFi OS Server' || exit 0; sleep 1; done; exit 1",
-              ],
-            }
+            on_upgrade: :signal
 
   zap trash: [
     "~/Library/Application Support/UniFi OS Server",
