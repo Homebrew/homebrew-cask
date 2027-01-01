@@ -1,9 +1,9 @@
 cask "velaterm" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.3.12"
-  sha256 arm:   "acd7eabb4b8d8ab04a68101ab7481364799fb2f5fb621118f61363c411d4dcb0",
-         intel: "f5b06817f4c7d66cea6f0253cda7caac1e6aa2ceb76523cabd448160a4d1f94d"
+  version "0.3.13"
+  sha256 arm:   "21c7f09eb093381a7cbcd8568c0986e38c0f5231c3996b2c436a902b010fc200",
+         intel: "d0a46914b9a6dbdf8fa8431b40e6a4e44b7932754b04f1fb06d8e4d220cbfe4d"
 
   url "https://dl.velaterm.com/#{version}/VelaTerm_#{version}_#{arch}.dmg"
   name "VelaTerm"
