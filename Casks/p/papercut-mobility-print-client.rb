@@ -23,8 +23,4 @@ cask "papercut-mobility-print-client" do
   }
 
   zap trash: "~/Library/Application Support/PaperCutMobilityPrintClient"
-
-  caveats do
-    requires_rosetta
-  end
 end
