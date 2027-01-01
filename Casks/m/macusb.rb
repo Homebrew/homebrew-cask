@@ -1,6 +1,6 @@
 cask "macusb" do
-  version "2.6"
-  sha256 "2e48bc5d316d859aa74429f471501726e7dccb4ffcb4e3ab1e36d6fa7defe254"
+  version "2.7"
+  sha256 "9b35b5fdee9e869dfcb21764483f029e4e4acd099da2256750ff196e68a3e80a"
 
   url "https://github.com/Kruszoneq/macUSB/releases/download/v#{version}/macUSB.#{version}.dmg"
   name "macUSB"
