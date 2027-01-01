@@ -1,6 +1,6 @@
 cask "dockflow" do
-  version "2.0.1"
-  sha256 "8d59d1fa4cb88c0bf388f202f362c31e4f1497010ed79913483688b45ded9b88"
+  version "2.0.3"
+  sha256 "2a82032d0aab0369aa0e378bc18fcf3801adde84715f1afd22738547d66198da"
 
   url "https://github.com/AppitStudio/dock-flow-updates/releases/download/v#{version}/DockFlow.dmg"
   name "DockFlow"
