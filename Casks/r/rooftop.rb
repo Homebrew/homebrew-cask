@@ -3,12 +3,12 @@ cask "rooftop" do
   livecheck_arch = on_arch_conditional intel: "-x64"
 
   on_arm do
-    version "3885.0.0"
-    sha256 "b58f27ea19ecf031c625567bcd51aa5343a3e94c8150b7754e18e498d6a97948"
+    version "4008.0.0"
+    sha256 "b5f9b546eb1e4239f0b76da51c831d85c252620c9758f1c5144e0613f601d9a7"
   end
   on_intel do
-    version "3627.0.0"
-    sha256 "d215a1d8887bc4fea49a08186a9b02c4e368485023ca7343976c79f22461f823"
+    version "3988.0.0"
+    sha256 "6c96127e6f0381a3b31ddb1be102574c0bbf7e4adcd5a1914961d6e8be9da002"
   end
 
   url "https://dl.rooftop.gg/rooftop-#{version}-mac-#{arch}.zip"
