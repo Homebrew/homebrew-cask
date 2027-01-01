@@ -4,7 +4,7 @@ cask "miaoyan" do
 
   url "https://github.com/tw93/MiaoYan/releases/download/V#{version}/MiaoYan_V#{version}.zip"
   name "MiaoYan"
-  desc "Markdown editor"
+  desc "Local-first Markdown notebook"
   homepage "https://miaoyan.app/"
 
   livecheck do
