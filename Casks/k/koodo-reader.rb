@@ -2,11 +2,11 @@ cask "koodo-reader" do
   arch arm: "arm64", intel: on_system_conditional(macos: "x64", linux: "x86_64")
   os macos: "dmg", linux: "AppImage"
 
-  version "2.5.1"
-  sha256 arm:          "885946e299b1e9052e8ab35ec733a3cec56c7accf3b904c406270c14ed55131d",
-         intel:        "d9e2e68a9cfc505caefa1961db09c92be6a0a2949374c6e15784136eef0efd9b",
-         arm64_linux:  "a35a35defda68da87966bdb223b39b4ed59e789b38db795d53af10430ae3fbf5",
-         x86_64_linux: "09ddd026974076fb39818b3493db5441a2718b73ee15a9030a8bed6412f3a504"
+  version "2.5.2"
+  sha256 arm:          "d23fb78de482e1beb41d77e2ca75a87388e71ae73eea335a835e4c83449847fe",
+         intel:        "5df67ef2e2a1ed4beb1c000b6d062c466fb9f4511ad6230832bc4278eed6732e",
+         arm64_linux:  "eec40996ba1bb0dba62caabeb05a2127af03328415cd891ed8d11b8ee7afb88c",
+         x86_64_linux: "7518670b5f6db4680f26b3e6ff229f36644c2b0159748a898c338aefc4396896"
 
   on_macos do
     disable! date: "2026-09-01", because: :fails_gatekeeper_check
