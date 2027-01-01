@@ -1,6 +1,6 @@
 cask "label-live" do
-  version "4.15.0"
-  sha256 "ab5b7e1aa21e38c2ae0820411a2956f90c67d6cecc8b37bf1a12186bf4faa813"
+  version "5.0.0"
+  sha256 "e38d2873a3d4ead4bbae481ba44896e780e6d7759f6f9ddd0f6234e8d5d46a6d"
 
   url "https://download.label.live/Label-LIVE-#{version}.dmg"
   name "Label LIVE"
