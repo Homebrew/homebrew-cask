@@ -1,9 +1,9 @@
 cask "vysor" do
   arch arm: "arm64", intel: "x64"
 
-  version "6.0.23"
-  sha256 arm:   "7c67d94b9f2b22886a733d6763e12e730106f409062161e05455caead9898746",
-         intel: "6334eb01f0bb400f00edb240f56c4d80d44f84a3412d7063c780f970ad908a1e"
+  version "6.0.24"
+  sha256 arm:   "f2dea6ac642416c66b35bcbcfec97497dd004dc7f37ad9028fa9386b4bf21dc8",
+         intel: "df0ef24135b22b2c7b75dfd95f08d6c26fce8781fd7bbb280c083dfbfa298812"
 
   url "https://github.com/koush/vysor.io/releases/download/v#{version}/Vysor-darwin-#{arch}-#{version}.zip"
   name "Vysor"
