@@ -1,9 +1,9 @@
 cask "amical" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.15.0"
-  sha256 arm:   "2bb904507ea93f41319bd4f0f518699b48026b9faf292ff166f7cb9c05b9a8f7",
-         intel: "76da87888fa983e4b776d91acb9393a6c17601cd3539b27878e6ea90e10fc8fa"
+  version "1.15.1"
+  sha256 arm:   "ed53f73a645d4eb5e506d529e2caa377d4e2317b1b11ac8a86b09496ca0bd31f",
+         intel: "2c8a3c18df8ce2567f86fece42836abd493fd768ca70718854968d239916da6e"
 
   url "https://github.com/amicalhq/amical/releases/download/v#{version}/Amical-macos-#{arch}.dmg"
   name "Amical"
