@@ -1,6 +1,6 @@
 cask "hotkeyclash" do
-  version "0.9.6"
-  sha256 "0452bc9cd3fc8143775b0865874d26330a0d4cf594f37cad681cd913ff843ca2"
+  version "0.9.7"
+  sha256 "3311d8e33b973336421b2fd3b99510c6dedf6ccf5b8239955e78ab3837305b1d"
 
   url "https://github.com/Wunderlandmedia/HotkeyClash/releases/download/v#{version}/HotkeyClash-#{version}.dmg"
   name "HotkeyClash"
