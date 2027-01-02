@@ -1,6 +1,6 @@
 cask "atomic-chat" do
-  version "3.0.2"
-  sha256 "ddd9452d5049fdf4f9a8cadf73e564b3978808dea019448ac7b1f013c65b33e2"
+  version "3.0.3"
+  sha256 "8e1cc90a37434c886235be743ad1b1958bc7ec818a29e59826bd6859e4b14296"
 
   url "https://github.com/AtomicBot-ai/Atomic-Chat/releases/download/v#{version}/Atomic.Chat_#{version}_universal.dmg"
   name "Atomic Chat"
