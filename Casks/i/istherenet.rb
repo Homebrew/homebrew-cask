@@ -1,6 +1,6 @@
 cask "istherenet" do
-  version "1.7.3"
-  sha256 "2ea37b232fa894cc6ef7542ccb580b308160f15bb150e757ad65d637412c3267"
+  version "1.7.4"
+  sha256 "a1b4fd21e1ab3c4a67f678c2b245568cf6d5b0f14a68f436c5fce59e3bb0034a"
 
   url "https://files.lowtechguys.com/releases/IsThereNet-#{version}.dmg"
   name "IsThereNet"
