@@ -17,7 +17,7 @@ cask "chatterfly" do
 
   auto_updates true
   depends_on macos: :monterey
-  container nested: "Chatterfly_V#{version.csv.first}.app/Contents/Resources/ChatterFly.zip"
+  container nested: "Chatterfly_V#{version.csv.first}_V10003_20261231_105835_guanwang_0.app/Contents/Resources/ChatterFly.zip"
 
   input_method "Chatterfly.app", target: "/Library/Input Methods/Chatterfly.app"
 
