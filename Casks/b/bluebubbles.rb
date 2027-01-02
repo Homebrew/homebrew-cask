@@ -15,8 +15,7 @@ cask "bluebubbles" do
     strategy :github_latest
   end
 
-  disable! date: "2026-09-01", because: :fails_gatekeeper_check
-
+  auto_updates true
   depends_on :macos
 
   app "BlueBubbles.app"
@@ -35,6 +34,7 @@ cask "bluebubbles" do
   zap trash: [
     "~/Library/Application Support/@bluebubbles",
     "~/Library/Application Support/bluebubbles-server",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.bluebubbles.bluebubbles-server.sfl*",
     "~/Library/Logs/@bluebubbles",
     "~/Library/Logs/bluebubbles-server",
     "~/Library/Preferences/com.BlueBubbles.BlueBubbles-Server.plist",
