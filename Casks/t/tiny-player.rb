@@ -1,6 +1,6 @@
 cask "tiny-player" do
-  version "1.7.3"
-  sha256 "7c7e3ddd570826b324bdd390813fd95acaf1c15278cf5841b56ba9ae4cc637d8"
+  version "1.7.4"
+  sha256 "f6dd1e75f5cf619b85d3c0e8d8f279f96767640314bdc10df0c3cd9473a722ea"
 
   url "https://download.catnapgames.com/TinyPlayer-#{version}.zip"
   name "Tiny Player for Mac"
