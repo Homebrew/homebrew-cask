@@ -1,5 +1,5 @@
 cask "mole-app" do
-  version "1.26.2"
+  version "1.27.0"
   sha256 :no_check
 
   url "https://mole.fit/Mole.dmg"
