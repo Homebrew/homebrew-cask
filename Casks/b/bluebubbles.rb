@@ -22,6 +22,7 @@ cask "bluebubbles" do
 
   uninstall launchctl:  "com.BlueBubbles.BlueBubbles-Server.ShipIt",
             quit:       [
+              "com.apple.MobileSMS",
               "com.BlueBubbles.BlueBubbles-Server",
               "com.BlueBubbles.BlueBubbles-Server.helper",
               "com.BlueBubbles.BlueBubbles-Server.helper.GPU",
@@ -34,6 +35,7 @@ cask "bluebubbles" do
   zap trash: [
     "~/Library/Application Support/@bluebubbles",
     "~/Library/Application Support/bluebubbles-server",
+    "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.bluebubbles.bluebubbles-server.sfl*",
     "~/Library/Logs/@bluebubbles",
     "~/Library/Logs/bluebubbles-server",
     "~/Library/Preferences/com.BlueBubbles.BlueBubbles-Server.plist",
