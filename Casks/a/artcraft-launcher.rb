@@ -36,5 +36,10 @@ cask "artcraft-launcher" do
   desc "Installer and updater for the Craft App Suite"
   homepage "https://github.com/storytold/craft-launcher"
 
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   auto_updates true
 end
