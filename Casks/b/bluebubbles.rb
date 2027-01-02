@@ -22,7 +22,6 @@ cask "bluebubbles" do
 
   uninstall launchctl:  "com.BlueBubbles.BlueBubbles-Server.ShipIt",
             quit:       [
-              "com.apple.MobileSMS",
               "com.BlueBubbles.BlueBubbles-Server",
               "com.BlueBubbles.BlueBubbles-Server.helper",
               "com.BlueBubbles.BlueBubbles-Server.helper.GPU",
