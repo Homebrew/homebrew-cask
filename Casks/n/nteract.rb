@@ -1,6 +1,6 @@
 cask "nteract" do
-  version "2.11.0,202611261702"
-  sha256 "c71b02f3df97cfa75e5337a16c264e398430a89785e95981a13c3688225f4ece"
+  version "2.11.1,202701012332"
+  sha256 "68de2bc676e7847ab7dfe3957df7935bb389ed54d04f914e8a2cce98a7547a14"
 
   url "https://github.com/nteract/desktop/releases/download/v#{version.csv.first}-stable.#{version.csv.second}/nteract-stable-darwin-arm64.dmg"
   name "nteract"
