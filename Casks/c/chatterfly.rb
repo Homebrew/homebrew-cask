@@ -1,6 +1,6 @@
 cask "chatterfly" do
-  version "1.0.20.13737,2026122922"
-  sha256 "42c3b20fbdc4ba0659777eae55e00beafc1ac89ced2ec698166d9ab5896645bc"
+  version "1.0.21.13743,2026123119"
+  sha256 "2a3ecdcaf1111d48993d3385ed3e09b2d1cfffa4a2cafe6219112f481eed7fa1"
 
   url "https://chatterfly.gtimg.com/fe/pkg/#{version.csv.second}/Chatterfly_V#{version.csv.first}.zip"
   name "Chatterfly"
@@ -17,7 +17,7 @@ cask "chatterfly" do
 
   auto_updates true
   depends_on macos: :monterey
-  container nested: "Chatterfly_V#{version.csv.first}.app/Contents/Resources/ChatterFly.zip"
+  container nested: "Chatterfly_V#{version.csv.first}_V10003_20261231_105835_guanwang_0.app/Contents/Resources/ChatterFly.zip"
 
   input_method "Chatterfly.app", target: "/Library/Input Methods/Chatterfly.app"
 
