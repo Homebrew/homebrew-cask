@@ -1,6 +1,6 @@
 cask "input-source-pro" do
-  version "2.14.0"
-  sha256 "cf2c76e3f18d5c2659a31079a8dc614504dca27879fa9df19cd4bb2ccfe319d8"
+  version "2.15.0"
+  sha256 "3c050cf01c3ee365aded3d595101bba4d235330f29dacff0e3ab029b9416918c"
 
   url "https://inputsource.pro/stable/Input%20Source%20Pro%20#{version}.dmg"
   name "Input Source Pro"
