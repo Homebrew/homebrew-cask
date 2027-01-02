@@ -1,9 +1,9 @@
 cask "sakura" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3.2.0"
-  sha256 arm:   "ecc60a99c75b3c83e35c7a9c470576dd27e80b30bbe0d91255341fec69df8957",
-         intel: "9083d65ccc3be16bbe667edcd3d67120404e395a39202cf680483d685e0a248d"
+  version "3.2.0.1"
+  sha256 arm:   "3c263a3a8e219520a641ca98d553be029f4c02b5a5419673c674267f4de2dae3",
+         intel: "67dffa87a359b3905a9e27ae6a9fceeadd2854c847da6d8627b1db013f8c49a4"
 
   url "https://nya.globalslb.net/natfrp/client/launcher-macos/#{version}/SakuraLauncher_macOS_#{arch}.dmg"
   name "SakuraLauncher"
@@ -19,6 +19,8 @@ cask "sakura" do
   depends_on macos: :ventura
 
   app "SakuraLauncher.app"
+
+  uninstall quit: "com.natfrp.launcher"
 
   zap trash: [
     "~/Library/Application Scripts/com.natfrp.launcher.ui",
