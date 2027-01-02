@@ -1,6 +1,6 @@
 cask "omniwm@canary" do
-  version "20270101-0413-53086532998-1"
-  sha256 "cb68714cbdc5da465bf9ab3ace40c9c4a23ce7dd8159c885d4eb2da0606c7989"
+  version "20270102-0412-53246227171-1"
+  sha256 "36beb520a4f8cefdfb13b316d204af1842347a4935c89a180dbf868dccac4df7"
 
   url "https://github.com/OmniNull/OmniWM/releases/download/canary-#{version}/OmniWM-canary-canary-#{version}-macos.zip"
   name "OmniWM Canary"
