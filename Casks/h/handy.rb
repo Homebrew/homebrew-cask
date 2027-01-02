@@ -2,11 +2,11 @@ cask "handy" do
   arch arm: "aarch64", intel: on_system_conditional(macos: "x64", linux: "amd64")
   os macos: "dmg", linux: "AppImage"
 
-  version "0.10.3"
-  sha256 arm:          "b3309a06ff4ed8b9347761051207827a430181038ba9d2f6f589b09032a25a83",
-         intel:        "db423c517001da10947bfebd3ed67e67c5ebc2a23a4f6b90f9081a3eadbb33c6",
-         arm64_linux:  "e4772378b198c87e44f04a10ee30436067c69a78b2491b37104fe09dc02e1faf",
-         x86_64_linux: "4ae28542186adc8e8c2a2cbbc48db6b0b25fce61391a24e44d80a0dac85a7891"
+  version "0.10.4"
+  sha256 arm:          "3070f02ab8b6fba6b7c6540d3799c27be20e45edeaa30294f79639c17356a6ff",
+         intel:        "71b17539c52a615ba8c7f702e6e67e95f3bb5565495632b05562682039397093",
+         arm64_linux:  "cb2be0a171b6da2d47b76e120ba5532fee7147d3df6ce7cdd0e32467330b1cf1",
+         x86_64_linux: "ebed987f91924d5feb5a0593729a31fe6f25aa86de6e340900918a5def0409c1"
 
   on_macos do
     depends_on macos: :ventura
