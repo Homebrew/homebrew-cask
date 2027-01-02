@@ -2,7 +2,7 @@ cask "font-jetbrains-maple-mono" do
   version "1.2304.81"
   sha256 :no_check # required as upstream package is updated in-place
 
-  url "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/#{version}/JetBrainsMapleMono-XX-XX-XX-XX.zip"
+  url "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono/releases/download/#{version}/JetBrainsMapleMono-XX-XX-XX-XX-XX.zip"
   name "JetBrains Maple Mono"
   desc "Programming typeface combining JetBrains Mono and Maple Mono"
   homepage "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono"
