@@ -1,6 +1,6 @@
 cask "vcamapp" do
-  version "0.15.9"
-  sha256 "a8993a495e0a40e44700ddc55b98256520321e2a2fbda5b9c65c0104caba44fc"
+  version "0.16.1"
+  sha256 "3ae4e943c3435265830ae4bb3feb4d11267dd9b4def85b5600ae368cf6dbed28"
 
   url "https://github.com/vcamapp/app/releases/download/#{version}/VCam.#{version}.dmg"
   name "VCam"
