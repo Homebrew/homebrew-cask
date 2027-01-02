@@ -1,8 +1,11 @@
 cask "owlocr" do
-  version "7.25.10"
-  sha256 "7e8163b8d67e5b84857ea5f31d7d1ede70f73239111405bc1c862331572d253b"
+  arch arm: "arm64", intel: "x64"
 
-  url "https://owlocr.com/updates/mac/OwlOCR-#{version}-universal.dmg"
+  version "7.25.11"
+  sha256 arm:   "cfcade6ec2a835cd7007667497d1670e69b9dc63bf5dec8f0f8c95f640aba855",
+         intel: "627e4bfdafb846a204cae10e7cdc5b06416d9e74aba6bd4f29fe6822f9dc6f45"
+
+  url "https://owlocr.com/updates/mac/OwlOCR-#{version}-#{arch}.dmg"
   name "OwlOCR"
   desc "On-device OCR for screenshots, images, and PDFs"
   homepage "https://owlocr.com/"
