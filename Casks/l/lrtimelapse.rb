@@ -1,6 +1,6 @@
 cask "lrtimelapse" do
-  version "7.5.5"
-  sha256 "dd9826a125baf615ab9f5a5f5f1cde3729e2a822b889559ac35fc85f9d4bb104"
+  version "7.6.0"
+  sha256 "9c5e6b9495834321f7082cc623ffcfeeaed18de799be509633eb604ea4d229db"
 
   url "https://lrtimelapse.com/files/lrtimelapse-#{version.major}-mac/?version=#{version}"
   name "LRTimelapse"
