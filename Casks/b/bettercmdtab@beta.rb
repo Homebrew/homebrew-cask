@@ -1,6 +1,6 @@
 cask "bettercmdtab@beta" do
-  version "26.8.1-beta.1,20261218111743"
-  sha256 "485a876084d2daa9377f21870e3e6353e49ac8658b94769228338ecac2f69918"
+  version "26.8.1-beta.2,20270102095118"
+  sha256 "b2fee8660de7031abb97ad2e04aab4228932c32276137dd9a9b76d059216dd78"
 
   url "https://github.com/rokartur/BetterCmdTab/releases/download/#{version.csv.first}/BetterCmdTab-#{version.csv.first}-#{version.csv.second}.dmg"
   name "BetterCmdTab"
