@@ -20,6 +20,8 @@ cask "sakura" do
 
   app "SakuraLauncher.app"
 
+  uninstall quit: "com.natfrp.launcher"
+
   zap trash: [
     "~/Library/Application Scripts/com.natfrp.launcher.ui",
     "~/Library/Containers/com.natfrp.launcher.ui",
