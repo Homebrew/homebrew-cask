@@ -1,6 +1,6 @@
 cask "menubarx" do
-  version "1.7.8"
-  sha256 "ff1b4f7454ba643e9c06d10accd0f1e8ff6c5aef23b971c9f6206faf017a7b5b"
+  version "1.7.9"
+  sha256 "3a7e84a4b340790704f59e9a82bc002f418a5c9824a247142df26903a2c29cfa"
 
   url "https://menubarx-1251679148.file.myqcloud.com/download/MenubarX-#{version}.dmg"
   name "MenubarX"
